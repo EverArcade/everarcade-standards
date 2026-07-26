@@ -1,0 +1,18 @@
+{
+  "artifact_type": "everarcade.evr.residual",
+  "schema_version": "1.0.0-candidate.1",
+  "artifact_id": "EVRART-RESIDUAL-0001",
+  "review_id": "EVR-2026-000019",
+  "candidate_id": "EVL-04",
+  "created_at": "2026-07-26T18:00:00Z",
+  "producer": {
+    "name": "Kairo Vault Technologies G.K.",
+    "type": "ORGANIZATION",
+    "identifier": "KVT"
+  },
+  "title": "Development advisory",
+  "description": "One moderate development dependency advisory remains.",
+  "impact": "LOW",
+  "accepted": true,
+  "owner": "EverArcade"
+}

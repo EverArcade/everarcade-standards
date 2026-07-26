@@ -1,0 +1,41 @@
+{
+  "artifact_type": "everarcade.evr.review-summary",
+  "schema_version": "1.0.0-candidate.1",
+  "artifact_id": "EVRART-SUMMARY-0001",
+  "review_id": "EVR-2026-000019",
+  "candidate_id": "EVL-04",
+  "created_at": "2026-07-26T18:00:00Z",
+  "producer": {
+    "name": "Kairo Vault Technologies G.K.",
+    "type": "ORGANIZATION",
+    "identifier": "KVT"
+  },
+  "title": "EVL-04 Independent Review",
+  "executive_result": "PASS_WITH_CONDITIONS",
+  "summary": "Receipt identity binding remains blocking.",
+  "key_evidence_refs": [
+    {
+      "artifact_id": "EVRART-EVIDENCE-0002",
+      "artifact_type": "everarcade.evr.evidence",
+      "digest": {
+        "algorithm": "sha256",
+        "value": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb"
+      },
+      "path": "review/evidence-0002.json"
+    }
+  ],
+  "key_finding_refs": [
+    {
+      "artifact_id": "EVRART-FINDING-0001",
+      "artifact_type": "everarcade.evr.finding",
+      "digest": {
+        "algorithm": "sha256",
+        "value": "cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc"
+      },
+      "path": "review/finding-0001.json"
+    }
+  ],
+  "condition_count": 1,
+  "residual_count": 1,
+  "next_action": "Implement recomputation and submit a successor candidate."
+}

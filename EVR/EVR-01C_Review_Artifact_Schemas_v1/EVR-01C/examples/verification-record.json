@@ -1,0 +1,162 @@
+{
+  "artifact_type": "everarcade.evr.verification-record",
+  "schema_version": "1.0.0-candidate.1",
+  "artifact_id": "EVRART-RECORD-0001",
+  "review_id": "EVR-2026-000019",
+  "candidate_id": "EVL-04",
+  "created_at": "2026-07-26T18:00:00Z",
+  "producer": {
+    "name": "Kairo Vault Technologies G.K.",
+    "type": "ORGANIZATION",
+    "identifier": "KVT"
+  },
+  "package_id": "EVL-04-HANDOFF-V1",
+  "review_summary": {
+    "artifact_id": "EVRART-SUMMARY-0001",
+    "artifact_type": "everarcade.evr.review-summary",
+    "digest": {
+      "algorithm": "sha256",
+      "value": "1111111111111111111111111111111111111111111111111111111111111111"
+    },
+    "path": "review/review-summary.json"
+  },
+  "ceremony": {
+    "artifact_id": "EVRART-CEREMONY-0001",
+    "artifact_type": "everarcade.evr.ceremony",
+    "digest": {
+      "algorithm": "sha256",
+      "value": "2222222222222222222222222222222222222222222222222222222222222222"
+    },
+    "path": "review/ceremony.json"
+  },
+  "environment": {
+    "artifact_id": "EVRART-ENVIRONMENT-0001",
+    "artifact_type": "everarcade.evr.environment",
+    "digest": {
+      "algorithm": "sha256",
+      "value": "3333333333333333333333333333333333333333333333333333333333333333"
+    },
+    "path": "review/environment.json"
+  },
+  "evidence": [
+    {
+      "artifact_id": "EVRART-EVIDENCE-0001",
+      "artifact_type": "everarcade.evr.evidence",
+      "digest": {
+        "algorithm": "sha256",
+        "value": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+      },
+      "path": "review/evidence-0001.json"
+    },
+    {
+      "artifact_id": "EVRART-EVIDENCE-0002",
+      "artifact_type": "everarcade.evr.evidence",
+      "digest": {
+        "algorithm": "sha256",
+        "value": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb"
+      },
+      "path": "review/evidence-0002.json"
+    }
+  ],
+  "findings": [
+    {
+      "artifact_id": "EVRART-FINDING-0001",
+      "artifact_type": "everarcade.evr.finding",
+      "digest": {
+        "algorithm": "sha256",
+        "value": "cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc"
+      },
+      "path": "review/finding-0001.json"
+    }
+  ],
+  "conditions": [
+    {
+      "artifact_id": "EVRART-CONDITION-0001",
+      "artifact_type": "everarcade.evr.condition",
+      "digest": {
+        "algorithm": "sha256",
+        "value": "dddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddd"
+      },
+      "path": "review/condition-0001.json"
+    }
+  ],
+  "residuals": [
+    {
+      "artifact_id": "EVRART-RESIDUAL-0001",
+      "artifact_type": "everarcade.evr.residual",
+      "digest": {
+        "algorithm": "sha256",
+        "value": "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee"
+      },
+      "path": "review/residual-0001.json"
+    }
+  ],
+  "metrics": [
+    {
+      "artifact_id": "EVRART-METRICS-0001",
+      "artifact_type": "everarcade.evr.metrics",
+      "digest": {
+        "algorithm": "sha256",
+        "value": "4444444444444444444444444444444444444444444444444444444444444444"
+      },
+      "path": "review/metrics.json"
+    }
+  ],
+  "verdict": {
+    "artifact_id": "EVRART-VERDICT-0001",
+    "artifact_type": "everarcade.evr.verdict",
+    "digest": {
+      "algorithm": "sha256",
+      "value": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff"
+    },
+    "path": "review/verdict.json"
+  },
+  "signature_records": [
+    {
+      "artifact_id": "EVRART-SIGNATURE-0001",
+      "artifact_type": "everarcade.evr.signature-record",
+      "digest": {
+        "algorithm": "sha256",
+        "value": "5555555555555555555555555555555555555555555555555555555555555555"
+      },
+      "path": "review/signature-record.json"
+    }
+  ],
+  "reports": [
+    {
+      "path": "CEREMONY-REPORT.md",
+      "digest": {
+        "algorithm": "sha256",
+        "value": "1111111111111111111111111111111111111111111111111111111111111111"
+      }
+    },
+    {
+      "path": "VERIFICATION-REPORT.md",
+      "digest": {
+        "algorithm": "sha256",
+        "value": "2222222222222222222222222222222222222222222222222222222222222222"
+      }
+    },
+    {
+      "path": "INDEPENDENT-EVIDENCE.md",
+      "digest": {
+        "algorithm": "sha256",
+        "value": "3333333333333333333333333333333333333333333333333333333333333333"
+      }
+    },
+    {
+      "path": "RELEASE-RECORD.md",
+      "digest": {
+        "algorithm": "sha256",
+        "value": "4444444444444444444444444444444444444444444444444444444444444444"
+      }
+    },
+    {
+      "path": "VERDICT.md",
+      "digest": {
+        "algorithm": "sha256",
+        "value": "5555555555555555555555555555555555555555555555555555555555555555"
+      }
+    }
+  ]
+}

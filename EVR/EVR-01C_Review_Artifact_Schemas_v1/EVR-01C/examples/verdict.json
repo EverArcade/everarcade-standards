@@ -1,0 +1,74 @@
+{
+  "artifact_type": "everarcade.evr.verdict",
+  "schema_version": "1.0.0-candidate.1",
+  "artifact_id": "EVRART-VERDICT-0001",
+  "review_id": "EVR-2026-000019",
+  "candidate_id": "EVL-04",
+  "created_at": "2026-07-26T18:00:00Z",
+  "producer": {
+    "name": "Kairo Vault Technologies G.K.",
+    "type": "ORGANIZATION",
+    "identifier": "KVT"
+  },
+  "verdict_class": "PASS_WITH_CONDITIONS",
+  "issued_at": "2026-07-26T18:00:00Z",
+  "summary": "Architecture is sound, but promotion is blocked until identity is recomputed.",
+  "reviewer": {
+    "name": "Kairo Vault Technologies G.K.",
+    "type": "ORGANIZATION",
+    "identifier": "KVT"
+  },
+  "evidence_refs": [
+    {
+      "artifact_id": "EVRART-EVIDENCE-0001",
+      "artifact_type": "everarcade.evr.evidence",
+      "digest": {
+        "algorithm": "sha256",
+        "value": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+      },
+      "path": "review/evidence-0001.json"
+    },
+    {
+      "artifact_id": "EVRART-EVIDENCE-0002",
+      "artifact_type": "everarcade.evr.evidence",
+      "digest": {
+        "algorithm": "sha256",
+        "value": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb"
+      },
+      "path": "review/evidence-0002.json"
+    }
+  ],
+  "finding_refs": [
+    {
+      "artifact_id": "EVRART-FINDING-0001",
+      "artifact_type": "everarcade.evr.finding",
+      "digest": {
+        "algorithm": "sha256",
+        "value": "cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc"
+      },
+      "path": "review/finding-0001.json"
+    }
+  ],
+  "condition_refs": [
+    {
+      "artifact_id": "EVRART-CONDITION-0001",
+      "artifact_type": "everarcade.evr.condition",
+      "digest": {
+        "algorithm": "sha256",
+        "value": "dddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddd"
+      },
+      "path": "review/condition-0001.json"
+    }
+  ],
+  "residual_refs": [
+    {
+      "artifact_id": "EVRART-RESIDUAL-0001",
+      "artifact_type": "everarcade.evr.residual",
+      "digest": {
+        "algorithm": "sha256",
+        "value": "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee"
+      },
+      "path": "review/residual-0001.json"
+    }
+  ]
+}

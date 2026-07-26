@@ -1,0 +1,180 @@
+{
+  "manifest_type": "everarcade.evr-verification-package-manifest",
+  "schema_version": "1.0.0-candidate.1",
+  "package_id": "CONTINUUM-05S-HANDOFF-V1",
+  "package_class": "PROTOCOL",
+  "package_version": "1.0.0",
+  "layout_version": "evr-package-layout.v1",
+  "evr_standard": {
+    "identifier": "EVR-01",
+    "version": "1.0-candidate",
+    "extensions": [
+      "EVR-01A",
+      "EVR-01B"
+    ]
+  },
+  "candidate": {
+    "candidate_id": "CONTINUUM-05S",
+    "project": "EverArcade Continuum",
+    "version": "1.0.0-candidate",
+    "identities": [
+      {
+        "algorithm": "git-commit",
+        "value": "7777777777777777777777777777777777777777"
+      },
+      {
+        "algorithm": "git-tree",
+        "value": "8888888888888888888888888888888888888888"
+      }
+    ]
+  },
+  "required_root_files": [
+    "README.md",
+    "HANDOFF.md",
+    "CANDIDATE-RECORD.md",
+    "RELEASE-RECORD.md",
+    "VERIFICATION-INSTRUCTIONS.md",
+    "ACCEPTANCE-CRITERIA.md",
+    "PACKAGE-MANIFEST.json",
+    "SHA256SUMS",
+    "SHA256SUMS.minisig"
+  ],
+  "directories": [
+    {
+      "path": "candidate/",
+      "class": "CANDIDATE",
+      "required": true,
+      "mutable": false
+    },
+    {
+      "path": "verification/",
+      "class": "VERIFICATION",
+      "required": true,
+      "mutable": false
+    },
+    {
+      "path": "fixtures/",
+      "class": "FIXTURES",
+      "required": true,
+      "mutable": false
+    },
+    {
+      "path": "schemas/",
+      "class": "SCHEMAS",
+      "required": true,
+      "mutable": false
+    },
+    {
+      "path": "expected-results/",
+      "class": "EXPECTED_RESULTS",
+      "required": true,
+      "mutable": false
+    },
+    {
+      "path": "evidence/",
+      "class": "SUBMITTER_EVIDENCE",
+      "required": true,
+      "mutable": false
+    },
+    {
+      "path": "reviewer-evidence/",
+      "class": "REVIEWER_EVIDENCE",
+      "required": true,
+      "mutable": true
+    },
+    {
+      "path": "reports/",
+      "class": "REPORTS",
+      "required": true,
+      "mutable": true
+    },
+    {
+      "path": "provenance/",
+      "class": "PROVENANCE",
+      "required": true,
+      "mutable": false
+    }
+  ],
+  "protected_paths": [
+    "README.md",
+    "HANDOFF.md",
+    "CANDIDATE-RECORD.md",
+    "RELEASE-RECORD.md",
+    "VERIFICATION-INSTRUCTIONS.md",
+    "ACCEPTANCE-CRITERIA.md",
+    "PACKAGE-MANIFEST.json",
+    "candidate/",
+    "verification/",
+    "fixtures/",
+    "schemas/",
+    "expected-results/",
+    "evidence/",
+    "provenance/"
+  ],
+  "mutable_paths": [
+    "reviewer-evidence/",
+    "reports/"
+  ],
+  "checksum": {
+    "algorithm": "sha256",
+    "manifest_path": "SHA256SUMS",
+    "exclusions": [
+      "SHA256SUMS",
+      "SHA256SUMS.minisig",
+      "reviewer-evidence/",
+      "reports/"
+    ]
+  },
+  "signing": {
+    "status": "SIGNED",
+    "signature_path": "SHA256SUMS.minisig",
+    "authority": "EverArcade Release Authority",
+    "key_id": "3BCA5F011596A147",
+    "algorithm": "minisign-ed25519"
+  },
+  "network_policy": "OFFLINE_REQUIRED",
+  "verification_entry_points": [
+    {
+      "entry_id": "VERIFY-ALL",
+      "path": "verification/verify.sh",
+      "invocation": [
+        "./verification/verify.sh"
+      ],
+      "working_directory": ".",
+      "expected_exit_code": 0,
+      "network_access": false,
+      "primary": true,
+      "outputs": [
+        "reviewer-evidence/verification-output.txt"
+      ]
+    }
+  ],
+  "fixtures": [
+    {
+      "fixture_id": "HOSTILE-CHECKSUM-01",
+      "path": "fixtures/hostile/checksum-mutation/",
+      "class": "HOSTILE",
+      "expected_outcome": "FAIL",
+      "description": "Mutated protected file must fail checksum verification."
+    }
+  ],
+  "required_tools": [
+    {
+      "name": "sha256sum",
+      "purpose": "Checksum verification"
+    },
+    {
+      "name": "minisign",
+      "purpose": "Detached signature verification"
+    },
+    {
+      "name": "bash",
+      "purpose": "Primary verification entry point"
+    }
+  ],
+  "extensions": {
+    "org.everarcade.continuum": {
+      "continuum_candidate": true
+    }
+  }
+}

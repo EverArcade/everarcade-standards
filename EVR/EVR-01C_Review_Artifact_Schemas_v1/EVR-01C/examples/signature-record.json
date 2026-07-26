@@ -1,0 +1,46 @@
+{
+  "artifact_type": "everarcade.evr.signature-record",
+  "schema_version": "1.0.0-candidate.1",
+  "artifact_id": "EVRART-SIGNATURE-0001",
+  "review_id": "EVR-2026-000019",
+  "candidate_id": "EVL-04",
+  "created_at": "2026-07-26T18:00:00Z",
+  "producer": {
+    "name": "Kairo Vault Technologies G.K.",
+    "type": "ORGANIZATION",
+    "identifier": "KVT"
+  },
+  "signed_artifact": {
+    "artifact_id": "EVRART-VERDICT-0001",
+    "artifact_type": "everarcade.evr.verdict",
+    "digest": {
+      "algorithm": "sha256",
+      "value": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff"
+    },
+    "path": "review/verdict.json"
+  },
+  "signer": {
+    "name": "Kairo Vault Technologies G.K.",
+    "type": "ORGANIZATION",
+    "identifier": "KVT"
+  },
+  "key_id": "KVT-REVIEW-KEY-01",
+  "algorithm": "minisign-ed25519",
+  "signature": {
+    "representation": "DETACHED_PATH",
+    "path": "review/verdict.json.minisig"
+  },
+  "verified": true,
+  "verified_at": "2026-07-26T18:00:00Z",
+  "verification_evidence_refs": [
+    {
+      "artifact_id": "EVRART-EVIDENCE-0001",
+      "artifact_type": "everarcade.evr.evidence",
+      "digest": {
+        "algorithm": "sha256",
+        "value": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+      },
+      "path": "review/evidence-0001.json"
+    }
+  ]
+}

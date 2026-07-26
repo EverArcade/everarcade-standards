@@ -1,0 +1,209 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://standards.everarcade.org/evr/evr-01c/v1/metrics.schema.json",
+  "title": "EVR-01C metrics artifact",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "artifact_type",
+    "schema_version",
+    "artifact_id",
+    "review_id",
+    "candidate_id",
+    "created_at",
+    "producer",
+    "metrics"
+  ],
+  "properties": {
+    "artifact_type": {
+      "const": "everarcade.evr.metrics"
+    },
+    "schema_version": {
+      "const": "1.0.0-candidate.1"
+    },
+    "artifact_id": {
+      "type": "string",
+      "pattern": "^EVRART-[A-Z0-9][A-Z0-9._-]{2,95}$"
+    },
+    "review_id": {
+      "type": "string",
+      "pattern": "^EVR-[0-9]{4}-[A-Z0-9][A-Z0-9._-]{2,63}$"
+    },
+    "candidate_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "created_at": {
+      "$ref": "#/$defs/timestamp"
+    },
+    "producer": {
+      "$ref": "#/$defs/party"
+    },
+    "supersedes_artifact_id": {
+      "type": "string"
+    },
+    "extensions": {
+      "type": "object",
+      "additionalProperties": true
+    },
+    "metrics": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "name",
+          "value_type",
+          "value",
+          "measurement_procedure",
+          "evidence_refs"
+        ],
+        "properties": {
+          "name": {
+            "type": "string",
+            "pattern": "^[a-z][a-z0-9_.-]{1,127}$"
+          },
+          "value_type": {
+            "enum": [
+              "INTEGER",
+              "NUMBER",
+              "BOOLEAN",
+              "STRING"
+            ]
+          },
+          "value": {
+            "type": [
+              "integer",
+              "number",
+              "boolean",
+              "string"
+            ]
+          },
+          "unit": {
+            "type": "string"
+          },
+          "measurement_procedure": {
+            "type": "string"
+          },
+          "evidence_refs": {
+            "type": "array",
+            "minItems": 1,
+            "items": {
+              "$ref": "#/$defs/artifact_ref"
+            },
+            "uniqueItems": true
+          }
+        }
+      }
+    }
+  },
+  "$defs": {
+    "timestamp": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "date": {
+      "type": "string",
+      "format": "date"
+    },
+    "digest": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "algorithm",
+        "value"
+      ],
+      "properties": {
+        "algorithm": {
+          "enum": [
+            "sha256",
+            "git-commit",
+            "git-tree",
+            "evr-sha256"
+          ]
+        },
+        "value": {
+          "type": "string",
+          "pattern": "^(sha256:|evr-sha256:)?[A-Fa-f0-9]{40,64}$"
+        }
+      }
+    },
+    "party": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "name",
+        "type"
+      ],
+      "properties": {
+        "name": {
+          "type": "string",
+          "minLength": 1
+        },
+        "type": {
+          "enum": [
+            "PERSON",
+            "ORGANIZATION",
+            "AUTOMATED_SYSTEM"
+          ]
+        },
+        "identifier": {
+          "type": "string"
+        },
+        "jurisdiction": {
+          "type": "string"
+        }
+      }
+    },
+    "artifact_ref": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "artifact_id",
+        "artifact_type"
+      ],
+      "properties": {
+        "artifact_id": {
+          "type": "string",
+          "pattern": "^EVRART-[A-Z0-9][A-Z0-9._-]{2,95}$"
+        },
+        "artifact_type": {
+          "type": "string",
+          "pattern": "^everarcade\\.evr\\.[a-z0-9-]+$"
+        },
+        "digest": {
+          "$ref": "#/$defs/digest"
+        },
+        "path": {
+          "type": "string",
+          "minLength": 1
+        }
+      }
+    },
+    "file_ref": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "path",
+        "digest"
+      ],
+      "properties": {
+        "path": {
+          "type": "string",
+          "minLength": 1
+        },
+        "digest": {
+          "$ref": "#/$defs/digest"
+        },
+        "media_type": {
+          "type": "string"
+        },
+        "size_bytes": {
+          "type": "integer",
+          "minimum": 0
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,323 @@
+{
+  "record_type": "everarcade.evr-verification-record",
+  "schema_version": "1.0.0-candidate.1",
+  "review_id": "EVR-2026-000018",
+  "ceremony": {
+    "standard": "EVR-01",
+    "standard_version": "1.0-candidate",
+    "status": "COMPLETE",
+    "started_at": "2026-07-24T14:00:00Z",
+    "completed_at": "2026-07-24T17:30:00Z",
+    "deviations": []
+  },
+  "candidate": {
+    "candidate_id": "CONTINUUM-05S",
+    "project": "EverArcade Continuum",
+    "version": "1.0.0-candidate",
+    "repository": {
+      "name": "everarcade-labs",
+      "remote": "https://github.com/EverArcade/everarcade-labs.git",
+      "branch": "founding-worlds/continuum-independent-handoff-v1",
+      "commit": "7777777777777777777777777777777777777777",
+      "tree": "8888888888888888888888888888888888888888"
+    },
+    "identities": [
+      {
+        "algorithm": "git-commit",
+        "value": "7777777777777777777777777777777777777777"
+      },
+      {
+        "algorithm": "git-tree",
+        "value": "8888888888888888888888888888888888888888"
+      }
+    ],
+    "frozen_at": "2026-07-24T13:45:00Z"
+  },
+  "package": {
+    "package_id": "CONTINUUM-05S-HANDOFF-V1",
+    "package_class": "PROTOCOL",
+    "version": "1.0.0",
+    "layout_version": "evr-package.v1",
+    "archive": {
+      "path": "CONTINUUM-05S.tar.gz",
+      "digest": {
+        "algorithm": "sha256",
+        "value": "9999999999999999999999999999999999999999999999999999999999999999"
+      }
+    },
+    "digest": {
+      "algorithm": "sha256",
+      "value": "9999999999999999999999999999999999999999999999999999999999999999"
+    },
+    "checksum_manifest": {
+      "path": "SHA256SUMS",
+      "digest": {
+        "algorithm": "sha256",
+        "value": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+      }
+    },
+    "signing": {
+      "status": "SIGNED",
+      "authority": "EverArcade Release Authority",
+      "key_id": "3BCA5F011596A147",
+      "algorithm": "minisign-ed25519",
+      "signature_artifact": {
+        "path": "SHA256SUMS.minisig",
+        "digest": {
+          "algorithm": "sha256",
+          "value": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb"
+        }
+      },
+      "verified": true,
+      "verified_at": "2026-07-24T14:05:00Z"
+    },
+    "extensions_applied": [
+      "EVR-01A"
+    ]
+  },
+  "reviewer": {
+    "party": {
+      "name": "Kairo Vault Technologies G.K.",
+      "type": "ORGANIZATION",
+      "identifier": "KVT"
+    },
+    "independence_declared": true,
+    "conflicts": []
+  },
+  "scope": {
+    "objectives": [
+      "Authenticate package",
+      "Reproduce shipped verification stack"
+    ],
+    "included": [
+      "Frozen candidate",
+      "Checksums",
+      "Signature",
+      "Verification scripts",
+      "Hostile tests"
+    ],
+    "excluded": [
+      "Production deployment",
+      "Commercial acceptance"
+    ],
+    "acceptance_criteria": [
+      "All required stages pass",
+      "No unexpected hostile pass"
+    ]
+  },
+  "verification": {
+    "environment": {
+      "operating_system": "macOS",
+      "architecture": "arm64",
+      "runtime_versions": {
+        "node": "24.4.0",
+        "minisign": "0.12"
+      },
+      "hardware": [
+        "Apple Silicon"
+      ],
+      "network_mode": "OFFLINE"
+    },
+    "stages": [
+      {
+        "stage_id": "AUTH-01",
+        "stage_type": "AUTHENTICATE",
+        "required": true,
+        "status": "PASS",
+        "started_at": "2026-07-24T14:00:00Z",
+        "completed_at": "2026-07-24T14:05:00Z",
+        "commands": [
+          {
+            "command": "minisign -Vm SHA256SUMS -p minisign.pub",
+            "exit_code": 0
+          }
+        ],
+        "evidence_refs": [
+          "EVID-AUTH-01"
+        ]
+      },
+      {
+        "stage_id": "EXEC-01",
+        "stage_type": "EXECUTE",
+        "required": true,
+        "status": "PASS",
+        "commands": [
+          {
+            "command": "./verification/verify.sh",
+            "exit_code": 0
+          }
+        ],
+        "evidence_refs": [
+          "EVID-EXEC-01"
+        ]
+      },
+      {
+        "stage_id": "HOSTILE-01",
+        "stage_type": "HOSTILE",
+        "required": true,
+        "status": "PASS",
+        "procedure": "Mutate a protected artifact and confirm verification fails.",
+        "evidence_refs": [
+          "EVID-HOSTILE-01"
+        ]
+      }
+    ]
+  },
+  "evidence": [
+    {
+      "evidence_id": "EVID-AUTH-01",
+      "class": "REVIEWER",
+      "producer": {
+        "name": "Kairo Vault Technologies G.K.",
+        "type": "ORGANIZATION"
+      },
+      "candidate_id": "CONTINUUM-05S",
+      "observation": "Detached signature verified against the out-of-band authority key.",
+      "created_at": "2026-07-24T14:05:00Z",
+      "artifacts": [
+        {
+          "path": "reviewer-evidence/signature-verification.txt",
+          "digest": {
+            "algorithm": "sha256",
+            "value": "cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc"
+          }
+        }
+      ]
+    },
+    {
+      "evidence_id": "EVID-EXEC-01",
+      "class": "REVIEWER",
+      "producer": {
+        "name": "Kairo Vault Technologies G.K.",
+        "type": "ORGANIZATION"
+      },
+      "candidate_id": "CONTINUUM-05S",
+      "observation": "The complete shipped verification stack passed from a clean extraction.",
+      "created_at": "2026-07-24T17:00:00Z",
+      "artifacts": [
+        {
+          "path": "reviewer-evidence/verification-output.txt",
+          "digest": {
+            "algorithm": "sha256",
+            "value": "dddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddd"
+          }
+        }
+      ]
+    },
+    {
+      "evidence_id": "EVID-HOSTILE-01",
+      "class": "REVIEWER",
+      "producer": {
+        "name": "Kairo Vault Technologies G.K.",
+        "type": "ORGANIZATION"
+      },
+      "candidate_id": "CONTINUUM-05S",
+      "observation": "Mutation of a protected artifact caused checksum verification to fail.",
+      "created_at": "2026-07-24T17:15:00Z",
+      "artifacts": [
+        {
+          "path": "reviewer-evidence/hostile-mutation.txt",
+          "digest": {
+            "algorithm": "sha256",
+            "value": "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee"
+          }
+        }
+      ]
+    }
+  ],
+  "findings": [
+    {
+      "finding_id": "FIND-001",
+      "category": "OBSERVATION",
+      "severity": "INFO",
+      "title": "Authenticity verified",
+      "description": "The package authenticates to the EverArcade Release Authority.",
+      "disposition": "ACCEPTED",
+      "evidence_refs": [
+        "EVID-AUTH-01"
+      ],
+      "affected_artifacts": [
+        "SHA256SUMS",
+        "SHA256SUMS.minisig"
+      ],
+      "blocking": false
+    }
+  ],
+  "residuals": [],
+  "conditions": [
+    {
+      "condition_id": "COND-001",
+      "title": "Bind receipt to candidate identity",
+      "requirement": "Recompute and enforce candidate identity during receipt verification.",
+      "status": "OPEN",
+      "blocking": true,
+      "evidence_refs": [
+        "EVID-EXEC-01"
+      ]
+    }
+  ],
+  "verdict": {
+    "class": "PASS_WITH_CONDITIONS",
+    "issued_at": "2026-07-24T17:30:00Z",
+    "summary": "All required verification stages passed and package tampering was rejected.",
+    "reviewer": "Kairo Vault Technologies G.K.",
+    "candidate_id": "CONTINUUM-05S",
+    "evidence_refs": [
+      "EVID-AUTH-01",
+      "EVID-EXEC-01",
+      "EVID-HOSTILE-01"
+    ]
+  },
+  "acceptance": {
+    "status": "PENDING",
+    "notes": [
+      "Acceptance awaits COND-001."
+    ]
+  },
+  "reports": {
+    "ceremony_report": {
+      "path": "CEREMONY-REPORT.md",
+      "digest": {
+        "algorithm": "sha256",
+        "value": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff"
+      }
+    },
+    "verification_report": {
+      "path": "VERIFICATION-REPORT.md",
+      "digest": {
+        "algorithm": "sha256",
+        "value": "1111111111111111111111111111111111111111111111111111111111111111"
+      }
+    },
+    "independent_evidence": {
+      "path": "INDEPENDENT-EVIDENCE.md",
+      "digest": {
+        "algorithm": "sha256",
+        "value": "2222222222222222222222222222222222222222222222222222222222222222"
+      }
+    },
+    "release_record": {
+      "path": "RELEASE-RECORD.md",
+      "digest": {
+        "algorithm": "sha256",
+        "value": "3333333333333333333333333333333333333333333333333333333333333333"
+      }
+    },
+    "verdict_report": {
+      "path": "VERDICT.md",
+      "digest": {
+        "algorithm": "sha256",
+        "value": "4444444444444444444444444444444444444444444444444444444444444444"
+      }
+    }
+  },
+  "lineage": {
+    "related_review_ids": []
+  },
+  "created_at": "2026-07-24T17:30:00Z",
+  "extensions": {
+    "org.everarcade.continuum": {
+      "unexpected_hostile_passes": 0
+    }
+  }
+}

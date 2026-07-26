@@ -1,0 +1,37 @@
+{
+  "artifact_type": "everarcade.evr.finding",
+  "schema_version": "1.0.0-candidate.1",
+  "artifact_id": "EVRART-FINDING-0001",
+  "review_id": "EVR-2026-000019",
+  "candidate_id": "EVL-04",
+  "created_at": "2026-07-26T18:00:00Z",
+  "producer": {
+    "name": "Kairo Vault Technologies G.K.",
+    "type": "ORGANIZATION",
+    "identifier": "KVT"
+  },
+  "category": "NONCONFORMANCE",
+  "severity": "HIGH",
+  "title": "Receipt identity is not recomputed",
+  "description": "The verifier trusts a supplied digest.",
+  "disposition": "OPEN",
+  "blocking": true,
+  "evidence_refs": [
+    {
+      "artifact_id": "EVRART-EVIDENCE-0002",
+      "artifact_type": "everarcade.evr.evidence",
+      "digest": {
+        "algorithm": "sha256",
+        "value": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb"
+      },
+      "path": "review/evidence-0002.json"
+    }
+  ],
+  "affected_artifacts": [
+    "verification/receipt-validator.js"
+  ],
+  "reproduction_steps": [
+    "Mutate digest.",
+    "Observe acceptance."
+  ]
+}

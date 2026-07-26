@@ -1,0 +1,428 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://standards.everarcade.org/evr/evr-01b/v1/evr-package-manifest.schema.json",
+  "title": "EVR-01B Verification Package Manifest",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "manifest_type",
+    "schema_version",
+    "package_id",
+    "package_class",
+    "package_version",
+    "layout_version",
+    "evr_standard",
+    "candidate",
+    "required_root_files",
+    "directories",
+    "protected_paths",
+    "mutable_paths",
+    "checksum",
+    "signing",
+    "network_policy",
+    "verification_entry_points",
+    "fixtures",
+    "required_tools",
+    "extensions"
+  ],
+  "properties": {
+    "manifest_type": {
+      "const": "everarcade.evr-verification-package-manifest"
+    },
+    "schema_version": {
+      "const": "1.0.0-candidate.1"
+    },
+    "package_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "package_class": {
+      "enum": [
+        "PROTOCOL",
+        "RUNTIME",
+        "COMPILER",
+        "PLATFORM",
+        "FOUNDING_WORLD",
+        "AI_EVALUATION",
+        "DOCUMENTATION",
+        "OTHER"
+      ]
+    },
+    "package_version": {
+      "type": "string",
+      "minLength": 1
+    },
+    "layout_version": {
+      "const": "evr-package-layout.v1"
+    },
+    "evr_standard": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "identifier",
+        "version"
+      ],
+      "properties": {
+        "identifier": {
+          "const": "EVR-01"
+        },
+        "version": {
+          "type": "string",
+          "minLength": 1
+        },
+        "extensions": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "uniqueItems": true
+        }
+      }
+    },
+    "candidate": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "candidate_id",
+        "project",
+        "version",
+        "identities"
+      ],
+      "properties": {
+        "candidate_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "project": {
+          "type": "string",
+          "minLength": 1
+        },
+        "version": {
+          "type": "string",
+          "minLength": 1
+        },
+        "identities": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "$ref": "#/$defs/digest"
+          },
+          "uniqueItems": true
+        }
+      }
+    },
+    "required_root_files": {
+      "type": "array",
+      "minItems": 9,
+      "items": {
+        "$ref": "#/$defs/safe_path"
+      },
+      "uniqueItems": true
+    },
+    "directories": {
+      "type": "array",
+      "minItems": 9,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "path",
+          "class",
+          "required",
+          "mutable"
+        ],
+        "properties": {
+          "path": {
+            "$ref": "#/$defs/safe_dir"
+          },
+          "class": {
+            "enum": [
+              "CANDIDATE",
+              "VERIFICATION",
+              "FIXTURES",
+              "SCHEMAS",
+              "EXPECTED_RESULTS",
+              "SUBMITTER_EVIDENCE",
+              "REVIEWER_EVIDENCE",
+              "REPORTS",
+              "PROVENANCE",
+              "EXTENSION"
+            ]
+          },
+          "required": {
+            "type": "boolean"
+          },
+          "mutable": {
+            "type": "boolean"
+          }
+        }
+      }
+    },
+    "protected_paths": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "$ref": "#/$defs/safe_path"
+      },
+      "uniqueItems": true
+    },
+    "mutable_paths": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/safe_path"
+      },
+      "uniqueItems": true
+    },
+    "checksum": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "algorithm",
+        "manifest_path",
+        "exclusions"
+      ],
+      "properties": {
+        "algorithm": {
+          "const": "sha256"
+        },
+        "manifest_path": {
+          "const": "SHA256SUMS"
+        },
+        "exclusions": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/safe_path"
+          },
+          "uniqueItems": true
+        }
+      }
+    },
+    "signing": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "status"
+      ],
+      "properties": {
+        "status": {
+          "enum": [
+            "SIGNED",
+            "NOT_SIGNED",
+            "NOT_REQUIRED"
+          ]
+        },
+        "signature_path": {
+          "$ref": "#/$defs/safe_path"
+        },
+        "authority": {
+          "type": "string"
+        },
+        "key_id": {
+          "type": "string"
+        },
+        "algorithm": {
+          "type": "string"
+        }
+      },
+      "allOf": [
+        {
+          "if": {
+            "properties": {
+              "status": {
+                "const": "SIGNED"
+              }
+            },
+            "required": [
+              "status"
+            ]
+          },
+          "then": {
+            "required": [
+              "signature_path",
+              "authority",
+              "key_id",
+              "algorithm"
+            ]
+          }
+        }
+      ]
+    },
+    "network_policy": {
+      "enum": [
+        "OFFLINE_REQUIRED",
+        "OFFLINE_PREFERRED",
+        "NETWORK_RESTRICTED",
+        "NETWORK_REQUIRED"
+      ]
+    },
+    "verification_entry_points": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "$ref": "#/$defs/entry_point"
+      },
+      "uniqueItems": true
+    },
+    "fixtures": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/fixture"
+      },
+      "uniqueItems": true
+    },
+    "required_tools": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "name"
+        ],
+        "properties": {
+          "name": {
+            "type": "string",
+            "minLength": 1
+          },
+          "version": {
+            "type": "string"
+          },
+          "purpose": {
+            "type": "string"
+          },
+          "source": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "extensions": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "object",
+        "additionalProperties": true
+      }
+    }
+  },
+  "$defs": {
+    "safe_path": {
+      "type": "string",
+      "minLength": 1,
+      "pattern": "^(?!/)(?!.*(?:^|/)\\.\\.(?:/|$))(?!.*\\\\)(?!.*\\x00).+$"
+    },
+    "safe_dir": {
+      "type": "string",
+      "minLength": 2,
+      "pattern": "^(?!/)(?!.*(?:^|/)\\.\\.(?:/|$))(?!.*\\\\)(?!.*\\x00).+/$"
+    },
+    "digest": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "algorithm",
+        "value"
+      ],
+      "properties": {
+        "algorithm": {
+          "enum": [
+            "sha256",
+            "git-commit",
+            "git-tree",
+            "evr-sha256"
+          ]
+        },
+        "value": {
+          "type": "string",
+          "pattern": "^(sha256:|evr-sha256:)?[A-Fa-f0-9]{40,64}$"
+        }
+      }
+    },
+    "entry_point": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "entry_id",
+        "path",
+        "invocation",
+        "working_directory",
+        "expected_exit_code",
+        "network_access",
+        "primary"
+      ],
+      "properties": {
+        "entry_id": {
+          "type": "string",
+          "pattern": "^[A-Z0-9][A-Z0-9._-]{1,63}$"
+        },
+        "path": {
+          "$ref": "#/$defs/safe_path"
+        },
+        "invocation": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "type": "string"
+          }
+        },
+        "working_directory": {
+          "$ref": "#/$defs/safe_path"
+        },
+        "expected_exit_code": {
+          "type": "integer"
+        },
+        "network_access": {
+          "type": "boolean"
+        },
+        "primary": {
+          "type": "boolean"
+        },
+        "outputs": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/safe_path"
+          },
+          "uniqueItems": true
+        }
+      }
+    },
+    "fixture": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "fixture_id",
+        "path",
+        "class",
+        "expected_outcome"
+      ],
+      "properties": {
+        "fixture_id": {
+          "type": "string",
+          "pattern": "^[A-Z0-9][A-Z0-9._-]{1,63}$"
+        },
+        "path": {
+          "$ref": "#/$defs/safe_path"
+        },
+        "class": {
+          "enum": [
+            "POSITIVE",
+            "NEGATIVE",
+            "HOSTILE",
+            "MIGRATION",
+            "REPLAY",
+            "PERFORMANCE",
+            "OTHER"
+          ]
+        },
+        "expected_outcome": {
+          "enum": [
+            "PASS",
+            "FAIL",
+            "MEASURE"
+          ]
+        },
+        "description": {
+          "type": "string"
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "artifact_type": "everarcade.evr.evidence",
+  "schema_version": "1.0.0-candidate.1",
+  "artifact_id": "EVRART-EVIDENCE-0002",
+  "review_id": "EVR-2026-000019",
+  "candidate_id": "EVL-04",
+  "created_at": "2026-07-26T18:00:00Z",
+  "producer": {
+    "name": "Kairo Vault Technologies G.K.",
+    "type": "ORGANIZATION",
+    "identifier": "KVT"
+  },
+  "evidence_class": "REVIEWER",
+  "observation": "A hostile receipt with a submitter-controlled digest was accepted.",
+  "reproduction": [
+    "Mutate the digest.",
+    "Run the shipped validator."
+  ],
+  "artifacts": [
+    {
+      "path": "reviewer-evidence/hostile.txt",
+      "digest": {
+        "algorithm": "sha256",
+        "value": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb"
+      }
+    }
+  ]
+}

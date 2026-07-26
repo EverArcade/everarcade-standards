@@ -1,0 +1,825 @@
+{
+  "byte_count": 362853,
+  "classifications": {
+    "manifest": 4,
+    "notes": 15,
+    "schema": 14,
+    "specification": 25,
+    "tool": 4,
+    "unknown": 28
+  },
+  "file_count": 90,
+  "files": [
+    {
+      "bytes": 164,
+      "extension": ".md",
+      "media_type": "text/markdown",
+      "path": "EVR/EVR-01A/CHANGELOG.md",
+      "role": "notes",
+      "sha256": "8d404d74a0700f690e6d73e010f26622aec1f19240d93e2a7a4bd87e94484927",
+      "standard": "EVR-01A"
+    },
+    {
+      "bytes": 4945,
+      "extension": ".md",
+      "media_type": "text/markdown",
+      "path": "EVR/EVR-01A/EVR-01A_Verification_Record_Schema_v1.md",
+      "role": "specification",
+      "sha256": "e997338a4d32a470737505b288a47e6abaa8b29edb74e998e8e78b84c93c24ab",
+      "standard": "EVR-01A"
+    },
+    {
+      "bytes": 989,
+      "extension": ".md",
+      "media_type": "text/markdown",
+      "path": "EVR/EVR-01A/README.md",
+      "role": "notes",
+      "sha256": "d84af56710841e9b38c94956001b516808bcb17fa3131f5a46ee59ef1f68ef3a",
+      "standard": "EVR-01A"
+    },
+    {
+      "bytes": 8790,
+      "extension": ".json",
+      "media_type": "application/json",
+      "path": "EVR/EVR-01A/examples/evr-record.pass-with-conditions.json",
+      "role": "unknown",
+      "sha256": "bb4babef4f637d5a2e508ac06ec813172ce7f4baac5fa5b167a2526be70fcbec",
+      "standard": "EVR-01A"
+    },
+    {
+      "bytes": 8422,
+      "extension": ".json",
+      "media_type": "application/json",
+      "path": "EVR/EVR-01A/examples/evr-record.pass.json",
+      "role": "unknown",
+      "sha256": "361d85d920351b668772a930f05e515bb8a2d2179052618d49c7266c2fde66b1",
+      "standard": "EVR-01A"
+    },
+    {
+      "bytes": 8196,
+      "extension": ".json",
+      "media_type": "application/json",
+      "path": "EVR/EVR-01A/fixtures/invalid/missing-candidate-digest.json",
+      "role": "unknown",
+      "sha256": "87138b6add26ab4b113fc77418c2c7174e835e17af28f42dab8746f25a7504ef",
+      "standard": "EVR-01A"
+    },
+    {
+      "bytes": 20135,
+      "extension": ".json",
+      "media_type": "application/json",
+      "path": "EVR/EVR-01A/schema/evr-verification-record.v1.schema.json",
+      "role": "schema",
+      "sha256": "6c347b41839a97832a2d853b160bfe0d8e911341d3683b01675d70f2d09e3c9d",
+      "standard": "EVR-01A"
+    },
+    {
+      "bytes": 2270,
+      "extension": ".py",
+      "media_type": "text/x-python",
+      "path": "EVR/EVR-01A/tools/validate_evr_record.py",
+      "role": "tool",
+      "sha256": "387b62c311cfe32d77d3ee18b1db4e51da82ab270dcf8fc4e387bbacfa4b4c64",
+      "standard": "EVR-01A"
+    },
+    {
+      "bytes": 345,
+      "extension": ".md",
+      "media_type": "text/markdown",
+      "path": "EVR/EVR-01B_Verification_Package_Layout_Standard_v1/EVR-01B/CHANGELOG.md",
+      "role": "notes",
+      "sha256": "1bc339e1c2e3cd1916fae1f6933d6fe406e8f13a77143b854552ec3f0069d04d",
+      "standard": "EVR-01B"
+    },
+    {
+      "bytes": 9441,
+      "extension": ".md",
+      "media_type": "text/markdown",
+      "path": "EVR/EVR-01B_Verification_Package_Layout_Standard_v1/EVR-01B/EVR-01B_Verification_Package_Layout_Standard_v1.md",
+      "role": "specification",
+      "sha256": "e052b62bdab052ed8bd0c64832835cb2268462e2676034a38aef009d95323b35",
+      "standard": "EVR-01B"
+    },
+    {
+      "bytes": 918,
+      "extension": ".md",
+      "media_type": "text/markdown",
+      "path": "EVR/EVR-01B_Verification_Package_Layout_Standard_v1/EVR-01B/README.md",
+      "role": "notes",
+      "sha256": "917d7ddeaade0f071f1f78ee2d9efde9a311063087a8d693f3ea7ee63ddaace9",
+      "standard": "EVR-01B"
+    },
+    {
+      "bytes": 4033,
+      "extension": ".json",
+      "media_type": "application/json",
+      "path": "EVR/EVR-01B_Verification_Package_Layout_Standard_v1/EVR-01B/examples/evr-package-manifest.signed.json",
+      "role": "manifest",
+      "sha256": "65ef858825538301688784ea981fb4dfc955b45f3ff5329455974a016bf56320",
+      "standard": "EVR-01B"
+    },
+    {
+      "bytes": 25,
+      "extension": ".md",
+      "media_type": "text/markdown",
+      "path": "EVR/EVR-01B_Verification_Package_Layout_Standard_v1/EVR-01B/examples/minimal-package/ACCEPTANCE-CRITERIA.md",
+      "role": "notes",
+      "sha256": "e2284a135774357a4f816ee491d13ba35471db1c908e5eb6c0a10713551a7f5d",
+      "standard": "EVR-01B"
+    },
+    {
+      "bytes": 22,
+      "extension": ".md",
+      "media_type": "text/markdown",
+      "path": "EVR/EVR-01B_Verification_Package_Layout_Standard_v1/EVR-01B/examples/minimal-package/CANDIDATE-RECORD.md",
+      "role": "notes",
+      "sha256": "b39c83de3d14b7fbffb022ef9e01a500ab151cb218d3c9e5455b3812d478b3db",
+      "standard": "EVR-01B"
+    },
+    {
+      "bytes": 13,
+      "extension": ".md",
+      "media_type": "text/markdown",
+      "path": "EVR/EVR-01B_Verification_Package_Layout_Standard_v1/EVR-01B/examples/minimal-package/HANDOFF.md",
+      "role": "notes",
+      "sha256": "6537a3b171ac7e4f511ef86b166adf228c027ce0119ac9c029e2ca71ea18f02d",
+      "standard": "EVR-01B"
+    },
+    {
+      "bytes": 4033,
+      "extension": ".json",
+      "media_type": "application/json",
+      "path": "EVR/EVR-01B_Verification_Package_Layout_Standard_v1/EVR-01B/examples/minimal-package/PACKAGE-MANIFEST.json",
+      "role": "manifest",
+      "sha256": "65ef858825538301688784ea981fb4dfc955b45f3ff5329455974a016bf56320",
+      "standard": "EVR-01B"
+    },
+    {
+      "bytes": 12,
+      "extension": ".md",
+      "media_type": "text/markdown",
+      "path": "EVR/EVR-01B_Verification_Package_Layout_Standard_v1/EVR-01B/examples/minimal-package/README.md",
+      "role": "notes",
+      "sha256": "32d7fec35313e18798da73d590f5c319e699afb3bc370669e7839e57a7cbd12a",
+      "standard": "EVR-01B"
+    },
+    {
+      "bytes": 20,
+      "extension": ".md",
+      "media_type": "text/markdown",
+      "path": "EVR/EVR-01B_Verification_Package_Layout_Standard_v1/EVR-01B/examples/minimal-package/RELEASE-RECORD.md",
+      "role": "notes",
+      "sha256": "f19aa42ea492f771e087cc3421e41013d96e99766ec0885b40f12726775dde1d",
+      "standard": "EVR-01B"
+    },
+    {
+      "bytes": 13,
+      "extension": "",
+      "media_type": "application/octet-stream",
+      "path": "EVR/EVR-01B_Verification_Package_Layout_Standard_v1/EVR-01B/examples/minimal-package/SHA256SUMS",
+      "role": "manifest",
+      "sha256": "352e4554ae4b7b85c0fa7a005786e7771839436d9454d19120be635d865cd5b2",
+      "standard": "EVR-01B"
+    },
+    {
+      "bytes": 21,
+      "extension": ".minisig",
+      "media_type": "application/octet-stream",
+      "path": "EVR/EVR-01B_Verification_Package_Layout_Standard_v1/EVR-01B/examples/minimal-package/SHA256SUMS.minisig",
+      "role": "manifest",
+      "sha256": "5128bc0d95adb3360c3958060b3d988e8cefa45163d95db3ec5eb5cb90a40f2b",
+      "standard": "EVR-01B"
+    },
+    {
+      "bytes": 31,
+      "extension": ".md",
+      "media_type": "text/markdown",
+      "path": "EVR/EVR-01B_Verification_Package_Layout_Standard_v1/EVR-01B/examples/minimal-package/VERIFICATION-INSTRUCTIONS.md",
+      "role": "notes",
+      "sha256": "c275f61a74c1a3324bc2e622a8e12bf94185ae3b9d8ab21c0d5ee50cfecc97b4",
+      "standard": "EVR-01B"
+    },
+    {
+      "bytes": 0,
+      "extension": "",
+      "media_type": "application/octet-stream",
+      "path": "EVR/EVR-01B_Verification_Package_Layout_Standard_v1/EVR-01B/examples/minimal-package/candidate/.gitkeep",
+      "role": "unknown",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "standard": "EVR-01B"
+    },
+    {
+      "bytes": 0,
+      "extension": "",
+      "media_type": "application/octet-stream",
+      "path": "EVR/EVR-01B_Verification_Package_Layout_Standard_v1/EVR-01B/examples/minimal-package/evidence/.gitkeep",
+      "role": "unknown",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "standard": "EVR-01B"
+    },
+    {
+      "bytes": 0,
+      "extension": "",
+      "media_type": "application/octet-stream",
+      "path": "EVR/EVR-01B_Verification_Package_Layout_Standard_v1/EVR-01B/examples/minimal-package/expected-results/.gitkeep",
+      "role": "unknown",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "standard": "EVR-01B"
+    },
+    {
+      "bytes": 0,
+      "extension": "",
+      "media_type": "application/octet-stream",
+      "path": "EVR/EVR-01B_Verification_Package_Layout_Standard_v1/EVR-01B/examples/minimal-package/fixtures/.gitkeep",
+      "role": "unknown",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "standard": "EVR-01B"
+    },
+    {
+      "bytes": 36,
+      "extension": ".md",
+      "media_type": "text/markdown",
+      "path": "EVR/EVR-01B_Verification_Package_Layout_Standard_v1/EVR-01B/examples/minimal-package/fixtures/hostile/checksum-mutation/README.md",
+      "role": "notes",
+      "sha256": "61c098bc5d04156e0ca0c384608642158a928f0ace261da13259303d29cacdce",
+      "standard": "EVR-01B"
+    },
+    {
+      "bytes": 0,
+      "extension": "",
+      "media_type": "application/octet-stream",
+      "path": "EVR/EVR-01B_Verification_Package_Layout_Standard_v1/EVR-01B/examples/minimal-package/provenance/.gitkeep",
+      "role": "unknown",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "standard": "EVR-01B"
+    },
+    {
+      "bytes": 0,
+      "extension": "",
+      "media_type": "application/octet-stream",
+      "path": "EVR/EVR-01B_Verification_Package_Layout_Standard_v1/EVR-01B/examples/minimal-package/schemas/.gitkeep",
+      "role": "unknown",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "standard": "EVR-01B"
+    },
+    {
+      "bytes": 0,
+      "extension": "",
+      "media_type": "application/octet-stream",
+      "path": "EVR/EVR-01B_Verification_Package_Layout_Standard_v1/EVR-01B/examples/minimal-package/verification/.gitkeep",
+      "role": "unknown",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "standard": "EVR-01B"
+    },
+    {
+      "bytes": 45,
+      "extension": ".sh",
+      "media_type": "text/x-sh",
+      "path": "EVR/EVR-01B_Verification_Package_Layout_Standard_v1/EVR-01B/examples/minimal-package/verification/verify.sh",
+      "role": "unknown",
+      "sha256": "fa3b46587663da0d152182c143dab12a5e4aa0bf0a4549766e587ad14e506534",
+      "standard": "EVR-01B"
+    },
+    {
+      "bytes": 4032,
+      "extension": ".json",
+      "media_type": "application/json",
+      "path": "EVR/EVR-01B_Verification_Package_Layout_Standard_v1/EVR-01B/fixtures/invalid/offline-policy-network-entry.json",
+      "role": "unknown",
+      "sha256": "958e9402c7ea2bdda06e3e9fd0dee0858cf3ba7c9b1f745ff4eb2269e3c7c1f4",
+      "standard": "EVR-01B"
+    },
+    {
+      "bytes": 9151,
+      "extension": ".json",
+      "media_type": "application/json",
+      "path": "EVR/EVR-01B_Verification_Package_Layout_Standard_v1/EVR-01B/schema/evr-package-manifest.v1.schema.json",
+      "role": "schema",
+      "sha256": "41a66d7de0857a81d2a0c222d15cbd6555a901d7f68929401c887e170971c081",
+      "standard": "EVR-01B"
+    },
+    {
+      "bytes": 6243,
+      "extension": ".py",
+      "media_type": "text/x-python",
+      "path": "EVR/EVR-01B_Verification_Package_Layout_Standard_v1/EVR-01B/tools/validate_evr_package.py",
+      "role": "tool",
+      "sha256": "da4aeaf8d201dee9974ade94761445b5fe59890681df7847667c7545dd515fd0",
+      "standard": "EVR-01B"
+    },
+    {
+      "bytes": 197,
+      "extension": ".md",
+      "media_type": "text/markdown",
+      "path": "EVR/EVR-01C_Review_Artifact_Schemas_v1/EVR-01C/CHANGELOG.md",
+      "role": "notes",
+      "sha256": "de09b5504ff3406992a7fa7f90c2bc035261a8d3a6a118cfddb3dd35d598a33d",
+      "standard": "EVR-01C"
+    },
+    {
+      "bytes": 4402,
+      "extension": ".md",
+      "media_type": "text/markdown",
+      "path": "EVR/EVR-01C_Review_Artifact_Schemas_v1/EVR-01C/EVR-01C_Review_Artifact_Schemas_v1.md",
+      "role": "specification",
+      "sha256": "47f9392bc58022fd4eb225502bc70b9778ef731fd48713cbabfaeacc82804206",
+      "standard": "EVR-01C"
+    },
+    {
+      "bytes": 410,
+      "extension": ".md",
+      "media_type": "text/markdown",
+      "path": "EVR/EVR-01C_Review_Artifact_Schemas_v1/EVR-01C/README.md",
+      "role": "notes",
+      "sha256": "a68e4ea55ac10880343b4c11ec80a74f3b12a3ab740fa6989033cd5cb31cab51",
+      "standard": "EVR-01C"
+    },
+    {
+      "bytes": 1690,
+      "extension": ".json",
+      "media_type": "application/json",
+      "path": "EVR/EVR-01C_Review_Artifact_Schemas_v1/EVR-01C/examples/ceremony.json",
+      "role": "unknown",
+      "sha256": "9d169100ecbe108040e1918e51f8c5dbbe157208f8bcfe3f79ae3bb78119c3ac",
+      "standard": "EVR-01C"
+    },
+    {
+      "bytes": 834,
+      "extension": ".json",
+      "media_type": "application/json",
+      "path": "EVR/EVR-01C_Review_Artifact_Schemas_v1/EVR-01C/examples/condition-0001.json",
+      "role": "unknown",
+      "sha256": "2ba9dadb1b3d3aae610961dc958ff9a26fd5d11dd08408c5775064c899061487",
+      "standard": "EVR-01C"
+    },
+    {
+      "bytes": 657,
+      "extension": ".json",
+      "media_type": "application/json",
+      "path": "EVR/EVR-01C_Review_Artifact_Schemas_v1/EVR-01C/examples/environment.json",
+      "role": "unknown",
+      "sha256": "6fb25aec1b9d93d62b83b3b4f2949e617a0c990394b6aab64bc0951dfc2de432",
+      "standard": "EVR-01C"
+    },
+    {
+      "bytes": 739,
+      "extension": ".json",
+      "media_type": "application/json",
+      "path": "EVR/EVR-01C_Review_Artifact_Schemas_v1/EVR-01C/examples/evidence-0001.json",
+      "role": "unknown",
+      "sha256": "98a57c802de701f2ebd649cda244990983d268a0a2a1aad21c2a5d4d07b75dff",
+      "standard": "EVR-01C"
+    },
+    {
+      "bytes": 776,
+      "extension": ".json",
+      "media_type": "application/json",
+      "path": "EVR/EVR-01C_Review_Artifact_Schemas_v1/EVR-01C/examples/evidence-0002.json",
+      "role": "unknown",
+      "sha256": "3eb33fcc1523d81e435b1cb42b463c0ef31b42e221291706015e81cb231447ea",
+      "standard": "EVR-01C"
+    },
+    {
+      "bytes": 1023,
+      "extension": ".json",
+      "media_type": "application/json",
+      "path": "EVR/EVR-01C_Review_Artifact_Schemas_v1/EVR-01C/examples/finding-0001.json",
+      "role": "unknown",
+      "sha256": "c287e0a3a7612c929f862818c3739b4cd5bd1761c0d8454611c4deee104bab8a",
+      "standard": "EVR-01C"
+    },
+    {
+      "bytes": 920,
+      "extension": ".json",
+      "media_type": "application/json",
+      "path": "EVR/EVR-01C_Review_Artifact_Schemas_v1/EVR-01C/examples/metrics.json",
+      "role": "unknown",
+      "sha256": "3ff7e0d4140aceb6e8f9a8ca9dcc57269c34a0d433a04406f73696383f608cd4",
+      "standard": "EVR-01C"
+    },
+    {
+      "bytes": 524,
+      "extension": ".json",
+      "media_type": "application/json",
+      "path": "EVR/EVR-01C_Review_Artifact_Schemas_v1/EVR-01C/examples/residual-0001.json",
+      "role": "unknown",
+      "sha256": "b5c734305f8d89d79f53f7527be488e8a0c2a82c959d1ae3a10f673db96d27f8",
+      "standard": "EVR-01C"
+    },
+    {
+      "bytes": 1264,
+      "extension": ".json",
+      "media_type": "application/json",
+      "path": "EVR/EVR-01C_Review_Artifact_Schemas_v1/EVR-01C/examples/review-summary.json",
+      "role": "unknown",
+      "sha256": "d1d28090bda8454aad49451aa4fb6149d44b33f3925d7205875e3c8e579d4974",
+      "standard": "EVR-01C"
+    },
+    {
+      "bytes": 1323,
+      "extension": ".json",
+      "media_type": "application/json",
+      "path": "EVR/EVR-01C_Review_Artifact_Schemas_v1/EVR-01C/examples/signature-record.json",
+      "role": "unknown",
+      "sha256": "e9e76286d1b8210b1410db6b0c0726ef58d2a38eb6b723f05f51dab9db940a73",
+      "standard": "EVR-01C"
+    },
+    {
+      "bytes": 2203,
+      "extension": ".json",
+      "media_type": "application/json",
+      "path": "EVR/EVR-01C_Review_Artifact_Schemas_v1/EVR-01C/examples/verdict.json",
+      "role": "unknown",
+      "sha256": "69020bfe7ca9124ec1986e57819c94fa2704163cae2754a1dc1d9e418355b324",
+      "standard": "EVR-01C"
+    },
+    {
+      "bytes": 4694,
+      "extension": ".json",
+      "media_type": "application/json",
+      "path": "EVR/EVR-01C_Review_Artifact_Schemas_v1/EVR-01C/examples/verification-record.json",
+      "role": "unknown",
+      "sha256": "1d5af9f12df448b9fdb0698394670c2db56b6c85e9f5fb3754364668ed33d4de",
+      "standard": "EVR-01C"
+    },
+    {
+      "bytes": 1906,
+      "extension": ".json",
+      "media_type": "application/json",
+      "path": "EVR/EVR-01C_Review_Artifact_Schemas_v1/EVR-01C/fixtures/invalid/verdict-missing-condition-reference.json",
+      "role": "unknown",
+      "sha256": "fcdbcafe2c06d8f4664f24543e311cd64e22316b574f180f427cd60bb8dd1d56",
+      "standard": "EVR-01C"
+    },
+    {
+      "bytes": 5273,
+      "extension": ".json",
+      "media_type": "application/json",
+      "path": "EVR/EVR-01C_Review_Artifact_Schemas_v1/EVR-01C/schemas/ceremony.v1.schema.json",
+      "role": "schema",
+      "sha256": "6c4b1ebc4ca94f752629e580595943afee34ae4d4271c1019107cd911b329cf4",
+      "standard": "EVR-01C"
+    },
+    {
+      "bytes": 3867,
+      "extension": ".json",
+      "media_type": "application/json",
+      "path": "EVR/EVR-01C_Review_Artifact_Schemas_v1/EVR-01C/schemas/condition.v1.schema.json",
+      "role": "schema",
+      "sha256": "4b40c3efc58a7bf093e9e84b154c56a0804a3597a1ff40738692b80b0f29d763",
+      "standard": "EVR-01C"
+    },
+    {
+      "bytes": 4106,
+      "extension": ".json",
+      "media_type": "application/json",
+      "path": "EVR/EVR-01C_Review_Artifact_Schemas_v1/EVR-01C/schemas/environment.v1.schema.json",
+      "role": "schema",
+      "sha256": "2942a63df696768c669a0d880d5bff7500b0ee54772faceb5fe798766fde10d2",
+      "standard": "EVR-01C"
+    },
+    {
+      "bytes": 3836,
+      "extension": ".json",
+      "media_type": "application/json",
+      "path": "EVR/EVR-01C_Review_Artifact_Schemas_v1/EVR-01C/schemas/evidence.v1.schema.json",
+      "role": "schema",
+      "sha256": "9d6374adc49f81e593266b4a0cefae7ae59ad0f18843634bf81e60f2d4386260",
+      "standard": "EVR-01C"
+    },
+    {
+      "bytes": 4461,
+      "extension": ".json",
+      "media_type": "application/json",
+      "path": "EVR/EVR-01C_Review_Artifact_Schemas_v1/EVR-01C/schemas/finding.v1.schema.json",
+      "role": "schema",
+      "sha256": "fe5a1bab45cdad6f0c3c8486615ca57dfd4058f600fbf51520eca088dfdcedbf",
+      "standard": "EVR-01C"
+    },
+    {
+      "bytes": 4480,
+      "extension": ".json",
+      "media_type": "application/json",
+      "path": "EVR/EVR-01C_Review_Artifact_Schemas_v1/EVR-01C/schemas/metrics.v1.schema.json",
+      "role": "schema",
+      "sha256": "231525912d3a1b7c4f8031e158284b74da2cb2b263f5d24cd0954057bbdb4855",
+      "standard": "EVR-01C"
+    },
+    {
+      "bytes": 3735,
+      "extension": ".json",
+      "media_type": "application/json",
+      "path": "EVR/EVR-01C_Review_Artifact_Schemas_v1/EVR-01C/schemas/residual.v1.schema.json",
+      "role": "schema",
+      "sha256": "2548bafa637056e5147049975f3c62a2a94fd4f1cd0eecc5523f2845f7d46619",
+      "standard": "EVR-01C"
+    },
+    {
+      "bytes": 4252,
+      "extension": ".json",
+      "media_type": "application/json",
+      "path": "EVR/EVR-01C_Review_Artifact_Schemas_v1/EVR-01C/schemas/review-summary.v1.schema.json",
+      "role": "schema",
+      "sha256": "39913ff41363c8f258361afcff63033f6846ddb56ac9cb33bdcb6515b57135e2",
+      "standard": "EVR-01C"
+    },
+    {
+      "bytes": 4329,
+      "extension": ".json",
+      "media_type": "application/json",
+      "path": "EVR/EVR-01C_Review_Artifact_Schemas_v1/EVR-01C/schemas/signature-record.v1.schema.json",
+      "role": "schema",
+      "sha256": "4cdc8e895546e120cd9553283a9bd849df15a46c5c1b8ec3fdae5ad0f55d6d31",
+      "standard": "EVR-01C"
+    },
+    {
+      "bytes": 5076,
+      "extension": ".json",
+      "media_type": "application/json",
+      "path": "EVR/EVR-01C_Review_Artifact_Schemas_v1/EVR-01C/schemas/verdict.v1.schema.json",
+      "role": "schema",
+      "sha256": "e532cd1da10c015e7b3a25dc521076c95ef9b4d9796ec8aeb8485a90ecb67c25",
+      "standard": "EVR-01C"
+    },
+    {
+      "bytes": 4866,
+      "extension": ".json",
+      "media_type": "application/json",
+      "path": "EVR/EVR-01C_Review_Artifact_Schemas_v1/EVR-01C/schemas/verification-record.v1.schema.json",
+      "role": "schema",
+      "sha256": "ba17404575ea87a4a5e76471451671b750133d170719d677ffd41955d0d13823",
+      "standard": "EVR-01C"
+    },
+    {
+      "bytes": 2694,
+      "extension": ".py",
+      "media_type": "text/x-python",
+      "path": "EVR/EVR-01C_Review_Artifact_Schemas_v1/EVR-01C/tools/validate_evr_artifacts.py",
+      "role": "tool",
+      "sha256": "6b26eefdb88b2c0c94ff60303370ba18d8c7853a881b1a838a3e35733129363b",
+      "standard": "EVR-01C"
+    },
+    {
+      "bytes": 443,
+      "extension": ".md",
+      "media_type": "text/markdown",
+      "path": "EVR/EVR-01D_Review_Certificate_Format_v1/EVR-01D/CHANGELOG.md",
+      "role": "notes",
+      "sha256": "5320dda5c542f2a536c33be5538bcb11ce3a59f6ae1c3c0a29d9e127db2f0a1c",
+      "standard": "EVR-01D"
+    },
+    {
+      "bytes": 2879,
+      "extension": ".md",
+      "media_type": "text/markdown",
+      "path": "EVR/EVR-01D_Review_Certificate_Format_v1/EVR-01D/EVR-01D_Part_1_Foundation.md",
+      "role": "specification",
+      "sha256": "affa16602d22914318e1f7f91df00f9d4a16cae8d032eb996364f6772ea80f8d",
+      "standard": "EVR-01D"
+    },
+    {
+      "bytes": 3708,
+      "extension": ".md",
+      "media_type": "text/markdown",
+      "path": "EVR/EVR-01D_Review_Certificate_Format_v1/EVR-01D/EVR-01D_Part_2_Object_Model_and_Lifecycle.md",
+      "role": "specification",
+      "sha256": "39510b6707f6b3aa33c2045f4406f5ee6051dcc45c303c1037ade813c9c59965",
+      "standard": "EVR-01D"
+    },
+    {
+      "bytes": 3684,
+      "extension": ".md",
+      "media_type": "text/markdown",
+      "path": "EVR/EVR-01D_Review_Certificate_Format_v1/EVR-01D/EVR-01D_Part_3_Canonicalization_and_Validation.md",
+      "role": "specification",
+      "sha256": "c380089becdcc10b72d5fceecf493932b633025e73f94524752e871f312f99ce",
+      "standard": "EVR-01D"
+    },
+    {
+      "bytes": 4286,
+      "extension": ".md",
+      "media_type": "text/markdown",
+      "path": "EVR/EVR-01D_Review_Certificate_Format_v1/EVR-01D/EVR-01D_Part_4_JSON_Schema_Suite.md",
+      "role": "specification",
+      "sha256": "3bea0af01eba2b3fddb27d671e80a90c3c10869844ab845332acfbb1c9141a19",
+      "standard": "EVR-01D"
+    },
+    {
+      "bytes": 3719,
+      "extension": ".md",
+      "media_type": "text/markdown",
+      "path": "EVR/EVR-01D_Review_Certificate_Format_v1/EVR-01D/EVR-01D_Part_5_Canonical_Certificate_Examples.md",
+      "role": "specification",
+      "sha256": "f83f9d0f7a6ca1c9f976ac7657c355328cf2440d1d11a6d22e489f95685150ba",
+      "standard": "EVR-01D"
+    },
+    {
+      "bytes": 4586,
+      "extension": ".md",
+      "media_type": "text/markdown",
+      "path": "EVR/EVR-01D_Review_Certificate_Format_v1/EVR-01D/EVR-01D_Part_6_Hostile_Fixture_Suite.md",
+      "role": "specification",
+      "sha256": "79c8fe4805f3bb6b7b501247066b3afd93ce3fc0fcc491cad3c95d3c5fce2512",
+      "standard": "EVR-01D"
+    },
+    {
+      "bytes": 4490,
+      "extension": ".md",
+      "media_type": "text/markdown",
+      "path": "EVR/EVR-01D_Review_Certificate_Format_v1/EVR-01D/EVR-01D_Part_7_Reference_Algorithms_and_Validator.md",
+      "role": "specification",
+      "sha256": "51a733b14b5a3e603748f24ac64344e057951de31c5bd9102fe764548c603080",
+      "standard": "EVR-01D"
+    },
+    {
+      "bytes": 3976,
+      "extension": ".md",
+      "media_type": "text/markdown",
+      "path": "EVR/EVR-01D_Review_Certificate_Format_v1/EVR-01D/EVR-01D_Part_8_Package_and_Conformance.md",
+      "role": "specification",
+      "sha256": "9764343a04860f16c477238ebd1ea5672cd8988ec0bcae7196cffd6b2f63d259",
+      "standard": "EVR-01D"
+    },
+    {
+      "bytes": 11224,
+      "extension": ".md",
+      "media_type": "text/markdown",
+      "path": "EVR/EVR-01D_Review_Certificate_Format_v1/EVR-01D/EVR-01D_Review_Certificate_Format_v1.md",
+      "role": "specification",
+      "sha256": "f77915d1e104ffb7c51d34fdb6f6964c9efa5d408cf82bb55dbedadf1dbc7e73",
+      "standard": "EVR-01D"
+    },
+    {
+      "bytes": 1152,
+      "extension": ".md",
+      "media_type": "text/markdown",
+      "path": "EVR/EVR-01D_Review_Certificate_Format_v1/EVR-01D/README.md",
+      "role": "notes",
+      "sha256": "54d67a31763a175a1b090ec8caadfda98e714eb09b0b331874c0bae715f617b6",
+      "standard": "EVR-01D"
+    },
+    {
+      "bytes": 9262,
+      "extension": ".json",
+      "media_type": "application/json",
+      "path": "EVR/EVR-01D_Review_Certificate_Format_v1/EVR-01D/examples/review-certificate.anchored.json",
+      "role": "unknown",
+      "sha256": "792bc0320b784c1e2ad6ca4d254deace8c90eea576a8548afca7e98bef10f5ff",
+      "standard": "EVR-01D"
+    },
+    {
+      "bytes": 8910,
+      "extension": ".json",
+      "media_type": "application/json",
+      "path": "EVR/EVR-01D_Review_Certificate_Format_v1/EVR-01D/examples/review-certificate.pass-with-conditions.json",
+      "role": "unknown",
+      "sha256": "1f75f0c51f4e59a772b1106d0578985046c830433e6ad26f995678f5c31388de",
+      "standard": "EVR-01D"
+    },
+    {
+      "bytes": 8573,
+      "extension": ".json",
+      "media_type": "application/json",
+      "path": "EVR/EVR-01D_Review_Certificate_Format_v1/EVR-01D/fixtures/invalid/pass-with-conditions-without-condition.json",
+      "role": "unknown",
+      "sha256": "2c04c89be0d4fe15a7760c38f64b6b35619be14febaf8da4bc4dfaa60cd3ba85",
+      "standard": "EVR-01D"
+    },
+    {
+      "bytes": 16793,
+      "extension": ".json",
+      "media_type": "application/json",
+      "path": "EVR/EVR-01D_Review_Certificate_Format_v1/EVR-01D/schema/evr-review-certificate.v1.schema.json",
+      "role": "schema",
+      "sha256": "fae5d7ff7cec014443cfa0c559d0d28ca1367deca67618d70a9d6e1649702865",
+      "standard": "EVR-01D"
+    },
+    {
+      "bytes": 6750,
+      "extension": ".py",
+      "media_type": "text/x-python",
+      "path": "EVR/EVR-01D_Review_Certificate_Format_v1/EVR-01D/tools/validate_evr_certificate.py",
+      "role": "tool",
+      "sha256": "077c09d1b72fd1160b5b2cf40051c156776e5bfd7eee7c438b24db652effe2d5",
+      "standard": "EVR-01D"
+    },
+    {
+      "bytes": 7071,
+      "extension": ".md",
+      "media_type": "text/markdown",
+      "path": "EVR/EVR01/EVR 01 EverArcade Independent.md",
+      "role": "specification",
+      "sha256": "063a54995922b169849e40c04c9904bc163d89374756e436c61a60d4dfe87705",
+      "standard": "EVR-01"
+    },
+    {
+      "bytes": 7071,
+      "extension": ".md",
+      "media_type": "text/markdown",
+      "path": "EVR/EVR01/EVR-01-01-Introduction.md",
+      "role": "specification",
+      "sha256": "063a54995922b169849e40c04c9904bc163d89374756e436c61a60d4dfe87705",
+      "standard": "EVR-01"
+    },
+    {
+      "bytes": 6570,
+      "extension": ".md",
+      "media_type": "text/markdown",
+      "path": "EVR/EVR01/EVR-01-02-Trust-Model.md",
+      "role": "specification",
+      "sha256": "803b4ba0651c1da3414780488a0c37115d6a746e01ab9d30c114f4c842fbfa72",
+      "standard": "EVR-01"
+    },
+    {
+      "bytes": 8752,
+      "extension": ".md",
+      "media_type": "text/markdown",
+      "path": "EVR/EVR01/EVR-01-03-Roles-and-Responsibilities.md",
+      "role": "specification",
+      "sha256": "3b1afd905e754160bffa4c93b21c32f1f8db91ed70827a22370329fe799c1f5a",
+      "standard": "EVR-01"
+    },
+    {
+      "bytes": 7655,
+      "extension": ".md",
+      "media_type": "text/markdown",
+      "path": "EVR/EVR01/EVR-01-04-Candidate-Freeze.md",
+      "role": "specification",
+      "sha256": "24c88ab5443973f1a4b0e94450ddf4a6bd50f69fd4cd4ff5e5c160da74f788c2",
+      "standard": "EVR-01"
+    },
+    {
+      "bytes": 8750,
+      "extension": ".md",
+      "media_type": "text/markdown",
+      "path": "EVR/EVR01/EVR-01-05-Package-Construction.md",
+      "role": "specification",
+      "sha256": "713b9187310758b54a959538a28bc28f9abb763267b405a9f6f0a07e835bd104",
+      "standard": "EVR-01"
+    },
+    {
+      "bytes": 8128,
+      "extension": ".md",
+      "media_type": "text/markdown",
+      "path": "EVR/EVR01/EVR-01-06-Authenticity-and-Signing.md",
+      "role": "specification",
+      "sha256": "29b7bcf70ae3f2b4185d621c8866abe112c7540cab4420832f8b72fc33b6cbcf",
+      "standard": "EVR-01"
+    },
+    {
+      "bytes": 9118,
+      "extension": ".md",
+      "media_type": "text/markdown",
+      "path": "EVR/EVR01/EVR-01-07-Independent-Reviewer-Methodology.md",
+      "role": "specification",
+      "sha256": "15ef2d37f78bd9555781aff65cf25011222a202b8ff30a327624e5772c759cac",
+      "standard": "EVR-01"
+    },
+    {
+      "bytes": 7838,
+      "extension": ".md",
+      "media_type": "text/markdown",
+      "path": "EVR/EVR01/EVR-01-08-Evidence-and-Chain-of-Custody.md",
+      "role": "specification",
+      "sha256": "cd3cf1c2768fc7077124ad4e88dd043ec6f565b6371a93e35a478d7875adc178",
+      "standard": "EVR-01"
+    },
+    {
+      "bytes": 8183,
+      "extension": ".md",
+      "media_type": "text/markdown",
+      "path": "EVR/EVR01/EVR-01-09-Verdicts-and-Conformance.md",
+      "role": "specification",
+      "sha256": "ea6ecb46ea574baaa0d1402bebde68a1c20506eaffd5a1e382fd78e01d7c9ac6",
+      "standard": "EVR-01"
+    },
+    {
+      "bytes": 7161,
+      "extension": ".md",
+      "media_type": "text/markdown",
+      "path": "EVR/EVR01/EVR-01-10-Package-Type-Extensions.md",
+      "role": "specification",
+      "sha256": "57f26bfdee3353dc1ea3ade08475f82109d34f837edde4e62cd95719bf466d71",
+      "standard": "EVR-01"
+    },
+    {
+      "bytes": 8154,
+      "extension": ".md",
+      "media_type": "text/markdown",
+      "path": "EVR/EVR01/EVR-01-11-Security-Considerations.md",
+      "role": "specification",
+      "sha256": "338fb95e7b4e807302ed8304d5f33d3d5c80cb682012d427a72571365038e998",
+      "standard": "EVR-01"
+    },
+    {
+      "bytes": 7085,
+      "extension": ".md",
+      "media_type": "text/markdown",
+      "path": "EVR/EVR01/EVR-01-12-Appendices-and-Examples.md",
+      "role": "specification",
+      "sha256": "ef8d3769dcd72dd5f0777fe00e3cd830a6e290346f6e03bf3cbcec840f1fce37",
+      "standard": "EVR-01"
+    }
+  ],
+  "schema_version": "evr-baseline-inventory.v1"
+}

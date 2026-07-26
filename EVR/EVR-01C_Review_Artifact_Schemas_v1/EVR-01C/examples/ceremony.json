@@ -1,0 +1,63 @@
+{
+  "artifact_type": "everarcade.evr.ceremony",
+  "schema_version": "1.0.0-candidate.1",
+  "artifact_id": "EVRART-CEREMONY-0001",
+  "review_id": "EVR-2026-000019",
+  "candidate_id": "EVL-04",
+  "created_at": "2026-07-26T18:00:00Z",
+  "producer": {
+    "name": "Kairo Vault Technologies G.K.",
+    "type": "ORGANIZATION",
+    "identifier": "KVT"
+  },
+  "standard": "EVR-01",
+  "standard_version": "1.0-candidate",
+  "status": "COMPLETE",
+  "started_at": "2026-07-26T14:00:00Z",
+  "completed_at": "2026-07-26T18:00:00Z",
+  "scope": [
+    "Authenticate package",
+    "Execute validation",
+    "Run hostile probes"
+  ],
+  "acceptance_criteria": [
+    "No unexpected hostile pass"
+  ],
+  "stages": [
+    {
+      "stage_id": "AUTH-01",
+      "stage_type": "AUTHENTICATE",
+      "required": true,
+      "status": "PASS",
+      "evidence_refs": [
+        {
+          "artifact_id": "EVRART-EVIDENCE-0001",
+          "artifact_type": "everarcade.evr.evidence",
+          "digest": {
+            "algorithm": "sha256",
+            "value": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          "path": "review/evidence-0001.json"
+        }
+      ]
+    },
+    {
+      "stage_id": "HOSTILE-01",
+      "stage_type": "HOSTILE",
+      "required": true,
+      "status": "FAIL",
+      "evidence_refs": [
+        {
+          "artifact_id": "EVRART-EVIDENCE-0002",
+          "artifact_type": "everarcade.evr.evidence",
+          "digest": {
+            "algorithm": "sha256",
+            "value": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb"
+          },
+          "path": "review/evidence-0002.json"
+        }
+      ]
+    }
+  ],
+  "deviations": []
+}
