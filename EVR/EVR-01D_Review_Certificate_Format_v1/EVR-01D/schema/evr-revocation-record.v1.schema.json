@@ -1,0 +1,33 @@
+{
+  "$id": "https://standards.everarcade.org/evr/evr-01d/v1/evr-revocation-record.v1.schema.json",
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "additionalProperties": false,
+  "properties": {
+    "authorized": {
+      "type": "boolean"
+    },
+    "reason": {
+      "minLength": 1,
+      "type": "string"
+    },
+    "replacement_certificate_id": {
+      "type": "string"
+    },
+    "revoked_at": {
+      "format": "date-time",
+      "type": "string"
+    },
+    "revoking_authority": {
+      "minLength": 3,
+      "type": "string"
+    }
+  },
+  "required": [
+    "revoked_at",
+    "revoking_authority",
+    "reason",
+    "authorized"
+  ],
+  "title": "Revocation record",
+  "type": "object"
+}

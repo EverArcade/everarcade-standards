@@ -1,0 +1,38 @@
+{
+  "$id": "https://standards.everarcade.org/evr/evr-01d/v1/evr-finding-summary.v1.schema.json",
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "additionalProperties": false,
+  "properties": {
+    "finding_id": {
+      "minLength": 3,
+      "type": "string"
+    },
+    "severity": {
+      "enum": [
+        "BLOCKING",
+        "MAJOR",
+        "MINOR",
+        "INFORMATIONAL"
+      ]
+    },
+    "status": {
+      "enum": [
+        "OPEN",
+        "RESOLVED",
+        "ACCEPTED_DEBT"
+      ]
+    },
+    "summary": {
+      "minLength": 1,
+      "type": "string"
+    }
+  },
+  "required": [
+    "finding_id",
+    "severity",
+    "status",
+    "summary"
+  ],
+  "title": "Finding summary",
+  "type": "object"
+}

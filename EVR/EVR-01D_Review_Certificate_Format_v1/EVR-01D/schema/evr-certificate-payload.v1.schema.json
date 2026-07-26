@@ -1,0 +1,178 @@
+{
+  "$id": "https://standards.everarcade.org/evr/evr-01d/v1/evr-certificate-payload.v1.schema.json",
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "additionalProperties": false,
+  "properties": {
+    "artifact_manifest": {
+      "$ref": "evr-artifact-manifest.v1.schema.json"
+    },
+    "artifact_root": {
+      "additionalProperties": false,
+      "properties": {
+        "algorithm": {
+          "const": "sha256"
+        },
+        "value": {
+          "pattern": "^[0-9a-f]{64}$",
+          "type": "string"
+        }
+      },
+      "required": [
+        "algorithm",
+        "value"
+      ],
+      "type": "object"
+    },
+    "evidence": {
+      "additionalProperties": false,
+      "properties": {
+        "artifact_manifest_digest": {
+          "additionalProperties": false,
+          "properties": {
+            "algorithm": {
+              "const": "sha256"
+            },
+            "value": {
+              "pattern": "^[0-9a-f]{64}$",
+              "type": "string"
+            }
+          },
+          "required": [
+            "algorithm",
+            "value"
+          ],
+          "type": "object"
+        },
+        "package_digest": {
+          "additionalProperties": false,
+          "properties": {
+            "algorithm": {
+              "const": "sha256"
+            },
+            "value": {
+              "pattern": "^[0-9a-f]{64}$",
+              "type": "string"
+            }
+          },
+          "required": [
+            "algorithm",
+            "value"
+          ],
+          "type": "object"
+        },
+        "package_id": {
+          "minLength": 3,
+          "type": "string"
+        }
+      },
+      "required": [
+        "package_id",
+        "package_digest",
+        "artifact_manifest_digest"
+      ],
+      "type": "object"
+    },
+    "lifecycle": {
+      "additionalProperties": false,
+      "properties": {
+        "issued_at": {
+          "format": "date-time",
+          "type": "string"
+        },
+        "status": {
+          "enum": [
+            "ISSUED",
+            "SUPERSEDED",
+            "REVOKED",
+            "ARCHIVED"
+          ]
+        }
+      },
+      "required": [
+        "status",
+        "issued_at"
+      ],
+      "type": "object"
+    },
+    "lineage": {
+      "$ref": "evr-lineage-record.v1.schema.json"
+    },
+    "review": {
+      "additionalProperties": false,
+      "properties": {
+        "completed_at": {
+          "format": "date-time",
+          "type": "string"
+        },
+        "environment": {
+          "minLength": 1,
+          "type": "string"
+        },
+        "methodology": {
+          "minLength": 1,
+          "type": "string"
+        },
+        "protocol": {
+          "const": "EVR-01"
+        },
+        "review_id": {
+          "minLength": 3,
+          "type": "string"
+        },
+        "reviewer_id": {
+          "minLength": 3,
+          "type": "string"
+        },
+        "started_at": {
+          "format": "date-time",
+          "type": "string"
+        },
+        "toolchain": {
+          "items": {
+            "type": "string"
+          },
+          "minItems": 1,
+          "type": "array"
+        }
+      },
+      "required": [
+        "review_id",
+        "protocol",
+        "reviewer_id",
+        "started_at",
+        "completed_at",
+        "methodology",
+        "toolchain",
+        "environment"
+      ],
+      "type": "object"
+    },
+    "revocation": {
+      "$ref": "evr-revocation-record.v1.schema.json"
+    },
+    "signature_policy": {
+      "enum": [
+        "REVIEWER_ONLY",
+        "REVIEWER_AND_RELEASE_AUTHORITY"
+      ]
+    },
+    "subject": {
+      "$ref": "evr-review-subject.v1.schema.json"
+    },
+    "verdict": {
+      "$ref": "evr-verdict-record.v1.schema.json"
+    }
+  },
+  "required": [
+    "review",
+    "subject",
+    "verdict",
+    "evidence",
+    "artifact_manifest",
+    "artifact_root",
+    "lifecycle",
+    "signature_policy"
+  ],
+  "title": "Certificate payload",
+  "type": "object"
+}

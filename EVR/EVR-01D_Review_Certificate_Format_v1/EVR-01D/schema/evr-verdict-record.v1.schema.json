@@ -1,0 +1,47 @@
+{
+  "$id": "https://standards.everarcade.org/evr/evr-01d/v1/evr-verdict-record.v1.schema.json",
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "additionalProperties": false,
+  "properties": {
+    "blocking_reason": {
+      "minLength": 1,
+      "type": "string"
+    },
+    "conditions": {
+      "items": {
+        "$ref": "evr-condition-record.v1.schema.json"
+      },
+      "type": "array"
+    },
+    "debt": {
+      "items": {
+        "minLength": 1,
+        "type": "string"
+      },
+      "type": "array"
+    },
+    "findings": {
+      "items": {
+        "$ref": "evr-finding-summary.v1.schema.json"
+      },
+      "type": "array"
+    },
+    "value": {
+      "enum": [
+        "PASS",
+        "PASS_WITH_DEBT",
+        "PASS_WITH_CONDITIONS",
+        "FAIL",
+        "BLOCKED"
+      ]
+    }
+  },
+  "required": [
+    "value",
+    "debt",
+    "conditions",
+    "findings"
+  ],
+  "title": "Verdict record",
+  "type": "object"
+}

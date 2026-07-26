@@ -1,0 +1,55 @@
+{
+  "$id": "https://standards.everarcade.org/evr/evr-01d/v1/evr-artifact-entry.v1.schema.json",
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "additionalProperties": false,
+  "properties": {
+    "artifact_id": {
+      "pattern": "^EVRART-[A-Z0-9._-]{3,96}$",
+      "type": "string"
+    },
+    "byte_length": {
+      "minimum": 0,
+      "type": "integer"
+    },
+    "content_base64": {
+      "minLength": 1,
+      "type": "string"
+    },
+    "digest": {
+      "additionalProperties": false,
+      "properties": {
+        "algorithm": {
+          "const": "sha256"
+        },
+        "value": {
+          "pattern": "^[0-9a-f]{64}$",
+          "type": "string"
+        }
+      },
+      "required": [
+        "algorithm",
+        "value"
+      ],
+      "type": "object"
+    },
+    "media_type": {
+      "minLength": 3,
+      "type": "string"
+    },
+    "path": {
+      "minLength": 1,
+      "pattern": "^(?!/)(?!.*(?:^|/)\\.\\.(?:/|$))(?!.*\\\\).+$",
+      "type": "string"
+    }
+  },
+  "required": [
+    "artifact_id",
+    "path",
+    "media_type",
+    "byte_length",
+    "digest",
+    "content_base64"
+  ],
+  "title": "Artifact entry",
+  "type": "object"
+}

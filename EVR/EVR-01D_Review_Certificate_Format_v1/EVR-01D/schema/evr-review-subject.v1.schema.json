@@ -1,0 +1,52 @@
+{
+  "$id": "https://standards.everarcade.org/evr/evr-01d/v1/evr-review-subject.v1.schema.json",
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "additionalProperties": false,
+  "properties": {
+    "bindings": {
+      "additionalProperties": {
+        "minLength": 1,
+        "type": "string"
+      },
+      "minProperties": 1,
+      "propertyNames": {
+        "enum": [
+          "repository",
+          "commit",
+          "tree",
+          "release",
+          "package_digest",
+          "manifest_digest",
+          "artifact_root",
+          "standard_id",
+          "world_id",
+          "content_digest"
+        ]
+      },
+      "type": "object"
+    },
+    "subject_id": {
+      "minLength": 3,
+      "type": "string"
+    },
+    "type": {
+      "enum": [
+        "REPOSITORY",
+        "COMMIT",
+        "RELEASE",
+        "PACKAGE",
+        "ARTIFACT_SET",
+        "STANDARD_CANDIDATE",
+        "WORLD_PACKAGE",
+        "OTHER"
+      ]
+    }
+  },
+  "required": [
+    "type",
+    "subject_id",
+    "bindings"
+  ],
+  "title": "Review subject",
+  "type": "object"
+}

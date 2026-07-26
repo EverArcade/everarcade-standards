@@ -1,697 +1,87 @@
 {
+  "$id": "https://standards.everarcade.org/evr/evr-01d/v1/evr-review-certificate.v1.schema.json",
   "$schema": "https://json-schema.org/draft/2020-12/schema",
-  "$id": "https://standards.everarcade.org/evr/evr-01d/v1/review-certificate.schema.json",
-  "title": "EVR-01D EverArcade Review Certificate",
-  "type": "object",
   "additionalProperties": false,
-  "required": [
-    "certificate_type",
-    "schema_version",
-    "certificate_id",
-    "status",
-    "payload",
-    "payload_digest",
-    "signatures"
-  ],
   "properties": {
-    "certificate_type": {
-      "const": "everarcade.evr.review-certificate"
-    },
-    "schema_version": {
-      "const": "1.0.0-candidate.1"
+    "anchors": {
+      "items": {
+        "$ref": "evr-anchor-record.v1.schema.json"
+      },
+      "type": "array"
     },
     "certificate_id": {
-      "type": "string",
-      "pattern": "^EVRCERT-[0-9]{4}-[A-Z0-9][A-Z0-9._-]{2,63}$"
-    },
-    "status": {
-      "enum": [
-        "ACTIVE",
-        "SUPERSEDED",
-        "REVOKED",
-        "EXPIRED",
-        "SUSPENDED"
-      ]
-    },
-    "payload": {
-      "$ref": "#/$defs/payload"
-    },
-    "payload_digest": {
-      "$ref": "#/$defs/digest"
-    },
-    "signatures": {
-      "type": "array",
-      "minItems": 1,
-      "items": {
-        "$ref": "#/$defs/signature"
-      },
-      "uniqueItems": true
+      "pattern": "^EVRCERT-[A-Z0-9._-]{3,96}$",
+      "type": "string"
     },
     "extensions": {
-      "type": "object",
-      "additionalProperties": true
-    }
-  },
-  "$defs": {
-    "timestamp": {
-      "type": "string",
-      "format": "date-time"
-    },
-    "date": {
-      "type": "string",
-      "format": "date"
-    },
-    "digest": {
-      "type": "object",
-      "additionalProperties": false,
-      "required": [
-        "algorithm",
-        "value"
-      ],
-      "properties": {
-        "algorithm": {
-          "enum": [
-            "sha256",
-            "evr-sha256"
-          ]
+      "additionalProperties": {
+        "additionalProperties": false,
+        "properties": {
+          "critical": {
+            "type": "boolean"
+          },
+          "value": {}
         },
-        "value": {
-          "type": "string",
-          "pattern": "^(sha256:|evr-sha256:)?[A-Fa-f0-9]{64}$"
-        }
-      }
-    },
-    "content_identity": {
-      "type": "object",
-      "additionalProperties": false,
-      "required": [
-        "algorithm",
-        "value"
-      ],
-      "properties": {
-        "algorithm": {
-          "enum": [
-            "sha256",
-            "git-commit",
-            "git-tree",
-            "evr-sha256"
-          ]
-        },
-        "value": {
-          "type": "string",
-          "pattern": "^(sha256:|evr-sha256:)?[A-Fa-f0-9]{40,64}$"
-        }
-      }
-    },
-    "party": {
-      "type": "object",
-      "additionalProperties": false,
-      "required": [
-        "name",
-        "type"
-      ],
-      "properties": {
-        "name": {
-          "type": "string",
-          "minLength": 1
-        },
-        "type": {
-          "enum": [
-            "PERSON",
-            "ORGANIZATION",
-            "AUTOMATED_SYSTEM"
-          ]
-        },
-        "identifier": {
-          "type": "string"
-        },
-        "jurisdiction": {
-          "type": "string"
-        }
-      }
-    },
-    "artifact_binding": {
-      "type": "object",
-      "additionalProperties": false,
-      "required": [
-        "artifact_id",
-        "artifact_type",
-        "digest",
-        "path"
-      ],
-      "properties": {
-        "artifact_id": {
-          "type": "string",
-          "pattern": "^EVRART-[A-Z0-9][A-Z0-9._-]{2,95}$"
-        },
-        "artifact_type": {
-          "type": "string",
-          "pattern": "^everarcade\\.evr\\.[a-z0-9-]+$"
-        },
-        "digest": {
-          "$ref": "#/$defs/digest"
-        },
-        "path": {
-          "type": "string",
-          "minLength": 1
-        }
-      }
-    },
-    "file_binding": {
-      "type": "object",
-      "additionalProperties": false,
-      "required": [
-        "name",
-        "path",
-        "digest"
-      ],
-      "properties": {
-        "name": {
-          "type": "string",
-          "minLength": 1
-        },
-        "path": {
-          "type": "string",
-          "minLength": 1
-        },
-        "digest": {
-          "$ref": "#/$defs/digest"
-        },
-        "media_type": {
-          "type": "string"
-        }
-      }
+        "required": [
+          "critical",
+          "value"
+        ],
+        "type": "object"
+      },
+      "propertyNames": {
+        "pattern": "^[a-z0-9]+(?:\\.[a-z0-9-]+)+$"
+      },
+      "type": "object"
     },
     "payload": {
-      "type": "object",
-      "additionalProperties": false,
-      "required": [
-        "review_id",
-        "issued_at",
-        "canonicalization",
-        "candidate",
-        "package",
-        "methodology",
-        "reviewer",
-        "verdict",
-        "artifact_manifest",
-        "artifact_set_root",
-        "reports",
-        "acceptance",
-        "validity",
-        "anchors",
-        "lineage"
-      ],
-      "properties": {
-        "review_id": {
-          "type": "string",
-          "pattern": "^EVR-[0-9]{4}-[A-Z0-9][A-Z0-9._-]{2,63}$"
-        },
-        "issued_at": {
-          "$ref": "#/$defs/timestamp"
-        },
-        "canonicalization": {
-          "type": "object",
-          "additionalProperties": false,
-          "required": [
-            "profile",
-            "encoding"
-          ],
-          "properties": {
-            "profile": {
-              "type": "string",
-              "minLength": 1
-            },
-            "encoding": {
-              "const": "UTF-8"
-            }
-          }
-        },
-        "candidate": {
-          "type": "object",
-          "additionalProperties": false,
-          "required": [
-            "candidate_id",
-            "project",
-            "version",
-            "identities"
-          ],
-          "properties": {
-            "candidate_id": {
-              "type": "string",
-              "minLength": 1
-            },
-            "project": {
-              "type": "string",
-              "minLength": 1
-            },
-            "version": {
-              "type": "string",
-              "minLength": 1
-            },
-            "repository": {
-              "type": "object",
-              "additionalProperties": false,
-              "required": [
-                "name",
-                "remote"
-              ],
-              "properties": {
-                "name": {
-                  "type": "string"
-                },
-                "remote": {
-                  "type": "string",
-                  "format": "uri"
-                },
-                "commit": {
-                  "type": "string",
-                  "pattern": "^[A-Fa-f0-9]{40}$"
-                },
-                "tree": {
-                  "type": "string",
-                  "pattern": "^[A-Fa-f0-9]{40}$"
-                }
-              }
-            },
-            "identities": {
-              "type": "array",
-              "minItems": 1,
-              "items": {
-                "$ref": "#/$defs/content_identity"
-              },
-              "uniqueItems": true
-            }
-          }
-        },
-        "package": {
-          "type": "object",
-          "additionalProperties": false,
-          "required": [
-            "package_id",
-            "package_class",
-            "version",
-            "layout_version",
-            "manifest_digest",
-            "package_digest",
-            "checksum_manifest_digest"
-          ],
-          "properties": {
-            "package_id": {
-              "type": "string",
-              "minLength": 1
-            },
-            "package_class": {
-              "enum": [
-                "PROTOCOL",
-                "RUNTIME",
-                "COMPILER",
-                "PLATFORM",
-                "FOUNDING_WORLD",
-                "AI_EVALUATION",
-                "DOCUMENTATION",
-                "OTHER"
-              ]
-            },
-            "version": {
-              "type": "string",
-              "minLength": 1
-            },
-            "layout_version": {
-              "const": "evr-package-layout.v1"
-            },
-            "manifest_digest": {
-              "$ref": "#/$defs/digest"
-            },
-            "package_digest": {
-              "$ref": "#/$defs/digest"
-            },
-            "checksum_manifest_digest": {
-              "$ref": "#/$defs/digest"
-            },
-            "archive_digest": {
-              "$ref": "#/$defs/digest"
-            }
-          }
-        },
-        "methodology": {
-          "type": "object",
-          "additionalProperties": false,
-          "required": [
-            "evr_01",
-            "evr_01a",
-            "evr_01b",
-            "evr_01c",
-            "extensions"
-          ],
-          "properties": {
-            "evr_01": {
-              "type": "string"
-            },
-            "evr_01a": {
-              "type": "string"
-            },
-            "evr_01b": {
-              "type": "string"
-            },
-            "evr_01c": {
-              "type": "string"
-            },
-            "extensions": {
-              "type": "array",
-              "items": {
-                "type": "string"
-              },
-              "uniqueItems": true
-            }
-          }
-        },
-        "reviewer": {
-          "type": "object",
-          "additionalProperties": false,
-          "required": [
-            "party",
-            "reviewer_key_id",
-            "independence_declared",
-            "conflicts"
-          ],
-          "properties": {
-            "party": {
-              "$ref": "#/$defs/party"
-            },
-            "reviewer_key_id": {
-              "type": "string",
-              "minLength": 1
-            },
-            "independence_declared": {
-              "type": "boolean"
-            },
-            "conflicts": {
-              "type": "array",
-              "items": {
-                "type": "string"
-              }
-            }
-          }
-        },
-        "verdict": {
-          "type": "object",
-          "additionalProperties": false,
-          "required": [
-            "class",
-            "issued_at",
-            "summary",
-            "verdict_artifact",
-            "evidence_artifacts",
-            "finding_artifacts",
-            "condition_artifacts",
-            "residual_artifacts"
-          ],
-          "properties": {
-            "class": {
-              "enum": [
-                "PASS",
-                "PASS_WITH_DEBT",
-                "PASS_WITH_CONDITIONS",
-                "FAIL",
-                "BLOCKED"
-              ]
-            },
-            "issued_at": {
-              "$ref": "#/$defs/timestamp"
-            },
-            "summary": {
-              "type": "string",
-              "minLength": 1
-            },
-            "verdict_artifact": {
-              "$ref": "#/$defs/artifact_binding"
-            },
-            "evidence_artifacts": {
-              "type": "array",
-              "minItems": 1,
-              "items": {
-                "$ref": "#/$defs/artifact_binding"
-              },
-              "uniqueItems": true
-            },
-            "finding_artifacts": {
-              "type": "array",
-              "items": {
-                "$ref": "#/$defs/artifact_binding"
-              },
-              "uniqueItems": true
-            },
-            "condition_artifacts": {
-              "type": "array",
-              "items": {
-                "$ref": "#/$defs/artifact_binding"
-              },
-              "uniqueItems": true
-            },
-            "residual_artifacts": {
-              "type": "array",
-              "items": {
-                "$ref": "#/$defs/artifact_binding"
-              },
-              "uniqueItems": true
-            }
-          }
-        },
-        "artifact_manifest": {
-          "type": "array",
-          "minItems": 1,
-          "items": {
-            "$ref": "#/$defs/artifact_binding"
-          },
-          "uniqueItems": true
-        },
-        "artifact_set_root": {
-          "$ref": "#/$defs/digest"
-        },
-        "reports": {
-          "type": "array",
-          "minItems": 5,
-          "items": {
-            "$ref": "#/$defs/file_binding"
-          },
-          "uniqueItems": true
-        },
-        "acceptance": {
-          "type": "object",
-          "additionalProperties": false,
-          "required": [
-            "status"
-          ],
-          "properties": {
-            "status": {
-              "enum": [
-                "NOT_EVALUATED",
-                "PENDING",
-                "ACCEPTED",
-                "ACCEPTED_WITH_CONDITIONS",
-                "REJECTED"
-              ]
-            },
-            "authority": {
-              "type": "string"
-            },
-            "decided_at": {
-              "$ref": "#/$defs/timestamp"
-            }
-          }
-        },
-        "validity": {
-          "type": "object",
-          "additionalProperties": false,
-          "properties": {
-            "not_before": {
-              "$ref": "#/$defs/timestamp"
-            },
-            "not_after": {
-              "$ref": "#/$defs/timestamp"
-            }
-          }
-        },
-        "anchors": {
-          "type": "array",
-          "items": {
-            "type": "object",
-            "additionalProperties": false,
-            "required": [
-              "type",
-              "system",
-              "entry_id",
-              "anchored_digest",
-              "observed_at",
-              "confirmed"
-            ],
-            "properties": {
-              "type": {
-                "enum": [
-                  "XRPL",
-                  "XAHAU",
-                  "TRANSPARENCY_LOG",
-                  "GIT",
-                  "OTHER"
-                ]
-              },
-              "system": {
-                "type": "string",
-                "minLength": 1
-              },
-              "entry_id": {
-                "type": "string",
-                "minLength": 1
-              },
-              "anchored_digest": {
-                "$ref": "#/$defs/digest"
-              },
-              "observed_at": {
-                "$ref": "#/$defs/timestamp"
-              },
-              "confirmed": {
-                "type": "boolean"
-              }
-            }
-          }
-        },
-        "lineage": {
-          "type": "object",
-          "additionalProperties": false,
-          "properties": {
-            "predecessor_certificate_id": {
-              "type": "string"
-            },
-            "successor_certificate_id": {
-              "type": "string"
-            },
-            "supersedes_certificate_id": {
-              "type": "string"
-            },
-            "related_certificate_ids": {
-              "type": "array",
-              "items": {
-                "type": "string"
-              },
-              "uniqueItems": true
-            },
-            "revocation_record_id": {
-              "type": "string"
-            },
-            "correction_reason": {
-              "type": "string"
-            }
-          }
-        }
-      }
+      "$ref": "evr-certificate-payload.v1.schema.json"
     },
-    "signature": {
-      "type": "object",
+    "payload_canonical": {
+      "minLength": 2,
+      "type": "string"
+    },
+    "payload_digest": {
       "additionalProperties": false,
-      "required": [
-        "signature_id",
-        "role",
-        "signer",
-        "key_id",
-        "algorithm",
-        "signed_payload_digest",
-        "representation",
-        "signed_at"
-      ],
       "properties": {
-        "signature_id": {
-          "type": "string",
-          "pattern": "^EVRSIG-[A-Z0-9][A-Z0-9._-]{2,95}$"
-        },
-        "role": {
-          "enum": [
-            "REVIEWER",
-            "RELEASE_AUTHORITY",
-            "ACCEPTANCE_AUTHORITY",
-            "TRANSPARENCY_LOG",
-            "OTHER"
-          ]
-        },
-        "signer": {
-          "$ref": "#/$defs/party"
-        },
-        "key_id": {
-          "type": "string",
-          "minLength": 1
-        },
         "algorithm": {
-          "enum": [
-            "minisign-ed25519",
-            "ed25519",
-            "jws-ed25519",
-            "other"
-          ]
+          "const": "sha256"
         },
-        "signed_payload_digest": {
-          "$ref": "#/$defs/digest"
-        },
-        "representation": {
-          "type": "object",
-          "additionalProperties": false,
-          "required": [
-            "type"
-          ],
-          "properties": {
-            "type": {
-              "enum": [
-                "INLINE",
-                "DETACHED_PATH"
-              ]
-            },
-            "value": {
-              "type": "string"
-            },
-            "path": {
-              "type": "string"
-            }
-          },
-          "allOf": [
-            {
-              "if": {
-                "properties": {
-                  "type": {
-                    "const": "INLINE"
-                  }
-                },
-                "required": [
-                  "type"
-                ]
-              },
-              "then": {
-                "required": [
-                  "value"
-                ]
-              }
-            },
-            {
-              "if": {
-                "properties": {
-                  "type": {
-                    "const": "DETACHED_PATH"
-                  }
-                },
-                "required": [
-                  "type"
-                ]
-              },
-              "then": {
-                "required": [
-                  "path"
-                ]
-              }
-            }
-          ]
-        },
-        "signed_at": {
-          "$ref": "#/$defs/timestamp"
+        "value": {
+          "pattern": "^[0-9a-f]{64}$",
+          "type": "string"
         }
-      }
+      },
+      "required": [
+        "algorithm",
+        "value"
+      ],
+      "type": "object"
+    },
+    "signatures": {
+      "items": {
+        "$ref": "evr-signature-record.v1.schema.json"
+      },
+      "minItems": 1,
+      "type": "array"
+    },
+    "standard": {
+      "const": "EVR-01D"
+    },
+    "version": {
+      "type": "string"
     }
-  }
+  },
+  "required": [
+    "standard",
+    "version",
+    "certificate_id",
+    "payload",
+    "payload_canonical",
+    "payload_digest",
+    "signatures",
+    "anchors",
+    "extensions"
+  ],
+  "title": "EVR-01D review certificate",
+  "type": "object"
 }

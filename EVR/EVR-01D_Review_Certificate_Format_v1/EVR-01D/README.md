@@ -1,32 +1,25 @@
-# EVR-01D — Review Certificate Format
+# EVR-01D Review Certificate Format
 
-EVR-01D defines the signed, portable certificate representing the result of an EVR-01 independent verification ceremony.
+Lifecycle: **Release Candidate**
+Version: `1.0.0-rc.1`
+Dependencies: EVR-01, EVR-01A, EVR-01B, EVR-01C
 
-## Package contents
+EVR-01D defines a portable signed result for an independent EVR review. A
+certificate records technical evidence; it is not an acceptance decision.
 
-- `EVR-01D_Review_Certificate_Format_v1.md`
-- `schema/evr-review-certificate.v1.schema.json`
-- `examples/review-certificate.pass-with-conditions.json`
-- `examples/review-certificate.anchored.json`
-- `fixtures/invalid/pass-with-conditions-without-condition.json`
-- `tools/validate_evr_certificate.py`
-
-## Structural and semantic validation
+Run the complete suite:
 
 ```bash
-python tools/validate_evr_certificate.py   schema/evr-review-certificate.v1.schema.json   examples/review-certificate.pass-with-conditions.json
+python3 tools/generate_suite.py
+python3 tools/run_conformance.py
+python3 -m pytest -q
+python3 tools/validate_certificate.py fixtures/valid/pass.json
+sha256sum -c SHA256SUMS
 ```
 
-## Strict digest validation
+The test key registry contains deliberately public, non-production Ed25519
+seeds. It exists only to make examples and replay deterministic.
+Reference dependencies are version-bound in `requirements.txt`.
 
-```bash
-python tools/validate_evr_certificate.py   schema/evr-review-certificate.v1.schema.json   certificate.json   --strict-digests
-```
-
-The examples use illustrative digest values and are intended for structural validation. Production certificate builders must compute the payload digest and artifact-set root from the exact canonical bytes.
-
-The validator requires Python 3 and `jsonschema`.
-
-```bash
-python -m pip install jsonschema
-```
+Start with [the normative specification](EVR-01D_Review_Certificate_Format_v1.md)
+and [the conformance statement](conformance/CONFORMANCE.md).

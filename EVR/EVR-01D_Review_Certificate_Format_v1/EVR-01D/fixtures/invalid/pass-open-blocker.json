@@ -1,0 +1,120 @@
+{
+  "anchors": [],
+  "certificate_id": "EVRCERT-ISSUED-PASS",
+  "extensions": {},
+  "payload": {
+    "artifact_manifest": {
+      "artifact_root": {
+        "algorithm": "sha256",
+        "value": "91cd6994b6a81b36b8f738c870753c9632c2b51de86d24d46af2d2ac9f54db04"
+      },
+      "entries": [
+        {
+          "artifact_id": "EVRART-REPORT-01",
+          "byte_length": 18,
+          "content_base64": "eyJyZXN1bHQiOiJQQVNTIn0K",
+          "digest": {
+            "algorithm": "sha256",
+            "value": "1674f4b447c33ae5fd2a5ffcfdfa10f8c4aeedfe075e2d02ae534c4079c5919d"
+          },
+          "media_type": "application/json",
+          "path": "reports/review.json"
+        },
+        {
+          "artifact_id": "EVRART-TRANSCRIPT-01",
+          "byte_length": 19,
+          "content_base64": "ZXhlY3V0ZWQgdmFsaWRhdG9yCg==",
+          "digest": {
+            "algorithm": "sha256",
+            "value": "309aaa6fff6306d7178111c1cf0af45b30e18874aff867656fe1f456d34417ad"
+          },
+          "media_type": "text/plain",
+          "path": "evidence/transcript.txt"
+        }
+      ],
+      "entry_count": 2,
+      "manifest_digest": {
+        "algorithm": "sha256",
+        "value": "bd3935c45d674e4c9ab68e219c790e741ea448bc6d497fc4f61e4fc8f7bafa76"
+      },
+      "manifest_id": "EVRMAN-REFERENCE-01"
+    },
+    "artifact_root": {
+      "algorithm": "sha256",
+      "value": "91cd6994b6a81b36b8f738c870753c9632c2b51de86d24d46af2d2ac9f54db04"
+    },
+    "evidence": {
+      "artifact_manifest_digest": {
+        "algorithm": "sha256",
+        "value": "bd3935c45d674e4c9ab68e219c790e741ea448bc6d497fc4f61e4fc8f7bafa76"
+      },
+      "package_digest": {
+        "algorithm": "sha256",
+        "value": "3333333333333333333333333333333333333333333333333333333333333333"
+      },
+      "package_id": "EVRPKG-REFERENCE-01"
+    },
+    "lifecycle": {
+      "issued_at": "2026-07-26T13:05:00Z",
+      "status": "ISSUED"
+    },
+    "review": {
+      "completed_at": "2026-07-26T13:00:00Z",
+      "environment": "linux-x86_64-clean",
+      "methodology": "EVR-01 independent review",
+      "protocol": "EVR-01",
+      "review_id": "EVR-2026-REFERENCE-01",
+      "reviewer_id": "reviewer:test-01",
+      "started_at": "2026-07-26T12:00:00Z",
+      "toolchain": [
+        "python:3.11",
+        "jsonschema:4.10.3",
+        "cryptography:41.0.7"
+      ]
+    },
+    "signature_policy": "REVIEWER_ONLY",
+    "subject": {
+      "bindings": {
+        "commit": "1111111111111111111111111111111111111111",
+        "repository": "https://github.com/EverArcade/example.git",
+        "standard_id": "EVR-01D",
+        "tree": "2222222222222222222222222222222222222222"
+      },
+      "subject_id": "EVR-01D-REFERENCE",
+      "type": "STANDARD_CANDIDATE"
+    },
+    "verdict": {
+      "conditions": [
+        {
+          "blocking": true,
+          "condition_id": "C-1",
+          "description": "open",
+          "status": "OPEN"
+        }
+      ],
+      "debt": [],
+      "findings": [],
+      "value": "PASS"
+    }
+  },
+  "payload_canonical": "{\"artifact_manifest\":{\"artifact_root\":{\"algorithm\":\"sha256\",\"value\":\"91cd6994b6a81b36b8f738c870753c9632c2b51de86d24d46af2d2ac9f54db04\"},\"entries\":[{\"artifact_id\":\"EVRART-REPORT-01\",\"byte_length\":18,\"content_base64\":\"eyJyZXN1bHQiOiJQQVNTIn0K\",\"digest\":{\"algorithm\":\"sha256\",\"value\":\"1674f4b447c33ae5fd2a5ffcfdfa10f8c4aeedfe075e2d02ae534c4079c5919d\"},\"media_type\":\"application/json\",\"path\":\"reports/review.json\"},{\"artifact_id\":\"EVRART-TRANSCRIPT-01\",\"byte_length\":19,\"content_base64\":\"ZXhlY3V0ZWQgdmFsaWRhdG9yCg==\",\"digest\":{\"algorithm\":\"sha256\",\"value\":\"309aaa6fff6306d7178111c1cf0af45b30e18874aff867656fe1f456d34417ad\"},\"media_type\":\"text/plain\",\"path\":\"evidence/transcript.txt\"}],\"entry_count\":2,\"manifest_digest\":{\"algorithm\":\"sha256\",\"value\":\"bd3935c45d674e4c9ab68e219c790e741ea448bc6d497fc4f61e4fc8f7bafa76\"},\"manifest_id\":\"EVRMAN-REFERENCE-01\"},\"artifact_root\":{\"algorithm\":\"sha256\",\"value\":\"91cd6994b6a81b36b8f738c870753c9632c2b51de86d24d46af2d2ac9f54db04\"},\"evidence\":{\"artifact_manifest_digest\":{\"algorithm\":\"sha256\",\"value\":\"bd3935c45d674e4c9ab68e219c790e741ea448bc6d497fc4f61e4fc8f7bafa76\"},\"package_digest\":{\"algorithm\":\"sha256\",\"value\":\"3333333333333333333333333333333333333333333333333333333333333333\"},\"package_id\":\"EVRPKG-REFERENCE-01\"},\"lifecycle\":{\"issued_at\":\"2026-07-26T13:05:00Z\",\"status\":\"ISSUED\"},\"review\":{\"completed_at\":\"2026-07-26T13:00:00Z\",\"environment\":\"linux-x86_64-clean\",\"methodology\":\"EVR-01 independent review\",\"protocol\":\"EVR-01\",\"review_id\":\"EVR-2026-REFERENCE-01\",\"reviewer_id\":\"reviewer:test-01\",\"started_at\":\"2026-07-26T12:00:00Z\",\"toolchain\":[\"python:3.11\",\"jsonschema:4.10.3\",\"cryptography:41.0.7\"]},\"signature_policy\":\"REVIEWER_ONLY\",\"subject\":{\"bindings\":{\"commit\":\"1111111111111111111111111111111111111111\",\"repository\":\"https://github.com/EverArcade/example.git\",\"standard_id\":\"EVR-01D\",\"tree\":\"2222222222222222222222222222222222222222\"},\"subject_id\":\"EVR-01D-REFERENCE\",\"type\":\"STANDARD_CANDIDATE\"},\"verdict\":{\"conditions\":[{\"blocking\":true,\"condition_id\":\"C-1\",\"description\":\"open\",\"status\":\"OPEN\"}],\"debt\":[],\"findings\":[],\"value\":\"PASS\"}}",
+  "payload_digest": {
+    "algorithm": "sha256",
+    "value": "d347daa8a17a81d9ee0e8728ace08a340fe9feb5765c072673938775c67de47c"
+  },
+  "signatures": [
+    {
+      "key_id": "TEST-REVIEWER-KEY-01",
+      "profile": "ED25519-RAW-v1",
+      "role": "REVIEWER",
+      "signature": "9mCWabGAcQ5z2n6SA9mTHaXFhQLyqaofMbuJms1LaROp378BOQgEb+zK0bzFV7baQe79VrlgK0Tg/6E4u6ceDg==",
+      "signed_payload_digest": {
+        "algorithm": "sha256",
+        "value": "d347daa8a17a81d9ee0e8728ace08a340fe9feb5765c072673938775c67de47c"
+      },
+      "signer_id": "reviewer:test-01"
+    }
+  ],
+  "standard": "EVR-01D",
+  "version": "1.0.0-rc.1"
+}

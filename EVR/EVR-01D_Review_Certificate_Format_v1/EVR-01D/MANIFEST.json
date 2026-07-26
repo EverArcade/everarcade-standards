@@ -1,0 +1,647 @@
+{
+  "entries": [
+    {
+      "byte_length": 466,
+      "path": "CHANGELOG.md",
+      "sha256": "d132a3a1c8b120f67fe06284df8eff51cf6b57a59d58353a52ecddf34f5b5e00"
+    },
+    {
+      "byte_length": 11969,
+      "path": "EVR-01D_Review_Certificate_Format_v1.md",
+      "sha256": "93503828d9bb599fbffbd022b32ff9e5bbdac58e616910a82458d1cd6c8af169"
+    },
+    {
+      "byte_length": 884,
+      "path": "FINAL-VERIFICATION-REPORT.md",
+      "sha256": "b654cecae8bdbddf86dedc8d723f0f6f6f9a4aa66bffa11cb3fd84278b411fe4"
+    },
+    {
+      "byte_length": 849,
+      "path": "README.md",
+      "sha256": "219e392616d205f3e39730254cfe030e3475cd8171b93aa381e58d970565912c"
+    },
+    {
+      "byte_length": 656,
+      "path": "RELEASE-NOTES.md",
+      "sha256": "677dc1e1c6d59a434d733b49e4169ff060c384dc8364ef70101527b516be09a1"
+    },
+    {
+      "byte_length": 11,
+      "path": "VERSION",
+      "sha256": "8e3ccfbe492191dbb919be7b4ef3d93bd88f92b1d99532b25ba19c5ad9f1f722"
+    },
+    {
+      "byte_length": 834,
+      "path": "conformance/CONFORMANCE.md",
+      "sha256": "c06b5a3956cf6c6e76ae072d3926afeee917f2a15c98c8630447836538782c18"
+    },
+    {
+      "byte_length": 4036,
+      "path": "conformance/expected-results.json",
+      "sha256": "c123cf73fc96f5a5fa2ee9fa02dcb455802326db6050a815739826ca2e7d3af9"
+    },
+    {
+      "byte_length": 8434,
+      "path": "conformance/fixture-index.json",
+      "sha256": "b8f7ad4a3fa3397c5e886ca86549f60ed9bad63921dad0b65085d7d289a568c5"
+    },
+    {
+      "byte_length": 6212,
+      "path": "examples/authority-signed/authority-signed.certificate.json",
+      "sha256": "dc8f94e1450f7bda82dffa64a9853fdf3890bd614835e67a70a53961ac45c448"
+    },
+    {
+      "byte_length": 5894,
+      "path": "examples/blocked/blocked.certificate.json",
+      "sha256": "82436835d11c8af63765c1336c91bb00df40bf7cf1f04434f1dcbbab8d8e2e09"
+    },
+    {
+      "byte_length": 6642,
+      "path": "examples/complete-stack/complete-stack.certificate.json",
+      "sha256": "ad1b04d9585dc19254d0f3ace211aa1593653093eb3d255b344886baecfdd2ef"
+    },
+    {
+      "byte_length": 5865,
+      "path": "examples/extensions/extensions.certificate.json",
+      "sha256": "d5618f6b4fb7673565b03d106e11da722b15b61858b9ecc2d973eb7ab5e70c87"
+    },
+    {
+      "byte_length": 6088,
+      "path": "examples/fail/fail.certificate.json",
+      "sha256": "e8e3e5feeb1455565618d2c4b2bdf0b7ee5fc8f28ab9c56f4a0240c600922af6"
+    },
+    {
+      "byte_length": 5892,
+      "path": "examples/lineage/prior-lineage.certificate.json",
+      "sha256": "779e44f78cbe6d97cd78f723e14c9c259849750f1c90f5b38d183e0869487a19"
+    },
+    {
+      "byte_length": 6177,
+      "path": "examples/multisignature/multisignature.certificate.json",
+      "sha256": "327664e42fa938637585bfc188289b7ff05ea08fdb4f2298d00f7a81e64c6d01"
+    },
+    {
+      "byte_length": 5747,
+      "path": "examples/pass/pass.certificate.json",
+      "sha256": "496ddeedaa9b0a020ce31947891842c3f688180db40f4e9472831f29b486f5d3"
+    },
+    {
+      "byte_length": 6082,
+      "path": "examples/pass-with-conditions/pass-with-blocking-condition.certificate.json",
+      "sha256": "8493e3d55c70b377fe617602d8038829057e679bd26efeff60060121386667c2"
+    },
+    {
+      "byte_length": 6084,
+      "path": "examples/pass-with-conditions/pass-with-conditions.certificate.json",
+      "sha256": "50c4d7561ca808459f65aa0a2bd610840885bbe5fc099f027d4d4619af6626ca"
+    },
+    {
+      "byte_length": 5873,
+      "path": "examples/pass-with-debt/pass-with-debt.certificate.json",
+      "sha256": "7996e6cfe56fc34087418ff9825d9aa866505ff6cc042d9e5ad21e8030b706d5"
+    },
+    {
+      "byte_length": 6083,
+      "path": "examples/revoked/revoked.certificate.json",
+      "sha256": "4bb9543353b8091c736ec525ca990497165f15cc8bb480b9702f2772467d5465"
+    },
+    {
+      "byte_length": 5898,
+      "path": "examples/superseded/superseded.certificate.json",
+      "sha256": "39283ab7a279e389c154aa0a09ff00a15dbded30cf84e384055e4f44175147b9"
+    },
+    {
+      "byte_length": 6013,
+      "path": "examples/xahau-anchored/xahau-anchored.certificate.json",
+      "sha256": "67d3b6f95071eb462eb320ebd14a7384321cc669c0b2a8016174451ddb411b83"
+    },
+    {
+      "byte_length": 6011,
+      "path": "examples/xrpl-anchored/xrpl-anchored.certificate.json",
+      "sha256": "e07c3147be092bff9deebb011b73dccdcd89be5fb49ef4060085b7967cf4c6b0"
+    },
+    {
+      "byte_length": 5585,
+      "path": "fixtures/invalid/anchor-as-signature.json",
+      "sha256": "f202b8fb1d47099ba943e39825bdaa2ffa59a8c4e3d3d96c705a32551d84f6e7"
+    },
+    {
+      "byte_length": 6007,
+      "path": "fixtures/invalid/anchor-wrong-digest.json",
+      "sha256": "0b3a8efecffac759a7a82a882a915705e1ab7836a66cdca21035c20dbdee00bc"
+    },
+    {
+      "byte_length": 5753,
+      "path": "fixtures/invalid/blocked-without-reason.json",
+      "sha256": "b258ad93e5541b8ed6b807ce9a82a05c05c8da9a4348d8019732b9f69ecfb7a1"
+    },
+    {
+      "byte_length": 5739,
+      "path": "fixtures/invalid/certificate-replay.json",
+      "sha256": "8d51578ea82835fb55fe0cde832c221e42fd487dccd65a464a8da8bfc75d8cad"
+    },
+    {
+      "byte_length": 5747,
+      "path": "fixtures/invalid/commit-mismatch.json",
+      "sha256": "37e9317d9e3a98bdd8d8a29da1831c920cf96088344a3a982daeb04fa685763a"
+    },
+    {
+      "byte_length": 5779,
+      "path": "fixtures/invalid/conditions-without-conditions.json",
+      "sha256": "235768b7f9b7a2eeb286b0d068ed1a363f7ed366ee6dfcb78399418800df48d6"
+    },
+    {
+      "byte_length": 5884,
+      "path": "fixtures/invalid/contradictory-lineage.json",
+      "sha256": "0dc1775fd51ca335cd116b5019b91e63a87aaa79f2c526aa03861851f0c55f68"
+    },
+    {
+      "byte_length": 6104,
+      "path": "fixtures/invalid/contradictory-verdict.json",
+      "sha256": "0ea42f186926ffd7ab8a4eabc298756606c00c6d26026bd72989ef1bd1fb4f03"
+    },
+    {
+      "byte_length": 5747,
+      "path": "fixtures/invalid/corrupted-signature.json",
+      "sha256": "28d240656b9acc0070d5571aad525678a9c181eb59ac6db75b5bfcb8b07c88ae"
+    },
+    {
+      "byte_length": 5767,
+      "path": "fixtures/invalid/debt-without-debt.json",
+      "sha256": "47052113173ceb191847d0f9519f2e8f566bf8d7f71940a343be135e0eb52980"
+    },
+    {
+      "byte_length": 5739,
+      "path": "fixtures/invalid/duplicate-artifact-entry.json",
+      "sha256": "b3e48bd554e1437a62cbba49be96cb03533f1e9758e3341b103f475dd42d4bcd"
+    },
+    {
+      "byte_length": 69,
+      "path": "fixtures/invalid/duplicate-nested-key.json",
+      "sha256": "f3d4b584f76fe4f8b6fdd65a966ecc819c042c73bb499d177d32633ad80a9ddc"
+    },
+    {
+      "byte_length": 5739,
+      "path": "fixtures/invalid/duplicate-path.json",
+      "sha256": "c063d36d16cbb2f4bcf36d6f18d6f9032e460029956c46b60e699d7c88396de3"
+    },
+    {
+      "byte_length": 43,
+      "path": "fixtures/invalid/duplicate-top-level-key.json",
+      "sha256": "f41065d35e945ee62767134e6a086510f7c3436156f5815e5697d35fd96ce52f"
+    },
+    {
+      "byte_length": 6432,
+      "path": "fixtures/invalid/extra-artifact.json",
+      "sha256": "f92c23e05962a24fce424646b5ac80463a13b62c83520aa21371a6745f972167"
+    },
+    {
+      "byte_length": 5747,
+      "path": "fixtures/invalid/fail-without-finding.json",
+      "sha256": "5d65d47d4202b6032bd558a9846387df9e7a973686bc67d691f1049caf2c1778"
+    },
+    {
+      "byte_length": 15,
+      "path": "fixtures/invalid/forbidden-number.json",
+      "sha256": "29515551b3e68968d6f5b394b98608393518ea7d92222edfe0d569679b06284f"
+    },
+    {
+      "byte_length": 6212,
+      "path": "fixtures/invalid/invalid-multisignature.json",
+      "sha256": "a4a1165c47d0d85b039bceed9d451af92b648e9593bbfc6aa14024593e87e46c"
+    },
+    {
+      "byte_length": 5786,
+      "path": "fixtures/invalid/malformed-anchor.json",
+      "sha256": "5efd2a999fa7ffa57de4b8edd4646b74b9407e401c91cebc2a4a48ceb78017c0"
+    },
+    {
+      "byte_length": 5731,
+      "path": "fixtures/invalid/malformed-certificate-id.json",
+      "sha256": "7baac8e8d33ba93dcdea0b1130244900a59d224b1719eea2729d74d0c33f9938"
+    },
+    {
+      "byte_length": 16,
+      "path": "fixtures/invalid/malformed-utf8.json",
+      "sha256": "f557cff1147b0f965eb3dfcf36a01ff055fa024380956fa7584dbe0daee28bca"
+    },
+    {
+      "byte_length": 5741,
+      "path": "fixtures/invalid/minisign-not-consumable.json",
+      "sha256": "f4fbbbb383a93a750bac35634267c230decff3212f16702bf0bdbf0daf9f4838"
+    },
+    {
+      "byte_length": 5050,
+      "path": "fixtures/invalid/missing-artifact.json",
+      "sha256": "f484d07584233f05511f7f935cdb81fadd3dc0c89c381e7eff68e8de7ec0d1c4"
+    },
+    {
+      "byte_length": 5781,
+      "path": "fixtures/invalid/missing-authority-signature.json",
+      "sha256": "300d6005cedba0e14339f7d869ab8dd19ef8e09d8204a0a218d404f802dd4aae"
+    },
+    {
+      "byte_length": 5704,
+      "path": "fixtures/invalid/missing-certificate-id.json",
+      "sha256": "c7060230d5e107a8fde649fc81b3f32be3ec8407d802c9d7935de323e2016c9c"
+    },
+    {
+      "byte_length": 5325,
+      "path": "fixtures/invalid/missing-reviewer-signature.json",
+      "sha256": "01aa3a747d0ca9dd7ce3b6cf5461bc3157ba6cd553d3823b71d95ff5196e2fcb"
+    },
+    {
+      "byte_length": 3524,
+      "path": "fixtures/invalid/noncanonical-payload.json",
+      "sha256": "c9bd722899791ed9fb2ce81e2c5d7cc20f4dd7f19b99523a66825b1896307a36"
+    },
+    {
+      "byte_length": 5747,
+      "path": "fixtures/invalid/package-identity-mismatch.json",
+      "sha256": "bb208be81bd3fb129348264cb9c7f64c9170cb46311e5d128b15a86af1ec9b65"
+    },
+    {
+      "byte_length": 5984,
+      "path": "fixtures/invalid/pass-open-blocker.json",
+      "sha256": "35066a7fee84c305c0dff907efc00c83eb6a8a8a6b468edbbf2e0371565faefb"
+    },
+    {
+      "byte_length": 5749,
+      "path": "fixtures/invalid/path-collision.json",
+      "sha256": "379206f001b113c985a93614278d44752e4b39b8bbdd652375dfa2d1773e4b2b"
+    },
+    {
+      "byte_length": 6080,
+      "path": "fixtures/invalid/revocation-on-active.json",
+      "sha256": "239cc275069ba31c01f6743135f7a233281242162a9f344dae3bf32d0163b3b6"
+    },
+    {
+      "byte_length": 6080,
+      "path": "fixtures/invalid/revoked-treated-active.json",
+      "sha256": "239cc275069ba31c01f6743135f7a233281242162a9f344dae3bf32d0163b3b6"
+    },
+    {
+      "byte_length": 5749,
+      "path": "fixtures/invalid/revoked-without-record.json",
+      "sha256": "1a2fe146feda398c27abed514b5e35a5cecf1110e63dd1aec490b479224e2b11"
+    },
+    {
+      "byte_length": 5747,
+      "path": "fixtures/invalid/signature-noncanonical.json",
+      "sha256": "d822929e7477e3b8f2e606d4ec0b199867d63a14f84963b2a2b052f19b97eab3"
+    },
+    {
+      "byte_length": 5756,
+      "path": "fixtures/invalid/signature-role-mismatch.json",
+      "sha256": "0a3d6dcbb88609647b63b94510b37d6e09c808243c3ad668d881c9057f02cc03"
+    },
+    {
+      "byte_length": 5747,
+      "path": "fixtures/invalid/signature-wrong-payload.json",
+      "sha256": "1b2addd1e2163f7d7afa4440ce5641e8b9e059f3bbd8652647a8bcc74ec3ae39"
+    },
+    {
+      "byte_length": 5373,
+      "path": "fixtures/invalid/subject-type-mismatch.json",
+      "sha256": "41060a2ebc46937bc85ff77c2eb9da2dce40c3bb25eea3e6288360c37a95ce65"
+    },
+    {
+      "byte_length": 6083,
+      "path": "fixtures/invalid/successor-before-predecessor.json",
+      "sha256": "10ea86a59abb7956df15e2d14c05495b54fb834fd3971b992326529a47b66b27"
+    },
+    {
+      "byte_length": 5880,
+      "path": "fixtures/invalid/successor-on-active.json",
+      "sha256": "ac6e9cd68156442f22dbf58d17cbb8393d7d22019b0401671035596625359eda"
+    },
+    {
+      "byte_length": 5755,
+      "path": "fixtures/invalid/superseded-no-successor.json",
+      "sha256": "07d89513ad9b9519ea48bedd9a0952c5b0d4a65e0ab8c34aff7cbda1557b05c3"
+    },
+    {
+      "byte_length": 5749,
+      "path": "fixtures/invalid/supplied-total.json",
+      "sha256": "32e5e8d13795246382c522a855b9a3504e54434bf9670a273c49bb7de57a1c4d"
+    },
+    {
+      "byte_length": 5050,
+      "path": "fixtures/invalid/truncated-manifest.json",
+      "sha256": "f484d07584233f05511f7f935cdb81fadd3dc0c89c381e7eff68e8de7ec0d1c4"
+    },
+    {
+      "byte_length": 6085,
+      "path": "fixtures/invalid/unauthorized-revocation.json",
+      "sha256": "e47ceff17345641501fe0e49f8ec96309ed5bacf443bf13804a1742889beba5f"
+    },
+    {
+      "byte_length": 5827,
+      "path": "fixtures/invalid/unknown-critical-extension.json",
+      "sha256": "65fdd7267cd380afd162a3a355910caa85f724a7e149f02ed83bf70ad4901fd8"
+    },
+    {
+      "byte_length": 5749,
+      "path": "fixtures/invalid/unknown-verdict.json",
+      "sha256": "6772aa5dcce0325cbbf5c4d598146d3224c7e640ecc0afdac6cd15c7b44e3755"
+    },
+    {
+      "byte_length": 6010,
+      "path": "fixtures/invalid/unsupported-network.json",
+      "sha256": "cdf53514c8d0898a875bd438bed46a2da39c20326998c7875879da8b89c865f0"
+    },
+    {
+      "byte_length": 5744,
+      "path": "fixtures/invalid/unsupported-signature.json",
+      "sha256": "a4ea687e32631b163367359dda0ce5bd260b10a1dd84f7c4234e237d80a31eeb"
+    },
+    {
+      "byte_length": 5742,
+      "path": "fixtures/invalid/unsupported-version.json",
+      "sha256": "79bac37d30aaf2da96fdb5a639bf9ca4ac74dd6569dc9755d7475e591add800b"
+    },
+    {
+      "byte_length": 5747,
+      "path": "fixtures/invalid/wrong-artifact-root.json",
+      "sha256": "343463b1f551cea2d8fb8bbe0969ba60587e11388fed6173d228e0dfe7c926d3"
+    },
+    {
+      "byte_length": 5749,
+      "path": "fixtures/invalid/wrong-byte-length.json",
+      "sha256": "4afd32973ad25472ebcb893f850ec4e858c71bb45d5c03eace4734669f3a4207"
+    },
+    {
+      "byte_length": 5715,
+      "path": "fixtures/invalid/wrong-media-type.json",
+      "sha256": "ee90aba8f5cab6bea9a6dcabed1c7dbcb580fa19431d2dd56cff0cb7417d037f"
+    },
+    {
+      "byte_length": 5747,
+      "path": "fixtures/invalid/wrong-payload-digest.json",
+      "sha256": "bdcb1c0540bdcd9378211e41f5b66ec65a33ca6b7cb2849240b9b05d0bd5b6a6"
+    },
+    {
+      "byte_length": 5744,
+      "path": "fixtures/invalid/wrong-reviewer-key.json",
+      "sha256": "0246942985bbb33c1e64fe2e1b85cd5af45b97369c2e523f54914dae890e8a20"
+    },
+    {
+      "byte_length": 1349,
+      "path": "fixtures/test-keys.json",
+      "sha256": "0bc46f3f9f91c2f8bd5bea8c5bcd573265767dabf116c71b5a1e208ac6b98a96"
+    },
+    {
+      "byte_length": 6212,
+      "path": "fixtures/valid/authority-signed.json",
+      "sha256": "dc8f94e1450f7bda82dffa64a9853fdf3890bd614835e67a70a53961ac45c448"
+    },
+    {
+      "byte_length": 5894,
+      "path": "fixtures/valid/blocked.json",
+      "sha256": "82436835d11c8af63765c1336c91bb00df40bf7cf1f04434f1dcbbab8d8e2e09"
+    },
+    {
+      "byte_length": 6642,
+      "path": "fixtures/valid/complete-stack.json",
+      "sha256": "ad1b04d9585dc19254d0f3ace211aa1593653093eb3d255b344886baecfdd2ef"
+    },
+    {
+      "byte_length": 5865,
+      "path": "fixtures/valid/extensions.json",
+      "sha256": "d5618f6b4fb7673565b03d106e11da722b15b61858b9ecc2d973eb7ab5e70c87"
+    },
+    {
+      "byte_length": 6088,
+      "path": "fixtures/valid/fail.json",
+      "sha256": "e8e3e5feeb1455565618d2c4b2bdf0b7ee5fc8f28ab9c56f4a0240c600922af6"
+    },
+    {
+      "byte_length": 6177,
+      "path": "fixtures/valid/multisignature.json",
+      "sha256": "327664e42fa938637585bfc188289b7ff05ea08fdb4f2298d00f7a81e64c6d01"
+    },
+    {
+      "byte_length": 6082,
+      "path": "fixtures/valid/pass-with-blocking-condition.json",
+      "sha256": "8493e3d55c70b377fe617602d8038829057e679bd26efeff60060121386667c2"
+    },
+    {
+      "byte_length": 6084,
+      "path": "fixtures/valid/pass-with-conditions.json",
+      "sha256": "50c4d7561ca808459f65aa0a2bd610840885bbe5fc099f027d4d4619af6626ca"
+    },
+    {
+      "byte_length": 5873,
+      "path": "fixtures/valid/pass-with-debt.json",
+      "sha256": "7996e6cfe56fc34087418ff9825d9aa866505ff6cc042d9e5ad21e8030b706d5"
+    },
+    {
+      "byte_length": 5747,
+      "path": "fixtures/valid/pass.json",
+      "sha256": "496ddeedaa9b0a020ce31947891842c3f688180db40f4e9472831f29b486f5d3"
+    },
+    {
+      "byte_length": 5892,
+      "path": "fixtures/valid/prior-lineage.json",
+      "sha256": "779e44f78cbe6d97cd78f723e14c9c259849750f1c90f5b38d183e0869487a19"
+    },
+    {
+      "byte_length": 6083,
+      "path": "fixtures/valid/revoked.json",
+      "sha256": "4bb9543353b8091c736ec525ca990497165f15cc8bb480b9702f2772467d5465"
+    },
+    {
+      "byte_length": 5898,
+      "path": "fixtures/valid/superseded.json",
+      "sha256": "39283ab7a279e389c154aa0a09ff00a15dbded30cf84e384055e4f44175147b9"
+    },
+    {
+      "byte_length": 6013,
+      "path": "fixtures/valid/xahau-anchored.json",
+      "sha256": "67d3b6f95071eb462eb320ebd14a7384321cc669c0b2a8016174451ddb411b83"
+    },
+    {
+      "byte_length": 6011,
+      "path": "fixtures/valid/xrpl-anchored.json",
+      "sha256": "e07c3147be092bff9deebb011b73dccdcd89be5fb49ef4060085b7967cf4c6b0"
+    },
+    {
+      "byte_length": 54,
+      "path": "requirements.txt",
+      "sha256": "762d2846751b1070e0dfee938c71b7b39733384f557888a672407421d1dc0f3a"
+    },
+    {
+      "byte_length": 737,
+      "path": "schema/common-definitions.v1.schema.json",
+      "sha256": "0a4d1021916aafa25860af90ba8bcab9f22440bcacd9fabd4ac7261a3d0dbf5e"
+    },
+    {
+      "byte_length": 954,
+      "path": "schema/evr-anchor-record.v1.schema.json",
+      "sha256": "1b61c9872e7fabf6c3f188dddb18e6ba528eaec402574f736df669de0abc8aca"
+    },
+    {
+      "byte_length": 1173,
+      "path": "schema/evr-artifact-entry.v1.schema.json",
+      "sha256": "f095e552c1037153888970dcff380b49bc0727b337658a931db2a9f90261d637"
+    },
+    {
+      "byte_length": 1390,
+      "path": "schema/evr-artifact-manifest.v1.schema.json",
+      "sha256": "b1a90ee4a2d1fce40d63f00dc3d041d5d236bd002d9ca91c2c3914e1574a2259"
+    },
+    {
+      "byte_length": 3953,
+      "path": "schema/evr-certificate-payload.v1.schema.json",
+      "sha256": "ec7502efab4da86c5c8ac6038f93dca9b5c05b33eb855e93b37c3c0188359831"
+    },
+    {
+      "byte_length": 645,
+      "path": "schema/evr-condition-record.v1.schema.json",
+      "sha256": "2c99ceff538986a1830febb2fe1c64ad14017c91112473a58bc74632d9bbbd08"
+    },
+    {
+      "byte_length": 722,
+      "path": "schema/evr-finding-summary.v1.schema.json",
+      "sha256": "46c7e206e2da6bcc8241f1993246da5c9b316ebb802cf4e3bb4c21d049383b1d"
+    },
+    {
+      "byte_length": 506,
+      "path": "schema/evr-lineage-record.v1.schema.json",
+      "sha256": "011cb0fbb70c18005a947fd4388dcaa557415a1f04dc204cb4824048f7d97934"
+    },
+    {
+      "byte_length": 1876,
+      "path": "schema/evr-review-certificate.v1.schema.json",
+      "sha256": "820971c66934a702398d91fac9b4aff228d30b6d54db2c0b1e50031ca0071f6c"
+    },
+    {
+      "byte_length": 1085,
+      "path": "schema/evr-review-subject.v1.schema.json",
+      "sha256": "28d8e1ef977e55c44e9ded4f8247a41e7346a868513a80913b55acbb7ec922d9"
+    },
+    {
+      "byte_length": 708,
+      "path": "schema/evr-revocation-record.v1.schema.json",
+      "sha256": "39b1f154c3b503eae837f097132e20b54bcb125d85ea3e9f72eb1cb73500237c"
+    },
+    {
+      "byte_length": 1143,
+      "path": "schema/evr-signature-record.v1.schema.json",
+      "sha256": "5d4369591ab83be57162cb884df9db3c1fd06b8527cff999f5d2c2c940f23503"
+    },
+    {
+      "byte_length": 1323,
+      "path": "schema/evr-validation-result.v1.schema.json",
+      "sha256": "3bc176db41f52e64849bdd8274b2a26debb2dde34bc91447202a3492e72e6313"
+    },
+    {
+      "byte_length": 945,
+      "path": "schema/evr-verdict-record.v1.schema.json",
+      "sha256": "351cf22164ceb509255bf7366e47f9e18b426ef10a35a36cad40ed46b2346ab0"
+    },
+    {
+      "byte_length": 120,
+      "path": "tests/conftest.py",
+      "sha256": "e3e2265e6d97dbe86e6a457e70421f4fb9ca3d79293134d6bdcfec5ca930cca1"
+    },
+    {
+      "byte_length": 697,
+      "path": "tests/test_artifact_root.py",
+      "sha256": "f7f3ad0aa390e31ee14d15bf12bcd582d846e55443b79e8d4c2d2c579291e154"
+    },
+    {
+      "byte_length": 434,
+      "path": "tests/test_canonicalization.py",
+      "sha256": "42530825bfb37880e0f804fbec75626b809999e98c2d3cbdbdc60763de5e4d8a"
+    },
+    {
+      "byte_length": 908,
+      "path": "tests/test_deterministic_replay.py",
+      "sha256": "2f8426b6b887d79954cf4af0afc3b999a43b8436104b4e4d6beed3eb5841f978"
+    },
+    {
+      "byte_length": 1749,
+      "path": "tests/test_hostile_fixtures.py",
+      "sha256": "c6c1485e9c0eb704a1734f64959ed921dd03566e1f66bccb1fc9f38a4554a7f4"
+    },
+    {
+      "byte_length": 762,
+      "path": "tests/test_lineage.py",
+      "sha256": "09de2814587b7b0b4329a77905131c231814bac976c5d44e5fb399e31db60452"
+    },
+    {
+      "byte_length": 567,
+      "path": "tests/test_payload_digest.py",
+      "sha256": "0ed1c2293b2f99f90bfb13c5eb640efe253586e45860206bd5a951da333d3612"
+    },
+    {
+      "byte_length": 596,
+      "path": "tests/test_schema.py",
+      "sha256": "f25a08dfaaa937488c1418f60dff176a0074c93b125090f4e6169c4a4ab8d1d6"
+    },
+    {
+      "byte_length": 705,
+      "path": "tests/test_signatures.py",
+      "sha256": "f16dd2c9977ff64ced38c6584ea9406af40a49252faa529a2a09b3ca351ca624"
+    },
+    {
+      "byte_length": 1680,
+      "path": "tools/build_package_manifest.py",
+      "sha256": "b4c35577a1c8b7b0c8ae7330576d1c7aa9a39ae854ed8728eaf2dc3da230324f"
+    },
+    {
+      "byte_length": 1209,
+      "path": "tools/canonical_json.py",
+      "sha256": "151fdde213abb7d64067fa035697211d66203d9f5516129b7a0563d147d4a1d8"
+    },
+    {
+      "byte_length": 2960,
+      "path": "tools/compute_artifact_root.py",
+      "sha256": "6713b02e34a0ab404e7e69810b597144d9d7c066a249b8a117eb772dae249611"
+    },
+    {
+      "byte_length": 1044,
+      "path": "tools/compute_payload_digest.py",
+      "sha256": "39ce3d062fc4b82bd0992963df9f721887f5ce24b7bb41e597471f5a79ebb035"
+    },
+    {
+      "byte_length": 30605,
+      "path": "tools/generate_suite.py",
+      "sha256": "7685a7aff343fbedd459f3e28de7587a91fc066679eec61ee66242da42432260"
+    },
+    {
+      "byte_length": 1407,
+      "path": "tools/issue_certificate.py",
+      "sha256": "227d3af28468f2492a8ca615bd12f0799f28928d2f3a9ef08de05d3699f4dfc0"
+    },
+    {
+      "byte_length": 3003,
+      "path": "tools/run_conformance.py",
+      "sha256": "18037de2c3606100e688df64943c287678fae0d10122aa638155e6c61a241c8f"
+    },
+    {
+      "byte_length": 8553,
+      "path": "tools/validate_certificate.py",
+      "sha256": "9fde8c3dc958c43c50f0e3e10b4dfdbde96f0a952bcf45e390ac17ec73a4adae"
+    },
+    {
+      "byte_length": 2347,
+      "path": "tools/validate_lineage.py",
+      "sha256": "6842d5b0971d422a4b956c9e8b9793df14a80980fa47c260b5e6002031a1614a"
+    },
+    {
+      "byte_length": 2922,
+      "path": "tools/verify_certificate_signature.py",
+      "sha256": "8266ce34de40aef7d09ab9d93b1e7349c2b56dabb9b10b79a66a88a8db5adfd2"
+    }
+  ],
+  "file_count": 127,
+  "profile": "evr-package-manifest.v1",
+  "self_reference_policy": {
+    "MANIFEST.json": "Bound by SHA256SUMS; excluded from its own entry list",
+    "SHA256SUMS": "Self-excluded checksum manifest"
+  },
+  "standard": "EVR-01D",
+  "version": "1.0.0-rc.1"
+}

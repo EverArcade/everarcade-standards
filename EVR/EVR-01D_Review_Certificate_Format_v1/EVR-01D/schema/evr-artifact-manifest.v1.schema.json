@@ -1,0 +1,65 @@
+{
+  "$id": "https://standards.everarcade.org/evr/evr-01d/v1/evr-artifact-manifest.v1.schema.json",
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "additionalProperties": false,
+  "properties": {
+    "artifact_root": {
+      "additionalProperties": false,
+      "properties": {
+        "algorithm": {
+          "const": "sha256"
+        },
+        "value": {
+          "pattern": "^[0-9a-f]{64}$",
+          "type": "string"
+        }
+      },
+      "required": [
+        "algorithm",
+        "value"
+      ],
+      "type": "object"
+    },
+    "entries": {
+      "items": {
+        "$ref": "evr-artifact-entry.v1.schema.json"
+      },
+      "minItems": 1,
+      "type": "array"
+    },
+    "entry_count": {
+      "minimum": 1,
+      "type": "integer"
+    },
+    "manifest_digest": {
+      "additionalProperties": false,
+      "properties": {
+        "algorithm": {
+          "const": "sha256"
+        },
+        "value": {
+          "pattern": "^[0-9a-f]{64}$",
+          "type": "string"
+        }
+      },
+      "required": [
+        "algorithm",
+        "value"
+      ],
+      "type": "object"
+    },
+    "manifest_id": {
+      "pattern": "^EVRMAN-[A-Z0-9._-]{3,96}$",
+      "type": "string"
+    }
+  },
+  "required": [
+    "manifest_id",
+    "entry_count",
+    "entries",
+    "artifact_root",
+    "manifest_digest"
+  ],
+  "title": "Artifact manifest",
+  "type": "object"
+}
