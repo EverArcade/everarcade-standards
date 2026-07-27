@@ -1,0 +1,17 @@
+everarcade-standards/
+└── EVR/
+    └── EVR-01/
+        ├── README.md
+        ├── EVR-01-01-Introduction.md
+        ├── EVR-01-02-Trust-Model.md
+        ├── EVR-01-03-Roles-and-Responsibilities.md
+        ├── EVR-01-04-Candidate-Freeze.md
+        ├── EVR-01-05-Package-Construction.md
+        ├── EVR-01-06-Authenticity-and-Signing.md
+        ├── EVR-01-07-Independent-Reviewer-Methodology.md
+        ├── EVR-01-08-Evidence-and-Chain-of-Custody.md
+        ├── EVR-01-09-Verdicts-and-Conformance.md
+        ├── EVR-01-10-Package-Type-Extensions.md
+        ├── EVR-01-11-Security-Considerations.md
+        ├── EVR-01-12-Appendices-and-Examples.md
+        └── EVR-01_Independent_Verification_Ceremony_v1.md

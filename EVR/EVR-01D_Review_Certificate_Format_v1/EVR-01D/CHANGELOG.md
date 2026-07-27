@@ -1,10 +1,11 @@
 # Changelog
 
-## 1.0.0-rc.1 — 2026-07-26
+## 1.0.0-candidate.1 — 2026-07-26
 
-- Replaced the abbreviated component draft with one normative specification.
-- Split the object model into 14 closed Draft 2020-12 schemas.
-- Added strict canonical JSON, payload digest, artifact root, Ed25519 signature,
-  verdict, extension, anchor, and lifecycle validation.
-- Added deterministic issuance, 15 valid fixtures, and 53 hostile fixtures.
-- Added computed conformance, tests, manifest, and package checksums.
+- Initial EVR-01D candidate.
+- Defines signed review-certificate payload and envelope.
+- Binds candidate, package, methodology, reviewer, verdict, artifacts, and reports.
+- Defines reviewer signature requirements.
+- Defines artifact manifest and artifact-set root.
+- Defines validity, acceptance, anchoring, revocation, and lineage fields.
+- Adds structural and semantic reference validation.
