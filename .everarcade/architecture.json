@@ -1,0 +1,18 @@
+{
+  "schema":"everarcade.repository-architecture.v1",
+  "repository":{"id":"repository.everarcade-standards","name":"everarcade-standards","status":"implemented","maturity":"candidate","primary_layer":"standards","secondary_layers":["verification","governance"],"owner":"everarcade","description":"Owns candidate normative EverArcade verification standards and conformance material.","source":{"path":"."}},
+  "entities":[
+    {"id":"system.everarcade-standards","kind":"system","name":"EverArcade Standards","description":"Candidate standards catalog and conformance corpus.","status":"implemented","maturity":"candidate","primary_layer":"standards","source":{"path":"STANDARDS-INDEX.md"}},
+    {"id":"standard.evr-01","kind":"standard","name":"EVR-01","description":"Candidate independent verification ceremony standard.","status":"candidate","maturity":"candidate","primary_layer":"standards","source":{"path":"EVR/EVR01/EVR-01-01-Introduction.md"}},
+    {"id":"standard.evr-01a","kind":"standard","name":"EVR-01A","description":"Candidate verification record schema.","status":"candidate","maturity":"candidate","primary_layer":"standards","source":{"path":"EVR/EVR-01A/schema/evr-verification-record.v1.schema.json"}},
+    {"id":"standard.evr-01b","kind":"standard","name":"EVR-01B","description":"Candidate verification package layout.","status":"candidate","maturity":"candidate","primary_layer":"standards","source":{"path":"EVR/EVR-01B_Verification_Package_Layout_Standard_v1/EVR-01B/README.md"}},
+    {"id":"standard.evr-01c","kind":"standard","name":"EVR-01C","description":"Candidate review artifact schemas.","status":"candidate","maturity":"candidate","primary_layer":"standards","source":{"path":"EVR/EVR-01C_Review_Artifact_Schemas_v1/EVR-01C/README.md"}},
+    {"id":"standard.evr-01d","kind":"standard","name":"EVR-01D","description":"Review certificate format release candidate; not accepted.","status":"candidate","maturity":"candidate","primary_layer":"standards","source":{"path":"EVR/EVR-01D_Review_Certificate_Format_v1/EVR-01D/README.md"}}
+  ],
+  "owns":["system.everarcade-standards","standard.evr-01","standard.evr-01a","standard.evr-01b","standard.evr-01c","standard.evr-01d"],
+  "components":[],"interfaces":[],"consumed_interfaces":[],"contracts":["standard.evr-01a","standard.evr-01b","standard.evr-01c","standard.evr-01d"],"standards":[],
+  "commands":[{"id":"command.evr-01d-conformance","path":"EVR/EVR-01D_Review_Certificate_Format_v1/EVR-01D/tools/run_conformance.py"}],
+  "validators":[{"id":"validator.evr-01a","path":"EVR/EVR-01A/tools/validate_evr_record.py"}],"artifacts":[],"execution_graphs":[],"capabilities":[],"graph_runtime_integration_points":[],
+  "evidence":[{"id":"evidence.standards-index","path":"STANDARDS-INDEX.md"},{"id":"evidence.evr-01d-report","path":"EVR/EVR-01D_Review_Certificate_Format_v1/EVR-01D/FINAL-VERIFICATION-REPORT.md"}],
+  "known_gaps":[{"id":"gap.standards-license-governance","description":"The standards baseline records unresolved repository licensing governance.","severity":"governance","status":"open","source":{"path":"README.md"}}]
+}
