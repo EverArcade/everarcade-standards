@@ -1,0 +1,8 @@
+{
+  "registry_id": "everarcade.standards.namespace-registry/v1",
+  "matching": "exact_identifier",
+  "namespaces": [
+    {"id": "everarcade-standards", "kind": "repository-governance"},
+    {"id": "world.evr", "kind": "standards-namespace", "parent": "everarcade-standards"}
+  ]
+}
