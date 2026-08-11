@@ -1,0 +1,1 @@
+{"compatibility_matrix":"WORLD-EVR-V1-CONTRACT-01/COMPATIBILITY-MATRIX.json","migration_boundary":"WORLD-EVR-V1-CONTRACT-01/MIGRATION-BOUNDARY.md","adopted":true,"rule":"any load-bearing package, identity, canonicalization, mapping, profile or intake change requires a new governed version/profile and migration proof"}

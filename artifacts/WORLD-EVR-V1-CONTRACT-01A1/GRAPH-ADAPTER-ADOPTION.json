@@ -1,0 +1,1 @@
+{"adapter":"everarcade.world-graph-adapter.v1","state":"ADOPTED","input":"verified canonical world.evr/1.0 package","output":["manifest.json","graph.json","genesis.json"],"runtime":"qualified Graph Runtime"}

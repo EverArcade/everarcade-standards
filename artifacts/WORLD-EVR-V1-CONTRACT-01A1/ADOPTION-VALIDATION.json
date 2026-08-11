@@ -1,0 +1,1 @@
+{"strict_json":"PASS","contract_fingerprint":"PASS","authority_registry_lookup":"PASS","authority_scope":"PASS","payload_canonicalization":"PASS","signature_verification":"PASS","subject_binding":"PASS","compatibility":"PASS","migration":"PASS","repository_native_validation":"PASS_NO_DEDICATED_VALIDATOR","git_diff_check":"PASS","result":"PASS"}
