@@ -1,0 +1,32 @@
+{
+  "adoption_id": "WORLD-EVR-V1-CONTRACT-01A1",
+  "subject": "WORLD-EVR-V1-CONTRACT-01",
+  "subject_fingerprint": "d70312daf409959a10f57aba0b4e7e2e639fc09ac23c6fa0da8e5dd9cab4f1c5",
+  "decision": "ACCEPT",
+  "authority_id": "EVL-LABS-AUTHORITY-01",
+  "actor_id": "evl-founder-shawn-adair",
+  "authority_signer": "3BCA5F011596A147",
+  "authentication_method": "evl-gov-03.minisign-ed25519/v1",
+  "decision_payload_sha256": "ccb74e8c8ea2994c5d798e079ac120375144371298fb4ab658805d2561036707",
+  "signature_sha256": "7ef5c84349654ea19553a34cfa52ca55d962118c218bb1e2df4cf0cf6ca37566",
+  "constitution_commit": "11235919fee14230ee368f2afe13e09db5618423",
+  "governance_root": "FA08A3ED06F03EE8",
+  "repository": "everarcade-standards",
+  "namespace": "world.evr",
+  "effective_version": "1.0.0",
+  "effective_point": "first Git commit containing this complete adoption package",
+  "canonical_compiler": "everarcade-compiler Rust world/world-evr toolchain",
+  "canonical_package": "world.evr/1.0 distributable archive",
+  "compiler_envelope": "INTERMEDIATE",
+  "adapter": "everarcade.world-graph-adapter.v1",
+  "binding": "everarcade.world-graph-binding.v1",
+  "runtime_profile": "world.evr/1.0-graph-runtime-v1",
+  "qualified_graph_runtime": {
+    "commit": "a561207bcc3b953b036102c805620ab97d50c344",
+    "tree": "0afa83ad446e3ebfdeb0ffa94cfd23928e477910",
+    "qualification": "GRAPH-RUNTIME-SYSTEM-01R3"
+  },
+  "compatibility": "exact v1 profile and qualified runtime; successor version required for load-bearing changes",
+  "migration": "no silent reinterpretation",
+  "normative_effect": "EFFECTIVE"
+}
