@@ -1,0 +1,1 @@
+{"schema":"everarcade.world-evr-hybrid-binding-audit.v1","result":"PASS","paths_examined":["canonical active runtime profile","A3 decision","A3 adoption record","Adapter 02 exact profile validation","historical A1 adoption record"],"hybrid_binding_paths":0,"active_chain_consistent":true,"historical_chain_consistent":true}

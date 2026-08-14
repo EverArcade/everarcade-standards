@@ -1,0 +1,1 @@
+{"schema":"everarcade.world-evr-persistence-recovery-semantics.v1","result":"PASS","preserved":["durable commit","provider publication","replay","restart recovery","current-head validation","foreign/stale state rejection"],"weaker_profile_redefinition":false}

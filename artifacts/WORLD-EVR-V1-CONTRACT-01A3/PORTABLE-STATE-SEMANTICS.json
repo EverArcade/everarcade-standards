@@ -1,0 +1,1 @@
+{"schema":"everarcade.world-evr-portable-state-semantics.v1","result":"PASS","preserved":["exact operation identity","source-current precondition","governed authorization","destination binding","destination current after reconstitution","continuation","complete replay"],"raw_copy_authority":false}
