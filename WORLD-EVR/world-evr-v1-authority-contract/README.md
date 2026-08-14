@@ -1,8 +1,13 @@
 # Canonical world.evr v1 Authority Contract
 
-Status: Accepted 1.0.0 by `WORLD-EVR-V1-CONTRACT-01A1`.
+Status: base contract Accepted 1.0.0 by `WORLD-EVR-V1-CONTRACT-01A1`;
+active runtime-profile successor adopted by `WORLD-EVR-V1-CONTRACT-01A3`.
 
-This package adopts the canonical compiler, distributable `world.evr/1.0` archive, `everarcade.world-graph-adapter.v1`, `everarcade.world-graph-binding.v1`, and exact qualified Graph Runtime binding. The signed decision and subject fingerprint are public verification inputs.
+The historical A1 package remains independently resolvable through
+`decision.json`, `decision.json.minisig`, and `adoption-record.json`. The active
+runtime-profile resolution is machine-readable in `active-runtime-profile.json`.
+It selects Adapter 02, Binding V2, and exact frozen Graph Runtime RC1 for new
+V2-bound packages without silently reinterpreting A1 packages.
 
 Verification:
 
@@ -12,3 +17,7 @@ minisign -V \
   -m decision.json \
   -x decision.json.minisig
 ```
+
+Verify the active A3 successor with the same public key against
+`adoptions/WORLD-EVR-V1-CONTRACT-01A3/decision.json` and its adjacent
+`.minisig` file.
