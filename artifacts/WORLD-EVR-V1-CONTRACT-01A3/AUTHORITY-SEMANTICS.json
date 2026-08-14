@@ -1,0 +1,1 @@
+{"schema":"everarcade.world-evr-authority-semantics.v1","result":"PASS","preserved":["authenticated READY","owner identity","generation","canonical root","storage identity","provider/current-head authority"],"weakened_by_adoption":false}

@@ -1,0 +1,46 @@
+{
+  "$id": "https://standards.everarcade.org/evr/evr-01d/v1/evr-anchor-record.v1.schema.json",
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "additionalProperties": false,
+  "properties": {
+    "anchor_id": {
+      "minLength": 3,
+      "type": "string"
+    },
+    "network": {
+      "type": "string"
+    },
+    "target_digest": {
+      "additionalProperties": false,
+      "properties": {
+        "algorithm": {
+          "const": "sha256"
+        },
+        "value": {
+          "pattern": "^[0-9a-f]{64}$",
+          "type": "string"
+        }
+      },
+      "required": [
+        "algorithm",
+        "value"
+      ],
+      "type": "object"
+    },
+    "target_type": {
+      "enum": [
+        "PAYLOAD_DIGEST",
+        "CERTIFICATE_DIGEST",
+        "TRANSPARENCY_LOG_ROOT"
+      ]
+    }
+  },
+  "required": [
+    "network",
+    "anchor_id",
+    "target_type",
+    "target_digest"
+  ],
+  "title": "Anchor record",
+  "type": "object"
+}

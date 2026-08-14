@@ -1,0 +1,61 @@
+{
+  "$id": "https://standards.everarcade.org/evr/evr-01d/v1/evr-validation-result.v1.schema.json",
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "additionalProperties": false,
+  "properties": {
+    "code": {
+      "enum": [
+        "VALID",
+        "INVALID_JSON",
+        "DUPLICATE_JSON_KEY",
+        "INVALID_SCHEMA",
+        "UNSUPPORTED_VERSION",
+        "NON_CANONICAL_PAYLOAD",
+        "INVALID_PAYLOAD_DIGEST",
+        "INVALID_ARTIFACT_MANIFEST",
+        "INVALID_ARTIFACT_ROOT",
+        "MISSING_REQUIRED_SIGNATURE",
+        "INVALID_SIGNATURE",
+        "UNSUPPORTED_SIGNATURE_PROFILE",
+        "INVALID_VERDICT",
+        "INVALID_LINEAGE",
+        "REVOKED",
+        "SUPERSEDED",
+        "UNKNOWN_CRITICAL_EXTENSION",
+        "ANCHOR_UNVERIFIED",
+        "INTERNAL_ERROR"
+      ]
+    },
+    "details": {
+      "items": {
+        "type": "string"
+      },
+      "type": "array"
+    },
+    "standard": {
+      "const": "EVR-01D"
+    },
+    "valid": {
+      "type": "boolean"
+    },
+    "version": {
+      "const": "1.0.0-rc.1"
+    },
+    "warnings": {
+      "items": {
+        "type": "string"
+      },
+      "type": "array"
+    }
+  },
+  "required": [
+    "standard",
+    "version",
+    "valid",
+    "code",
+    "details",
+    "warnings"
+  ],
+  "title": "Validation result",
+  "type": "object"
+}

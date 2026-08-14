@@ -1,0 +1,18 @@
+{
+  "$id": "https://standards.everarcade.org/evr/evr-01d/v1/evr-lineage-record.v1.schema.json",
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "additionalProperties": false,
+  "properties": {
+    "predecessor_certificate_id": {
+      "pattern": "^EVRCERT-[A-Z0-9._-]{3,96}$",
+      "type": "string"
+    },
+    "successor_certificate_id": {
+      "pattern": "^EVRCERT-[A-Z0-9._-]{3,96}$",
+      "type": "string"
+    }
+  },
+  "required": [],
+  "title": "Lineage record",
+  "type": "object"
+}

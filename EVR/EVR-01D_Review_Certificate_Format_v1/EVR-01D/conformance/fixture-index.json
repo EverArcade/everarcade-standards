@@ -1,0 +1,345 @@
+{
+  "fixtures": [
+    {
+      "expected": "INVALID_SCHEMA",
+      "kind": "invalid",
+      "path": "invalid/anchor-as-signature.json"
+    },
+    {
+      "expected": "ANCHOR_UNVERIFIED",
+      "kind": "invalid",
+      "path": "invalid/anchor-wrong-digest.json"
+    },
+    {
+      "expected": "INVALID_VERDICT",
+      "kind": "invalid",
+      "path": "invalid/blocked-without-reason.json"
+    },
+    {
+      "expected": "INVALID_SIGNATURE",
+      "kind": "invalid",
+      "path": "invalid/certificate-replay.json"
+    },
+    {
+      "expected": "INVALID_SIGNATURE",
+      "kind": "invalid",
+      "path": "invalid/commit-mismatch.json"
+    },
+    {
+      "expected": "INVALID_VERDICT",
+      "kind": "invalid",
+      "path": "invalid/conditions-without-conditions.json"
+    },
+    {
+      "expected": "INVALID_LINEAGE",
+      "kind": "invalid",
+      "path": "invalid/contradictory-lineage.json"
+    },
+    {
+      "expected": "INVALID_VERDICT",
+      "kind": "invalid",
+      "path": "invalid/contradictory-verdict.json"
+    },
+    {
+      "expected": "INVALID_SIGNATURE",
+      "kind": "invalid",
+      "path": "invalid/corrupted-signature.json"
+    },
+    {
+      "expected": "INVALID_VERDICT",
+      "kind": "invalid",
+      "path": "invalid/debt-without-debt.json"
+    },
+    {
+      "expected": "INVALID_ARTIFACT_MANIFEST",
+      "kind": "invalid",
+      "path": "invalid/duplicate-artifact-entry.json"
+    },
+    {
+      "expected": "DUPLICATE_JSON_KEY",
+      "kind": "invalid",
+      "path": "invalid/duplicate-nested-key.json"
+    },
+    {
+      "expected": "INVALID_ARTIFACT_MANIFEST",
+      "kind": "invalid",
+      "path": "invalid/duplicate-path.json"
+    },
+    {
+      "expected": "DUPLICATE_JSON_KEY",
+      "kind": "invalid",
+      "path": "invalid/duplicate-top-level-key.json"
+    },
+    {
+      "expected": "INVALID_ARTIFACT_MANIFEST",
+      "kind": "invalid",
+      "path": "invalid/extra-artifact.json"
+    },
+    {
+      "expected": "INVALID_VERDICT",
+      "kind": "invalid",
+      "path": "invalid/fail-without-finding.json"
+    },
+    {
+      "expected": "NON_CANONICAL_PAYLOAD",
+      "kind": "invalid",
+      "path": "invalid/forbidden-number.json"
+    },
+    {
+      "expected": "INVALID_SIGNATURE",
+      "kind": "invalid",
+      "path": "invalid/invalid-multisignature.json"
+    },
+    {
+      "expected": "INVALID_SCHEMA",
+      "kind": "invalid",
+      "path": "invalid/malformed-anchor.json"
+    },
+    {
+      "expected": "INVALID_SCHEMA",
+      "kind": "invalid",
+      "path": "invalid/malformed-certificate-id.json"
+    },
+    {
+      "expected": "INVALID_JSON",
+      "kind": "invalid",
+      "path": "invalid/malformed-utf8.json"
+    },
+    {
+      "expected": "UNSUPPORTED_SIGNATURE_PROFILE",
+      "kind": "invalid",
+      "path": "invalid/minisign-not-consumable.json"
+    },
+    {
+      "expected": "INVALID_ARTIFACT_MANIFEST",
+      "kind": "invalid",
+      "path": "invalid/missing-artifact.json"
+    },
+    {
+      "expected": "MISSING_REQUIRED_SIGNATURE",
+      "kind": "invalid",
+      "path": "invalid/missing-authority-signature.json"
+    },
+    {
+      "expected": "INVALID_SCHEMA",
+      "kind": "invalid",
+      "path": "invalid/missing-certificate-id.json"
+    },
+    {
+      "expected": "INVALID_SCHEMA",
+      "kind": "invalid",
+      "path": "invalid/missing-reviewer-signature.json"
+    },
+    {
+      "expected": "NON_CANONICAL_PAYLOAD",
+      "kind": "invalid",
+      "path": "invalid/noncanonical-payload.json"
+    },
+    {
+      "expected": "INVALID_ARTIFACT_MANIFEST",
+      "kind": "invalid",
+      "path": "invalid/package-identity-mismatch.json"
+    },
+    {
+      "expected": "INVALID_VERDICT",
+      "kind": "invalid",
+      "path": "invalid/pass-open-blocker.json"
+    },
+    {
+      "expected": "INVALID_SCHEMA",
+      "kind": "invalid",
+      "path": "invalid/path-collision.json"
+    },
+    {
+      "expected": "INVALID_LINEAGE",
+      "kind": "invalid",
+      "path": "invalid/revocation-on-active.json"
+    },
+    {
+      "expected": "INVALID_LINEAGE",
+      "kind": "invalid",
+      "path": "invalid/revoked-treated-active.json"
+    },
+    {
+      "expected": "INVALID_LINEAGE",
+      "kind": "invalid",
+      "path": "invalid/revoked-without-record.json"
+    },
+    {
+      "expected": "INVALID_SIGNATURE",
+      "kind": "invalid",
+      "path": "invalid/signature-noncanonical.json"
+    },
+    {
+      "expected": "INVALID_SIGNATURE",
+      "kind": "invalid",
+      "path": "invalid/signature-role-mismatch.json"
+    },
+    {
+      "expected": "INVALID_SIGNATURE",
+      "kind": "invalid",
+      "path": "invalid/signature-wrong-payload.json"
+    },
+    {
+      "expected": "INVALID_SCHEMA",
+      "kind": "invalid",
+      "path": "invalid/subject-type-mismatch.json"
+    },
+    {
+      "expected": "INVALID_LINEAGE",
+      "kind": "invalid",
+      "path": "invalid/successor-before-predecessor.json"
+    },
+    {
+      "expected": "INVALID_LINEAGE",
+      "kind": "invalid",
+      "path": "invalid/successor-on-active.json"
+    },
+    {
+      "expected": "INVALID_LINEAGE",
+      "kind": "invalid",
+      "path": "invalid/superseded-no-successor.json"
+    },
+    {
+      "expected": "INVALID_ARTIFACT_MANIFEST",
+      "kind": "invalid",
+      "path": "invalid/supplied-total.json"
+    },
+    {
+      "expected": "INVALID_ARTIFACT_MANIFEST",
+      "kind": "invalid",
+      "path": "invalid/truncated-manifest.json"
+    },
+    {
+      "expected": "INVALID_LINEAGE",
+      "kind": "invalid",
+      "path": "invalid/unauthorized-revocation.json"
+    },
+    {
+      "expected": "UNKNOWN_CRITICAL_EXTENSION",
+      "kind": "invalid",
+      "path": "invalid/unknown-critical-extension.json"
+    },
+    {
+      "expected": "INVALID_SCHEMA",
+      "kind": "invalid",
+      "path": "invalid/unknown-verdict.json"
+    },
+    {
+      "expected": "ANCHOR_UNVERIFIED",
+      "kind": "invalid",
+      "path": "invalid/unsupported-network.json"
+    },
+    {
+      "expected": "UNSUPPORTED_SIGNATURE_PROFILE",
+      "kind": "invalid",
+      "path": "invalid/unsupported-signature.json"
+    },
+    {
+      "expected": "UNSUPPORTED_VERSION",
+      "kind": "invalid",
+      "path": "invalid/unsupported-version.json"
+    },
+    {
+      "expected": "INVALID_ARTIFACT_ROOT",
+      "kind": "invalid",
+      "path": "invalid/wrong-artifact-root.json"
+    },
+    {
+      "expected": "INVALID_ARTIFACT_MANIFEST",
+      "kind": "invalid",
+      "path": "invalid/wrong-byte-length.json"
+    },
+    {
+      "expected": "INVALID_SCHEMA",
+      "kind": "invalid",
+      "path": "invalid/wrong-media-type.json"
+    },
+    {
+      "expected": "INVALID_PAYLOAD_DIGEST",
+      "kind": "invalid",
+      "path": "invalid/wrong-payload-digest.json"
+    },
+    {
+      "expected": "INVALID_SIGNATURE",
+      "kind": "invalid",
+      "path": "invalid/wrong-reviewer-key.json"
+    },
+    {
+      "expected": "VALID",
+      "kind": "valid",
+      "path": "valid/authority-signed.json"
+    },
+    {
+      "expected": "VALID",
+      "kind": "valid",
+      "path": "valid/blocked.json"
+    },
+    {
+      "expected": "VALID",
+      "kind": "valid",
+      "path": "valid/complete-stack.json"
+    },
+    {
+      "expected": "VALID",
+      "kind": "valid",
+      "path": "valid/extensions.json"
+    },
+    {
+      "expected": "VALID",
+      "kind": "valid",
+      "path": "valid/fail.json"
+    },
+    {
+      "expected": "VALID",
+      "kind": "valid",
+      "path": "valid/multisignature.json"
+    },
+    {
+      "expected": "VALID",
+      "kind": "valid",
+      "path": "valid/pass-with-blocking-condition.json"
+    },
+    {
+      "expected": "VALID",
+      "kind": "valid",
+      "path": "valid/pass-with-conditions.json"
+    },
+    {
+      "expected": "VALID",
+      "kind": "valid",
+      "path": "valid/pass-with-debt.json"
+    },
+    {
+      "expected": "VALID",
+      "kind": "valid",
+      "path": "valid/pass.json"
+    },
+    {
+      "expected": "VALID",
+      "kind": "valid",
+      "path": "valid/prior-lineage.json"
+    },
+    {
+      "expected": "REVOKED",
+      "kind": "valid",
+      "path": "valid/revoked.json"
+    },
+    {
+      "expected": "SUPERSEDED",
+      "kind": "valid",
+      "path": "valid/superseded.json"
+    },
+    {
+      "expected": "VALID",
+      "kind": "valid",
+      "path": "valid/xahau-anchored.json"
+    },
+    {
+      "expected": "VALID",
+      "kind": "valid",
+      "path": "valid/xrpl-anchored.json"
+    }
+  ],
+  "schema_version": "evr-01d.fixture-index.v1"
+}

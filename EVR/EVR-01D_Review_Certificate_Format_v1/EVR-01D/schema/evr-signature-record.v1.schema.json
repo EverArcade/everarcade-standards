@@ -1,0 +1,56 @@
+{
+  "$id": "https://standards.everarcade.org/evr/evr-01d/v1/evr-signature-record.v1.schema.json",
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "additionalProperties": false,
+  "properties": {
+    "key_id": {
+      "minLength": 3,
+      "type": "string"
+    },
+    "profile": {
+      "type": "string"
+    },
+    "role": {
+      "enum": [
+        "REVIEWER",
+        "REVIEW_ORGANIZATION",
+        "RELEASE_AUTHORITY"
+      ]
+    },
+    "signature": {
+      "pattern": "^[A-Za-z0-9+/]{86}==$",
+      "type": "string"
+    },
+    "signed_payload_digest": {
+      "additionalProperties": false,
+      "properties": {
+        "algorithm": {
+          "const": "sha256"
+        },
+        "value": {
+          "pattern": "^[0-9a-f]{64}$",
+          "type": "string"
+        }
+      },
+      "required": [
+        "algorithm",
+        "value"
+      ],
+      "type": "object"
+    },
+    "signer_id": {
+      "minLength": 3,
+      "type": "string"
+    }
+  },
+  "required": [
+    "profile",
+    "role",
+    "signer_id",
+    "key_id",
+    "signed_payload_digest",
+    "signature"
+  ],
+  "title": "Signature record",
+  "type": "object"
+}

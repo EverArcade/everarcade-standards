@@ -1,0 +1,43 @@
+{
+  "registry_id": "everarcade.standards.authority-registry/v1",
+  "constitution_record": "../constitution/constitution-record.json",
+  "repository": "https://github.com/lj26ft/everarcade-standards.git",
+  "multiplicity": {
+    "governance_root": "exactly_one_active",
+    "accepting_authority_per_namespace": "exactly_one_active"
+  },
+  "authorities": [
+    {
+      "authority_id": "EVERARCADE-STANDARDS-GOVERNANCE-ROOT-01",
+      "role": "Governance Root",
+      "actor_id": null,
+      "namespaces": ["everarcade-standards", "world.evr"],
+      "repository_scope": ["everarcade-standards"],
+      "public_key_id": "FA08A3ED06F03EE8",
+      "public_key_path": "../keys/governance-root-FA08A3ED06F03EE8.pub",
+      "authentication_method": "minisign-ed25519/v1",
+      "powers": ["constitutional_amendment", "authority_appointment", "authority_revocation", "authority_scope_delegation", "authority_signer_rotation", "governance_recovery", "registry_change"],
+      "status": "ACTIVE",
+      "effective_from": "constitution_effective_commit",
+      "delegation_record": null,
+      "rotation_record": null,
+      "revocation_record": null
+    },
+    {
+      "authority_id": "EVL-LABS-AUTHORITY-01",
+      "role": "Accepting Authority",
+      "actor_id": "evl-founder-shawn-adair",
+      "namespaces": ["world.evr"],
+      "repository_scope": ["everarcade-standards"],
+      "public_key_id": "3BCA5F011596A147",
+      "public_key_path": "../keys/founding-authority-3BCA5F011596A147.pub",
+      "authentication_method": "evl-gov-03.minisign-ed25519/v1",
+      "powers": ["standards_accept", "standards_reject", "ordinary_lifecycle_within_scope"],
+      "status": "ACTIVE",
+      "effective_from": "constitution_effective_commit",
+      "delegation_record": "../constitution/constitution-record.json",
+      "rotation_record": null,
+      "revocation_record": null
+    }
+  ]
+}

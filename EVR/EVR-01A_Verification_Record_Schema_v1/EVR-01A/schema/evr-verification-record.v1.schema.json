@@ -1,0 +1,949 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://standards.everarcade.org/evr/evr-01a/v1/evr-verification-record.schema.json",
+  "title": "EVR-01A EverArcade Verification Record",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "record_type",
+    "schema_version",
+    "review_id",
+    "ceremony",
+    "candidate",
+    "package",
+    "reviewer",
+    "scope",
+    "verification",
+    "evidence",
+    "findings",
+    "residuals",
+    "conditions",
+    "verdict",
+    "acceptance",
+    "reports",
+    "lineage",
+    "created_at"
+  ],
+  "properties": {
+    "record_type": {
+      "const": "everarcade.evr-verification-record"
+    },
+    "schema_version": {
+      "const": "1.0.0-candidate.1"
+    },
+    "review_id": {
+      "type": "string",
+      "pattern": "^EVR-[0-9]{4}-[A-Z0-9][A-Z0-9._-]{2,63}$"
+    },
+    "ceremony": {
+      "$ref": "#/$defs/ceremony"
+    },
+    "candidate": {
+      "$ref": "#/$defs/candidate"
+    },
+    "package": {
+      "$ref": "#/$defs/package"
+    },
+    "reviewer": {
+      "$ref": "#/$defs/reviewer"
+    },
+    "scope": {
+      "$ref": "#/$defs/scope"
+    },
+    "verification": {
+      "$ref": "#/$defs/verification"
+    },
+    "evidence": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/evidence"
+      },
+      "uniqueItems": true
+    },
+    "findings": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/finding"
+      },
+      "uniqueItems": true
+    },
+    "residuals": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/residual"
+      },
+      "uniqueItems": true
+    },
+    "conditions": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/condition"
+      },
+      "uniqueItems": true
+    },
+    "verdict": {
+      "$ref": "#/$defs/verdict"
+    },
+    "acceptance": {
+      "$ref": "#/$defs/acceptance"
+    },
+    "reports": {
+      "$ref": "#/$defs/reports"
+    },
+    "lineage": {
+      "$ref": "#/$defs/lineage"
+    },
+    "created_at": {
+      "$ref": "#/$defs/timestamp"
+    },
+    "extensions": {
+      "type": "object",
+      "additionalProperties": true
+    }
+  },
+  "$defs": {
+    "timestamp": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "digest": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "algorithm",
+        "value"
+      ],
+      "properties": {
+        "algorithm": {
+          "enum": [
+            "sha256",
+            "git-commit",
+            "git-tree",
+            "evr-sha256"
+          ]
+        },
+        "value": {
+          "type": "string",
+          "pattern": "^(sha256:|evr-sha256:)?[A-Fa-f0-9]{40,64}$"
+        }
+      }
+    },
+    "artifact": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "path",
+        "digest"
+      ],
+      "properties": {
+        "path": {
+          "type": "string",
+          "minLength": 1
+        },
+        "digest": {
+          "$ref": "#/$defs/digest"
+        },
+        "media_type": {
+          "type": "string"
+        },
+        "size_bytes": {
+          "type": "integer",
+          "minimum": 0
+        }
+      }
+    },
+    "party": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "name",
+        "type"
+      ],
+      "properties": {
+        "name": {
+          "type": "string",
+          "minLength": 1
+        },
+        "type": {
+          "enum": [
+            "PERSON",
+            "ORGANIZATION",
+            "AUTOMATED_SYSTEM"
+          ]
+        },
+        "identifier": {
+          "type": "string"
+        },
+        "jurisdiction": {
+          "type": "string"
+        }
+      }
+    },
+    "ceremony": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "standard",
+        "standard_version",
+        "status",
+        "started_at",
+        "completed_at"
+      ],
+      "properties": {
+        "standard": {
+          "const": "EVR-01"
+        },
+        "standard_version": {
+          "type": "string"
+        },
+        "status": {
+          "enum": [
+            "COMPLETE",
+            "INCOMPLETE",
+            "ABORTED"
+          ]
+        },
+        "started_at": {
+          "$ref": "#/$defs/timestamp"
+        },
+        "completed_at": {
+          "$ref": "#/$defs/timestamp"
+        },
+        "deviations": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "candidate": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "candidate_id",
+        "project",
+        "version",
+        "repository",
+        "identities",
+        "frozen_at"
+      ],
+      "properties": {
+        "candidate_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "project": {
+          "type": "string",
+          "minLength": 1
+        },
+        "version": {
+          "type": "string",
+          "minLength": 1
+        },
+        "repository": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "name",
+            "remote"
+          ],
+          "properties": {
+            "name": {
+              "type": "string"
+            },
+            "remote": {
+              "type": "string",
+              "format": "uri"
+            },
+            "branch": {
+              "type": "string"
+            },
+            "commit": {
+              "type": "string",
+              "pattern": "^[A-Fa-f0-9]{40}$"
+            },
+            "tree": {
+              "type": "string",
+              "pattern": "^[A-Fa-f0-9]{40}$"
+            }
+          }
+        },
+        "identities": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "$ref": "#/$defs/digest"
+          }
+        },
+        "frozen_at": {
+          "$ref": "#/$defs/timestamp"
+        },
+        "predecessor_candidate_id": {
+          "type": "string"
+        }
+      }
+    },
+    "signing": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "status"
+      ],
+      "properties": {
+        "status": {
+          "enum": [
+            "SIGNED",
+            "NOT_SIGNED",
+            "NOT_REQUIRED"
+          ]
+        },
+        "authority": {
+          "type": "string"
+        },
+        "key_id": {
+          "type": "string"
+        },
+        "algorithm": {
+          "type": "string"
+        },
+        "signature_artifact": {
+          "$ref": "#/$defs/artifact"
+        },
+        "verified": {
+          "type": "boolean"
+        },
+        "verified_at": {
+          "$ref": "#/$defs/timestamp"
+        }
+      },
+      "allOf": [
+        {
+          "if": {
+            "properties": {
+              "status": {
+                "const": "SIGNED"
+              }
+            },
+            "required": [
+              "status"
+            ]
+          },
+          "then": {
+            "required": [
+              "authority",
+              "key_id",
+              "algorithm",
+              "signature_artifact",
+              "verified",
+              "verified_at"
+            ]
+          }
+        }
+      ]
+    },
+    "package": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "package_id",
+        "package_class",
+        "version",
+        "layout_version",
+        "digest",
+        "checksum_manifest",
+        "signing"
+      ],
+      "properties": {
+        "package_id": {
+          "type": "string"
+        },
+        "package_class": {
+          "enum": [
+            "PROTOCOL",
+            "RUNTIME",
+            "COMPILER",
+            "PLATFORM",
+            "FOUNDING_WORLD",
+            "AI_EVALUATION",
+            "DOCUMENTATION",
+            "OTHER"
+          ]
+        },
+        "version": {
+          "type": "string"
+        },
+        "layout_version": {
+          "type": "string"
+        },
+        "archive": {
+          "$ref": "#/$defs/artifact"
+        },
+        "digest": {
+          "$ref": "#/$defs/digest"
+        },
+        "checksum_manifest": {
+          "$ref": "#/$defs/artifact"
+        },
+        "signing": {
+          "$ref": "#/$defs/signing"
+        },
+        "extensions_applied": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "uniqueItems": true
+        }
+      }
+    },
+    "reviewer": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "party",
+        "independence_declared",
+        "conflicts"
+      ],
+      "properties": {
+        "party": {
+          "$ref": "#/$defs/party"
+        },
+        "independence_declared": {
+          "type": "boolean"
+        },
+        "conflicts": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "reviewer_key_id": {
+          "type": "string"
+        }
+      }
+    },
+    "scope": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "objectives",
+        "included",
+        "excluded"
+      ],
+      "properties": {
+        "objectives": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "type": "string"
+          }
+        },
+        "included": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "type": "string"
+          }
+        },
+        "excluded": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "acceptance_criteria": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "command": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "command",
+        "exit_code"
+      ],
+      "properties": {
+        "command": {
+          "type": "string"
+        },
+        "exit_code": {
+          "type": "integer"
+        },
+        "working_directory": {
+          "type": "string"
+        },
+        "stdout_ref": {
+          "type": "string"
+        },
+        "stderr_ref": {
+          "type": "string"
+        }
+      }
+    },
+    "stage": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "stage_id",
+        "stage_type",
+        "required",
+        "status",
+        "evidence_refs"
+      ],
+      "properties": {
+        "stage_id": {
+          "type": "string",
+          "pattern": "^[A-Z0-9][A-Z0-9._-]{1,63}$"
+        },
+        "stage_type": {
+          "enum": [
+            "AUTHENTICATE",
+            "IDENTIFY",
+            "INSPECT",
+            "EXECUTE",
+            "REPRODUCE",
+            "HOSTILE",
+            "DOCUMENT",
+            "OTHER"
+          ]
+        },
+        "required": {
+          "type": "boolean"
+        },
+        "status": {
+          "enum": [
+            "PASS",
+            "FAIL",
+            "BLOCKED",
+            "NOT_RUN",
+            "NOT_APPLICABLE"
+          ]
+        },
+        "started_at": {
+          "$ref": "#/$defs/timestamp"
+        },
+        "completed_at": {
+          "$ref": "#/$defs/timestamp"
+        },
+        "commands": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/command"
+          }
+        },
+        "procedure": {
+          "type": "string"
+        },
+        "evidence_refs": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "uniqueItems": true
+        },
+        "notes": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "verification": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "environment",
+        "stages"
+      ],
+      "properties": {
+        "environment": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "operating_system"
+          ],
+          "properties": {
+            "operating_system": {
+              "type": "string"
+            },
+            "architecture": {
+              "type": "string"
+            },
+            "runtime_versions": {
+              "type": "object",
+              "additionalProperties": {
+                "type": "string"
+              }
+            },
+            "hardware": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            },
+            "network_mode": {
+              "enum": [
+                "OFFLINE",
+                "RESTRICTED",
+                "ONLINE",
+                "UNKNOWN"
+              ]
+            }
+          }
+        },
+        "stages": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "$ref": "#/$defs/stage"
+          }
+        }
+      }
+    },
+    "evidence": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "evidence_id",
+        "class",
+        "producer",
+        "candidate_id",
+        "observation",
+        "created_at",
+        "artifacts"
+      ],
+      "properties": {
+        "evidence_id": {
+          "type": "string",
+          "pattern": "^EVID-[A-Z0-9][A-Z0-9._-]{1,63}$"
+        },
+        "class": {
+          "enum": [
+            "SUBMITTER",
+            "REVIEWER",
+            "ACCEPTANCE",
+            "HISTORICAL"
+          ]
+        },
+        "producer": {
+          "$ref": "#/$defs/party"
+        },
+        "candidate_id": {
+          "type": "string"
+        },
+        "observation": {
+          "type": "string"
+        },
+        "created_at": {
+          "$ref": "#/$defs/timestamp"
+        },
+        "artifacts": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "$ref": "#/$defs/artifact"
+          }
+        },
+        "reproduction": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "supersedes": {
+          "type": "string"
+        }
+      }
+    },
+    "finding": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "finding_id",
+        "category",
+        "severity",
+        "title",
+        "description",
+        "disposition",
+        "evidence_refs",
+        "affected_artifacts"
+      ],
+      "properties": {
+        "finding_id": {
+          "type": "string",
+          "pattern": "^FIND-[A-Z0-9][A-Z0-9._-]{1,63}$"
+        },
+        "category": {
+          "enum": [
+            "OBSERVATION",
+            "DEFECT",
+            "NONCONFORMANCE",
+            "SECURITY",
+            "REPRODUCIBILITY",
+            "DOCUMENTATION"
+          ]
+        },
+        "severity": {
+          "enum": [
+            "INFO",
+            "LOW",
+            "MODERATE",
+            "HIGH",
+            "CRITICAL"
+          ]
+        },
+        "title": {
+          "type": "string"
+        },
+        "description": {
+          "type": "string"
+        },
+        "disposition": {
+          "enum": [
+            "OPEN",
+            "ACCEPTED",
+            "REMEDIATED",
+            "DEFERRED",
+            "NOT_APPLICABLE"
+          ]
+        },
+        "evidence_refs": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "type": "string"
+          }
+        },
+        "affected_artifacts": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "reproduction_steps": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "blocking": {
+          "type": "boolean"
+        }
+      }
+    },
+    "residual": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "residual_id",
+        "title",
+        "description",
+        "impact",
+        "accepted"
+      ],
+      "properties": {
+        "residual_id": {
+          "type": "string",
+          "pattern": "^RES-[A-Z0-9][A-Z0-9._-]{1,63}$"
+        },
+        "title": {
+          "type": "string"
+        },
+        "description": {
+          "type": "string"
+        },
+        "impact": {
+          "enum": [
+            "LOW",
+            "MODERATE",
+            "HIGH",
+            "UNKNOWN"
+          ]
+        },
+        "accepted": {
+          "type": "boolean"
+        },
+        "owner": {
+          "type": "string"
+        },
+        "due_by": {
+          "type": "string",
+          "format": "date"
+        }
+      }
+    },
+    "condition": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "condition_id",
+        "title",
+        "requirement",
+        "status",
+        "blocking"
+      ],
+      "properties": {
+        "condition_id": {
+          "type": "string",
+          "pattern": "^COND-[A-Z0-9][A-Z0-9._-]{1,63}$"
+        },
+        "title": {
+          "type": "string"
+        },
+        "requirement": {
+          "type": "string"
+        },
+        "status": {
+          "enum": [
+            "OPEN",
+            "SATISFIED",
+            "WAIVED"
+          ]
+        },
+        "blocking": {
+          "type": "boolean"
+        },
+        "evidence_refs": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "verdict": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "class",
+        "issued_at",
+        "summary",
+        "reviewer",
+        "candidate_id",
+        "evidence_refs"
+      ],
+      "properties": {
+        "class": {
+          "enum": [
+            "PASS",
+            "PASS_WITH_DEBT",
+            "PASS_WITH_CONDITIONS",
+            "FAIL",
+            "BLOCKED"
+          ]
+        },
+        "issued_at": {
+          "$ref": "#/$defs/timestamp"
+        },
+        "summary": {
+          "type": "string"
+        },
+        "reviewer": {
+          "type": "string"
+        },
+        "candidate_id": {
+          "type": "string"
+        },
+        "evidence_refs": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "acceptance": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "status"
+      ],
+      "properties": {
+        "status": {
+          "enum": [
+            "NOT_EVALUATED",
+            "PENDING",
+            "ACCEPTED",
+            "ACCEPTED_WITH_CONDITIONS",
+            "REJECTED"
+          ]
+        },
+        "authority": {
+          "type": "string"
+        },
+        "decided_at": {
+          "$ref": "#/$defs/timestamp"
+        },
+        "decision_record": {
+          "$ref": "#/$defs/artifact"
+        },
+        "notes": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "reports": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "ceremony_report",
+        "verification_report",
+        "independent_evidence",
+        "release_record",
+        "verdict_report"
+      ],
+      "properties": {
+        "ceremony_report": {
+          "$ref": "#/$defs/artifact"
+        },
+        "verification_report": {
+          "$ref": "#/$defs/artifact"
+        },
+        "independent_evidence": {
+          "$ref": "#/$defs/artifact"
+        },
+        "release_record": {
+          "$ref": "#/$defs/artifact"
+        },
+        "verdict_report": {
+          "$ref": "#/$defs/artifact"
+        }
+      }
+    },
+    "lineage": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "predecessor_review_id": {
+          "type": "string"
+        },
+        "successor_review_id": {
+          "type": "string"
+        },
+        "supersedes_review_id": {
+          "type": "string"
+        },
+        "related_review_ids": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "uniqueItems": true
+        },
+        "correction_reason": {
+          "type": "string"
+        }
+      }
+    }
+  }
+}

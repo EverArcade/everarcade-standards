@@ -1,0 +1,23 @@
+{
+  "constitution_id": "EVL-GOV-CONSTITUTION-01",
+  "version": "candidate-1",
+  "constitution_sha256": "885de05a0e3ad14cfd7ed0bddf97e9ae46620cd986d2e86ea51dce5fa244f93a",
+  "founding_payload_sha256": "1e404c30b1ba64a1323363fce68d4b78475207c9302539b75691e2d178f20bae",
+  "founding_actor": "evl-founder-shawn-adair",
+  "founding_authority_source": "one-time EverArcade founder genesis authority",
+  "decision": "ACCEPT",
+  "founding_authentication": {
+    "method": "evl-gov-03.minisign-ed25519/v1",
+    "public_key_id": "3BCA5F011596A147",
+    "signature": "founding-payload.json.minisig",
+    "verified": true
+  },
+  "two_key_model": "ADOPTED",
+  "governance_root_key_id": "FA08A3ED06F03EE8",
+  "initial_accepting_authority": "EVL-LABS-AUTHORITY-01",
+  "delegated_repository_scope": ["everarcade-standards"],
+  "delegated_namespace_scope": ["world.evr"],
+  "genesis_power": "TERMINATED",
+  "normative_effect": "EFFECTIVE",
+  "effective_point": "first Git commit containing this complete record and registry"
+}

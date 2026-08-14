@@ -1,0 +1,41 @@
+{
+  "keys": [
+    {
+      "key_id": "TEST-REVIEWER-KEY-01",
+      "private_seed": "AQIDBAUGBwgJCgsMDQ4PEBESExQVFhcYGRobHB0eHyA=",
+      "production": false,
+      "profile": "ED25519-RAW-v1",
+      "public_key": "ebVWLo/mVPlAeLES6KmLp5AfhTrmlb7X4OORC60ElmQ=",
+      "role": "REVIEWER",
+      "signer_id": "reviewer:test-01"
+    },
+    {
+      "key_id": "TEST-ORG-KEY-01",
+      "private_seed": "ISIjJCUmJygpKissLS4vMDEyMzQ1Njc4OTo7PD0+P0A=",
+      "production": false,
+      "profile": "ED25519-RAW-v1",
+      "public_key": "5/FioQvsVZr+oZXk3OhLaVaNXSywlj60RsBoXisX8vA=",
+      "role": "REVIEW_ORGANIZATION",
+      "signer_id": "organization:test-01"
+    },
+    {
+      "key_id": "TEST-AUTHORITY-KEY-01",
+      "private_seed": "QUJDREVGR0hJSktMTU5PUFFSU1RVVldYWVpbXF1eX2A=",
+      "production": false,
+      "profile": "ED25519-RAW-v1",
+      "public_key": "rcFAEfgtHFbZVqpPnXPYhYNhpgYEhSXg0Ixjjcdd2Mc=",
+      "role": "RELEASE_AUTHORITY",
+      "signer_id": "authority:test-01"
+    },
+    {
+      "key_id": "TEST-WRONG-KEY-01",
+      "private_seed": "YWJjZGVmZ2hpamtsbW5vcHFyc3R1dnd4eXp7fH1+f4A=",
+      "production": false,
+      "profile": "ED25519-RAW-v1",
+      "public_key": "iC0Oo7KGTnpYfz5pjOpEWZmDEuZV4F+l6LURnYuqyM0=",
+      "role": "REVIEWER",
+      "signer_id": "reviewer:wrong"
+    }
+  ],
+  "warning": "NON-PRODUCTION TEST KEYS ONLY"
+}

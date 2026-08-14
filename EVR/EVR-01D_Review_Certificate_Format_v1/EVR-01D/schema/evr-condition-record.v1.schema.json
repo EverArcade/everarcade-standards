@@ -1,0 +1,33 @@
+{
+  "$id": "https://standards.everarcade.org/evr/evr-01d/v1/evr-condition-record.v1.schema.json",
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "additionalProperties": false,
+  "properties": {
+    "blocking": {
+      "type": "boolean"
+    },
+    "condition_id": {
+      "minLength": 3,
+      "type": "string"
+    },
+    "description": {
+      "minLength": 1,
+      "type": "string"
+    },
+    "status": {
+      "enum": [
+        "OPEN",
+        "SATISFIED",
+        "WAIVED"
+      ]
+    }
+  },
+  "required": [
+    "condition_id",
+    "description",
+    "blocking",
+    "status"
+  ],
+  "title": "Condition",
+  "type": "object"
+}

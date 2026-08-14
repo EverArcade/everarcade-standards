@@ -1,0 +1,1 @@
+{"strict_json":"PASS","constitution_hash":"PASS","payload_hash":"PASS","signature_verification":"PASS","authority_uniqueness":"PASS","scope_validation":"PASS","namespace_validation":"PASS","registry_lookup":"PASS","governance_lifecycle":"PASS","git_diff_check":"PASS","fsck_strict":"PASS","result":"PASS"}
