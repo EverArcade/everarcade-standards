@@ -4,7 +4,12 @@
   "key_id": "3BCA5F011596A147",
   "payload_sha256": "919279557feb99f1c75256f7e712918b836d172b1d2f323dd8e5623992b8f0ad",
   "registration_identity": "sha256:2368859288ac6d2ccba641f5f557782b20ba941a1c1b3c9432f69079ac498001",
-  "result": "PENDING_PUBLICATION",
+  "result": "PASS",
+  "retrieval_a": "PASS; no Git alternates; CLI and production verifier converged",
+  "retrieval_b": "PASS; no Git alternates; CLI and production verifier converged",
+  "tag_object": "698084d781bbd149f50219b144b6533e13a68d7d",
+  "commit": "958cc0f157b4b93fda69ac9dd90761acb0add2fc",
+  "tree": "ce3c9bb22c6920c1b6f986ece7a22683a437e55d",
   "signature_sha256": "00948cbcb24f60f66ca349189c21fbd90842ce8a89542d8df79c1f0d74253494",
   "subject": "FRESH-HTTPS-RETRIEVAL",
   "task": "GOVERNANCE-AUTHORITY-REGISTRY-01A1"
