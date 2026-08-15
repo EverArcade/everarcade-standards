@@ -1,0 +1,23 @@
+{
+  "schema": "everarcade.governance.status-publication-registry.v1",
+  "authority_model": "registry is discovery metadata; signed payloads confer authority",
+  "canonical_origin": "https://github.com/lj26ft/everarcade-standards.git",
+  "governance_root": "FA08A3ED06F03EE8",
+  "current_publication": {
+    "adoption": "GOVERNANCE-STATUS-HEAD-01A1",
+    "tag_object": "6a1a5f3f004a3b5f76a6c4778a971c6d984535a1",
+    "commit": "ca2d6e38c7eec149144da09616e03902e4fca821",
+    "tree": "6eb22155c83b1ac82446c641e34c2d53da7332bf",
+    "path": "governance/status-head/GOVERNANCE-STATUS-HEAD-01A1",
+    "status_head_identity": "sha256:61cc974192b7f827e8165cbefb89e7966d4e861cdd6950a9fbb77782dbace2a8",
+    "status_sequence": 1,
+    "current_pointer_identity": "sha256:0ed0cd28025f9523d10cc47c252d7ee90d4f230e6096abca62d45b7875ca94e2"
+  },
+  "adopted_profiles": [
+    "everarcade.governance.status-head.v1",
+    "everarcade.governance.status-current.v1",
+    "everarcade.governance.detached-minisign-publication.v1",
+    "everarcade.governance.status-freshness.online-current.v1",
+    "everarcade.provider.governance-status-sync.v1"
+  ]
+}
