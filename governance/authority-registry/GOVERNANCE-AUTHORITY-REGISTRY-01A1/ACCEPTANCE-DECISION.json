@@ -1,0 +1,13 @@
+{
+  "schema": "everarcade.governance.authority-registry-adoption.v1",
+  "decision": "ACCEPT",
+  "adoption_identity": "GOVERNANCE-AUTHORITY-REGISTRY-01A1",
+  "governance_root_identity": "FA08A3ED06F03EE8",
+  "registration_identity": "sha256:2368859288ac6d2ccba641f5f557782b20ba941a1c1b3c9432f69079ac498001",
+  "registered_authority": "EVL-LABS-AUTHORITY-01",
+  "registered_key_id": "3BCA5F011596A147",
+  "authentication": "root detached minisign over exact registration payload",
+  "historical_records_rewritten": false,
+  "bundle_01_status": "HISTORICAL_FAILED_CANDIDATE",
+  "production_ready": false
+}

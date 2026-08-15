@@ -1,0 +1,11 @@
+{
+  "authority": "EVL-LABS-AUTHORITY-01",
+  "governance_root": "FA08A3ED06F03EE8",
+  "key_id": "3BCA5F011596A147",
+  "payload_sha256": "919279557feb99f1c75256f7e712918b836d172b1d2f323dd8e5623992b8f0ad",
+  "registration_identity": "sha256:2368859288ac6d2ccba641f5f557782b20ba941a1c1b3c9432f69079ac498001",
+  "result": "PENDING_PUBLICATION",
+  "signature_sha256": "00948cbcb24f60f66ca349189c21fbd90842ce8a89542d8df79c1f0d74253494",
+  "subject": "FRESH-HTTPS-RETRIEVAL",
+  "task": "GOVERNANCE-AUTHORITY-REGISTRY-01A1"
+}

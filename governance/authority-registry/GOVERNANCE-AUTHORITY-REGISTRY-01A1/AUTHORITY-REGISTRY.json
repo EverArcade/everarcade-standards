@@ -1,0 +1,18 @@
+{
+  "schema": "everarcade.governance.authority-registry.v1",
+  "registry_sequence": 1,
+  "previous_registry_identity": null,
+  "governance_root_identity": "FA08A3ED06F03EE8",
+  "canonical_origin": "https://github.com/lj26ft/everarcade-standards.git",
+  "current_registrations": {
+    "EVL-LABS-AUTHORITY-01": {
+      "registration_identity": "sha256:2368859288ac6d2ccba641f5f557782b20ba941a1c1b3c9432f69079ac498001",
+      "payload": "AUTHORITY-REGISTRATION-SUBJECT.json",
+      "payload_sha256": "919279557feb99f1c75256f7e712918b836d172b1d2f323dd8e5623992b8f0ad",
+      "signature": "AUTHORITY-REGISTRATION-SUBJECT.json.minisig",
+      "signature_sha256": "00948cbcb24f60f66ca349189c21fbd90842ce8a89542d8df79c1f0d74253494",
+      "status": "ACTIVE"
+    }
+  },
+  "authority_model": "registration payload and root detached signature confer authority; this index is discovery metadata"
+}

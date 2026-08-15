@@ -35,7 +35,11 @@
       "powers": ["standards_accept", "standards_reject", "ordinary_lifecycle_within_scope"],
       "status": "ACTIVE",
       "effective_from": "constitution_effective_commit",
-      "delegation_record": "../constitution/constitution-record.json",
+      "delegation_record": "../authority-registry/GOVERNANCE-AUTHORITY-REGISTRY-01A1/AUTHORITY-REGISTRATION-SUBJECT.json",
+      "delegation_authentication": "../authority-registry/GOVERNANCE-AUTHORITY-REGISTRY-01A1/AUTHORITY-REGISTRATION-SUBJECT.json.minisig",
+      "registration_identity": "sha256:2368859288ac6d2ccba641f5f557782b20ba941a1c1b3c9432f69079ac498001",
+      "registration_sequence": 1,
+      "historical_delegation_record": "../constitution/constitution-record.json",
       "rotation_record": null,
       "revocation_record": null
     }
