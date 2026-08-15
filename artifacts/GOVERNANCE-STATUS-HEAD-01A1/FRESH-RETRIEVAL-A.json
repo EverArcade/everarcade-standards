@@ -5,6 +5,9 @@
   "https": true,
   "no_alternates": true,
   "pointer": "PASS",
-  "result": "PENDING_PUBLICATION",
+  "result": "PASS",
+  "tag_object": "6a1a5f3f004a3b5f76a6c4778a971c6d984535a1",
+  "commit": "ca2d6e38c7eec149144da09616e03902e4fca821",
+  "tree": "6eb22155c83b1ac82446c641e34c2d53da7332bf",
   "task": "GOVERNANCE-STATUS-HEAD-01A1"
 }
