@@ -1,0 +1,7 @@
+{
+  "authority": "EVL-LABS-AUTHORITY-01",
+  "namespace": "world.evr",
+  "result": "PASS",
+  "scope": "ordinary lifecycle within accepted namespace plus exact signed A1 adoption",
+  "task": "GOVERNANCE-STATUS-HEAD-01A1"
+}

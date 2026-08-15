@@ -1,0 +1,10 @@
+{
+  "a4": "CURRENT_ACTIVE",
+  "adoption": "PASS",
+  "head": "PASS",
+  "https": true,
+  "no_alternates": true,
+  "pointer": "PASS",
+  "result": "PENDING_PUBLICATION",
+  "task": "GOVERNANCE-STATUS-HEAD-01A1"
+}

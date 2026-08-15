@@ -1,0 +1,15 @@
+{
+  "accepting_authority": "EVL-LABS-AUTHORITY-01",
+  "adoption_signature": "ADOPTION-SUBJECT.json.minisig",
+  "adoption_signature_sha256": "2afe087899f52eee0097af85d5f20e47f483057163438ab6f3ef0fe2b44e8249",
+  "adoption_subject": "ADOPTION-SUBJECT.json",
+  "adoption_subject_sha256": "3b8de6cb0f3dbd374868f4ad4bfe3864a20dea81d778ba97eee41db30aa51ab7",
+  "current_pointer_identity": "sha256:0ed0cd28025f9523d10cc47c252d7ee90d4f230e6096abca62d45b7875ca94e2",
+  "decision": "ACCEPT",
+  "governance_root": "FA08A3ED06F03EE8",
+  "normative_effect": "ACTIVE_ON_FIRST_CANONICAL_COMMIT_CONTAINING_COMPLETE_AUTHENTICATED_PUBLICATION",
+  "schema": "everarcade.governance.status-head-acceptance.v1",
+  "signer_key_id": "3BCA5F011596A147",
+  "status_head_identity": "sha256:61cc974192b7f827e8165cbefb89e7966d4e861cdd6950a9fbb77782dbace2a8",
+  "status_sequence": 1
+}

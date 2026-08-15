@@ -1,0 +1,7 @@
+{
+  "commitment": "sha256:59655c431e1c1a3ed86f436bed97c635bfac3f9b88c52a785f468c33b195b68d",
+  "count": 1,
+  "omitted_known_bindings": 0,
+  "scope": "world.evr governed-execution-binding.v1 namespace",
+  "task": "GOVERNANCE-STATUS-HEAD-01A1"
+}

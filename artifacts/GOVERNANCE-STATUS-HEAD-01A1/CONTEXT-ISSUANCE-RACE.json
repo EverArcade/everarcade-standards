@@ -1,0 +1,6 @@
+{
+  "expected_head_cas": true,
+  "governance_change": "RE_RESOLVE_OR_REJECT",
+  "result": "PASS",
+  "task": "GOVERNANCE-STATUS-HEAD-01A1"
+}

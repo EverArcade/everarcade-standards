@@ -1,0 +1,9 @@
+{
+  "binding": "sha256:030eebc31f1940985614fdb022ac15068e25a8541354b0ae45326bda2b1e93c3",
+  "commit": "ce95a0aa121007eaf35c11ab49521902d8d88e8d",
+  "current": "ACTIVE",
+  "historical": "VALID",
+  "tag_object": "17a27fb7c4413d4c4ef2692a8f8a6901fb821051",
+  "task": "GOVERNANCE-STATUS-HEAD-01A1",
+  "tree": "b645e5f701e98a12cad06785fd031af275ccf0f1"
+}

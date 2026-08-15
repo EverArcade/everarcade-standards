@@ -1,0 +1,6 @@
+{
+  "lower": "REJECT",
+  "same_sequence_other_identity": "REJECT_FORK",
+  "task": "GOVERNANCE-STATUS-HEAD-01A1",
+  "wrong_predecessor": "REJECT"
+}

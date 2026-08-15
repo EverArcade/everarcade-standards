@@ -1,0 +1,10 @@
+{
+  "adopted": [
+    "everarcade.governance.status-head.v1",
+    "everarcade.governance.status-current.v1",
+    "everarcade.governance.detached-minisign-publication.v1",
+    "everarcade.governance.status-freshness.online-current.v1",
+    "everarcade.provider.governance-status-sync.v1"
+  ],
+  "task": "GOVERNANCE-STATUS-HEAD-01A1"
+}

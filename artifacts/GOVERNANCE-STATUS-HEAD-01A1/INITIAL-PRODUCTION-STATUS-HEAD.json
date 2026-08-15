@@ -1,0 +1,8 @@
+{
+  "authentication": "DETACHED_MINISIGN_PASS",
+  "identity": "sha256:61cc974192b7f827e8165cbefb89e7966d4e861cdd6950a9fbb77782dbace2a8",
+  "payload_sha256": "dc0f07dec6a21c382d74a002b38f8e028d56f963c5996fc135823a2f61de507e",
+  "sequence": 1,
+  "signature_sha256": "a943e9415ccffefc80344bb1ce243e0ed5355488f403940df2a2c34b85f22a3d",
+  "task": "GOVERNANCE-STATUS-HEAD-01A1"
+}

@@ -1,0 +1,5 @@
+{
+  "fail_closed": true,
+  "profile": "everarcade.provider.governance-status-sync.v1",
+  "task": "GOVERNANCE-STATUS-HEAD-01A1"
+}

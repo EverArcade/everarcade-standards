@@ -1,0 +1,32 @@
+{
+  "artifacts": {
+    "adoption": {
+      "payload": "ADOPTION-SUBJECT.json",
+      "publication_type": "ADOPTION",
+      "sha256": "3b8de6cb0f3dbd374868f4ad4bfe3864a20dea81d778ba97eee41db30aa51ab7",
+      "signature": "ADOPTION-SUBJECT.json.minisig",
+      "signature_sha256": "2afe087899f52eee0097af85d5f20e47f483057163438ab6f3ef0fe2b44e8249"
+    },
+    "current_pointer": {
+      "identity": "sha256:0ed0cd28025f9523d10cc47c252d7ee90d4f230e6096abca62d45b7875ca94e2",
+      "payload": "CURRENT-STATUS.json",
+      "publication_type": "CURRENT_POINTER",
+      "sha256": "b5afd7d8ab3dfb60c176b602e625a942a7b85b3f76857c270170185f84670394",
+      "signature": "CURRENT-STATUS.json.minisig",
+      "signature_sha256": "7ccd1a694b53f71b5972cc874b3375c8da14d684977bb27e559eebd79204c634"
+    },
+    "status_head": {
+      "identity": "sha256:61cc974192b7f827e8165cbefb89e7966d4e861cdd6950a9fbb77782dbace2a8",
+      "payload": "STATUS-HEAD.json",
+      "publication_type": "STATUS_HEAD",
+      "sha256": "dc0f07dec6a21c382d74a002b38f8e028d56f963c5996fc135823a2f61de507e",
+      "signature": "STATUS-HEAD.json.minisig",
+      "signature_sha256": "a943e9415ccffefc80344bb1ce243e0ed5355488f403940df2a2c34b85f22a3d"
+    }
+  },
+  "authentication_profile": "everarcade.governance.detached-minisign-publication.v1",
+  "canonical_origin": "https://github.com/lj26ft/everarcade-standards.git",
+  "publication": "GOVERNANCE-STATUS-HEAD-01A1",
+  "registered_key": "governance/keys/founding-authority-3BCA5F011596A147.pub",
+  "schema": "everarcade.governance.status-publication-manifest.v1"
+}

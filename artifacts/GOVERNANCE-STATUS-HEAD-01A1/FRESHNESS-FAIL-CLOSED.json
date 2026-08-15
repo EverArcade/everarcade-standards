@@ -1,0 +1,5 @@
+{
+  "historical_verification": "AVAILABLE",
+  "new_authority_when_sync_unavailable": "REJECT",
+  "task": "GOVERNANCE-STATUS-HEAD-01A1"
+}
