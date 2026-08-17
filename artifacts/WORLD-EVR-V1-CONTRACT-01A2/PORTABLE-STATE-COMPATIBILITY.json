@@ -1,0 +1,1 @@
+{"schema":"everarcade.world-evr-portable-state-compatibility.v1","authorized_A_to_B":"RC1 qualified","operation_identity":"everarcade.graph.current-head-reconstitution.v1","source_head_precondition":"RC1 qualified","destination_binding":"RC1 qualified","continuation":"RC1 qualified","existing_world_evr_adapter_support":"ABSENT","result":"ADAPTER_CHANGE_REQUIRED"}

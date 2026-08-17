@@ -1,0 +1,1 @@
+{"schema":"everarcade.world-evr-hybrid-binding-audit.v1","metadata_A1_execution_RC1_paths":0,"metadata_RC1_execution_A1_paths":0,"hybrid_binding_paths":0,"reason":"Existing verifier fails closed on identity mismatch; no hybrid was created. RC1 remains unreachable through the current adapter.","result":"PASS_FAIL_CLOSED"}

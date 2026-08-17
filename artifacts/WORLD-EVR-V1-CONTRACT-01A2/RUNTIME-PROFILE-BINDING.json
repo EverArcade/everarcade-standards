@@ -1,0 +1,15 @@
+{
+  "schema":"everarcade.world-evr-runtime-profile-binding.v1",
+  "profile_identifier":"world.evr/1.0-graph-runtime-v1",
+  "profile_version":"1.0",
+  "world_evr_contract_version":"world.evr/1.0",
+  "runtime_api":"everarcade.world-runtime.graph-consumer@1.0.0 strict manifest/graph/genesis intake and production world host",
+  "required_operation_identities":["everarcade.graph.current-head-reconstitution.v1"],
+  "authority_expectations":["authenticated READY","physical root/storage identity","owner and generation binding","provider current-head authority"],
+  "storage_current_head_expectations":"governed durable storage plus authenticated monotonic provider head and expected-head rejection",
+  "replay_recovery_expectations":"durable commit, restart recovery and replay verification preserve world/package lineage",
+  "portable_state_expectations":"authorized current A to destination B with exact operation identity, source head precondition, destination binding and continuation",
+  "currently_accepted_runtime":"a561207bcc3b953b036102c805620ab97d50c344",
+  "requested_runtime":"cbcc49166e3412b07a2e4d2fb7102b72a7fa7ade",
+  "requested_binding_status":"NOT_ACCEPTED"
+}

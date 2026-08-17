@@ -1,0 +1,11 @@
+{
+  "schema":"everarcade.world-evr-runtime-compatibility.v1",
+  "predecessor_commit":"a561207bcc3b953b036102c805620ab97d50c344",
+  "rc1_commit":"cbcc49166e3412b07a2e4d2fb7102b72a7fa7ade",
+  "public_boundary_analysis":{"strict_three_file_intake":"retained","runtime_profile_name_version":"retained","graph_system_identity":"retained","scheduler_reliance_identity":"retained","authority_bootstrap_READY":"strengthened and load-bearing in RC1","authority_storage_current_head":"strengthened and load-bearing in RC1","governed_execution_persistence_replay":"retained and strengthened","portable_reconstitution":"new load-bearing production capability with exact operation identity","error_rejection_semantics":"strengthened"},
+  "source_diff_summary":"RC1 changes graph-authority and world-runtime-consumer production paths, adding authenticated lifecycle and portable reconstitution behavior; it is not merely a commit-number change.",
+  "adapter_contract_rule":"A change to the exact compatible runtime set or intake semantics requires a new major adapter version.",
+  "semantic_runtime_contradiction":false,
+  "existing_adapter_accepts_rc1":false,
+  "result":"SUCCESSOR_ADAPTER_REQUIRED"
+}

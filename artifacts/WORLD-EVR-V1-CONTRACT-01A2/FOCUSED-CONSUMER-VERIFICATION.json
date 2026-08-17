@@ -1,0 +1,9 @@
+{
+  "schema":"everarcade.world-evr-focused-consumer-verification.v1",
+  "command":"cargo test -p everarcade-cli adopted_graph_adapter_binds_verified_package_and_rejects_wrong_trust_identity -- --nocapture",
+  "A1_adapter_tests":{"binaries":2,"pass":2,"fail":0,"result":"PASS"},
+  "RC1_source_binding_check":{"expected_commit":"cbcc49166e3412b07a2e4d2fb7102b72a7fa7ade","compiled_commit_constant":"a561207bcc3b953b036102c805620ab97d50c344","expected_tree":"b6b030654ce9ebf74e1f7af1abcc0c3862dd3823","compiled_tree_constant":"0afa83ad446e3ebfdeb0ffa94cfd23928e477910","verification_behavior":"unsupported world.evr/1.0 Graph Runtime profile or adopted Graph Runtime profile binding mismatch","result":"FAIL_CLOSED_AS_DESIGNED"},
+  "adapter_initialization_current_head_execution_persistence_replay_reconstitution":"NOT_EXECUTED because exact RC1 is rejected before runtime connection",
+  "qualification_campaign_rerun":false,
+  "overall":"BLOCKED_SUCCESSOR_ADAPTER_REQUIRED"
+}

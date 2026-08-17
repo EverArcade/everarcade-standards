@@ -1,0 +1,1 @@
+{"schema":"everarcade.world-evr-operation-identity.v1","canonical_operation":"everarcade.graph.current-head-reconstitution.v1","rc1_production_load_bearing":true,"world_evr_A1_binding_reference":"absent because predecessor predates production reconstitution capability","historical_alias_used":false,"weaker_route_used":false,"result":"SUCCESSOR_ADAPTER_MUST_BIND_EXACT_IDENTITY"}

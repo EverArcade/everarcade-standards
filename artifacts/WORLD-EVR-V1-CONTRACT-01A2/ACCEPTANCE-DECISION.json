@@ -1,0 +1,16 @@
+{
+  "schema":"everarcade.world-evr-acceptance-decision.v1",
+  "adoption_id":"WORLD-EVR-V1-CONTRACT-01A2",
+  "subject":"WORLD-EVR-V1 runtime profile / Graph Runtime RC1 dependency",
+  "decision":"NOT_ISSUED",
+  "requested_graph_runtime":{"tag":"GRAPH-RUNTIME-VERTICAL-SLICE-RC1","commit":"cbcc49166e3412b07a2e4d2fb7102b72a7fa7ade","tree":"b6b030654ce9ebf74e1f7af1abcc0c3862dd3823","qualification":"CONVERGED_PASS"},
+  "adapter_id":"everarcade.world-graph-adapter.v1",
+  "adapter_compatibility":"ADAPTER_CHANGE_REQUIRED",
+  "binding_id":"everarcade.world-graph-binding.v1",
+  "binding_compatibility":"BINDING_VERSION_UPDATE_REQUIRED",
+  "accepting_authority":"EVL-LABS-AUTHORITY-01",
+  "authentication_method":"evl-gov-03.minisign-ed25519/v1",
+  "predecessor_acceptance":"WORLD-EVR-V1-CONTRACT-01A1",
+  "decision_timestamp":"2026-08-14T15:48:49Z",
+  "reason":"A2 forbids accepting the old adapter as-is when production code must change. No ACCEPT payload was constructed or signed."
+}

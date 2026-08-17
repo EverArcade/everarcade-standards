@@ -1,0 +1,1 @@
+{"schema":"everarcade.world-evr-persistence-recovery-compatibility.v1","rc1_contract":"qualified durable commit, inspection, replay, restart and recovery","world_evr_binding_contradiction":false,"existing_adapter_RC1_execution":"not reachable because identity verification rejects RC1 first","result":"NOT_ESTABLISHED_FOR_EXISTING_ADAPTER"}
