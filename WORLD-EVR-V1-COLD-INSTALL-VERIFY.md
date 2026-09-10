@@ -13,6 +13,6 @@ cargo build --release --locked
 cargo test --release -p graph-runtime --test world_transition_verifier_v3 verified_evidence_drives_transition_and_raw_caller_state_cannot
 ```
 
-Retrieve governed metadata and evidence independently from `https://github.com/lj26ft/everarcade-standards.git`, branch `governance/governance-authority-registry-01a1`. Verify `PUBLICATION-SHA256SUMS`, the public keys under `governance/keys`, and the final evidence directory named in `WORLD-EVR-V1-CURRENT-PRODUCTION-RELEASE.json` before relying on the release.
+Retrieve governed metadata and evidence independently from `https://github.com/lj26ft/everarcade-standards.git`, branch `publication/world-evr-v1-candidate-50f465fd`. Verify `PUBLICATION-SHA256SUMS`, the public keys under `governance/keys`, and the final evidence directory named in `WORLD-EVR-V1-CURRENT-PRODUCTION-RELEASE.json` before relying on the release.
 
 No originating-workspace path or private signing key is required.
