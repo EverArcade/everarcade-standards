@@ -1,0 +1,70 @@
+{
+  "candidate": "world.evr-candidate:sha256:50f465fd4c089e83788c3047a8c44ac9fccb14f02b7baba14df8d1193c1a3831",
+  "commands": [
+    {
+      "command": "cargo fmt --all -- --check",
+      "exit_code": 0,
+      "outcome": "PASS",
+      "output_sha256": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "command": "cargo metadata --locked --no-deps --format-version 1",
+      "exit_code": 0,
+      "outcome": "PASS",
+      "output_sha256": "sha256:b3eccae4b2ba66bf9e0dfd1c0a679f92fb0d8546d77ed78d5c0641e54ca61f88"
+    },
+    {
+      "command": "cargo clippy --workspace --all-targets --locked -- -D warnings",
+      "exit_code": 0,
+      "outcome": "PASS",
+      "output_sha256": "sha256:04001137d5ea98b92e9b4970a616170de6864ad8ed9924c674349184a70d8041"
+    },
+    {
+      "command": "cargo test --release -p graph-runtime --test world_transition_verifier_v3 verified_evidence_drives_transition_and_raw_caller_state_cannot",
+      "exit_code": 0,
+      "outcome": "PASS",
+      "output_sha256": "sha256:e4b26af941f327fc53ff090ccaf85d23a2252efcc25dcf2bc18d9270e2d435bc"
+    },
+    {
+      "command": "cargo test --workspace --locked",
+      "exit_code": 0,
+      "outcome": "PASS",
+      "output_sha256": "sha256:84929477f11eefb3bdd750b633feebc7e817d880d6569ab91f4ad3093ee536c8"
+    },
+    {
+      "command": "cargo test -p graph-authority --test storage_succession --locked --offline",
+      "exit_code": 0,
+      "outcome": "PASS",
+      "output_sha256": "sha256:2626acb276d275c54e99226fdbd6327aae2fc8c752bdb6f9277fb7099cdbb0df"
+    },
+    {
+      "command": "bash scripts/hostile.sh",
+      "exit_code": 0,
+      "outcome": "PASS",
+      "output_sha256": "sha256:a9393e18936d1df3f6e31daa0f6ffc102ce958205551e88138ef5a4a04c2dfac"
+    },
+    {
+      "command": "bash scripts/runtime-hostile.sh",
+      "exit_code": 0,
+      "outcome": "PASS",
+      "output_sha256": "sha256:b2b7c7abf87e2c6eb58b71abe965d161d9e8122f5547c7dc0e2ff61c45f93ee4"
+    },
+    {
+      "command": "bash scripts/recovery-valid.sh",
+      "exit_code": 0,
+      "outcome": "PASS",
+      "output_sha256": "sha256:51e636e768e4597a601dfeb5b013009ce6e6b10057729cf0fade0bf08a8a5a08"
+    },
+    {
+      "command": "bash scripts/recovery-hostile.sh",
+      "exit_code": 0,
+      "outcome": "PASS",
+      "output_sha256": "sha256:62d2f49bc8389eca6b0d6defe6e1cae6268b9563e52ab9a3d01da81d23cf8918"
+    }
+  ],
+  "exact_feature_free_vote": "PASS",
+  "feature_test_authority": false,
+  "read_only": true,
+  "task": "WORLD-EVR-V1-PRODUCTION-QUALIFICATION-FINAL-CURRENT-RELEASE-READ-ONLY-VERIFICATION-AND-SEAL-02",
+  "voting_failures": 0
+}

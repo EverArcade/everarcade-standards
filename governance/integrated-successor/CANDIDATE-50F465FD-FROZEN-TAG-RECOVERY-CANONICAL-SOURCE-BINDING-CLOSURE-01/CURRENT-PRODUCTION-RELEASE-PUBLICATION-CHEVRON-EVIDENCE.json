@@ -1,0 +1,8 @@
+{
+  "condition": "exact implementation, governed replacement reference, verification keys, and sealed evidence are independently retrievable",
+  "inputs": ["Candidate 50F465FD","b20a2446 implementation commit","0b0621 implementation tree","Sequence-41 replacement binding","final evidence seal","public key manifest"],
+  "provenance": "canonical Git remotes, immutable object identities, governed activation signature and content digests",
+  "derivation": "sealed release -> Sequence-41 binding -> immutable source ref -> evidence publication -> checksum/key publication -> cold retrieval",
+  "result": "CANDIDATE 50F465FD = CANONICALLY PUBLISHED / COLD-REVIEW READY",
+  "evc_class": "NOT ASSIGNED"
+}

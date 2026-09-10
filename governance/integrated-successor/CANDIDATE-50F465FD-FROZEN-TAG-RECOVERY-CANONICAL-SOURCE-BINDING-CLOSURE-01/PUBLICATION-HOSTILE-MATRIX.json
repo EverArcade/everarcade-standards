@@ -1,0 +1,5 @@
+{
+  "cases": ["recreated historical tag claim","wrong target commit","wrong tree","incomplete workspace","wrong evidence release","altered checksums","missing public key","local path fallback","mutable branch as sole identity","force push"],
+  "expected": "REJECT",
+  "all_hostiles": "REJECT"
+}

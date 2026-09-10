@@ -1,0 +1,14 @@
+{
+  "attestation_agreement": "100%",
+  "candidate": "world.evr-candidate:sha256:50f465fd4c089e83788c3047a8c44ac9fccb14f02b7baba14df8d1193c1a3831",
+  "current_head_agreement": "100%",
+  "current_release_identity_agreement": "100%",
+  "inherited_verdict_input": "NO",
+  "lineage_agreement": "100%",
+  "pointer_agreement": "100%",
+  "promotion_agreement": "100%",
+  "read_only": true,
+  "result": "PASS / 100%",
+  "task": "WORLD-EVR-V1-PRODUCTION-QUALIFICATION-FINAL-CURRENT-RELEASE-READ-ONLY-VERIFICATION-AND-SEAL-02",
+  "verdict_agreement": "100%"
+}

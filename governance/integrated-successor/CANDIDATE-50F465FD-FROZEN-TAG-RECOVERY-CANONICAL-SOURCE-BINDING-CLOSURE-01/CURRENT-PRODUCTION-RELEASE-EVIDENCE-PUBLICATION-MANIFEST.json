@@ -1,0 +1,10 @@
+{
+  "canonical_repository": "https://github.com/lj26ft/everarcade-standards.git",
+  "canonical_branch": "governance/governance-authority-registry-01a1",
+  "evidence_commit": "bd3115e3391a08b9fe4a24c39e05d4875dbb8bea",
+  "evidence_seal": "sha256:0412b416693f55d6be03f96f2ee0105d4933b3fb89e88a9b57ef6dd77e5ac8ce",
+  "evidence_path": "governance/integrated-successor/CANDIDATE-50F465FD-FINAL-CURRENT-RELEASE-READ-ONLY-VERIFICATION-AND-SEAL-02",
+  "retrieval": "git fetch origin governance/governance-authority-registry-01a1",
+  "originating_path_required": false,
+  "status": "PUBLICATION COMMIT PREPARED"
+}

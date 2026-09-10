@@ -1,0 +1,21 @@
+{
+  "keys": [
+    {
+      "actor": "everarcade-standards:governance-root-01",
+      "key_id": "sha256:4d119d60f4659b42934775ace98424d6326c311f0c94c01bdafea30e1ebc272e",
+      "file_digest": "sha256:3257eccccc03def207d2f599a137965b520343eb0f0727504efa734ae058576c",
+      "path": "governance/keys/governance-root-FA08A3ED06F03EE8.pub",
+      "purpose": "governance and publication-binding verification",
+      "currentness": "CURRENT"
+    },
+    {
+      "actor": "world.evr:founding-authority",
+      "file_digest": "sha256:7b159c99c3ea9aee74455ae48e5aa1500ce9ea1e8d822de8e9c5e181daa8e71e",
+      "path": "governance/keys/founding-authority-3BCA5F011596A147.pub",
+      "purpose": "candidate, release-attestation, pointer and promotion verification as governed",
+      "currentness": "CURRENT"
+    }
+  ],
+  "private_keys": 0,
+  "missing_public_verification_keys": 0
+}

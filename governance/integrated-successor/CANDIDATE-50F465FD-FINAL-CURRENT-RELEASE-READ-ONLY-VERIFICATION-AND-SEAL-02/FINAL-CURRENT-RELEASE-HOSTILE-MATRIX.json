@@ -1,0 +1,30 @@
+{
+  "all_hostiles": "REJECT",
+  "candidate": "world.evr-candidate:sha256:50f465fd4c089e83788c3047a8c44ac9fccb14f02b7baba14df8d1193c1a3831",
+  "cases": {
+    "altered_implementation_tree": "REJECT",
+    "altered_pointer_v2": "REJECT",
+    "altered_r20": "REJECT",
+    "altered_replay_input": "REJECT",
+    "competing_head": "REJECT",
+    "cross_domain_signature_reuse": "REJECT",
+    "duplicate_promotion": "REJECT",
+    "partial_package": "REJECT",
+    "pointer_v1": "REJECT",
+    "raw_caller_state_bypass": "REJECT",
+    "sequence30_rollback": "REJECT",
+    "stale_attestation_revision": "REJECT",
+    "stale_candidate_store_root": "REJECT",
+    "stale_governance": "REJECT",
+    "stale_publication": "REJECT",
+    "unauthorized_installation_authority": "REJECT",
+    "ungoverned_rollback": "REJECT",
+    "unsigned_storage_migration": "REJECT",
+    "v1_6_envelope": "REJECT",
+    "wrong_attestation": "REJECT",
+    "wrong_candidate": "REJECT",
+    "wrong_sequence31_subject": "REJECT"
+  },
+  "read_only": true,
+  "task": "WORLD-EVR-V1-PRODUCTION-QUALIFICATION-FINAL-CURRENT-RELEASE-READ-ONLY-VERIFICATION-AND-SEAL-02"
+}

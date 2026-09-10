@@ -1,0 +1,22 @@
+{
+  "candidate": "world.evr-candidate:sha256:50f465fd4c089e83788c3047a8c44ac9fccb14f02b7baba14df8d1193c1a3831",
+  "compared_fields": [
+    "candidate",
+    "implementation_commit",
+    "implementation_tree",
+    "r20",
+    "attestation",
+    "pointer",
+    "current_head",
+    "promotion_transition",
+    "atomic_package",
+    "governance",
+    "predecessor_lineage"
+  ],
+  "drift": 0,
+  "promotion_evidence_commit": "4d22260c3172d40b02167029bad291347f295bdf",
+  "promotion_evidence_seal": "sha256:0698ae9bf975a0308f44c2400c2852dbd3f3f4ea56f896f7bfc1c3073059f2ef",
+  "read_only": true,
+  "result": "PASS",
+  "task": "WORLD-EVR-V1-PRODUCTION-QUALIFICATION-FINAL-CURRENT-RELEASE-READ-ONLY-VERIFICATION-AND-SEAL-02"
+}
