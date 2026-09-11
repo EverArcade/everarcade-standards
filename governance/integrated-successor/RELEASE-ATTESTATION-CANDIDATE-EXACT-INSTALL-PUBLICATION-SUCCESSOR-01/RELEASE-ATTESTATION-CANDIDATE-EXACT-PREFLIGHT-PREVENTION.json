@@ -1,0 +1,1 @@
+{"candidate_specific_hardcoding":0,"fail_closed":true,"late_ordering_failure_possible":"NO","required_pre_sign_checks":["install context currentness","request/authorization schema identities","explicit publication reference","pre-attestation publication tuple","acyclic ordering"]}

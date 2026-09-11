@@ -1,0 +1,3 @@
+# Candidate 38B4AC8B pre-attestation publication verification
+
+Clone `https://github.com/lj26ft/everarcade-graph-runtime.git`, fetch `refs/heads/publication/world-evr-v1-candidate-38b4ac8b`, and detach at `c1e1cce305e00586fdc303aa64fd11a4cb1f8801`. Verify `git rev-parse HEAD^{tree}` equals `60ae35ce1487bc11524198354a69e086d5a340b6`. Clone `https://github.com/lj26ft/everarcade-standards.git`, fetch `refs/heads/publication/world-evr-v1-candidate-38b4ac8b`, verify both checksum manifests in this directory, then verify the qualification package SHA256SUMS and Evidence Seal. No private key or originating workspace is required.
