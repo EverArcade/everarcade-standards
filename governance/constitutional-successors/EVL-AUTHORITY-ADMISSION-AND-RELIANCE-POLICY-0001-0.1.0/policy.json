@@ -1,0 +1,956 @@
+{
+  "access_model": {
+    "all_deciding_dependencies_required": true,
+    "canonical_descriptors_required_for": [
+      "root/enrollment",
+      "acceptance",
+      "currentness"
+    ],
+    "classes": [
+      "CANONICAL_LINEAGE",
+      "PUBLIC_CONTENT_ADDRESSED_EXTERNAL",
+      "GOVERNED_CREDENTIAL_ACCESS",
+      "INDEPENDENTLY_DERIVABLE"
+    ]
+  },
+  "chronology": {
+    "comparison": "lexicographic sequence,event within same admitted domain",
+    "historical": "retain accepted historical domain/interval; no default projection",
+    "new_intervals": "[start,end)",
+    "new_record_order": [
+      "domain",
+      "sequence",
+      "event"
+    ],
+    "unbounded": "explicit null with parent permission"
+  },
+  "clauses": [
+    {
+      "governing_source_ids": [
+        "constitution"
+      ],
+      "normative": "This policy MUST govern verifier reliance on trust roots, registrations, grants/delegations, keys, governed signatures and authority chains for standards/governance actions in everarcade-standards and world.evr. It MUST NOT grant any action authority, extend jurisdiction to treasury, host administration or repository ownership, decide disclosure, or constitute publication, qualification, release or promotion.",
+      "origin": "PROPOSED_RULE",
+      "rationale": "Admission policy determines when evidence may be relied upon; it is not a grant.",
+      "rule_id": "P01",
+      "title": "Scope and non-scope"
+    },
+    {
+      "governing_source_ids": [],
+      "normative": "This edition MUST remain CANDIDATE \u2014 NOT ACCEPTED until the separate constitutional governance procedure accepts an exact edition and its activation record. All candidate-policy simulations MUST be labelled DESIGN VALIDATION ONLY and MUST NOT change any existing verdict or authority state.",
+      "origin": "PROPOSED_RULE",
+      "rationale": "The authoring task is separate from adoption.",
+      "rule_id": "P02",
+      "title": "Candidate boundary"
+    },
+    {
+      "governing_source_ids": [
+        "founding_model",
+        "constitution",
+        "root_registry"
+      ],
+      "normative": "A reviewer MUST start with a recorded seed enrollment containing canonical origin, constitutional acceptance identity/hash, exact admitted root authority ID and public-key hash, accepted policy/profile hashes, order baseline and permitted acquisition channels. Enrollment MUST come from an already admitted predecessor-root chain or the exact one-time founding procedure expressly authorized by the existing constitution, and MUST be delivered through an independently governed reviewer provisioning channel. The enrollment MUST record the approving authority, provisioner, recipient role and authenticated artifact identities. A candidate, signer, repository branch, self-signature, or this unaccepted policy MUST NOT supply its own admission. Missing enrollment evidence MUST yield UNPROVABLE.",
+      "origin": "PROPOSED_RULE",
+      "rationale": "Makes initial trust explicit without creating another founder or granting a developer a bootstrap bypass.",
+      "rule_id": "P03",
+      "title": "Trust seed provisioning"
+    },
+    {
+      "governing_source_ids": [
+        "founding_model",
+        "neutral_migration"
+      ],
+      "normative": "TRUST_ROOT_ADMITTED MUST require verified immutable establishment/acceptance identities, admitted constitutional jurisdiction and authority class/scope, verified required signatures, valid effective order, reviewer-accessible public material and a discharged parent requirement. The only parent-free exception MUST be the constitution\u2019s existing one-time founding bootstrap. A claimed new root without that basis MUST be TRUST_ROOT_REJECTED. An unproven deciding check MUST yield TRUST_ROOT_REJECTED with cause UNPROVABLE, not a declaration that no legitimate root exists. Root neutral aliases MUST resolve to the same established authority.",
+      "origin": "PROPOSED_RULE",
+      "rationale": "Separates procedural rejection from proof of invalidity.",
+      "rule_id": "P04",
+      "title": "Trust-root admission"
+    },
+    {
+      "governing_source_ids": [],
+      "normative": "The verifier MUST distinguish WELL_FORMED (schema/identity syntax), ADMITTED (all required structural and authority predicates), ACCEPTED (authenticated competent lifecycle decision) and RELIED_UPON (successful action-specific reliance). No earlier stage MUST imply a later stage. Admission MUST check schema, immutable bytes, required formation/signatures, accepted issuer, full scope, chronology, lifecycle/conflicts and accessible provenance.",
+      "origin": "PROPOSED_RULE",
+      "rationale": "Avoids upgrading a valid signature or parse into permission.",
+      "rule_id": "P05",
+      "title": "Record stages"
+    },
+    {
+      "governing_source_ids": [
+        "constitution",
+        "ordinary_adoption",
+        "formation_lifecycle"
+      ],
+      "normative": "Records MUST carry a typed lifecycle: standards DRAFT/CANDIDATE/ACCEPTED/DEPRECATED/SUPERSEDED/REVOKED; actors REGISTERED/SUPERSEDED/REVOKED; keys and grants ACTIVE/SUPERSEDED/REVOKED, with EXPIRED when a bound ends; formation authority MAY additionally be CONSUMED. These states MUST NOT be interchangeable. Exact signed acceptance/activation MUST identify object hashes, authority, predecessor, effective order, conditions and required publication. Git presence or an embedded status string MUST NOT establish acceptance. Candidate-labelled historical bytes MAY be interpreted through an already valid exact-byte activation record.",
+      "origin": "PROPOSED_RULE",
+      "rationale": "Uses existing class-specific lifecycle semantics.",
+      "rule_id": "P06",
+      "title": "Acceptance and lifecycle"
+    },
+    {
+      "governing_source_ids": [
+        "constitution",
+        "amendment",
+        "key_separation"
+      ],
+      "normative": "Constitutional or load-bearing authority-policy changes MUST follow constitutional amendment authorization by EVERARCADE-STANDARDS-GOVERNANCE-ROOT-01, with a canonical proposal/payload, verified root signature, version change, explicit effective commit/order, registry update and migration. Ordinary Accepting Authority ACCEPT/REJECT MUST remain limited to its existing delegated ordinary scope. Conditional acceptance MUST list machine-evaluable conditions; any false or unknown condition MUST prevent effectiveness. The effective point MUST be no earlier than all required acceptance, formation and canonical publication prerequisites. A later acceptance MUST NOT backdate an earlier action.",
+      "origin": "PROPOSED_RULE",
+      "rationale": "This policy cannot be ordinary-adopted around the constitutional authority.",
+      "rule_id": "P07",
+      "title": "Competent acceptance and effectiveness"
+    },
+    {
+      "governing_source_ids": [],
+      "normative": "Every grant and action MUST resolve action, object/resource, candidate/release, standards/governance namespace, repository/publication target and temporal scope. Each non-temporal dimension MUST be a nonempty finite exact set or an explicit NOT_APPLICABLE marker permitted by the accepted action profile. Unspecified values MUST yield UNPROVABLE. Case folding, prefix matching, fuzzy identity matching and ALL/ANY/* wildcards MUST NOT be used. General constitutional jurisdiction MUST be expanded only by an accepted action-profile mapping, never by an implicit universal administrator role.",
+      "origin": "PROPOSED_RULE",
+      "rationale": "Provides deterministic matching while preserving existing jurisdiction.",
+      "rule_id": "P08",
+      "title": "Scope dimensions"
+    },
+    {
+      "governing_source_ids": [],
+      "normative": "A named scope MUST resolve an immutable accepted definition containing its version, permitted/denied actions, dimensions, temporal rules and delegation limits. A schema constant or scope label alone MUST NOT suffice. Denied actions MUST be subtracted before intersection. Future formation-transaction signing MUST require its exact action/object class and candidate or successor-subject binding; store admission MUST separately bind the store transition, repository, predecessor and candidate/subject. Release, publication, qualification and promotion MUST require their own explicit action grants. New definitions MUST receive new versioned identities and MUST NOT be assigned to historical unresolved scope digests. Missing historical scope definitions MUST remain UNPROVABLE.",
+      "origin": "PROPOSED_RULE",
+      "rationale": "Closes the resolver rule without fabricating the two executor scope commitments.",
+      "rule_id": "P09",
+      "title": "Scope definitions and historical digests"
+    },
+    {
+      "governing_source_ids": [
+        "authority_registration",
+        "issuer_scope"
+      ],
+      "normative": "An issuer MUST hold accepted effective authority to grant the child action within its explicit delegation jurisdiction. Delegable scope MUST be distinguished from personal execution permission; constitutional appointment power MUST NOT make the root a universal action executor. Every child MUST specify parent grant identity, remaining delegation depth, allowed redelegation actions and constraints. A child depth MUST be a nonnegative integer strictly less than the parent\u2019s remaining depth; zero MUST prohibit further delegation. Missing permission/depth MUST yield UNPROVABLE, and explicit no-delegation MUST reject a child. The historical accepting-authority and issuer no-onward-delegation restrictions MUST be preserved.",
+      "origin": "PROPOSED_RULE",
+      "rationale": "A broad role name cannot authorize onward grants.",
+      "rule_id": "P10",
+      "title": "Delegation permission and depth"
+    },
+    {
+      "governing_source_ids": [],
+      "normative": "For each explicit authority-parent path, the verifier MUST intersect allowed-minus-denied action sets and all resource/candidate/namespace/repository sets; temporal intervals MUST intersect by maximum start and minimum end. A child MUST be a subset of every parent constraint. An empty intersection MUST return AUTHORITY_NOT_VALID_FOR_ACTION. A requested dimension outside the result MUST reject. Missing dimensions or unresolved definitions MUST yield UNPROVABLE. The verifier MUST NOT union alternate grants to manufacture missing permission.",
+      "origin": "PROPOSED_RULE",
+      "rationale": "Child scope never broadens its parent.",
+      "rule_id": "P11",
+      "title": "Deterministic intersection"
+    },
+    {
+      "governing_source_ids": [
+        "sequence",
+        "freshness"
+      ],
+      "normative": "New records under this policy MUST use a registered order-domain ID and accepted integer sequence/event pair (sequence,event_index), compared lexicographically only within that domain. Members of one accepted atomic package MAY share a sequence but MUST have an explicit event order where precedence matters. Equal order plus identical immutable event is idempotent; equal order plus conflicting lifecycle identity MUST reject. Signed timestamps MAY corroborate order but MUST NOT replace it. Cross-domain comparison MUST require an accepted immutable order bridge. Historical commit-effective rules MUST use exact commit ancestry and the then-accepted binding, not filesystem mtime or current branch position.",
+      "origin": "PROPOSED_RULE",
+      "rationale": "Eliminates ambiguous equality and cross-clock comparisons.",
+      "rule_id": "P12",
+      "title": "Typed chronology"
+    },
+    {
+      "governing_source_ids": [],
+      "normative": "New policy intervals MUST be half-open [not_before,not_after); explicit null not_after MAY mean unbounded only where the accepted parent scope permits it. At action order the root, grant/delegation, key registration and scope MUST all be effective, unexpired and unrevoked, with required separation. Historical records MUST retain their then-accepted interval/order interpretation; unknown historical boundary semantics MUST yield UNPROVABLE, not be replaced by this new half-open convention. Current authority MUST NOT be projected backward.",
+      "origin": "PROPOSED_RULE",
+      "rationale": "Defines future bounds without retroactive reinterpretation.",
+      "rule_id": "P13",
+      "title": "Intervals and historical validity"
+    },
+    {
+      "governing_source_ids": [
+        "revocation",
+        "constitution"
+      ],
+      "normative": "A revocation MUST be signed by an admitted root or an issuer holding explicit revoke authority for the exact record/class and jurisdiction. It MUST bind reason, affected identities, authoritative effective order and descendant impact. Permission MUST cease at that order; all descendant reliance requiring the revoked link MUST fail for actions at or after it. Expiry or supersession of a parent MUST have the same path effect. A child MUST NOT survive by omitting the parent check.",
+      "origin": "PROPOSED_RULE",
+      "rationale": "Every chain link remains relevant at action time.",
+      "rule_id": "P14",
+      "title": "Revocation authority and descendants"
+    },
+    {
+      "governing_source_ids": [
+        "revocation"
+      ],
+      "normative": "The default under this policy MUST be prospective revocation: later revocation MUST NOT invalidate an earlier valid historical signature or silently rewrite its verdict. New revocation under this policy MUST NOT claim retrospective grant removal. A key-compromise or evidentiary dispute MAY cause an authorized present-day reliance hold that names the affected evidence, reason and review process; the hold MUST deny current reliance while leaving historical attribution and original verdict bytes unchanged. Pre-existing exceptional historical semantics MUST be applied only with their already accepted exact governing record. Unknown or contradictory lifecycle/hold evidence MUST deny reliance.",
+      "origin": "PROPOSED_RULE",
+      "rationale": "Separates cryptographic/historical truth from permission to rely today.",
+      "rule_id": "P15",
+      "title": "Historical signature effect and disputes"
+    },
+    {
+      "governing_source_ids": [
+        "key_derivation",
+        "identity_separation"
+      ],
+      "normative": "A verifier MUST obtain exact public-key bytes, the accepted encoding/algorithm, SHA256(lowercase algorithm profile || NUL || canonical public-key bytes), the full lowercase fingerprint and sha256:<fingerprint> key ID. It MUST verify control proof, admitted registration, stable actor/role, accepting registration authority, effective order and replacement/revocation history. A valid signature from an unbound key MUST NOT establish authority. Replacing a key MUST create an explicit signed successor; actor or key registration alone MUST grant zero authority.",
+      "origin": "PROPOSED_RULE",
+      "rationale": "Binds attribution independently of scope.",
+      "rule_id": "P16",
+      "title": "Key-to-actor binding"
+    },
+    {
+      "governing_source_ids": [],
+      "normative": "AUTHORIZED_SIGNATURE MUST equal cryptographic_signature_valid AND key_actor_binding_valid AND authority_scope_valid_at_action_time AND chronology_valid AND separation_requirements_valid AND schema_canonicalization_valid, with accepted issuer/root path and no unresolved lifecycle conflict. Signature algorithm, envelope version, exact signed-byte selection, encoding, domain, serialization and newline rules MUST be resolved by the accepted versioned profile. A matching cryptographic result MUST NOT substitute for any other term.",
+      "origin": "PROPOSED_RULE",
+      "rationale": "Retains the existing exact-byte signature successes without declaring authority.",
+      "rule_id": "P17",
+      "title": "Signature authority"
+    },
+    {
+      "governing_source_ids": [],
+      "normative": "An action admission request MUST bind action ID/type, target object identities, candidate/release or governed non-applicability, actor, registered key, authority-parent chain, action order, policy/standards edition and reviewer context. The verifier MUST return ADMITTED, REJECTED or UNPROVABLE with deterministic reason codes and deciding evidence. ADMITTED MUST NOT execute the action. Any deciding unknown MUST fail closed for reliance.",
+      "origin": "PROPOSED_RULE",
+      "rationale": "Same predicate applies to each governed action class.",
+      "rule_id": "P18",
+      "title": "Governed-action admission"
+    },
+    {
+      "governing_source_ids": [
+        "bootstrap_manifest",
+        "freshness"
+      ],
+      "normative": "A reviewer MUST use the enrolled canonical entrypoint and immutable seed commitments, accepted root discovery rule, public keys, schemas/canonicalization, permitted generic tools and any explicitly governed credential. All acquisition MUST bind actual bytes to those identities. A mutable alias MAY locate a pinned object but MUST NOT replace the pin. Historical verification MAY use a correctly pinned admitted cache; new execution MUST also meet its accepted currentness synchronization requirement. Developer-local unstated fallback MUST NOT establish trust.",
+      "origin": "PROPOSED_RULE",
+      "rationale": "Existing bootstrap manifests supply material, not independent authority.",
+      "rule_id": "P19",
+      "title": "Reviewer bootstrap inputs"
+    },
+    {
+      "governing_source_ids": [],
+      "normative": "CANONICAL_LINEAGE MUST bind accepted origin, commit/object path and verified checksum/signature. PUBLIC_CONTENT_ADDRESSED_EXTERNAL MUST additionally have an admitted canonical descriptor identifying the exact external digest, format, durability and permitted source; the URL alone MUST NOT suffice. GOVERNED_CREDENTIAL_ACCESS MUST bind that immutable descriptor plus an authorized access policy, reviewer entitlement and successful byte retrieval, without recording secrets. INDEPENDENTLY_DERIVABLE MUST bind an accepted deterministic recipe, exact accessible inputs, tool profile and recomputed digest. Any other class MUST be NOT_REVIEWER_ACCESSIBLE.",
+      "origin": "PROPOSED_RULE",
+      "rationale": "Defines permitted external and credential references explicitly as a proposal.",
+      "rule_id": "P20",
+      "title": "Permitted access classes"
+    },
+    {
+      "governing_source_ids": [],
+      "normative": "Trust-root establishment/enrollment descriptors, authority registrations, grants/delegations, key registrations/public keys, revocations/supersessions/holds, acceptance records, schemas/canonicalization and signature envelopes/preimages MUST all be reviewer-accessible when deciding reliance. Root/acceptance/currentness discovery descriptors MUST be on the canonical reviewer lineage. Their payloads MAY use admitted content-addressed external, governed-credential or derivable references under P20. Publication-dependent acceptance MUST remain ineffective until its complete package is available. A valid but unavailable package MUST not authorize reliance.",
+      "origin": "PROPOSED_RULE",
+      "rationale": "Distinguishes validity from availability without a hidden local dependency.",
+      "rule_id": "P21",
+      "title": "Required publication and accessible inventory"
+    },
+    {
+      "governing_source_ids": [],
+      "normative": "The verifier MUST follow typed authority-parent obligations, validate each issuer/grant link, and terminate only at an accepted TRUST_ROOT_ADMITTED node with its parent obligation discharged. It MUST reject authority-parent cycles, dangling parents and alternate unadmitted roots. Hash, signature/preimage, locator and provenance backlinks MUST NOT be mistaken for authority-parent edges. Resource depth limits MUST return UNPROVABLE/RESOURCE_LIMIT and MUST NOT imply trust.",
+      "origin": "PROPOSED_RULE",
+      "rationale": "Avoids both infinite authority recursion and false cycle findings.",
+      "rule_id": "P22",
+      "title": "Recursion and edge typing"
+    },
+    {
+      "governing_source_ids": [
+        "root_registry",
+        "freshness"
+      ],
+      "normative": "Within an admitted registry view there MUST be exactly one active Governance Root and exactly one active ordinary Accepting Authority per namespace, as existing governance requires. Exact aliases of the same immutable identity MAY deduplicate. Conflicting active key/actor bindings, competing grants for one identity/order, contradictory revocations or unbound supersession MUST reject reliance. An accepted signed successor with exact predecessor and later comparable order MAY supersede a record prospectively. Overlapping independent grants MUST be evaluated as explicit paths, not unioned; no convenience-based or newest-filename precedence is permitted.",
+      "origin": "PROPOSED_RULE",
+      "rationale": "History may contain multiple versions without multiple simultaneous authorities.",
+      "rule_id": "P23",
+      "title": "Conflict and precedence"
+    },
+    {
+      "governing_source_ids": [],
+      "normative": "For new actions under this policy, Governance Root and ordinary Accepting Authority signing keys MUST differ. A qualifier MUST differ from candidate creator and formation signer by registered actor and, where both sign, key. An independent reviewer MUST differ from creator, formation signer, qualifier, publisher and promoter by actor, signing key where present, and registered controlling principal; aliases/service lanes MUST NOT satisfy independence. Organization separation MUST be required only when the accepted action profile explicitly requires it. Creator and signer MAY coincide if their grants permit; publisher and promoter MAY coincide if separately granted. All specified non-separation permissions MUST NOT waive independent review. Missing identity/control-principal evidence MUST yield UNPROVABLE. Evaluation MUST use identities at the action, not current labels. An accepted action profile MUST identify the participating and reviewed roles at that stage; future unperformed roles MUST NOT be required prematurely. FORMATION_SIGN and STORE_ADMIT MUST include creator, formation signer and reviewer; QUALIFY MUST additionally include qualifier; RELEASE_ATTEST MUST include release signer and prior formation/qualification roles; PUBLISH and PROMOTE MUST include their respective actor and prior reviewed roles. Root/ordinary-acceptor key separation MUST remain a registry constraint. Unspecified action profiles MUST be UNPROVABLE.",
+      "origin": "PROPOSED_RULE",
+      "rationale": "Adds explicit prospective review independence; does not rewrite historical obligations.",
+      "rule_id": "P24",
+      "title": "Separation matrix"
+    },
+    {
+      "governing_source_ids": [],
+      "normative": "Mandatory root/acceptor key separation and independent reviewer separation MUST NOT be waived under this policy. Any other exception MUST be a prospective exact-action, bounded-order exception signed by the already empowered root, with conflict disclosure and independent review; the exception MUST NOT apply to its own issuer\u2019s independence check or broaden any grant. Historical actions MUST be tested against their already accepted separation rules, retaining any constitutionally explicit historical exception. This policy MUST NOT assert that new independence rules existed before its effective point.",
+      "origin": "PROPOSED_RULE",
+      "rationale": "Prevents a self-authorization or retroactive independence shortcut.",
+      "rule_id": "P25",
+      "title": "Exceptions and historical separation"
+    },
+    {
+      "governing_source_ids": [],
+      "normative": "RELIANCE_GRANTED MUST require exact applicable object identities, ADMITTED action/chain, accepted applicable standards/policy, valid action-time scope/signature/order/separation, complete reviewer-accessible dependencies and no unresolved conflict or active reliance hold. INVALID, UNPROVABLE, UNAVAILABLE and NOT_REVIEWER_ACCESSIBLE MUST all produce RELIANCE_DENIED. A valid but unpublished dependency MUST produce an access gap, not fabricated invalidity. Best-effort production authority MUST NOT be permitted.",
+      "origin": "PROPOSED_RULE",
+      "rationale": "No partial success authorizes production reliance.",
+      "rule_id": "P26",
+      "title": "Reliance and fail-closed states"
+    },
+    {
+      "governing_source_ids": [
+        "authority_registration",
+        "constitution"
+      ],
+      "normative": "After separate acceptance, this policy MAY specify how a current verifier evaluates immutable historical evidence. It MUST NOT manufacture historical grants, redefine a historical scope digest, register keys backward, alter candidate/rev9/formation bytes, or rewrite old verdicts. The existing root-ratified EVL-LABS-AUTHORITY-01 historical ordinary world.evr registration MAY be recognized only under its exact already accepted scope, key and effective-commit evidence; it MUST NOT be extended to formation grants. Missing historical evidence MUST remain UNPROVABLE.",
+      "origin": "PROPOSED_RULE",
+      "rationale": "Existing exceptional records are preserved, not generalized.",
+      "rule_id": "P27",
+      "title": "Historical application and existing ratification"
+    },
+    {
+      "governing_source_ids": [],
+      "normative": "The policy ID MUST be EVL-AUTHORITY-ADMISSION-AND-RELIANCE-POLICY-0001; this proposed edition MUST be 0.1.0-candidate. A changed semantic permission, failure condition, scope, historical rule, bootstrap, access or independence rule MUST create a new immutable version and acceptance decision. Editorial corrections MUST also preserve old bytes and receive an identified successor. Adoption MUST bind the exact reviewed edition hashes and required constitutional/registry successor and migration; a version label alone MUST NOT accept it. Old assessments MUST retain the policy edition used.",
+      "origin": "PROPOSED_RULE",
+      "rationale": "Version changes never mutate accepted history.",
+      "rule_id": "P28",
+      "title": "Versioning and transition"
+    },
+    {
+      "governing_source_ids": [],
+      "normative": "The local governance package MUST include machine/human policy, conformance vectors/results, rationale/impact, nonbinding 201 simulation, retroactivity review, accepting-authority proof, predecessor identities and proposed lifecycle procedure. The separate acceptance task MUST refresh authoritative currentness, resolve concurrent predecessors, obtain required independent review and root authorization, and form the accepted version/registry/migration records. This drafting task MUST NOT sign, accept, publish, issue an effective order, qualify or promote.",
+      "origin": "PROPOSED_RULE",
+      "rationale": "Review-ready proposal is separate from authority execution.",
+      "rule_id": "P29",
+      "title": "Acceptance package and non-execution"
+    }
+  ],
+  "definitions": {
+    "Acceptance": "An explicit decision by the already authorized constitutional or delegated accepting authority, bound to exact bytes and the applicable lifecycle process.",
+    "Actor": "A stable registered identity and its recorded control principal; an alias or role label MUST NOT create permission or independence.",
+    "Admission": "A deterministic structural and authority validation decision; ADMITTED MUST NOT itself mean ACCEPTED or authorize execution.",
+    "Authority": "The governed permission of an identified actor, through an admitted chain, to perform a specified action within scope and time; possession of a key MUST NOT suffice.",
+    "Authority Record": "An immutable, versioned record stating an authority identity, issuer, subject, scope, lifecycle and authentication bindings. It MUST have a resolvable schema and digest.",
+    "Canonical Publication Lineage": "The named governance origin and accepted publication history bound to immutable commits/objects and authenticated lifecycle records; a branch name alone MUST NOT constitute an immutable identity.",
+    "Delegation": "A grant transferring a permitted subset of an issuer\u2019s authority with explicit depth/redelegation limits. A child MUST NOT widen the parent.",
+    "Effective Time": "The accepted order point when a record begins to authorize actions. Filesystem timestamps MUST NOT determine it.",
+    "Governed Action": "An identified proposed or historical action, target, actor/key and authoritative order, including formation, release attestation, publication, promotion or qualification when governed.",
+    "Governed Credential": "An access entitlement issued under an identified authorized access policy to the intended reviewer role. Its issuance MUST confer no signing or governance power; secret values MUST NOT enter evidence.",
+    "Grant": "An accepted, effective authority record specifying permitted actions, targets, constraints and an issuer authorized to grant them.",
+    "Historical Validity": "Whether an action satisfied the accepted rules, authority and key lifecycle at its own action point; current status MUST NOT be projected backward.",
+    "Key Registration": "An authenticated binding of exact public key/fingerprint to actor, role and activation/lifecycle. It MUST NOT confer authority without a grant.",
+    "Reliance": "Use of a verified claim as deciding authority for a governed action or current assessment. RELIANCE_GRANTED MUST require all deciding predicates to pass.",
+    "Reviewer": "An identified reviewing actor satisfying the applicable independent-control and access requirements.",
+    "Reviewer-Accessible": "Obtainable by the intended reviewer through one of the permitted, immutable-bound access classes, with required entitlements and reconstruction inputs.",
+    "Revocation": "An authorized signed termination of future permission at a specified effective point; it MUST be distinguished from a present-day reliance hold on disputed historical evidence.",
+    "Scope": "The intersection of action, object/resource, candidate/release, namespace/governance, repository/publication and temporal constraints.",
+    "Signing Key": "An exact public verification key and algorithm profile. Private signing material MUST NOT be an input to a reviewer verifier.",
+    "Supersession": "An accepted successor relationship terminating predecessor permission for new action at the successor effective point while retaining immutable historical records.",
+    "Trust Root": "An existing authority boundary whose establishment and admission are accepted under the constitution and whose remaining parent obligation is discharged by an explicit constitutional bootstrap or an already admitted predecessor. A verifier MUST NOT infer a root from a self-signature."
+  },
+  "delegation": {
+    "child_depth": "0 <= child < parent",
+    "descendant_lifecycle": "every parent effective at action",
+    "explicit_permission_required": true,
+    "scope": "subset of every parent; effective intersection, never union"
+  },
+  "fail_closed": {
+    "INVALID": "RELIANCE_DENIED",
+    "NOT_REVIEWER_ACCESSIBLE": "RELIANCE_DENIED",
+    "UNAVAILABLE": "RELIANCE_DENIED",
+    "UNPROVABLE": "RELIANCE_DENIED"
+  },
+  "historical_application": {
+    "backdating": false,
+    "candidate_simulation": "DESIGN VALIDATION ONLY",
+    "new_historical_authority": false,
+    "preserve_existing_scoped_ratification": {
+      "authority_status": "Exact source identified; presence/status label alone does not prove adoption",
+      "canonical_comparison_ref": "refs/heads/publication/world-evr-v1-candidate-50f465fd",
+      "canonical_exact_match": true,
+      "commit": "0c2eff892ac7beeeb2898e4c47209cc80436d950",
+      "content_role": "governing rule or historical acceptance evidence",
+      "git_blob": "fad41d93c854550daacade174c96b7a3e7b07412",
+      "path": "governance/authority-registry/GOVERNANCE-AUTHORITY-REGISTRY-01A1/AUTHORITY-REGISTRATION-SUBJECT.json",
+      "publication_status": "ON_CANONICAL_REVIEWER_LINEAGE",
+      "sha256": "sha256:919279557feb99f1c75256f7e712918b836d172b1d2f323dd8e5623992b8f0ad",
+      "source_publication_ref": "refs/heads/publication/world-evr-v1-candidate-50f465fd"
+    },
+    "rewrite_verdicts": false,
+    "scope_digest_redefinition": false
+  },
+  "operative": false,
+  "policy_id": "EVL-AUTHORITY-ADMISSION-AND-RELIANCE-POLICY-0001",
+  "predicates": {
+    "action": {
+      "required_true": [
+        "cryptographic_signature_valid",
+        "canonicalization_schema_valid",
+        "hypothetical_applicable_policy_accepted",
+        "action_profile_accepted",
+        "exact_target_identity_verified",
+        "authority_evidence_complete"
+      ]
+    },
+    "authority_record": {
+      "required_true": [
+        "well_formed",
+        "immutable_identity_verified",
+        "formation_signature_valid",
+        "issuer_accepted",
+        "issuer_parent_binding_verified",
+        "record_accepted",
+        "lifecycle_evidence_complete",
+        "scope_definition_accepted",
+        "conflict_free"
+      ]
+    },
+    "authorized_signature": {
+      "additional_reliance_requirements": [
+        "accepted issuer/root path",
+        "reviewer-accessible deciding evidence",
+        "no unresolved lifecycle/conflict or reliance hold"
+      ],
+      "conjunction": [
+        "cryptographic_signature_valid",
+        "key_actor_binding_valid",
+        "authority_scope_valid_at_action_time",
+        "chronology_valid",
+        "separation_requirements_valid",
+        "schema_canonicalization_valid"
+      ]
+    },
+    "key_binding": {
+      "required_true": [
+        "public_key_encoding_valid",
+        "fingerprint_verified",
+        "control_proof_verified",
+        "registration_accepted",
+        "role_binding_verified",
+        "historical_lifecycle_valid"
+      ]
+    },
+    "seed": {
+      "required_true": [
+        "enrollment_accepted",
+        "independent_provisioning_verified",
+        "constitutional_or_predecessor_basis_verified",
+        "immutable_commitments_verified"
+      ]
+    },
+    "trust_root": {
+      "required_true": [
+        "immutable_identity_verified",
+        "accepted_establishment",
+        "constitutional_scope_verified",
+        "required_signature_valid",
+        "parent_obligation_discharged",
+        "reviewer_material_accessible"
+      ]
+    }
+  },
+  "proposed_acceptance": {
+    "accepted": false,
+    "authority_id": "EVERARCADE-STANDARDS-GOVERNANCE-ROOT-01",
+    "authority_proof_sha256": "sha256:45eac20ed16dedcb8925b426f4f7d556ef8560180ed7222d23073bec1fb40146",
+    "process": "constitutional/registry successor and migration, not ordinary adoption alone"
+  },
+  "record_stages": [
+    "WELL_FORMED",
+    "ADMITTED",
+    "ACCEPTED",
+    "RELIED_UPON"
+  ],
+  "recursion": {
+    "cycles": "REJECTED",
+    "dangling": "REJECTED",
+    "edges": "typed authority parents",
+    "resource_limit": "UNPROVABLE not trust",
+    "stop": "accepted TRUST_ROOT_ADMITTED"
+  },
+  "reference_interpreter": {
+    "input_contract": "Normalized evidence facts must be backed by immutable validation evidence; conformance fixtures are synthetic; production resolver implementation is outside this candidate package",
+    "operational_use": "always denied; only DESIGN_VALIDATION_ONLY evaluations are enabled",
+    "path": "verifier.py",
+    "sha256": "sha256:244137c652a64a69482cafd319c50dac0770d95ffe7b2146cf81948b28eeeeb8"
+  },
+  "revocation": {
+    "current_reliance_hold": "explicit authorized hold may deny current use without changing historical attribution",
+    "descendants": "reliance depending on revoked parent denied at/after effective point",
+    "later_revocation": "historical validity preserved",
+    "new_policy_default": "prospective at effective order",
+    "retroactive_manufacture": false
+  },
+  "schema": "evl.authority-admission-and-reliance-policy/v1",
+  "scope": {
+    "canonical_origin": "https://github.com/lj26ft/everarcade-standards.git",
+    "governed_actions": [
+      "FORMATION_SIGN",
+      "STORE_ADMIT",
+      "QUALIFY",
+      "RELEASE_ATTEST",
+      "PUBLISH",
+      "PROMOTE",
+      "POLICY_ACCEPT"
+    ],
+    "namespaces": [
+      "everarcade-standards",
+      "world.evr"
+    ],
+    "non_scope": [
+      "disclosure decision",
+      "new authority grant",
+      "candidate/rev9/history mutation",
+      "publication or promotion execution",
+      "treasury/host administration/repository ownership"
+    ],
+    "repository": "everarcade-standards"
+  },
+  "scope_model": {
+    "dimensions": [
+      "actions",
+      "resources",
+      "object_classes",
+      "candidates",
+      "namespaces",
+      "repositories",
+      "publication_targets"
+    ],
+    "matching": "finite exact sets; no wildcards; accepted profile defines NOT_APPLICABLE",
+    "not_applicable_dimensions_by_action": {
+      "FORMATION_SIGN": [
+        "publication_targets"
+      ],
+      "POLICY_ACCEPT": [
+        "publication_targets",
+        "candidates"
+      ],
+      "PROMOTE": [],
+      "PUBLISH": [],
+      "QUALIFY": [
+        "publication_targets"
+      ],
+      "RELEASE_ATTEST": [
+        "publication_targets"
+      ],
+      "STORE_ADMIT": [
+        "publication_targets"
+      ]
+    },
+    "parent_semantics": "delegable jurisdiction for parent nodes; executable permission for action leaf; no implicit root execution authority",
+    "temporal": "separate typed interval intersection"
+  },
+  "separation": {
+    "action_roles": {
+      "FORMATION_SIGN": [
+        "root",
+        "acceptor",
+        "creator",
+        "formation_signer",
+        "reviewer"
+      ],
+      "POLICY_ACCEPT": [
+        "root",
+        "acceptor",
+        "creator",
+        "reviewer"
+      ],
+      "PROMOTE": [
+        "root",
+        "acceptor",
+        "creator",
+        "formation_signer",
+        "reviewer",
+        "qualifier",
+        "release_signer",
+        "publisher",
+        "promoter"
+      ],
+      "PUBLISH": [
+        "root",
+        "acceptor",
+        "creator",
+        "formation_signer",
+        "reviewer",
+        "qualifier",
+        "release_signer",
+        "publisher"
+      ],
+      "QUALIFY": [
+        "root",
+        "acceptor",
+        "creator",
+        "formation_signer",
+        "reviewer",
+        "qualifier"
+      ],
+      "RELEASE_ATTEST": [
+        "root",
+        "acceptor",
+        "creator",
+        "formation_signer",
+        "reviewer",
+        "qualifier",
+        "release_signer"
+      ],
+      "STORE_ADMIT": [
+        "root",
+        "acceptor",
+        "creator",
+        "formation_signer",
+        "reviewer"
+      ]
+    },
+    "historical": "then-accepted separation rules only; require proof",
+    "mandatory_independence_waivers": false,
+    "organizations": "only where accepted action profile explicitly requires organization separation; controller independence always for independent reviewer",
+    "pairs": [
+      [
+        "root",
+        "acceptor",
+        [
+          "key"
+        ]
+      ],
+      [
+        "qualifier",
+        "creator",
+        [
+          "actor",
+          "key"
+        ]
+      ],
+      [
+        "qualifier",
+        "formation_signer",
+        [
+          "actor",
+          "key"
+        ]
+      ],
+      [
+        "reviewer",
+        "creator",
+        [
+          "actor",
+          "key",
+          "controllers"
+        ]
+      ],
+      [
+        "reviewer",
+        "formation_signer",
+        [
+          "actor",
+          "key",
+          "controllers"
+        ]
+      ],
+      [
+        "reviewer",
+        "qualifier",
+        [
+          "actor",
+          "key",
+          "controllers"
+        ]
+      ],
+      [
+        "reviewer",
+        "release_signer",
+        [
+          "actor",
+          "key",
+          "controllers"
+        ]
+      ],
+      [
+        "reviewer",
+        "publisher",
+        [
+          "actor",
+          "key",
+          "controllers"
+        ]
+      ],
+      [
+        "reviewer",
+        "promoter",
+        [
+          "actor",
+          "key",
+          "controllers"
+        ]
+      ]
+    ]
+  },
+  "source_catalog": {
+    "amendment": {
+      "commit": "0c2eff892ac7beeeb2898e4c47209cc80436d950",
+      "git_blob": "4e2d85bbd1791d60f2e75439262b1af49a3f3f1d",
+      "path": "artifacts/EVL-GOV-CONSTITUTION-01A1/CONSTITUTIONAL-AMENDMENT-AUTHENTICATION.md",
+      "sha256": "sha256:512ca2ad2eed9343c85c3db817beda82c0349b95a7db3737eb04a6926f8afa83"
+    },
+    "authority_registration": {
+      "authority_status": "Exact source identified; presence/status label alone does not prove adoption",
+      "canonical_comparison_ref": "refs/heads/publication/world-evr-v1-candidate-50f465fd",
+      "canonical_exact_match": true,
+      "commit": "0c2eff892ac7beeeb2898e4c47209cc80436d950",
+      "content_role": "governing rule or historical acceptance evidence",
+      "git_blob": "fad41d93c854550daacade174c96b7a3e7b07412",
+      "path": "governance/authority-registry/GOVERNANCE-AUTHORITY-REGISTRY-01A1/AUTHORITY-REGISTRATION-SUBJECT.json",
+      "publication_status": "ON_CANONICAL_REVIEWER_LINEAGE",
+      "sha256": "sha256:919279557feb99f1c75256f7e712918b836d172b1d2f323dd8e5623992b8f0ad",
+      "source_publication_ref": "refs/heads/publication/world-evr-v1-candidate-50f465fd"
+    },
+    "bootstrap_manifest": {
+      "authority_status": "Exact source identified; presence/status label alone does not prove adoption",
+      "canonical_comparison_ref": "refs/heads/publication/world-evr-v1-candidate-50f465fd",
+      "canonical_exact_match": false,
+      "commit": "704b45b0124e3ca71fd71c25011dc938f24c108b",
+      "content_role": "governing rule or historical acceptance evidence",
+      "git_blob": "2bc6bc69ffdec255d3f2e7d743565a140af17871",
+      "path": "governance/integrated-successor/CANDIDATE-38B4AC8B-CANONICAL-PUBLICATION-TUPLE-01/CANDIDATE-38B4AC8B-PUBLICATION-TRUST-ROOT-MANIFEST.json",
+      "publication_status": "ON_CANONICAL_REVIEWER_LINEAGE",
+      "sha256": "sha256:dbe23e0ee4e274286c982c9df177d0e1f54e761014a0ed0f00d9d296bf1ea786",
+      "source_publication_ref": "refs/heads/publication/world-evr-v1-candidate-38b4ac8b"
+    },
+    "constitution": {
+      "authority_status": "Exact source identified; presence/status label alone does not prove adoption",
+      "canonical_comparison_ref": "refs/heads/publication/world-evr-v1-candidate-50f465fd",
+      "canonical_exact_match": true,
+      "commit": "0c2eff892ac7beeeb2898e4c47209cc80436d950",
+      "content_role": "governing rule or historical acceptance evidence",
+      "git_blob": "e30b55150cdc461e8b6595d080a7592adfa744f6",
+      "path": "governance/constitution/EVERARCADE-STANDARDS-FOUNDING-CONSTITUTION.md",
+      "publication_status": "ON_CANONICAL_REVIEWER_LINEAGE",
+      "sha256": "sha256:885de05a0e3ad14cfd7ed0bddf97e9ae46620cd986d2e86ea51dce5fa244f93a",
+      "source_publication_ref": "refs/heads/publication/world-evr-v1-candidate-50f465fd"
+    },
+    "constitution_record": {
+      "commit": "0c2eff892ac7beeeb2898e4c47209cc80436d950",
+      "git_blob": "88eebc19649d26c2f268063546a1c0448f546785",
+      "path": "governance/constitution/constitution-record.json",
+      "sha256": "sha256:1dbb6ce95a16af691ddd5aae3906ca06d075a3a89f5eeef653bda64808825bc9"
+    },
+    "effective_commit": {
+      "authority_status": "Exact source identified; presence/status label alone does not prove adoption",
+      "canonical_comparison_ref": "refs/heads/publication/world-evr-v1-candidate-50f465fd",
+      "canonical_exact_match": true,
+      "commit": "0c2eff892ac7beeeb2898e4c47209cc80436d950",
+      "content_role": "governing rule or historical acceptance evidence",
+      "git_blob": "6b22f1cef445e5b24b5b424a4fe73b6c468fe109",
+      "path": "artifacts/EVL-GOV-CONSTITUTION-01A1/CONSTITUTION-COMMIT-BINDING.md",
+      "publication_status": "ON_CANONICAL_REVIEWER_LINEAGE",
+      "sha256": "sha256:2a5645698a10e10cdd52cf9b936bcb4f897ad10eb4f74079f9f773368918df80",
+      "source_publication_ref": "refs/heads/publication/world-evr-v1-candidate-50f465fd"
+    },
+    "formation_lifecycle": {
+      "authority_status": "Exact source identified; presence/status label alone does not prove adoption",
+      "canonical_comparison_ref": "refs/heads/publication/world-evr-v1-candidate-50f465fd",
+      "canonical_exact_match": false,
+      "commit": "0c2eff892ac7beeeb2898e4c47209cc80436d950",
+      "content_role": "governing rule or historical acceptance evidence",
+      "git_blob": "aa993701585e4197c66df818e6d021f8ff6b08e6",
+      "path": "governance/integrated-successor/ARTIFACT-SCHEMA-COMPLETENESS-CLOSURE-01/FORMATION-AUTHORITY-LIFECYCLE-CONTRACT.json",
+      "publication_status": "PUBLICATION_REQUIRED",
+      "sha256": "sha256:fdcb01f5fc083a4f61cd00e251d759fa56a1d120363e03c3cbfaddb1d468d0a2",
+      "source_publication_ref": null
+    },
+    "founder_key": {
+      "authority_status": "Exact source identified; presence/status label alone does not prove adoption",
+      "canonical_comparison_ref": "refs/heads/publication/world-evr-v1-candidate-50f465fd",
+      "canonical_exact_match": true,
+      "commit": "0c2eff892ac7beeeb2898e4c47209cc80436d950",
+      "content_role": "governing rule or historical acceptance evidence",
+      "git_blob": "bbf040eba967f933600c6acdb119ed5547f76ecb",
+      "path": "governance/keys/founding-authority-3BCA5F011596A147.pub",
+      "publication_status": "ON_CANONICAL_REVIEWER_LINEAGE",
+      "sha256": "sha256:7b159c99c3ea9aee74455ae48e5aa1500ce9ea1e8d822de8e9c5e181daa8e71e",
+      "source_publication_ref": "refs/heads/publication/world-evr-v1-candidate-50f465fd"
+    },
+    "founding_model": {
+      "authority_status": "Exact source identified; presence/status label alone does not prove adoption",
+      "canonical_comparison_ref": "refs/heads/publication/world-evr-v1-candidate-50f465fd",
+      "canonical_exact_match": true,
+      "commit": "0c2eff892ac7beeeb2898e4c47209cc80436d950",
+      "content_role": "governing rule or historical acceptance evidence",
+      "git_blob": "03b69662ebf658e9b809dd6d5db839d20e125ae8",
+      "path": "artifacts/EVL-GOV-CONSTITUTION-01A1/FOUNDING-AUTHENTICATION-MODEL.md",
+      "publication_status": "ON_CANONICAL_REVIEWER_LINEAGE",
+      "sha256": "sha256:9b2d6a4ebc7d124965c5af37aa6e7756992486545508f7a076297e7dfd18a5e3",
+      "source_publication_ref": "refs/heads/publication/world-evr-v1-candidate-50f465fd"
+    },
+    "founding_payload": {
+      "authority_status": "Exact source identified; presence/status label alone does not prove adoption",
+      "canonical_comparison_ref": "refs/heads/publication/world-evr-v1-candidate-50f465fd",
+      "canonical_exact_match": true,
+      "commit": "0c2eff892ac7beeeb2898e4c47209cc80436d950",
+      "content_role": "governing rule or historical acceptance evidence",
+      "git_blob": "db3709eb13566135c36a3ca324b67856b92100a8",
+      "path": "governance/constitution/founding-payload.json",
+      "publication_status": "ON_CANONICAL_REVIEWER_LINEAGE",
+      "sha256": "sha256:1e404c30b1ba64a1323363fce68d4b78475207c9302539b75691e2d178f20bae",
+      "source_publication_ref": "refs/heads/publication/world-evr-v1-candidate-50f465fd"
+    },
+    "freshness": {
+      "authority_status": "Exact source identified; presence/status label alone does not prove adoption",
+      "canonical_comparison_ref": "refs/heads/publication/world-evr-v1-candidate-50f465fd",
+      "canonical_exact_match": true,
+      "commit": "0c2eff892ac7beeeb2898e4c47209cc80436d950",
+      "content_role": "governing rule or historical acceptance evidence",
+      "git_blob": "a25ca4a477e7a8787985cd23576f0257589fa176",
+      "path": "governance/status-head/GOVERNANCE-STATUS-HEAD-01A1/FRESHNESS-AND-ROLLBACK-POLICY.md",
+      "publication_status": "ON_CANONICAL_REVIEWER_LINEAGE",
+      "sha256": "sha256:f55542bdaf46b8ec06f886266e253f49c444f15bce36c86636b7262f82867474",
+      "source_publication_ref": "refs/heads/publication/world-evr-v1-candidate-50f465fd"
+    },
+    "genesis_basis": {
+      "authority_status": "Exact source identified; presence/status label alone does not prove adoption",
+      "canonical_comparison_ref": "refs/heads/publication/world-evr-v1-candidate-50f465fd",
+      "canonical_exact_match": true,
+      "commit": "0c2eff892ac7beeeb2898e4c47209cc80436d950",
+      "content_role": "governing rule or historical acceptance evidence",
+      "git_blob": "ec5044e88a9b2de9d0df82610a3649d9c1b65742",
+      "path": "artifacts/EVL-GOV-CONSTITUTION-01A1/FOUNDING-AUTHORITY-BASIS.md",
+      "publication_status": "ON_CANONICAL_REVIEWER_LINEAGE",
+      "sha256": "sha256:74634994fc4c693831b31ae44a7b59e47b6f9b57e54e21ece13e8575113248bf",
+      "source_publication_ref": "refs/heads/publication/world-evr-v1-candidate-50f465fd"
+    },
+    "identity_separation": {
+      "authority_status": "Exact source identified; presence/status label alone does not prove adoption",
+      "canonical_comparison_ref": "refs/heads/publication/world-evr-v1-candidate-50f465fd",
+      "canonical_exact_match": false,
+      "commit": "0c2eff892ac7beeeb2898e4c47209cc80436d950",
+      "content_role": "governing rule or historical acceptance evidence",
+      "git_blob": "a70d04ab7f8de02ea6a27777d0853daf604df5e2",
+      "path": "governance/identity-key-registry/ACTOR-IDENTITY-KEY-REGISTRY-01/IDENTITY-AUTHORITY-SEPARATION-CONTRACT.json",
+      "publication_status": "PUBLICATION_REQUIRED",
+      "sha256": "sha256:ec3f9cb835e86e4e882e8cd26f0bca093e37c6e8a6a8d93bb9bb5a9cf921f995",
+      "source_publication_ref": null
+    },
+    "issuer_scope": {
+      "authority_status": "Exact source identified; presence/status label alone does not prove adoption",
+      "canonical_comparison_ref": "refs/heads/publication/world-evr-v1-candidate-50f465fd",
+      "canonical_exact_match": false,
+      "commit": "0c2eff892ac7beeeb2898e4c47209cc80436d950",
+      "content_role": "governing rule or historical acceptance evidence",
+      "git_blob": "9a67de02f23379480a791c892123cddf8d44c707",
+      "path": "governance/integrated-successor/FORMATION-ISSUANCE-SCOPE-CORRECTION-01/CORRECTED-FORMATION-ISSUANCE-SCOPE-CONTRACT.json",
+      "publication_status": "PUBLICATION_REQUIRED",
+      "sha256": "sha256:3b1de2bc70ff3528d7892536ace45120894020f0a90210c0c207bb4885008938",
+      "source_publication_ref": null
+    },
+    "key_derivation": {
+      "authority_status": "Exact source identified; presence/status label alone does not prove adoption",
+      "canonical_comparison_ref": "refs/heads/publication/world-evr-v1-candidate-50f465fd",
+      "canonical_exact_match": false,
+      "commit": "0c2eff892ac7beeeb2898e4c47209cc80436d950",
+      "content_role": "governing rule or historical acceptance evidence",
+      "git_blob": "957b5fb1f8b07bfed353412a03428f63386214c4",
+      "path": "governance/identity-key-registry/ACTOR-IDENTITY-KEY-REGISTRY-01/KEY-ID-DERIVATION.json",
+      "publication_status": "PUBLICATION_REQUIRED",
+      "sha256": "sha256:7181c861711fefde05cf1aafed567bc7bd916b364e6c99c11e1ff2aac197cb59",
+      "source_publication_ref": null
+    },
+    "key_separation": {
+      "authority_status": "Exact source identified; presence/status label alone does not prove adoption",
+      "canonical_comparison_ref": "refs/heads/publication/world-evr-v1-candidate-50f465fd",
+      "canonical_exact_match": true,
+      "commit": "0c2eff892ac7beeeb2898e4c47209cc80436d950",
+      "content_role": "governing rule or historical acceptance evidence",
+      "git_blob": "0a226d1d24353caaa9cd378c20378f8f7b784aed",
+      "path": "artifacts/EVL-GOV-CONSTITUTION-01A1/KEY-SEPARATION-POLICY.md",
+      "publication_status": "ON_CANONICAL_REVIEWER_LINEAGE",
+      "sha256": "sha256:2b3a26ce3dd4c73b2d3efa071b1dc202908e7c531d18fd97b570fbe6e774fb9d",
+      "source_publication_ref": "refs/heads/publication/world-evr-v1-candidate-50f465fd"
+    },
+    "neutral_migration": {
+      "authority_status": "Exact source identified; presence/status label alone does not prove adoption",
+      "canonical_comparison_ref": "refs/heads/publication/world-evr-v1-candidate-50f465fd",
+      "canonical_exact_match": false,
+      "commit": "0c2eff892ac7beeeb2898e4c47209cc80436d950",
+      "content_role": "governing rule or historical acceptance evidence",
+      "git_blob": "9b26d332a22db87aff28459256fdf35e255727fa",
+      "path": "governance/identity-key-registry/ROOT-NEUTRAL-IDENTITY-KEY-MIGRATION-01/ROOT-NEUTRAL-IDENTITY-KEY-MIGRATION-PUBLICATION.json",
+      "publication_status": "PUBLICATION_REQUIRED",
+      "sha256": "sha256:eb11949d652012c7576b861ef3f70c48af749b627837f2716090abe03f00ce09",
+      "source_publication_ref": null
+    },
+    "normative_effect": {
+      "authority_status": "Exact source identified; presence/status label alone does not prove adoption",
+      "canonical_comparison_ref": "refs/heads/publication/world-evr-v1-candidate-50f465fd",
+      "canonical_exact_match": true,
+      "commit": "0c2eff892ac7beeeb2898e4c47209cc80436d950",
+      "content_role": "governing rule or historical acceptance evidence",
+      "git_blob": "405772906500aa857e0015adced1de2622ac106e",
+      "path": "artifacts/EVL-GOV-CONSTITUTION-01A1/NORMATIVE-EFFECT.json",
+      "publication_status": "ON_CANONICAL_REVIEWER_LINEAGE",
+      "sha256": "sha256:6e5558b74258a4916659930b137f69a5b3329c05434a4619947302431493f42c",
+      "source_publication_ref": "refs/heads/publication/world-evr-v1-candidate-50f465fd"
+    },
+    "ordinary_adoption": {
+      "authority_status": "Exact source identified; presence/status label alone does not prove adoption",
+      "canonical_comparison_ref": "refs/heads/publication/world-evr-v1-candidate-50f465fd",
+      "canonical_exact_match": true,
+      "commit": "0c2eff892ac7beeeb2898e4c47209cc80436d950",
+      "content_role": "governing rule or historical acceptance evidence",
+      "git_blob": "55613d8d4a183838d861062af45d6eaee7f74488",
+      "path": "artifacts/EVL-GOV-CONSTITUTION-01A1/ORDINARY-ADOPTION-AUTHENTICATION.md",
+      "publication_status": "ON_CANONICAL_REVIEWER_LINEAGE",
+      "sha256": "sha256:e3236130fc234cdf6ddbbb13f06f4b4e0510b4d2c6590d702f51709706df91a9",
+      "source_publication_ref": "refs/heads/publication/world-evr-v1-candidate-50f465fd"
+    },
+    "revocation": {
+      "authority_status": "Exact source identified; presence/status label alone does not prove adoption",
+      "canonical_comparison_ref": "refs/heads/publication/world-evr-v1-candidate-50f465fd",
+      "canonical_exact_match": false,
+      "commit": "0c2eff892ac7beeeb2898e4c47209cc80436d950",
+      "content_role": "governing rule or historical acceptance evidence",
+      "git_blob": "58e86f47790c2ae2981ae7dd46d365382a2e93ab",
+      "path": "governance/integrated-successor/SYSTEMIC-SUBSTRATE-CLOSURE-01/GOVERNANCE-REVOCATION-SUPERSESSION-CONTRACT.json",
+      "publication_status": "PUBLICATION_REQUIRED",
+      "sha256": "sha256:25f8faa0c57d32e718876974f4d0363a30a5ca37b15d5637489afb254f5d715c",
+      "source_publication_ref": null
+    },
+    "root_activation": {
+      "authority_status": "Exact source identified; presence/status label alone does not prove adoption",
+      "canonical_comparison_ref": "refs/heads/publication/world-evr-v1-candidate-50f465fd",
+      "canonical_exact_match": true,
+      "commit": "0c2eff892ac7beeeb2898e4c47209cc80436d950",
+      "content_role": "governing rule or historical acceptance evidence",
+      "git_blob": "885000890acb1608e1ce850c15cdd53def770b2b",
+      "path": "artifacts/EVL-GOV-CONSTITUTION-01A1/GOVERNANCE-ROOT-ACTIVATION.json",
+      "publication_status": "ON_CANONICAL_REVIEWER_LINEAGE",
+      "sha256": "sha256:90291eb2fe72978d44ab7842cba2cef1a00fef516eac1454f93b258f19f88c25",
+      "source_publication_ref": "refs/heads/publication/world-evr-v1-candidate-50f465fd"
+    },
+    "root_binding": {
+      "commit": "0c2eff892ac7beeeb2898e4c47209cc80436d950",
+      "git_blob": "74476ad84310e6606254292cfbfb4497a19a1e38",
+      "path": "governance/identity-key-registry/authority-identity-bindings/EVERARCADE-STANDARDS-GOVERNANCE-ROOT-01.json",
+      "sha256": "sha256:68929c585065ed787eef10ad827445b635e4f464658b8c923635f999541efbd3"
+    },
+    "root_key": {
+      "authority_status": "Exact source identified; presence/status label alone does not prove adoption",
+      "canonical_comparison_ref": "refs/heads/publication/world-evr-v1-candidate-50f465fd",
+      "canonical_exact_match": true,
+      "commit": "0c2eff892ac7beeeb2898e4c47209cc80436d950",
+      "content_role": "governing rule or historical acceptance evidence",
+      "git_blob": "a9adc6e6b27ab295afffa123dc792fab39ca576d",
+      "path": "governance/keys/governance-root-FA08A3ED06F03EE8.pub",
+      "publication_status": "ON_CANONICAL_REVIEWER_LINEAGE",
+      "sha256": "sha256:3257eccccc03def207d2f599a137965b520343eb0f0727504efa734ae058576c",
+      "source_publication_ref": "refs/heads/publication/world-evr-v1-candidate-50f465fd"
+    },
+    "root_key_registration": {
+      "commit": "0c2eff892ac7beeeb2898e4c47209cc80436d950",
+      "git_blob": "6a1a7f77407e2c7517d4c19e9a1e6086bbe3d8f1",
+      "path": "governance/identity-key-registry/verification-keys/4d119d60f4659b42934775ace98424d6326c311f0c94c01bdafea30e1ebc272e.json",
+      "sha256": "sha256:10932709077fa80a8ab88c7ec35fa9f9aa6f899d92f4b7a23a70a0d051c29008"
+    },
+    "root_registry": {
+      "authority_status": "Exact source identified; presence/status label alone does not prove adoption",
+      "canonical_comparison_ref": "refs/heads/publication/world-evr-v1-candidate-50f465fd",
+      "canonical_exact_match": true,
+      "commit": "0c2eff892ac7beeeb2898e4c47209cc80436d950",
+      "content_role": "governing rule or historical acceptance evidence",
+      "git_blob": "c310e51f577faf16c2e43a8727ffc1e88759436c",
+      "path": "governance/registry/authorities.json",
+      "publication_status": "ON_CANONICAL_REVIEWER_LINEAGE",
+      "sha256": "sha256:e048ebe8f05d52172af2c24d7fd542b11fe0e4252603c38faa062d05b53f8901",
+      "source_publication_ref": "refs/heads/publication/world-evr-v1-candidate-50f465fd"
+    },
+    "sequence": {
+      "authority_status": "Exact source identified; presence/status label alone does not prove adoption",
+      "canonical_comparison_ref": "refs/heads/publication/world-evr-v1-candidate-50f465fd",
+      "canonical_exact_match": false,
+      "commit": "0c2eff892ac7beeeb2898e4c47209cc80436d950",
+      "content_role": "governing rule or historical acceptance evidence",
+      "git_blob": "e28e7b571f29a9774d415d64f0e77cb413ec20d7",
+      "path": "governance/integrated-successor/SYSTEMIC-SUBSTRATE-CLOSURE-01/INTEGRATED-SUCCESSOR-GOVERNANCE-SEQUENCE-CONTRACT.json",
+      "publication_status": "PUBLICATION_REQUIRED",
+      "sha256": "sha256:1609d29dc3c45c4018bc80e3d940267f9f23d1d951dfc5c49f1de58ae2891257",
+      "source_publication_ref": null
+    }
+  },
+  "status": "CANDIDATE \u2014 NOT ACCEPTED",
+  "version": "0.1.0-candidate",
+  "versioning": {
+    "activation": "external accepted transition binds exact edition hashes; no version-label acceptance",
+    "semantic_change": "new immutable version plus competent acceptance"
+  }
+}
