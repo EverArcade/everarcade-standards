@@ -1,0 +1,1844 @@
+{
+  "counts": {
+    "ENROLLMENT_NOT_SUFFICIENT": 0,
+    "NODE_NOT_ACTUALLY_ENROLLMENT_DEPENDENT": 0,
+    "PRIMITIVE_WOULD_CLOSE_ENROLLMENT": 124
+  },
+  "records": [
+    {
+      "classification": "PRIMITIVE_WOULD_CLOSE_ENROLLMENT",
+      "conditions": [
+        "primitive constitutionally accepted",
+        "eligible real reviewer independently evidenced",
+        "designation and enrollment/activation canonically effective",
+        "exact bootstrap/current scope satisfied"
+      ],
+      "dependency_id": "artifacts/EVL-GOV-CONSTITUTION-01/AUTHORITY-REVOCATION-PROCEDURE.md",
+      "meaning": "enrollment predicate only; construction alone does not close it",
+      "source_support": [
+        "recovered:artifacts/EVL-GOV-CONSTITUTION-01/AUTHORITY-REVOCATION-PROCEDURE.md",
+        "not-required:retroactive-current-reviewer-or-new-matrix"
+      ]
+    },
+    {
+      "classification": "PRIMITIVE_WOULD_CLOSE_ENROLLMENT",
+      "conditions": [
+        "primitive constitutionally accepted",
+        "eligible real reviewer independently evidenced",
+        "designation and enrollment/activation canonically effective",
+        "exact bootstrap/current scope satisfied"
+      ],
+      "dependency_id": "artifacts/EVL-GOV-CONSTITUTION-01A1/ACCEPTING-AUTHORITY-REGISTRY-ENTRY.json",
+      "meaning": "enrollment predicate only; construction alone does not close it",
+      "source_support": [
+        "recovered:artifacts/EVL-GOV-CONSTITUTION-01A1/ACCEPTING-AUTHORITY-REGISTRY-ENTRY.json",
+        "not-required:retroactive-current-reviewer-or-new-matrix"
+      ]
+    },
+    {
+      "classification": "PRIMITIVE_WOULD_CLOSE_ENROLLMENT",
+      "conditions": [
+        "primitive constitutionally accepted",
+        "eligible real reviewer independently evidenced",
+        "designation and enrollment/activation canonically effective",
+        "exact bootstrap/current scope satisfied"
+      ],
+      "dependency_id": "artifacts/EVL-GOV-CONSTITUTION-01A1/CONSTITUTION-COMMIT-BINDING.md",
+      "meaning": "enrollment predicate only; construction alone does not close it",
+      "source_support": [
+        "recovered:artifacts/EVL-GOV-CONSTITUTION-01A1/CONSTITUTION-COMMIT-BINDING.md",
+        "not-required:retroactive-current-reviewer-or-new-matrix"
+      ]
+    },
+    {
+      "classification": "PRIMITIVE_WOULD_CLOSE_ENROLLMENT",
+      "conditions": [
+        "primitive constitutionally accepted",
+        "eligible real reviewer independently evidenced",
+        "designation and enrollment/activation canonically effective",
+        "exact bootstrap/current scope satisfied"
+      ],
+      "dependency_id": "artifacts/EVL-GOV-CONSTITUTION-01A1/FOUNDER-IDENTITY-CONTINUITY.json",
+      "meaning": "enrollment predicate only; construction alone does not close it",
+      "source_support": [
+        "recovered:artifacts/EVL-GOV-CONSTITUTION-01A1/FOUNDER-IDENTITY-CONTINUITY.json",
+        "not-required:retroactive-current-reviewer-or-new-matrix"
+      ]
+    },
+    {
+      "classification": "PRIMITIVE_WOULD_CLOSE_ENROLLMENT",
+      "conditions": [
+        "primitive constitutionally accepted",
+        "eligible real reviewer independently evidenced",
+        "designation and enrollment/activation canonically effective",
+        "exact bootstrap/current scope satisfied"
+      ],
+      "dependency_id": "artifacts/EVL-GOV-CONSTITUTION-01A1/FOUNDING-AUTHENTICATION-MODEL.md",
+      "meaning": "enrollment predicate only; construction alone does not close it",
+      "source_support": [
+        "recovered:artifacts/EVL-GOV-CONSTITUTION-01A1/FOUNDING-AUTHENTICATION-MODEL.md",
+        "not-required:retroactive-current-reviewer-or-new-matrix"
+      ]
+    },
+    {
+      "classification": "PRIMITIVE_WOULD_CLOSE_ENROLLMENT",
+      "conditions": [
+        "primitive constitutionally accepted",
+        "eligible real reviewer independently evidenced",
+        "designation and enrollment/activation canonically effective",
+        "exact bootstrap/current scope satisfied"
+      ],
+      "dependency_id": "artifacts/EVL-GOV-CONSTITUTION-01A1/FOUNDING-AUTHORITY-BASIS.md",
+      "meaning": "enrollment predicate only; construction alone does not close it",
+      "source_support": [
+        "recovered:artifacts/EVL-GOV-CONSTITUTION-01A1/FOUNDING-AUTHORITY-BASIS.md",
+        "not-required:retroactive-current-reviewer-or-new-matrix"
+      ]
+    },
+    {
+      "classification": "PRIMITIVE_WOULD_CLOSE_ENROLLMENT",
+      "conditions": [
+        "primitive constitutionally accepted",
+        "eligible real reviewer independently evidenced",
+        "designation and enrollment/activation canonically effective",
+        "exact bootstrap/current scope satisfied"
+      ],
+      "dependency_id": "artifacts/EVL-GOV-CONSTITUTION-01A1/FOUNDING-CONSTITUTION-PAYLOAD.json",
+      "meaning": "enrollment predicate only; construction alone does not close it",
+      "source_support": [
+        "recovered:artifacts/EVL-GOV-CONSTITUTION-01A1/FOUNDING-CONSTITUTION-PAYLOAD.json",
+        "not-required:retroactive-current-reviewer-or-new-matrix"
+      ]
+    },
+    {
+      "classification": "PRIMITIVE_WOULD_CLOSE_ENROLLMENT",
+      "conditions": [
+        "primitive constitutionally accepted",
+        "eligible real reviewer independently evidenced",
+        "designation and enrollment/activation canonically effective",
+        "exact bootstrap/current scope satisfied"
+      ],
+      "dependency_id": "artifacts/EVL-GOV-CONSTITUTION-01A1/FOUNDING-CONSTITUTION-SIGNATURE.json",
+      "meaning": "enrollment predicate only; construction alone does not close it",
+      "source_support": [
+        "recovered:artifacts/EVL-GOV-CONSTITUTION-01A1/FOUNDING-CONSTITUTION-SIGNATURE.json",
+        "not-required:retroactive-current-reviewer-or-new-matrix"
+      ]
+    },
+    {
+      "classification": "PRIMITIVE_WOULD_CLOSE_ENROLLMENT",
+      "conditions": [
+        "primitive constitutionally accepted",
+        "eligible real reviewer independently evidenced",
+        "designation and enrollment/activation canonically effective",
+        "exact bootstrap/current scope satisfied"
+      ],
+      "dependency_id": "artifacts/EVL-GOV-CONSTITUTION-01A1/FOUNDING-DECISION-INTAKE.json",
+      "meaning": "enrollment predicate only; construction alone does not close it",
+      "source_support": [
+        "recovered:artifacts/EVL-GOV-CONSTITUTION-01A1/FOUNDING-DECISION-INTAKE.json",
+        "not-required:retroactive-current-reviewer-or-new-matrix"
+      ]
+    },
+    {
+      "classification": "PRIMITIVE_WOULD_CLOSE_ENROLLMENT",
+      "conditions": [
+        "primitive constitutionally accepted",
+        "eligible real reviewer independently evidenced",
+        "designation and enrollment/activation canonically effective",
+        "exact bootstrap/current scope satisfied"
+      ],
+      "dependency_id": "artifacts/EVL-GOV-CONSTITUTION-01A1/GOVERNANCE-ROOT-ACTIVATION.json",
+      "meaning": "enrollment predicate only; construction alone does not close it",
+      "source_support": [
+        "recovered:artifacts/EVL-GOV-CONSTITUTION-01A1/GOVERNANCE-ROOT-ACTIVATION.json",
+        "not-required:retroactive-current-reviewer-or-new-matrix"
+      ]
+    },
+    {
+      "classification": "PRIMITIVE_WOULD_CLOSE_ENROLLMENT",
+      "conditions": [
+        "primitive constitutionally accepted",
+        "eligible real reviewer independently evidenced",
+        "designation and enrollment/activation canonically effective",
+        "exact bootstrap/current scope satisfied"
+      ],
+      "dependency_id": "artifacts/EVL-GOV-CONSTITUTION-01A1/GOVERNANCE-ROOT-REGISTRY-ENTRY.json",
+      "meaning": "enrollment predicate only; construction alone does not close it",
+      "source_support": [
+        "recovered:artifacts/EVL-GOV-CONSTITUTION-01A1/GOVERNANCE-ROOT-REGISTRY-ENTRY.json",
+        "not-required:retroactive-current-reviewer-or-new-matrix"
+      ]
+    },
+    {
+      "classification": "PRIMITIVE_WOULD_CLOSE_ENROLLMENT",
+      "conditions": [
+        "primitive constitutionally accepted",
+        "eligible real reviewer independently evidenced",
+        "designation and enrollment/activation canonically effective",
+        "exact bootstrap/current scope satisfied"
+      ],
+      "dependency_id": "artifacts/EVL-GOV-CONSTITUTION-01A1/HISTORICAL-AUTHORITY-LINEAGE.json",
+      "meaning": "enrollment predicate only; construction alone does not close it",
+      "source_support": [
+        "recovered:artifacts/EVL-GOV-CONSTITUTION-01A1/HISTORICAL-AUTHORITY-LINEAGE.json",
+        "not-required:retroactive-current-reviewer-or-new-matrix"
+      ]
+    },
+    {
+      "classification": "PRIMITIVE_WOULD_CLOSE_ENROLLMENT",
+      "conditions": [
+        "primitive constitutionally accepted",
+        "eligible real reviewer independently evidenced",
+        "designation and enrollment/activation canonically effective",
+        "exact bootstrap/current scope satisfied"
+      ],
+      "dependency_id": "artifacts/EVL-GOV-CONSTITUTION-01A1/INITIAL-ACCEPTING-AUTHORITY-DELEGATION.json",
+      "meaning": "enrollment predicate only; construction alone does not close it",
+      "source_support": [
+        "recovered:artifacts/EVL-GOV-CONSTITUTION-01A1/INITIAL-ACCEPTING-AUTHORITY-DELEGATION.json",
+        "not-required:retroactive-current-reviewer-or-new-matrix"
+      ]
+    },
+    {
+      "classification": "PRIMITIVE_WOULD_CLOSE_ENROLLMENT",
+      "conditions": [
+        "primitive constitutionally accepted",
+        "eligible real reviewer independently evidenced",
+        "designation and enrollment/activation canonically effective",
+        "exact bootstrap/current scope satisfied"
+      ],
+      "dependency_id": "artifacts/EVL-GOV-CONSTITUTION-01A1/KEY-SEPARATION-POLICY.md",
+      "meaning": "enrollment predicate only; construction alone does not close it",
+      "source_support": [
+        "recovered:artifacts/EVL-GOV-CONSTITUTION-01A1/KEY-SEPARATION-POLICY.md",
+        "not-required:retroactive-current-reviewer-or-new-matrix"
+      ]
+    },
+    {
+      "classification": "PRIMITIVE_WOULD_CLOSE_ENROLLMENT",
+      "conditions": [
+        "primitive constitutionally accepted",
+        "eligible real reviewer independently evidenced",
+        "designation and enrollment/activation canonically effective",
+        "exact bootstrap/current scope satisfied"
+      ],
+      "dependency_id": "artifacts/EVL-GOV-CONSTITUTION-01A1/NORMATIVE-EFFECT.json",
+      "meaning": "enrollment predicate only; construction alone does not close it",
+      "source_support": [
+        "recovered:artifacts/EVL-GOV-CONSTITUTION-01A1/NORMATIVE-EFFECT.json",
+        "not-required:retroactive-current-reviewer-or-new-matrix"
+      ]
+    },
+    {
+      "classification": "PRIMITIVE_WOULD_CLOSE_ENROLLMENT",
+      "conditions": [
+        "primitive constitutionally accepted",
+        "eligible real reviewer independently evidenced",
+        "designation and enrollment/activation canonically effective",
+        "exact bootstrap/current scope satisfied"
+      ],
+      "dependency_id": "artifacts/EVL-GOV-CONSTITUTION-01A1/TWO-KEY-ACTIVATION.json",
+      "meaning": "enrollment predicate only; construction alone does not close it",
+      "source_support": [
+        "recovered:artifacts/EVL-GOV-CONSTITUTION-01A1/TWO-KEY-ACTIVATION.json",
+        "not-required:retroactive-current-reviewer-or-new-matrix"
+      ]
+    },
+    {
+      "classification": "PRIMITIVE_WOULD_CLOSE_ENROLLMENT",
+      "conditions": [
+        "primitive constitutionally accepted",
+        "eligible real reviewer independently evidenced",
+        "designation and enrollment/activation canonically effective",
+        "exact bootstrap/current scope satisfied"
+      ],
+      "dependency_id": "artifacts/GOVERNANCE-AUTHORITY-REGISTRY-01A1/A3-A4-A1-REVALIDATION.json",
+      "meaning": "enrollment predicate only; construction alone does not close it",
+      "source_support": [
+        "recovered:artifacts/GOVERNANCE-AUTHORITY-REGISTRY-01A1/A3-A4-A1-REVALIDATION.json",
+        "not-required:retroactive-current-reviewer-or-new-matrix"
+      ]
+    },
+    {
+      "classification": "PRIMITIVE_WOULD_CLOSE_ENROLLMENT",
+      "conditions": [
+        "primitive constitutionally accepted",
+        "eligible real reviewer independently evidenced",
+        "designation and enrollment/activation canonically effective",
+        "exact bootstrap/current scope satisfied"
+      ],
+      "dependency_id": "artifacts/GOVERNANCE-AUTHORITY-REGISTRY-01A1/ALTERNATE-KEY-REGRESSION.json",
+      "meaning": "enrollment predicate only; construction alone does not close it",
+      "source_support": [
+        "recovered:artifacts/GOVERNANCE-AUTHORITY-REGISTRY-01A1/ALTERNATE-KEY-REGRESSION.json",
+        "not-required:retroactive-current-reviewer-or-new-matrix"
+      ]
+    },
+    {
+      "classification": "PRIMITIVE_WOULD_CLOSE_ENROLLMENT",
+      "conditions": [
+        "primitive constitutionally accepted",
+        "eligible real reviewer independently evidenced",
+        "designation and enrollment/activation canonically effective",
+        "exact bootstrap/current scope satisfied"
+      ],
+      "dependency_id": "artifacts/GOVERNANCE-AUTHORITY-REGISTRY-01A1/DELEGATION-VERIFY.json",
+      "meaning": "enrollment predicate only; construction alone does not close it",
+      "source_support": [
+        "recovered:artifacts/GOVERNANCE-AUTHORITY-REGISTRY-01A1/DELEGATION-VERIFY.json",
+        "not-required:retroactive-current-reviewer-or-new-matrix"
+      ]
+    },
+    {
+      "classification": "PRIMITIVE_WOULD_CLOSE_ENROLLMENT",
+      "conditions": [
+        "primitive constitutionally accepted",
+        "eligible real reviewer independently evidenced",
+        "designation and enrollment/activation canonically effective",
+        "exact bootstrap/current scope satisfied"
+      ],
+      "dependency_id": "artifacts/GOVERNANCE-AUTHORITY-REGISTRY-01A1/FORGED-DOWNSTREAM-CHAIN.json",
+      "meaning": "enrollment predicate only; construction alone does not close it",
+      "source_support": [
+        "recovered:artifacts/GOVERNANCE-AUTHORITY-REGISTRY-01A1/FORGED-DOWNSTREAM-CHAIN.json",
+        "not-required:retroactive-current-reviewer-or-new-matrix"
+      ]
+    },
+    {
+      "classification": "PRIMITIVE_WOULD_CLOSE_ENROLLMENT",
+      "conditions": [
+        "primitive constitutionally accepted",
+        "eligible real reviewer independently evidenced",
+        "designation and enrollment/activation canonically effective",
+        "exact bootstrap/current scope satisfied"
+      ],
+      "dependency_id": "artifacts/GOVERNANCE-AUTHORITY-REGISTRY-01A1/FRESH-HTTPS-RETRIEVAL.json",
+      "meaning": "enrollment predicate only; construction alone does not close it",
+      "source_support": [
+        "recovered:artifacts/GOVERNANCE-AUTHORITY-REGISTRY-01A1/FRESH-HTTPS-RETRIEVAL.json",
+        "not-required:retroactive-current-reviewer-or-new-matrix"
+      ]
+    },
+    {
+      "classification": "PRIMITIVE_WOULD_CLOSE_ENROLLMENT",
+      "conditions": [
+        "primitive constitutionally accepted",
+        "eligible real reviewer independently evidenced",
+        "designation and enrollment/activation canonically effective",
+        "exact bootstrap/current scope satisfied"
+      ],
+      "dependency_id": "artifacts/GOVERNANCE-AUTHORITY-REGISTRY-01A1/HISTORICAL-PRESERVATION.json",
+      "meaning": "enrollment predicate only; construction alone does not close it",
+      "source_support": [
+        "recovered:artifacts/GOVERNANCE-AUTHORITY-REGISTRY-01A1/HISTORICAL-PRESERVATION.json",
+        "not-required:retroactive-current-reviewer-or-new-matrix"
+      ]
+    },
+    {
+      "classification": "PRIMITIVE_WOULD_CLOSE_ENROLLMENT",
+      "conditions": [
+        "primitive constitutionally accepted",
+        "eligible real reviewer independently evidenced",
+        "designation and enrollment/activation canonically effective",
+        "exact bootstrap/current scope satisfied"
+      ],
+      "dependency_id": "artifacts/GOVERNANCE-AUTHORITY-REGISTRY-01A1/LEAST-AUTHORITY.json",
+      "meaning": "enrollment predicate only; construction alone does not close it",
+      "source_support": [
+        "recovered:artifacts/GOVERNANCE-AUTHORITY-REGISTRY-01A1/LEAST-AUTHORITY.json",
+        "not-required:retroactive-current-reviewer-or-new-matrix"
+      ]
+    },
+    {
+      "classification": "PRIMITIVE_WOULD_CLOSE_ENROLLMENT",
+      "conditions": [
+        "primitive constitutionally accepted",
+        "eligible real reviewer independently evidenced",
+        "designation and enrollment/activation canonically effective",
+        "exact bootstrap/current scope satisfied"
+      ],
+      "dependency_id": "artifacts/GOVERNANCE-AUTHORITY-REGISTRY-01A1/PRODUCTION-REGISTRY.json",
+      "meaning": "enrollment predicate only; construction alone does not close it",
+      "source_support": [
+        "recovered:artifacts/GOVERNANCE-AUTHORITY-REGISTRY-01A1/PRODUCTION-REGISTRY.json",
+        "not-required:retroactive-current-reviewer-or-new-matrix"
+      ]
+    },
+    {
+      "classification": "PRIMITIVE_WOULD_CLOSE_ENROLLMENT",
+      "conditions": [
+        "primitive constitutionally accepted",
+        "eligible real reviewer independently evidenced",
+        "designation and enrollment/activation canonically effective",
+        "exact bootstrap/current scope satisfied"
+      ],
+      "dependency_id": "artifacts/GOVERNANCE-AUTHORITY-REGISTRY-01A1/PUBLICATION.json",
+      "meaning": "enrollment predicate only; construction alone does not close it",
+      "source_support": [
+        "recovered:artifacts/GOVERNANCE-AUTHORITY-REGISTRY-01A1/PUBLICATION.json",
+        "not-required:retroactive-current-reviewer-or-new-matrix"
+      ]
+    },
+    {
+      "classification": "PRIMITIVE_WOULD_CLOSE_ENROLLMENT",
+      "conditions": [
+        "primitive constitutionally accepted",
+        "eligible real reviewer independently evidenced",
+        "designation and enrollment/activation canonically effective",
+        "exact bootstrap/current scope satisfied"
+      ],
+      "dependency_id": "artifacts/GOVERNANCE-AUTHORITY-REGISTRY-01A1/QUALIFICATION-RESULT.json",
+      "meaning": "enrollment predicate only; construction alone does not close it",
+      "source_support": [
+        "recovered:artifacts/GOVERNANCE-AUTHORITY-REGISTRY-01A1/QUALIFICATION-RESULT.json",
+        "not-required:retroactive-current-reviewer-or-new-matrix"
+      ]
+    },
+    {
+      "classification": "PRIMITIVE_WOULD_CLOSE_ENROLLMENT",
+      "conditions": [
+        "primitive constitutionally accepted",
+        "eligible real reviewer independently evidenced",
+        "designation and enrollment/activation canonically effective",
+        "exact bootstrap/current scope satisfied"
+      ],
+      "dependency_id": "artifacts/GOVERNANCE-AUTHORITY-REGISTRY-01A1/ROOT-SIGNATURE-VERIFY.json",
+      "meaning": "enrollment predicate only; construction alone does not close it",
+      "source_support": [
+        "recovered:artifacts/GOVERNANCE-AUTHORITY-REGISTRY-01A1/ROOT-SIGNATURE-VERIFY.json",
+        "not-required:retroactive-current-reviewer-or-new-matrix"
+      ]
+    },
+    {
+      "classification": "PRIMITIVE_WOULD_CLOSE_ENROLLMENT",
+      "conditions": [
+        "primitive constitutionally accepted",
+        "eligible real reviewer independently evidenced",
+        "designation and enrollment/activation canonically effective",
+        "exact bootstrap/current scope satisfied"
+      ],
+      "dependency_id": "governance/authority-delegations/integrated-successor-candidate-formation-issuance/FORMATION-ISSUANCE-DELEGATION-SIGNATURE-PREIMAGE.bin.minisig",
+      "meaning": "enrollment predicate only; construction alone does not close it",
+      "source_support": [
+        "recovered:governance/authority-delegations/integrated-successor-candidate-formation-issuance/FORMATION-ISSUANCE-DELEGATION-SIGNATURE-PREIMAGE.bin.minisig",
+        "not-required:retroactive-current-reviewer-or-new-matrix"
+      ]
+    },
+    {
+      "classification": "PRIMITIVE_WOULD_CLOSE_ENROLLMENT",
+      "conditions": [
+        "primitive constitutionally accepted",
+        "eligible real reviewer independently evidenced",
+        "designation and enrollment/activation canonically effective",
+        "exact bootstrap/current scope satisfied"
+      ],
+      "dependency_id": "governance/authority-delegations/integrated-successor-candidate-formation-issuance/SEQUENCE-17-DELEGATION-SIGNATURE-PREIMAGE.bin.minisig",
+      "meaning": "enrollment predicate only; construction alone does not close it",
+      "source_support": [
+        "recovered:governance/authority-delegations/integrated-successor-candidate-formation-issuance/SEQUENCE-17-DELEGATION-SIGNATURE-PREIMAGE.bin.minisig",
+        "not-required:retroactive-current-reviewer-or-new-matrix"
+      ]
+    },
+    {
+      "classification": "PRIMITIVE_WOULD_CLOSE_ENROLLMENT",
+      "conditions": [
+        "primitive constitutionally accepted",
+        "eligible real reviewer independently evidenced",
+        "designation and enrollment/activation canonically effective",
+        "exact bootstrap/current scope satisfied"
+      ],
+      "dependency_id": "governance/authority-delegations/integrated-successor-candidate-formation-issuance/SEQUENCE-18-DELEGATION-SIGNATURE-PREIMAGE.bin.minisig",
+      "meaning": "enrollment predicate only; construction alone does not close it",
+      "source_support": [
+        "recovered:governance/authority-delegations/integrated-successor-candidate-formation-issuance/SEQUENCE-18-DELEGATION-SIGNATURE-PREIMAGE.bin.minisig",
+        "not-required:retroactive-current-reviewer-or-new-matrix"
+      ]
+    },
+    {
+      "classification": "PRIMITIVE_WOULD_CLOSE_ENROLLMENT",
+      "conditions": [
+        "primitive constitutionally accepted",
+        "eligible real reviewer independently evidenced",
+        "designation and enrollment/activation canonically effective",
+        "exact bootstrap/current scope satisfied"
+      ],
+      "dependency_id": "governance/authority-delegations/integrated-successor-candidate-formation-issuance/SEQUENCE-19-DELEGATION-SIGNATURE-PREIMAGE.bin.minisig",
+      "meaning": "enrollment predicate only; construction alone does not close it",
+      "source_support": [
+        "recovered:governance/authority-delegations/integrated-successor-candidate-formation-issuance/SEQUENCE-19-DELEGATION-SIGNATURE-PREIMAGE.bin.minisig",
+        "not-required:retroactive-current-reviewer-or-new-matrix"
+      ]
+    },
+    {
+      "classification": "PRIMITIVE_WOULD_CLOSE_ENROLLMENT",
+      "conditions": [
+        "primitive constitutionally accepted",
+        "eligible real reviewer independently evidenced",
+        "designation and enrollment/activation canonically effective",
+        "exact bootstrap/current scope satisfied"
+      ],
+      "dependency_id": "governance/authority-registry/GOVERNANCE-AUTHORITY-REGISTRY-01A1/ACCEPTANCE-DECISION.json",
+      "meaning": "enrollment predicate only; construction alone does not close it",
+      "source_support": [
+        "recovered:governance/authority-registry/GOVERNANCE-AUTHORITY-REGISTRY-01A1/ACCEPTANCE-DECISION.json",
+        "not-required:retroactive-current-reviewer-or-new-matrix"
+      ]
+    },
+    {
+      "classification": "PRIMITIVE_WOULD_CLOSE_ENROLLMENT",
+      "conditions": [
+        "primitive constitutionally accepted",
+        "eligible real reviewer independently evidenced",
+        "designation and enrollment/activation canonically effective",
+        "exact bootstrap/current scope satisfied"
+      ],
+      "dependency_id": "governance/authority-registry/GOVERNANCE-AUTHORITY-REGISTRY-01A1/AUTHORITY-REGISTRATION-SUBJECT.json",
+      "meaning": "enrollment predicate only; construction alone does not close it",
+      "source_support": [
+        "recovered:governance/authority-registry/GOVERNANCE-AUTHORITY-REGISTRY-01A1/AUTHORITY-REGISTRATION-SUBJECT.json",
+        "not-required:retroactive-current-reviewer-or-new-matrix"
+      ]
+    },
+    {
+      "classification": "PRIMITIVE_WOULD_CLOSE_ENROLLMENT",
+      "conditions": [
+        "primitive constitutionally accepted",
+        "eligible real reviewer independently evidenced",
+        "designation and enrollment/activation canonically effective",
+        "exact bootstrap/current scope satisfied"
+      ],
+      "dependency_id": "governance/authority-registry/GOVERNANCE-AUTHORITY-REGISTRY-01A1/AUTHORITY-REGISTRATION-SUBJECT.json.minisig",
+      "meaning": "enrollment predicate only; construction alone does not close it",
+      "source_support": [
+        "recovered:governance/authority-registry/GOVERNANCE-AUTHORITY-REGISTRY-01A1/AUTHORITY-REGISTRATION-SUBJECT.json.minisig",
+        "not-required:retroactive-current-reviewer-or-new-matrix"
+      ]
+    },
+    {
+      "classification": "PRIMITIVE_WOULD_CLOSE_ENROLLMENT",
+      "conditions": [
+        "primitive constitutionally accepted",
+        "eligible real reviewer independently evidenced",
+        "designation and enrollment/activation canonically effective",
+        "exact bootstrap/current scope satisfied"
+      ],
+      "dependency_id": "governance/authority-registry/GOVERNANCE-AUTHORITY-REGISTRY-01A1/AUTHORITY-REGISTRY.json",
+      "meaning": "enrollment predicate only; construction alone does not close it",
+      "source_support": [
+        "recovered:governance/authority-registry/GOVERNANCE-AUTHORITY-REGISTRY-01A1/AUTHORITY-REGISTRY.json",
+        "not-required:retroactive-current-reviewer-or-new-matrix"
+      ]
+    },
+    {
+      "classification": "PRIMITIVE_WOULD_CLOSE_ENROLLMENT",
+      "conditions": [
+        "primitive constitutionally accepted",
+        "eligible real reviewer independently evidenced",
+        "designation and enrollment/activation canonically effective",
+        "exact bootstrap/current scope satisfied"
+      ],
+      "dependency_id": "governance/authority-registry/GOVERNANCE-AUTHORITY-REGISTRY-01A1/README.md",
+      "meaning": "enrollment predicate only; construction alone does not close it",
+      "source_support": [
+        "recovered:governance/authority-registry/GOVERNANCE-AUTHORITY-REGISTRY-01A1/README.md",
+        "not-required:retroactive-current-reviewer-or-new-matrix"
+      ]
+    },
+    {
+      "classification": "PRIMITIVE_WOULD_CLOSE_ENROLLMENT",
+      "conditions": [
+        "primitive constitutionally accepted",
+        "eligible real reviewer independently evidenced",
+        "designation and enrollment/activation canonically effective",
+        "exact bootstrap/current scope satisfied"
+      ],
+      "dependency_id": "governance/constitution/EVERARCADE-STANDARDS-FOUNDING-CONSTITUTION.md",
+      "meaning": "enrollment predicate only; construction alone does not close it",
+      "source_support": [
+        "recovered:governance/constitution/EVERARCADE-STANDARDS-FOUNDING-CONSTITUTION.md",
+        "not-required:retroactive-current-reviewer-or-new-matrix"
+      ]
+    },
+    {
+      "classification": "PRIMITIVE_WOULD_CLOSE_ENROLLMENT",
+      "conditions": [
+        "primitive constitutionally accepted",
+        "eligible real reviewer independently evidenced",
+        "designation and enrollment/activation canonically effective",
+        "exact bootstrap/current scope satisfied"
+      ],
+      "dependency_id": "governance/constitution/constitution-record.json",
+      "meaning": "enrollment predicate only; construction alone does not close it",
+      "source_support": [
+        "recovered:governance/constitution/constitution-record.json",
+        "not-required:retroactive-current-reviewer-or-new-matrix"
+      ]
+    },
+    {
+      "classification": "PRIMITIVE_WOULD_CLOSE_ENROLLMENT",
+      "conditions": [
+        "primitive constitutionally accepted",
+        "eligible real reviewer independently evidenced",
+        "designation and enrollment/activation canonically effective",
+        "exact bootstrap/current scope satisfied"
+      ],
+      "dependency_id": "governance/constitution/founding-payload.json",
+      "meaning": "enrollment predicate only; construction alone does not close it",
+      "source_support": [
+        "recovered:governance/constitution/founding-payload.json",
+        "not-required:retroactive-current-reviewer-or-new-matrix"
+      ]
+    },
+    {
+      "classification": "PRIMITIVE_WOULD_CLOSE_ENROLLMENT",
+      "conditions": [
+        "primitive constitutionally accepted",
+        "eligible real reviewer independently evidenced",
+        "designation and enrollment/activation canonically effective",
+        "exact bootstrap/current scope satisfied"
+      ],
+      "dependency_id": "governance/constitution/founding-payload.json.minisig",
+      "meaning": "enrollment predicate only; construction alone does not close it",
+      "source_support": [
+        "recovered:governance/constitution/founding-payload.json.minisig",
+        "not-required:retroactive-current-reviewer-or-new-matrix"
+      ]
+    },
+    {
+      "classification": "PRIMITIVE_WOULD_CLOSE_ENROLLMENT",
+      "conditions": [
+        "primitive constitutionally accepted",
+        "eligible real reviewer independently evidenced",
+        "designation and enrollment/activation canonically effective",
+        "exact bootstrap/current scope satisfied"
+      ],
+      "dependency_id": "governance/identity-key-registry/ACTOR-IDENTITY-KEY-REGISTRY-01/ACTOR-IDENTITY-SEMANTICS.json",
+      "meaning": "enrollment predicate only; construction alone does not close it",
+      "source_support": [
+        "recovered:governance/identity-key-registry/ACTOR-IDENTITY-KEY-REGISTRY-01/ACTOR-IDENTITY-SEMANTICS.json",
+        "not-required:retroactive-current-reviewer-or-new-matrix"
+      ]
+    },
+    {
+      "classification": "PRIMITIVE_WOULD_CLOSE_ENROLLMENT",
+      "conditions": [
+        "primitive constitutionally accepted",
+        "eligible real reviewer independently evidenced",
+        "designation and enrollment/activation canonically effective",
+        "exact bootstrap/current scope satisfied"
+      ],
+      "dependency_id": "governance/identity-key-registry/ACTOR-IDENTITY-KEY-REGISTRY-01/IDENTITY-KEY-REGISTRY-ACTIVATION-PUBLICATION.json",
+      "meaning": "enrollment predicate only; construction alone does not close it",
+      "source_support": [
+        "recovered:governance/identity-key-registry/ACTOR-IDENTITY-KEY-REGISTRY-01/IDENTITY-KEY-REGISTRY-ACTIVATION-PUBLICATION.json",
+        "not-required:retroactive-current-reviewer-or-new-matrix"
+      ]
+    },
+    {
+      "classification": "PRIMITIVE_WOULD_CLOSE_ENROLLMENT",
+      "conditions": [
+        "primitive constitutionally accepted",
+        "eligible real reviewer independently evidenced",
+        "designation and enrollment/activation canonically effective",
+        "exact bootstrap/current scope satisfied"
+      ],
+      "dependency_id": "governance/identity-key-registry/ACTOR-IDENTITY-KEY-REGISTRY-01/IDENTITY-KEY-REGISTRY-ACTIVATION-PUBLICATION.json.minisig",
+      "meaning": "enrollment predicate only; construction alone does not close it",
+      "source_support": [
+        "recovered:governance/identity-key-registry/ACTOR-IDENTITY-KEY-REGISTRY-01/IDENTITY-KEY-REGISTRY-ACTIVATION-PUBLICATION.json.minisig",
+        "not-required:retroactive-current-reviewer-or-new-matrix"
+      ]
+    },
+    {
+      "classification": "PRIMITIVE_WOULD_CLOSE_ENROLLMENT",
+      "conditions": [
+        "primitive constitutionally accepted",
+        "eligible real reviewer independently evidenced",
+        "designation and enrollment/activation canonically effective",
+        "exact bootstrap/current scope satisfied"
+      ],
+      "dependency_id": "governance/identity-key-registry/ACTOR-IDENTITY-KEY-REGISTRY-01/IDENTITY-LIFECYCLE.json",
+      "meaning": "enrollment predicate only; construction alone does not close it",
+      "source_support": [
+        "recovered:governance/identity-key-registry/ACTOR-IDENTITY-KEY-REGISTRY-01/IDENTITY-LIFECYCLE.json",
+        "not-required:retroactive-current-reviewer-or-new-matrix"
+      ]
+    },
+    {
+      "classification": "PRIMITIVE_WOULD_CLOSE_ENROLLMENT",
+      "conditions": [
+        "primitive constitutionally accepted",
+        "eligible real reviewer independently evidenced",
+        "designation and enrollment/activation canonically effective",
+        "exact bootstrap/current scope satisfied"
+      ],
+      "dependency_id": "governance/identity-key-registry/ACTOR-IDENTITY-KEY-REGISTRY-01/IDENTITY-REGISTRY-VALIDATION.json",
+      "meaning": "enrollment predicate only; construction alone does not close it",
+      "source_support": [
+        "recovered:governance/identity-key-registry/ACTOR-IDENTITY-KEY-REGISTRY-01/IDENTITY-REGISTRY-VALIDATION.json",
+        "not-required:retroactive-current-reviewer-or-new-matrix"
+      ]
+    },
+    {
+      "classification": "PRIMITIVE_WOULD_CLOSE_ENROLLMENT",
+      "conditions": [
+        "primitive constitutionally accepted",
+        "eligible real reviewer independently evidenced",
+        "designation and enrollment/activation canonically effective",
+        "exact bootstrap/current scope satisfied"
+      ],
+      "dependency_id": "governance/identity-key-registry/ACTOR-IDENTITY-KEY-REGISTRY-01/KEY-LIFECYCLE.json",
+      "meaning": "enrollment predicate only; construction alone does not close it",
+      "source_support": [
+        "recovered:governance/identity-key-registry/ACTOR-IDENTITY-KEY-REGISTRY-01/KEY-LIFECYCLE.json",
+        "not-required:retroactive-current-reviewer-or-new-matrix"
+      ]
+    },
+    {
+      "classification": "PRIMITIVE_WOULD_CLOSE_ENROLLMENT",
+      "conditions": [
+        "primitive constitutionally accepted",
+        "eligible real reviewer independently evidenced",
+        "designation and enrollment/activation canonically effective",
+        "exact bootstrap/current scope satisfied"
+      ],
+      "dependency_id": "governance/identity-key-registry/ACTOR-IDENTITY-KEY-REGISTRY-01/VERIFICATION-KEY-SEMANTICS.json",
+      "meaning": "enrollment predicate only; construction alone does not close it",
+      "source_support": [
+        "recovered:governance/identity-key-registry/ACTOR-IDENTITY-KEY-REGISTRY-01/VERIFICATION-KEY-SEMANTICS.json",
+        "not-required:retroactive-current-reviewer-or-new-matrix"
+      ]
+    },
+    {
+      "classification": "PRIMITIVE_WOULD_CLOSE_ENROLLMENT",
+      "conditions": [
+        "primitive constitutionally accepted",
+        "eligible real reviewer independently evidenced",
+        "designation and enrollment/activation canonically effective",
+        "exact bootstrap/current scope satisfied"
+      ],
+      "dependency_id": "governance/identity-key-registry/ROOT-NEUTRAL-IDENTITY-KEY-MIGRATION-01/GOVERNANCE-ROOT-KEY-CONTROL-CHALLENGE.txt",
+      "meaning": "enrollment predicate only; construction alone does not close it",
+      "source_support": [
+        "recovered:governance/identity-key-registry/ROOT-NEUTRAL-IDENTITY-KEY-MIGRATION-01/GOVERNANCE-ROOT-KEY-CONTROL-CHALLENGE.txt",
+        "not-required:retroactive-current-reviewer-or-new-matrix"
+      ]
+    },
+    {
+      "classification": "PRIMITIVE_WOULD_CLOSE_ENROLLMENT",
+      "conditions": [
+        "primitive constitutionally accepted",
+        "eligible real reviewer independently evidenced",
+        "designation and enrollment/activation canonically effective",
+        "exact bootstrap/current scope satisfied"
+      ],
+      "dependency_id": "governance/identity-key-registry/ROOT-NEUTRAL-IDENTITY-KEY-MIGRATION-01/GOVERNANCE-ROOT-KEY-CONTROL-CHALLENGE.txt.minisig",
+      "meaning": "enrollment predicate only; construction alone does not close it",
+      "source_support": [
+        "recovered:governance/identity-key-registry/ROOT-NEUTRAL-IDENTITY-KEY-MIGRATION-01/GOVERNANCE-ROOT-KEY-CONTROL-CHALLENGE.txt.minisig",
+        "not-required:retroactive-current-reviewer-or-new-matrix"
+      ]
+    },
+    {
+      "classification": "PRIMITIVE_WOULD_CLOSE_ENROLLMENT",
+      "conditions": [
+        "primitive constitutionally accepted",
+        "eligible real reviewer independently evidenced",
+        "designation and enrollment/activation canonically effective",
+        "exact bootstrap/current scope satisfied"
+      ],
+      "dependency_id": "governance/identity-key-registry/ROOT-NEUTRAL-IDENTITY-KEY-MIGRATION-01/GOVERNANCE-ROOT-KEY-CONTROL-PROOF.json",
+      "meaning": "enrollment predicate only; construction alone does not close it",
+      "source_support": [
+        "recovered:governance/identity-key-registry/ROOT-NEUTRAL-IDENTITY-KEY-MIGRATION-01/GOVERNANCE-ROOT-KEY-CONTROL-PROOF.json",
+        "not-required:retroactive-current-reviewer-or-new-matrix"
+      ]
+    },
+    {
+      "classification": "PRIMITIVE_WOULD_CLOSE_ENROLLMENT",
+      "conditions": [
+        "primitive constitutionally accepted",
+        "eligible real reviewer independently evidenced",
+        "designation and enrollment/activation canonically effective",
+        "exact bootstrap/current scope satisfied"
+      ],
+      "dependency_id": "governance/identity-key-registry/ROOT-NEUTRAL-IDENTITY-KEY-MIGRATION-01/ROOT-NEUTRAL-IDENTITY-KEY-MIGRATION-PUBLICATION.json",
+      "meaning": "enrollment predicate only; construction alone does not close it",
+      "source_support": [
+        "recovered:governance/identity-key-registry/ROOT-NEUTRAL-IDENTITY-KEY-MIGRATION-01/ROOT-NEUTRAL-IDENTITY-KEY-MIGRATION-PUBLICATION.json",
+        "not-required:retroactive-current-reviewer-or-new-matrix"
+      ]
+    },
+    {
+      "classification": "PRIMITIVE_WOULD_CLOSE_ENROLLMENT",
+      "conditions": [
+        "primitive constitutionally accepted",
+        "eligible real reviewer independently evidenced",
+        "designation and enrollment/activation canonically effective",
+        "exact bootstrap/current scope satisfied"
+      ],
+      "dependency_id": "governance/identity-key-registry/ROOT-NEUTRAL-IDENTITY-KEY-MIGRATION-01/ROOT-NEUTRAL-IDENTITY-KEY-MIGRATION-PUBLICATION.json.minisig",
+      "meaning": "enrollment predicate only; construction alone does not close it",
+      "source_support": [
+        "recovered:governance/identity-key-registry/ROOT-NEUTRAL-IDENTITY-KEY-MIGRATION-01/ROOT-NEUTRAL-IDENTITY-KEY-MIGRATION-PUBLICATION.json.minisig",
+        "not-required:retroactive-current-reviewer-or-new-matrix"
+      ]
+    },
+    {
+      "classification": "PRIMITIVE_WOULD_CLOSE_ENROLLMENT",
+      "conditions": [
+        "primitive constitutionally accepted",
+        "eligible real reviewer independently evidenced",
+        "designation and enrollment/activation canonically effective",
+        "exact bootstrap/current scope satisfied"
+      ],
+      "dependency_id": "governance/identity-key-registry/actor-identities/everarcade-standards__governance-root-01.json",
+      "meaning": "enrollment predicate only; construction alone does not close it",
+      "source_support": [
+        "recovered:governance/identity-key-registry/actor-identities/everarcade-standards__governance-root-01.json",
+        "not-required:retroactive-current-reviewer-or-new-matrix"
+      ]
+    },
+    {
+      "classification": "PRIMITIVE_WOULD_CLOSE_ENROLLMENT",
+      "conditions": [
+        "primitive constitutionally accepted",
+        "eligible real reviewer independently evidenced",
+        "designation and enrollment/activation canonically effective",
+        "exact bootstrap/current scope satisfied"
+      ],
+      "dependency_id": "governance/identity-key-registry/actor-identities/world.evr__integrated-successor-candidate-formation-executor-01.json",
+      "meaning": "enrollment predicate only; construction alone does not close it",
+      "source_support": [
+        "recovered:governance/identity-key-registry/actor-identities/world.evr__integrated-successor-candidate-formation-executor-01.json",
+        "not-required:retroactive-current-reviewer-or-new-matrix"
+      ]
+    },
+    {
+      "classification": "PRIMITIVE_WOULD_CLOSE_ENROLLMENT",
+      "conditions": [
+        "primitive constitutionally accepted",
+        "eligible real reviewer independently evidenced",
+        "designation and enrollment/activation canonically effective",
+        "exact bootstrap/current scope satisfied"
+      ],
+      "dependency_id": "governance/identity-key-registry/actor-identities/world.evr__integrated-successor-candidate-formation-issuer-01.json",
+      "meaning": "enrollment predicate only; construction alone does not close it",
+      "source_support": [
+        "recovered:governance/identity-key-registry/actor-identities/world.evr__integrated-successor-candidate-formation-issuer-01.json",
+        "not-required:retroactive-current-reviewer-or-new-matrix"
+      ]
+    },
+    {
+      "classification": "PRIMITIVE_WOULD_CLOSE_ENROLLMENT",
+      "conditions": [
+        "primitive constitutionally accepted",
+        "eligible real reviewer independently evidenced",
+        "designation and enrollment/activation canonically effective",
+        "exact bootstrap/current scope satisfied"
+      ],
+      "dependency_id": "governance/identity-key-registry/key-control-proofs/792d111c9edde40ef820b525ec2465ea139cda1f3a7d6d04d9561a3ca9029489/CANDIDATE-FORMATION-EXECUTOR-KEY-CONTROL-CHALLENGE.txt",
+      "meaning": "enrollment predicate only; construction alone does not close it",
+      "source_support": [
+        "recovered:governance/identity-key-registry/key-control-proofs/792d111c9edde40ef820b525ec2465ea139cda1f3a7d6d04d9561a3ca9029489/CANDIDATE-FORMATION-EXECUTOR-KEY-CONTROL-CHALLENGE.txt",
+        "not-required:retroactive-current-reviewer-or-new-matrix"
+      ]
+    },
+    {
+      "classification": "PRIMITIVE_WOULD_CLOSE_ENROLLMENT",
+      "conditions": [
+        "primitive constitutionally accepted",
+        "eligible real reviewer independently evidenced",
+        "designation and enrollment/activation canonically effective",
+        "exact bootstrap/current scope satisfied"
+      ],
+      "dependency_id": "governance/identity-key-registry/key-control-proofs/792d111c9edde40ef820b525ec2465ea139cda1f3a7d6d04d9561a3ca9029489/CANDIDATE-FORMATION-EXECUTOR-KEY-CONTROL-CHALLENGE.txt.minisig",
+      "meaning": "enrollment predicate only; construction alone does not close it",
+      "source_support": [
+        "recovered:governance/identity-key-registry/key-control-proofs/792d111c9edde40ef820b525ec2465ea139cda1f3a7d6d04d9561a3ca9029489/CANDIDATE-FORMATION-EXECUTOR-KEY-CONTROL-CHALLENGE.txt.minisig",
+        "not-required:retroactive-current-reviewer-or-new-matrix"
+      ]
+    },
+    {
+      "classification": "PRIMITIVE_WOULD_CLOSE_ENROLLMENT",
+      "conditions": [
+        "primitive constitutionally accepted",
+        "eligible real reviewer independently evidenced",
+        "designation and enrollment/activation canonically effective",
+        "exact bootstrap/current scope satisfied"
+      ],
+      "dependency_id": "governance/identity-key-registry/key-control-proofs/a800cd6ab0ffa1a29b79d8435402c16f4c69766fdd5b5265dc8d5d14c3800505/DELEGATE-KEY-CONTROL-CHALLENGE.txt",
+      "meaning": "enrollment predicate only; construction alone does not close it",
+      "source_support": [
+        "recovered:governance/identity-key-registry/key-control-proofs/a800cd6ab0ffa1a29b79d8435402c16f4c69766fdd5b5265dc8d5d14c3800505/DELEGATE-KEY-CONTROL-CHALLENGE.txt",
+        "not-required:retroactive-current-reviewer-or-new-matrix"
+      ]
+    },
+    {
+      "classification": "PRIMITIVE_WOULD_CLOSE_ENROLLMENT",
+      "conditions": [
+        "primitive constitutionally accepted",
+        "eligible real reviewer independently evidenced",
+        "designation and enrollment/activation canonically effective",
+        "exact bootstrap/current scope satisfied"
+      ],
+      "dependency_id": "governance/identity-key-registry/key-control-proofs/a800cd6ab0ffa1a29b79d8435402c16f4c69766fdd5b5265dc8d5d14c3800505/DELEGATE-KEY-CONTROL-CHALLENGE.txt.minisig",
+      "meaning": "enrollment predicate only; construction alone does not close it",
+      "source_support": [
+        "recovered:governance/identity-key-registry/key-control-proofs/a800cd6ab0ffa1a29b79d8435402c16f4c69766fdd5b5265dc8d5d14c3800505/DELEGATE-KEY-CONTROL-CHALLENGE.txt.minisig",
+        "not-required:retroactive-current-reviewer-or-new-matrix"
+      ]
+    },
+    {
+      "classification": "PRIMITIVE_WOULD_CLOSE_ENROLLMENT",
+      "conditions": [
+        "primitive constitutionally accepted",
+        "eligible real reviewer independently evidenced",
+        "designation and enrollment/activation canonically effective",
+        "exact bootstrap/current scope satisfied"
+      ],
+      "dependency_id": "governance/integrated-successor/CANDIDATE-38B4AC8B-FULL-QUALIFICATION-01/QUALIFICATION-VERDICT.json",
+      "meaning": "enrollment predicate only; construction alone does not close it",
+      "source_support": [
+        "recovered:governance/integrated-successor/CANDIDATE-38B4AC8B-FULL-QUALIFICATION-01/QUALIFICATION-VERDICT.json",
+        "not-required:retroactive-current-reviewer-or-new-matrix"
+      ]
+    },
+    {
+      "classification": "PRIMITIVE_WOULD_CLOSE_ENROLLMENT",
+      "conditions": [
+        "primitive constitutionally accepted",
+        "eligible real reviewer independently evidenced",
+        "designation and enrollment/activation canonically effective",
+        "exact bootstrap/current scope satisfied"
+      ],
+      "dependency_id": "governance/integrated-successor/CANDIDATE-38B4AC8B-FULL-QUALIFICATION-01/TASK-RESULT.json",
+      "meaning": "enrollment predicate only; construction alone does not close it",
+      "source_support": [
+        "recovered:governance/integrated-successor/CANDIDATE-38B4AC8B-FULL-QUALIFICATION-01/TASK-RESULT.json",
+        "not-required:retroactive-current-reviewer-or-new-matrix"
+      ]
+    },
+    {
+      "classification": "PRIMITIVE_WOULD_CLOSE_ENROLLMENT",
+      "conditions": [
+        "primitive constitutionally accepted",
+        "eligible real reviewer independently evidenced",
+        "designation and enrollment/activation canonically effective",
+        "exact bootstrap/current scope satisfied"
+      ],
+      "dependency_id": "governance/integrated-successor/CANDIDATE-38B4AC8B-RELEASE-ATTESTATION-REV9-01/CANDIDATE-38B4AC8B-RELEASE-ATTESTATION-REV9-SIGNATURE-PREIMAGE.bin.minisig",
+      "meaning": "enrollment predicate only; construction alone does not close it",
+      "source_support": [
+        "recovered:governance/integrated-successor/CANDIDATE-38B4AC8B-RELEASE-ATTESTATION-REV9-01/CANDIDATE-38B4AC8B-RELEASE-ATTESTATION-REV9-SIGNATURE-PREIMAGE.bin.minisig",
+        "not-required:retroactive-current-reviewer-or-new-matrix"
+      ]
+    },
+    {
+      "classification": "PRIMITIVE_WOULD_CLOSE_ENROLLMENT",
+      "conditions": [
+        "primitive constitutionally accepted",
+        "eligible real reviewer independently evidenced",
+        "designation and enrollment/activation canonically effective",
+        "exact bootstrap/current scope satisfied"
+      ],
+      "dependency_id": "governance/integrated-successor/CANDIDATE-FORMATION-AFTER-EXACT-RELEASE-VOTING-COMMAND-DEFECT-01-SEQUENCE37-FINAL-RESUME/SUCCESSOR-CANDIDATE-FORMATION-TRANSACTION-SIGNATURE-PREIMAGE.bin.minisig",
+      "meaning": "enrollment predicate only; construction alone does not close it",
+      "source_support": [
+        "recovered:governance/integrated-successor/CANDIDATE-FORMATION-AFTER-EXACT-RELEASE-VOTING-COMMAND-DEFECT-01-SEQUENCE37-FINAL-RESUME/SUCCESSOR-CANDIDATE-FORMATION-TRANSACTION-SIGNATURE-PREIMAGE.bin.minisig",
+        "not-required:retroactive-current-reviewer-or-new-matrix"
+      ]
+    },
+    {
+      "classification": "PRIMITIVE_WOULD_CLOSE_ENROLLMENT",
+      "conditions": [
+        "primitive constitutionally accepted",
+        "eligible real reviewer independently evidenced",
+        "designation and enrollment/activation canonically effective",
+        "exact bootstrap/current scope satisfied"
+      ],
+      "dependency_id": "governance/integrated-successor/PRODUCTION-INSTALL-CANDIDATE-EXACT-VERIFIER-SUCCESSOR-IMPLEMENTATION-AND-CANDIDATE-FORMATION-01-FINAL/SUCCESSOR-CANDIDATE-FORMATION-TRANSACTION-SIGNATURE-PREIMAGE.bin.minisig",
+      "meaning": "enrollment predicate only; construction alone does not close it",
+      "source_support": [
+        "recovered:governance/integrated-successor/PRODUCTION-INSTALL-CANDIDATE-EXACT-VERIFIER-SUCCESSOR-IMPLEMENTATION-AND-CANDIDATE-FORMATION-01-FINAL/SUCCESSOR-CANDIDATE-FORMATION-TRANSACTION-SIGNATURE-PREIMAGE.bin.minisig",
+        "not-required:retroactive-current-reviewer-or-new-matrix"
+      ]
+    },
+    {
+      "classification": "PRIMITIVE_WOULD_CLOSE_ENROLLMENT",
+      "conditions": [
+        "primitive constitutionally accepted",
+        "eligible real reviewer independently evidenced",
+        "designation and enrollment/activation canonically effective",
+        "exact bootstrap/current scope satisfied"
+      ],
+      "dependency_id": "governance/integrated-successor/PRODUCTION-INSTALL-CANDIDATE-EXACT-VERIFIER-SUCCESSOR-IMPLEMENTATION-AND-CANDIDATE-FORMATION-01-FINAL/SUCCESSOR-CANDIDATE-STORE-TRANSITION-SIGNATURE-PREIMAGE.bin.minisig",
+      "meaning": "enrollment predicate only; construction alone does not close it",
+      "source_support": [
+        "recovered:governance/integrated-successor/PRODUCTION-INSTALL-CANDIDATE-EXACT-VERIFIER-SUCCESSOR-IMPLEMENTATION-AND-CANDIDATE-FORMATION-01-FINAL/SUCCESSOR-CANDIDATE-STORE-TRANSITION-SIGNATURE-PREIMAGE.bin.minisig",
+        "not-required:retroactive-current-reviewer-or-new-matrix"
+      ]
+    },
+    {
+      "classification": "PRIMITIVE_WOULD_CLOSE_ENROLLMENT",
+      "conditions": [
+        "primitive constitutionally accepted",
+        "eligible real reviewer independently evidenced",
+        "designation and enrollment/activation canonically effective",
+        "exact bootstrap/current scope satisfied"
+      ],
+      "dependency_id": "governance/integrated-successor/SUCCESSOR-SUBJECT-FORMATION-AUTHORITY-FIXED-POINT-ACTIVATION-01/SEQUENCE44-ATOMIC-ACTIVATION.json",
+      "meaning": "enrollment predicate only; construction alone does not close it",
+      "source_support": [
+        "recovered:governance/integrated-successor/SUCCESSOR-SUBJECT-FORMATION-AUTHORITY-FIXED-POINT-ACTIVATION-01/SEQUENCE44-ATOMIC-ACTIVATION.json",
+        "not-required:retroactive-current-reviewer-or-new-matrix"
+      ]
+    },
+    {
+      "classification": "PRIMITIVE_WOULD_CLOSE_ENROLLMENT",
+      "conditions": [
+        "primitive constitutionally accepted",
+        "eligible real reviewer independently evidenced",
+        "designation and enrollment/activation canonically effective",
+        "exact bootstrap/current scope satisfied"
+      ],
+      "dependency_id": "governance/integrated-successor/SUCCESSOR-SUBJECT-FORMATION-AUTHORITY-FIXED-POINT-ACTIVATION-01/SEQUENCE44-EXECUTOR-STORE-DELEGATION-SIGNATURE-PREIMAGE.bin.minisig",
+      "meaning": "enrollment predicate only; construction alone does not close it",
+      "source_support": [
+        "recovered:governance/integrated-successor/SUCCESSOR-SUBJECT-FORMATION-AUTHORITY-FIXED-POINT-ACTIVATION-01/SEQUENCE44-EXECUTOR-STORE-DELEGATION-SIGNATURE-PREIMAGE.bin.minisig",
+        "not-required:retroactive-current-reviewer-or-new-matrix"
+      ]
+    },
+    {
+      "classification": "PRIMITIVE_WOULD_CLOSE_ENROLLMENT",
+      "conditions": [
+        "primitive constitutionally accepted",
+        "eligible real reviewer independently evidenced",
+        "designation and enrollment/activation canonically effective",
+        "exact bootstrap/current scope satisfied"
+      ],
+      "dependency_id": "governance/integrated-successor/SUCCESSOR-SUBJECT-FORMATION-AUTHORITY-FIXED-POINT-ACTIVATION-01/SEQUENCE44-EXECUTOR-TRANSACTION-DELEGATION-SIGNATURE-PREIMAGE.bin.minisig",
+      "meaning": "enrollment predicate only; construction alone does not close it",
+      "source_support": [
+        "recovered:governance/integrated-successor/SUCCESSOR-SUBJECT-FORMATION-AUTHORITY-FIXED-POINT-ACTIVATION-01/SEQUENCE44-EXECUTOR-TRANSACTION-DELEGATION-SIGNATURE-PREIMAGE.bin.minisig",
+        "not-required:retroactive-current-reviewer-or-new-matrix"
+      ]
+    },
+    {
+      "classification": "PRIMITIVE_WOULD_CLOSE_ENROLLMENT",
+      "conditions": [
+        "primitive constitutionally accepted",
+        "eligible real reviewer independently evidenced",
+        "designation and enrollment/activation canonically effective",
+        "exact bootstrap/current scope satisfied"
+      ],
+      "dependency_id": "governance/integrated-successor/SUCCESSOR-SUBJECT-FORMATION-AUTHORITY-FIXED-POINT-ACTIVATION-01/SEQUENCE44-FIXED-POINT-ACTIVATION-PACKAGE.json",
+      "meaning": "enrollment predicate only; construction alone does not close it",
+      "source_support": [
+        "recovered:governance/integrated-successor/SUCCESSOR-SUBJECT-FORMATION-AUTHORITY-FIXED-POINT-ACTIVATION-01/SEQUENCE44-FIXED-POINT-ACTIVATION-PACKAGE.json",
+        "not-required:retroactive-current-reviewer-or-new-matrix"
+      ]
+    },
+    {
+      "classification": "PRIMITIVE_WOULD_CLOSE_ENROLLMENT",
+      "conditions": [
+        "primitive constitutionally accepted",
+        "eligible real reviewer independently evidenced",
+        "designation and enrollment/activation canonically effective",
+        "exact bootstrap/current scope satisfied"
+      ],
+      "dependency_id": "governance/integrated-successor/SUCCESSOR-SUBJECT-FORMATION-AUTHORITY-FIXED-POINT-ACTIVATION-01/SEQUENCE44-FIXED-POINT-ACTIVATION-SIGNATURE-PREIMAGE.bin",
+      "meaning": "enrollment predicate only; construction alone does not close it",
+      "source_support": [
+        "recovered:governance/integrated-successor/SUCCESSOR-SUBJECT-FORMATION-AUTHORITY-FIXED-POINT-ACTIVATION-01/SEQUENCE44-FIXED-POINT-ACTIVATION-SIGNATURE-PREIMAGE.bin",
+        "not-required:retroactive-current-reviewer-or-new-matrix"
+      ]
+    },
+    {
+      "classification": "PRIMITIVE_WOULD_CLOSE_ENROLLMENT",
+      "conditions": [
+        "primitive constitutionally accepted",
+        "eligible real reviewer independently evidenced",
+        "designation and enrollment/activation canonically effective",
+        "exact bootstrap/current scope satisfied"
+      ],
+      "dependency_id": "governance/integrated-successor/SUCCESSOR-SUBJECT-FORMATION-AUTHORITY-FIXED-POINT-ACTIVATION-01/SEQUENCE44-FIXED-POINT-ACTIVATION-SIGNATURE-PREIMAGE.bin.minisig",
+      "meaning": "enrollment predicate only; construction alone does not close it",
+      "source_support": [
+        "recovered:governance/integrated-successor/SUCCESSOR-SUBJECT-FORMATION-AUTHORITY-FIXED-POINT-ACTIVATION-01/SEQUENCE44-FIXED-POINT-ACTIVATION-SIGNATURE-PREIMAGE.bin.minisig",
+        "not-required:retroactive-current-reviewer-or-new-matrix"
+      ]
+    },
+    {
+      "classification": "PRIMITIVE_WOULD_CLOSE_ENROLLMENT",
+      "conditions": [
+        "primitive constitutionally accepted",
+        "eligible real reviewer independently evidenced",
+        "designation and enrollment/activation canonically effective",
+        "exact bootstrap/current scope satisfied"
+      ],
+      "dependency_id": "governance/integrated-successor/SUCCESSOR-SUBJECT-FORMATION-AUTHORITY-FIXED-POINT-ACTIVATION-01/SEQUENCE44-FORMATION-AUTHORITY-SIGNATURE-PREIMAGE.bin.minisig",
+      "meaning": "enrollment predicate only; construction alone does not close it",
+      "source_support": [
+        "recovered:governance/integrated-successor/SUCCESSOR-SUBJECT-FORMATION-AUTHORITY-FIXED-POINT-ACTIVATION-01/SEQUENCE44-FORMATION-AUTHORITY-SIGNATURE-PREIMAGE.bin.minisig",
+        "not-required:retroactive-current-reviewer-or-new-matrix"
+      ]
+    },
+    {
+      "classification": "PRIMITIVE_WOULD_CLOSE_ENROLLMENT",
+      "conditions": [
+        "primitive constitutionally accepted",
+        "eligible real reviewer independently evidenced",
+        "designation and enrollment/activation canonically effective",
+        "exact bootstrap/current scope satisfied"
+      ],
+      "dependency_id": "governance/integrated-successor/SUCCESSOR-SUBJECT-FORMATION-AUTHORITY-FIXED-POINT-ACTIVATION-01/SEQUENCE44-FORMATION-ISSUANCE-DELEGATION-SIGNATURE-PREIMAGE.bin.minisig",
+      "meaning": "enrollment predicate only; construction alone does not close it",
+      "source_support": [
+        "recovered:governance/integrated-successor/SUCCESSOR-SUBJECT-FORMATION-AUTHORITY-FIXED-POINT-ACTIVATION-01/SEQUENCE44-FORMATION-ISSUANCE-DELEGATION-SIGNATURE-PREIMAGE.bin.minisig",
+        "not-required:retroactive-current-reviewer-or-new-matrix"
+      ]
+    },
+    {
+      "classification": "PRIMITIVE_WOULD_CLOSE_ENROLLMENT",
+      "conditions": [
+        "primitive constitutionally accepted",
+        "eligible real reviewer independently evidenced",
+        "designation and enrollment/activation canonically effective",
+        "exact bootstrap/current scope satisfied"
+      ],
+      "dependency_id": "governance/integrated-successor/SUCCESSOR-SUBJECT-FORMATION-AUTHORITY-FIXED-POINT-ACTIVATION-01/SEQUENCE44-PREFORMATION-ATTESTATION-SIGNATURE-PREIMAGE.bin.minisig",
+      "meaning": "enrollment predicate only; construction alone does not close it",
+      "source_support": [
+        "recovered:governance/integrated-successor/SUCCESSOR-SUBJECT-FORMATION-AUTHORITY-FIXED-POINT-ACTIVATION-01/SEQUENCE44-PREFORMATION-ATTESTATION-SIGNATURE-PREIMAGE.bin.minisig",
+        "not-required:retroactive-current-reviewer-or-new-matrix"
+      ]
+    },
+    {
+      "classification": "PRIMITIVE_WOULD_CLOSE_ENROLLMENT",
+      "conditions": [
+        "primitive constitutionally accepted",
+        "eligible real reviewer independently evidenced",
+        "designation and enrollment/activation canonically effective",
+        "exact bootstrap/current scope satisfied"
+      ],
+      "dependency_id": "governance/keys/founding-authority-3BCA5F011596A147.pub",
+      "meaning": "enrollment predicate only; construction alone does not close it",
+      "source_support": [
+        "recovered:governance/keys/founding-authority-3BCA5F011596A147.pub",
+        "not-required:retroactive-current-reviewer-or-new-matrix"
+      ]
+    },
+    {
+      "classification": "PRIMITIVE_WOULD_CLOSE_ENROLLMENT",
+      "conditions": [
+        "primitive constitutionally accepted",
+        "eligible real reviewer independently evidenced",
+        "designation and enrollment/activation canonically effective",
+        "exact bootstrap/current scope satisfied"
+      ],
+      "dependency_id": "governance/keys/governance-root-FA08A3ED06F03EE8.pub",
+      "meaning": "enrollment predicate only; construction alone does not close it",
+      "source_support": [
+        "recovered:governance/keys/governance-root-FA08A3ED06F03EE8.pub",
+        "not-required:retroactive-current-reviewer-or-new-matrix"
+      ]
+    },
+    {
+      "classification": "PRIMITIVE_WOULD_CLOSE_ENROLLMENT",
+      "conditions": [
+        "primitive constitutionally accepted",
+        "eligible real reviewer independently evidenced",
+        "designation and enrollment/activation canonically effective",
+        "exact bootstrap/current scope satisfied"
+      ],
+      "dependency_id": "governance/status-head/GOVERNANCE-STATUS-HEAD-01A1/ACCEPTANCE-DECISION.json",
+      "meaning": "enrollment predicate only; construction alone does not close it",
+      "source_support": [
+        "recovered:governance/status-head/GOVERNANCE-STATUS-HEAD-01A1/ACCEPTANCE-DECISION.json",
+        "not-required:retroactive-current-reviewer-or-new-matrix"
+      ]
+    },
+    {
+      "classification": "PRIMITIVE_WOULD_CLOSE_ENROLLMENT",
+      "conditions": [
+        "primitive constitutionally accepted",
+        "eligible real reviewer independently evidenced",
+        "designation and enrollment/activation canonically effective",
+        "exact bootstrap/current scope satisfied"
+      ],
+      "dependency_id": "governance/status-head/GOVERNANCE-STATUS-HEAD-01A1/ADOPTION-SUBJECT.json",
+      "meaning": "enrollment predicate only; construction alone does not close it",
+      "source_support": [
+        "recovered:governance/status-head/GOVERNANCE-STATUS-HEAD-01A1/ADOPTION-SUBJECT.json",
+        "not-required:retroactive-current-reviewer-or-new-matrix"
+      ]
+    },
+    {
+      "classification": "PRIMITIVE_WOULD_CLOSE_ENROLLMENT",
+      "conditions": [
+        "primitive constitutionally accepted",
+        "eligible real reviewer independently evidenced",
+        "designation and enrollment/activation canonically effective",
+        "exact bootstrap/current scope satisfied"
+      ],
+      "dependency_id": "governance/status-head/GOVERNANCE-STATUS-HEAD-01A1/ADOPTION-SUBJECT.json.minisig",
+      "meaning": "enrollment predicate only; construction alone does not close it",
+      "source_support": [
+        "recovered:governance/status-head/GOVERNANCE-STATUS-HEAD-01A1/ADOPTION-SUBJECT.json.minisig",
+        "not-required:retroactive-current-reviewer-or-new-matrix"
+      ]
+    },
+    {
+      "classification": "PRIMITIVE_WOULD_CLOSE_ENROLLMENT",
+      "conditions": [
+        "primitive constitutionally accepted",
+        "eligible real reviewer independently evidenced",
+        "designation and enrollment/activation canonically effective",
+        "exact bootstrap/current scope satisfied"
+      ],
+      "dependency_id": "governance/status-head/GOVERNANCE-STATUS-HEAD-01A1/CURRENT-STATUS.json",
+      "meaning": "enrollment predicate only; construction alone does not close it",
+      "source_support": [
+        "recovered:governance/status-head/GOVERNANCE-STATUS-HEAD-01A1/CURRENT-STATUS.json",
+        "not-required:retroactive-current-reviewer-or-new-matrix"
+      ]
+    },
+    {
+      "classification": "PRIMITIVE_WOULD_CLOSE_ENROLLMENT",
+      "conditions": [
+        "primitive constitutionally accepted",
+        "eligible real reviewer independently evidenced",
+        "designation and enrollment/activation canonically effective",
+        "exact bootstrap/current scope satisfied"
+      ],
+      "dependency_id": "governance/status-head/GOVERNANCE-STATUS-HEAD-01A1/CURRENT-STATUS.json.minisig",
+      "meaning": "enrollment predicate only; construction alone does not close it",
+      "source_support": [
+        "recovered:governance/status-head/GOVERNANCE-STATUS-HEAD-01A1/CURRENT-STATUS.json.minisig",
+        "not-required:retroactive-current-reviewer-or-new-matrix"
+      ]
+    },
+    {
+      "classification": "PRIMITIVE_WOULD_CLOSE_ENROLLMENT",
+      "conditions": [
+        "primitive constitutionally accepted",
+        "eligible real reviewer independently evidenced",
+        "designation and enrollment/activation canonically effective",
+        "exact bootstrap/current scope satisfied"
+      ],
+      "dependency_id": "governance/status-head/GOVERNANCE-STATUS-HEAD-01A1/FRESHNESS-AND-ROLLBACK-POLICY.md",
+      "meaning": "enrollment predicate only; construction alone does not close it",
+      "source_support": [
+        "recovered:governance/status-head/GOVERNANCE-STATUS-HEAD-01A1/FRESHNESS-AND-ROLLBACK-POLICY.md",
+        "not-required:retroactive-current-reviewer-or-new-matrix"
+      ]
+    },
+    {
+      "classification": "PRIMITIVE_WOULD_CLOSE_ENROLLMENT",
+      "conditions": [
+        "primitive constitutionally accepted",
+        "eligible real reviewer independently evidenced",
+        "designation and enrollment/activation canonically effective",
+        "exact bootstrap/current scope satisfied"
+      ],
+      "dependency_id": "governance/status-head/GOVERNANCE-STATUS-HEAD-01A1/GOVERNANCE-STATUS-CURRENT-V1.md",
+      "meaning": "enrollment predicate only; construction alone does not close it",
+      "source_support": [
+        "recovered:governance/status-head/GOVERNANCE-STATUS-HEAD-01A1/GOVERNANCE-STATUS-CURRENT-V1.md",
+        "not-required:retroactive-current-reviewer-or-new-matrix"
+      ]
+    },
+    {
+      "classification": "PRIMITIVE_WOULD_CLOSE_ENROLLMENT",
+      "conditions": [
+        "primitive constitutionally accepted",
+        "eligible real reviewer independently evidenced",
+        "designation and enrollment/activation canonically effective",
+        "exact bootstrap/current scope satisfied"
+      ],
+      "dependency_id": "governance/status-head/GOVERNANCE-STATUS-HEAD-01A1/GOVERNANCE-STATUS-HEAD-V1.md",
+      "meaning": "enrollment predicate only; construction alone does not close it",
+      "source_support": [
+        "recovered:governance/status-head/GOVERNANCE-STATUS-HEAD-01A1/GOVERNANCE-STATUS-HEAD-V1.md",
+        "not-required:retroactive-current-reviewer-or-new-matrix"
+      ]
+    },
+    {
+      "classification": "PRIMITIVE_WOULD_CLOSE_ENROLLMENT",
+      "conditions": [
+        "primitive constitutionally accepted",
+        "eligible real reviewer independently evidenced",
+        "designation and enrollment/activation canonically effective",
+        "exact bootstrap/current scope satisfied"
+      ],
+      "dependency_id": "governance/status-head/GOVERNANCE-STATUS-HEAD-01A1/PUBLICATION-MANIFEST.json",
+      "meaning": "enrollment predicate only; construction alone does not close it",
+      "source_support": [
+        "recovered:governance/status-head/GOVERNANCE-STATUS-HEAD-01A1/PUBLICATION-MANIFEST.json",
+        "not-required:retroactive-current-reviewer-or-new-matrix"
+      ]
+    },
+    {
+      "classification": "PRIMITIVE_WOULD_CLOSE_ENROLLMENT",
+      "conditions": [
+        "primitive constitutionally accepted",
+        "eligible real reviewer independently evidenced",
+        "designation and enrollment/activation canonically effective",
+        "exact bootstrap/current scope satisfied"
+      ],
+      "dependency_id": "governance/status-head/GOVERNANCE-STATUS-HEAD-01A1/STATUS-HEAD.json.minisig",
+      "meaning": "enrollment predicate only; construction alone does not close it",
+      "source_support": [
+        "recovered:governance/status-head/GOVERNANCE-STATUS-HEAD-01A1/STATUS-HEAD.json.minisig",
+        "not-required:retroactive-current-reviewer-or-new-matrix"
+      ]
+    },
+    {
+      "classification": "PRIMITIVE_WOULD_CLOSE_ENROLLMENT",
+      "conditions": [
+        "primitive constitutionally accepted",
+        "eligible real reviewer independently evidenced",
+        "designation and enrollment/activation canonically effective",
+        "exact bootstrap/current scope satisfied"
+      ],
+      "dependency_id": "scripts/prepare-successor-formation-authority-fixed-point-seq44.py",
+      "meaning": "enrollment predicate only; construction alone does not close it",
+      "source_support": [
+        "recovered:scripts/prepare-successor-formation-authority-fixed-point-seq44.py",
+        "not-required:retroactive-current-reviewer-or-new-matrix"
+      ]
+    },
+    {
+      "classification": "PRIMITIVE_WOULD_CLOSE_ENROLLMENT",
+      "conditions": [
+        "primitive constitutionally accepted",
+        "eligible real reviewer independently evidenced",
+        "designation and enrollment/activation canonically effective",
+        "exact bootstrap/current scope satisfied"
+      ],
+      "dependency_id": "derived:sha256:5d9a786452fbdb88eea6c3d88b819b26022623545dad5364995b152ccf1aa042",
+      "meaning": "enrollment predicate only; construction alone does not close it",
+      "source_support": [
+        "not-required:retroactive-current-reviewer-or-new-matrix"
+      ]
+    },
+    {
+      "classification": "PRIMITIVE_WOULD_CLOSE_ENROLLMENT",
+      "conditions": [
+        "primitive constitutionally accepted",
+        "eligible real reviewer independently evidenced",
+        "designation and enrollment/activation canonically effective",
+        "exact bootstrap/current scope satisfied"
+      ],
+      "dependency_id": "unresolved-commitment:sha256:156e50d317e4446fc02e3f891bf6855fd0a4595e77f7335eb8c2aad0379b0017",
+      "meaning": "enrollment predicate only; construction alone does not close it",
+      "source_support": [
+        "not-required:retroactive-current-reviewer-or-new-matrix"
+      ]
+    },
+    {
+      "classification": "PRIMITIVE_WOULD_CLOSE_ENROLLMENT",
+      "conditions": [
+        "primitive constitutionally accepted",
+        "eligible real reviewer independently evidenced",
+        "designation and enrollment/activation canonically effective",
+        "exact bootstrap/current scope satisfied"
+      ],
+      "dependency_id": "unresolved-commitment:sha256:6beaf969313ebbe00a2dc459c66b9118615902e086bb239c6d40cecff61316ce",
+      "meaning": "enrollment predicate only; construction alone does not close it",
+      "source_support": [
+        "not-required:retroactive-current-reviewer-or-new-matrix"
+      ]
+    },
+    {
+      "classification": "PRIMITIVE_WOULD_CLOSE_ENROLLMENT",
+      "conditions": [
+        "primitive constitutionally accepted",
+        "eligible real reviewer independently evidenced",
+        "designation and enrollment/activation canonically effective",
+        "exact bootstrap/current scope satisfied"
+      ],
+      "dependency_id": "derived-preimage:sha256:0f21184cce49a2d3e097a4b688b19a208bc478a0c2db33b431eee9d18ec5680a",
+      "meaning": "enrollment predicate only; construction alone does not close it",
+      "source_support": [
+        "not-required:retroactive-current-reviewer-or-new-matrix"
+      ]
+    },
+    {
+      "classification": "PRIMITIVE_WOULD_CLOSE_ENROLLMENT",
+      "conditions": [
+        "primitive constitutionally accepted",
+        "eligible real reviewer independently evidenced",
+        "designation and enrollment/activation canonically effective",
+        "exact bootstrap/current scope satisfied"
+      ],
+      "dependency_id": "derived-preimage:sha256:a2bc585cea2b46e6a162d24bdf212c30caa79250d962703f3e948c490284f93a",
+      "meaning": "enrollment predicate only; construction alone does not close it",
+      "source_support": [
+        "not-required:retroactive-current-reviewer-or-new-matrix"
+      ]
+    },
+    {
+      "classification": "PRIMITIVE_WOULD_CLOSE_ENROLLMENT",
+      "conditions": [
+        "primitive constitutionally accepted",
+        "eligible real reviewer independently evidenced",
+        "designation and enrollment/activation canonically effective",
+        "exact bootstrap/current scope satisfied"
+      ],
+      "dependency_id": "derived-preimage:sha256:a4f5e44903a3cf661a8644ea91b270a9d6992a95a6835e5b096b1381cc576647",
+      "meaning": "enrollment predicate only; construction alone does not close it",
+      "source_support": [
+        "not-required:retroactive-current-reviewer-or-new-matrix"
+      ]
+    },
+    {
+      "classification": "PRIMITIVE_WOULD_CLOSE_ENROLLMENT",
+      "conditions": [
+        "primitive constitutionally accepted",
+        "eligible real reviewer independently evidenced",
+        "designation and enrollment/activation canonically effective",
+        "exact bootstrap/current scope satisfied"
+      ],
+      "dependency_id": "derived-preimage:sha256:aa55096b6110b375afb387e0a05fe94f1471e661a40d78e9f69c9074a81df51d",
+      "meaning": "enrollment predicate only; construction alone does not close it",
+      "source_support": [
+        "not-required:retroactive-current-reviewer-or-new-matrix"
+      ]
+    },
+    {
+      "classification": "PRIMITIVE_WOULD_CLOSE_ENROLLMENT",
+      "conditions": [
+        "primitive constitutionally accepted",
+        "eligible real reviewer independently evidenced",
+        "designation and enrollment/activation canonically effective",
+        "exact bootstrap/current scope satisfied"
+      ],
+      "dependency_id": "derived-preimage:sha256:a0522dce4e6600fa5ab0a090490afd96f94e6523e8acc958c201f2560ae23ea4",
+      "meaning": "enrollment predicate only; construction alone does not close it",
+      "source_support": [
+        "not-required:retroactive-current-reviewer-or-new-matrix"
+      ]
+    },
+    {
+      "classification": "PRIMITIVE_WOULD_CLOSE_ENROLLMENT",
+      "conditions": [
+        "primitive constitutionally accepted",
+        "eligible real reviewer independently evidenced",
+        "designation and enrollment/activation canonically effective",
+        "exact bootstrap/current scope satisfied"
+      ],
+      "dependency_id": "derived-preimage:sha256:8dbb03df8a39fbb4915c97a32c17eac452c7fcfaad883029c7f1a8ae1736b697",
+      "meaning": "enrollment predicate only; construction alone does not close it",
+      "source_support": [
+        "not-required:retroactive-current-reviewer-or-new-matrix"
+      ]
+    },
+    {
+      "classification": "PRIMITIVE_WOULD_CLOSE_ENROLLMENT",
+      "conditions": [
+        "primitive constitutionally accepted",
+        "eligible real reviewer independently evidenced",
+        "designation and enrollment/activation canonically effective",
+        "exact bootstrap/current scope satisfied"
+      ],
+      "dependency_id": "derived-preimage:sha256:0c0624c428b3f120ac7997de8e42d6dbcdd0321db11e63adc4ef6fded185eabf",
+      "meaning": "enrollment predicate only; construction alone does not close it",
+      "source_support": [
+        "not-required:retroactive-current-reviewer-or-new-matrix"
+      ]
+    },
+    {
+      "classification": "PRIMITIVE_WOULD_CLOSE_ENROLLMENT",
+      "conditions": [
+        "primitive constitutionally accepted",
+        "eligible real reviewer independently evidenced",
+        "designation and enrollment/activation canonically effective",
+        "exact bootstrap/current scope satisfied"
+      ],
+      "dependency_id": "derived-preimage:sha256:13c0d7cd1d61a70034053a2738a342ded93baccf5168597e655f4ff7345009c9",
+      "meaning": "enrollment predicate only; construction alone does not close it",
+      "source_support": [
+        "not-required:retroactive-current-reviewer-or-new-matrix"
+      ]
+    },
+    {
+      "classification": "PRIMITIVE_WOULD_CLOSE_ENROLLMENT",
+      "conditions": [
+        "primitive constitutionally accepted",
+        "eligible real reviewer independently evidenced",
+        "designation and enrollment/activation canonically effective",
+        "exact bootstrap/current scope satisfied"
+      ],
+      "dependency_id": "derived-preimage:sha256:556fb5c3bc34eabd1830ee5fb53f02c9e16ed7ed5bdfa70dfa8ba6f0fc5c02da",
+      "meaning": "enrollment predicate only; construction alone does not close it",
+      "source_support": [
+        "not-required:retroactive-current-reviewer-or-new-matrix"
+      ]
+    },
+    {
+      "classification": "PRIMITIVE_WOULD_CLOSE_ENROLLMENT",
+      "conditions": [
+        "primitive constitutionally accepted",
+        "eligible real reviewer independently evidenced",
+        "designation and enrollment/activation canonically effective",
+        "exact bootstrap/current scope satisfied"
+      ],
+      "dependency_id": "derived-preimage:sha256:4c75ccdbee3ce1884d97b999da212a4dc7007aa256775b9aeddb8b361766a201",
+      "meaning": "enrollment predicate only; construction alone does not close it",
+      "source_support": [
+        "not-required:retroactive-current-reviewer-or-new-matrix"
+      ]
+    },
+    {
+      "classification": "PRIMITIVE_WOULD_CLOSE_ENROLLMENT",
+      "conditions": [
+        "primitive constitutionally accepted",
+        "eligible real reviewer independently evidenced",
+        "designation and enrollment/activation canonically effective",
+        "exact bootstrap/current scope satisfied"
+      ],
+      "dependency_id": "derived-preimage:sha256:1a1f5c9c3d8fce4f43adddc4aadd5d2f170cdce4cc2720f6b57366f0d8969ed1",
+      "meaning": "enrollment predicate only; construction alone does not close it",
+      "source_support": [
+        "not-required:retroactive-current-reviewer-or-new-matrix"
+      ]
+    },
+    {
+      "classification": "PRIMITIVE_WOULD_CLOSE_ENROLLMENT",
+      "conditions": [
+        "primitive constitutionally accepted",
+        "eligible real reviewer independently evidenced",
+        "designation and enrollment/activation canonically effective",
+        "exact bootstrap/current scope satisfied"
+      ],
+      "dependency_id": "derived-preimage:sha256:cbbffff140c285f7d0798527633d51eecd61de552c580c2b938c4da74c814b4e",
+      "meaning": "enrollment predicate only; construction alone does not close it",
+      "source_support": [
+        "not-required:retroactive-current-reviewer-or-new-matrix"
+      ]
+    },
+    {
+      "classification": "PRIMITIVE_WOULD_CLOSE_ENROLLMENT",
+      "conditions": [
+        "primitive constitutionally accepted",
+        "eligible real reviewer independently evidenced",
+        "designation and enrollment/activation canonically effective",
+        "exact bootstrap/current scope satisfied"
+      ],
+      "dependency_id": "unresolved:authority-temporal-currentness-and-revocation",
+      "meaning": "enrollment predicate only; construction alone does not close it",
+      "source_support": [
+        "not-required:retroactive-current-reviewer-or-new-matrix"
+      ]
+    },
+    {
+      "classification": "PRIMITIVE_WOULD_CLOSE_ENROLLMENT",
+      "conditions": [
+        "primitive constitutionally accepted",
+        "eligible real reviewer independently evidenced",
+        "designation and enrollment/activation canonically effective",
+        "exact bootstrap/current scope satisfied"
+      ],
+      "dependency_id": "unresolved:complete-versioned-signature-domain-activation",
+      "meaning": "enrollment predicate only; construction alone does not close it",
+      "source_support": [
+        "not-required:retroactive-current-reviewer-or-new-matrix"
+      ]
+    },
+    {
+      "classification": "PRIMITIVE_WOULD_CLOSE_ENROLLMENT",
+      "conditions": [
+        "primitive constitutionally accepted",
+        "eligible real reviewer independently evidenced",
+        "designation and enrollment/activation canonically effective",
+        "exact bootstrap/current scope satisfied"
+      ],
+      "dependency_id": "unresolved:reviewer-bootstrap",
+      "meaning": "enrollment predicate only; construction alone does not close it",
+      "source_support": [
+        "not-required:retroactive-current-reviewer-or-new-matrix"
+      ]
+    },
+    {
+      "classification": "PRIMITIVE_WOULD_CLOSE_ENROLLMENT",
+      "conditions": [
+        "primitive constitutionally accepted",
+        "eligible real reviewer independently evidenced",
+        "designation and enrollment/activation canonically effective",
+        "exact bootstrap/current scope satisfied"
+      ],
+      "dependency_id": "unresolved:root-jurisdiction-and-activation-acceptance",
+      "meaning": "enrollment predicate only; construction alone does not close it",
+      "source_support": [
+        "not-required:retroactive-current-reviewer-or-new-matrix"
+      ]
+    },
+    {
+      "classification": "PRIMITIVE_WOULD_CLOSE_ENROLLMENT",
+      "conditions": [
+        "primitive constitutionally accepted",
+        "eligible real reviewer independently evidenced",
+        "designation and enrollment/activation canonically effective",
+        "exact bootstrap/current scope satisfied"
+      ],
+      "dependency_id": "unresolved:scope-intersection",
+      "meaning": "enrollment predicate only; construction alone does not close it",
+      "source_support": [
+        "not-required:retroactive-current-reviewer-or-new-matrix"
+      ]
+    },
+    {
+      "classification": "PRIMITIVE_WOULD_CLOSE_ENROLLMENT",
+      "conditions": [
+        "primitive constitutionally accepted",
+        "eligible real reviewer independently evidenced",
+        "designation and enrollment/activation canonically effective",
+        "exact bootstrap/current scope satisfied"
+      ],
+      "dependency_id": "unresolved:separation-of-duties-acceptance",
+      "meaning": "enrollment predicate only; construction alone does not close it",
+      "source_support": [
+        "not-required:retroactive-current-reviewer-or-new-matrix"
+      ]
+    },
+    {
+      "classification": "PRIMITIVE_WOULD_CLOSE_ENROLLMENT",
+      "conditions": [
+        "primitive constitutionally accepted",
+        "eligible real reviewer independently evidenced",
+        "designation and enrollment/activation canonically effective",
+        "exact bootstrap/current scope satisfied"
+      ],
+      "dependency_id": "external-tool:minisign",
+      "meaning": "enrollment predicate only; construction alone does not close it",
+      "source_support": [
+        "not-required:retroactive-current-reviewer-or-new-matrix"
+      ]
+    },
+    {
+      "classification": "PRIMITIVE_WOULD_CLOSE_ENROLLMENT",
+      "conditions": [
+        "primitive constitutionally accepted",
+        "eligible real reviewer independently evidenced",
+        "designation and enrollment/activation canonically effective",
+        "exact bootstrap/current scope satisfied"
+      ],
+      "dependency_id": "external-tool:python3",
+      "meaning": "enrollment predicate only; construction alone does not close it",
+      "source_support": [
+        "not-required:retroactive-current-reviewer-or-new-matrix"
+      ]
+    },
+    {
+      "classification": "PRIMITIVE_WOULD_CLOSE_ENROLLMENT",
+      "conditions": [
+        "primitive constitutionally accepted",
+        "eligible real reviewer independently evidenced",
+        "designation and enrollment/activation canonically effective",
+        "exact bootstrap/current scope satisfied"
+      ],
+      "dependency_id": "external-tool:git",
+      "meaning": "enrollment predicate only; construction alone does not close it",
+      "source_support": [
+        "not-required:retroactive-current-reviewer-or-new-matrix"
+      ]
+    },
+    {
+      "classification": "PRIMITIVE_WOULD_CLOSE_ENROLLMENT",
+      "conditions": [
+        "primitive constitutionally accepted",
+        "eligible real reviewer independently evidenced",
+        "designation and enrollment/activation canonically effective",
+        "exact bootstrap/current scope satisfied"
+      ],
+      "dependency_id": "accepted-policy:governance/constitution/constitution-record.json",
+      "meaning": "enrollment predicate only; construction alone does not close it",
+      "source_support": [
+        "current-policy:accepted-policy:governance/constitution/constitution-record.json",
+        "not-required:retroactive-current-reviewer-or-new-matrix"
+      ]
+    },
+    {
+      "classification": "PRIMITIVE_WOULD_CLOSE_ENROLLMENT",
+      "conditions": [
+        "primitive constitutionally accepted",
+        "eligible real reviewer independently evidenced",
+        "designation and enrollment/activation canonically effective",
+        "exact bootstrap/current scope satisfied"
+      ],
+      "dependency_id": "accepted-policy:governance/constitutional-successors/EVL-AUTHORITY-ADMISSION-AND-RELIANCE-POLICY-0001-0.1.0/acceptance.minisig",
+      "meaning": "enrollment predicate only; construction alone does not close it",
+      "source_support": [
+        "current-policy:accepted-policy:governance/constitutional-successors/EVL-AUTHORITY-ADMISSION-AND-RELIANCE-POLICY-0001-0.1.0/acceptance.minisig",
+        "not-required:retroactive-current-reviewer-or-new-matrix"
+      ]
+    },
+    {
+      "classification": "PRIMITIVE_WOULD_CLOSE_ENROLLMENT",
+      "conditions": [
+        "primitive constitutionally accepted",
+        "eligible real reviewer independently evidenced",
+        "designation and enrollment/activation canonically effective",
+        "exact bootstrap/current scope satisfied"
+      ],
+      "dependency_id": "accepted-policy:governance/constitutional-successors/EVL-AUTHORITY-ADMISSION-AND-RELIANCE-POLICY-0001-0.1.0/activation.json",
+      "meaning": "enrollment predicate only; construction alone does not close it",
+      "source_support": [
+        "current-policy:accepted-policy:governance/constitutional-successors/EVL-AUTHORITY-ADMISSION-AND-RELIANCE-POLICY-0001-0.1.0/activation.json",
+        "not-required:retroactive-current-reviewer-or-new-matrix"
+      ]
+    },
+    {
+      "classification": "PRIMITIVE_WOULD_CLOSE_ENROLLMENT",
+      "conditions": [
+        "primitive constitutionally accepted",
+        "eligible real reviewer independently evidenced",
+        "designation and enrollment/activation canonically effective",
+        "exact bootstrap/current scope satisfied"
+      ],
+      "dependency_id": "accepted-policy:governance/constitutional-successors/EVL-AUTHORITY-ADMISSION-AND-RELIANCE-POLICY-0001-0.1.0/policy.json",
+      "meaning": "enrollment predicate only; construction alone does not close it",
+      "source_support": [
+        "current-policy:accepted-policy:governance/constitutional-successors/EVL-AUTHORITY-ADMISSION-AND-RELIANCE-POLICY-0001-0.1.0/policy.json",
+        "not-required:retroactive-current-reviewer-or-new-matrix"
+      ]
+    },
+    {
+      "classification": "PRIMITIVE_WOULD_CLOSE_ENROLLMENT",
+      "conditions": [
+        "primitive constitutionally accepted",
+        "eligible real reviewer independently evidenced",
+        "designation and enrollment/activation canonically effective",
+        "exact bootstrap/current scope satisfied"
+      ],
+      "dependency_id": "accepted-policy:governance/constitutional-successors/EVL-AUTHORITY-ADMISSION-AND-RELIANCE-POLICY-0001-0.1.0/policy.md",
+      "meaning": "enrollment predicate only; construction alone does not close it",
+      "source_support": [
+        "current-policy:accepted-policy:governance/constitutional-successors/EVL-AUTHORITY-ADMISSION-AND-RELIANCE-POLICY-0001-0.1.0/policy.md",
+        "not-required:retroactive-current-reviewer-or-new-matrix"
+      ]
+    },
+    {
+      "classification": "PRIMITIVE_WOULD_CLOSE_ENROLLMENT",
+      "conditions": [
+        "primitive constitutionally accepted",
+        "eligible real reviewer independently evidenced",
+        "designation and enrollment/activation canonically effective",
+        "exact bootstrap/current scope satisfied"
+      ],
+      "dependency_id": "accepted-policy:governance/constitutional-successors/EVL-AUTHORITY-ADMISSION-AND-RELIANCE-POLICY-0001-0.1.0/previous-constitution.json",
+      "meaning": "enrollment predicate only; construction alone does not close it",
+      "source_support": [
+        "current-policy:accepted-policy:governance/constitutional-successors/EVL-AUTHORITY-ADMISSION-AND-RELIANCE-POLICY-0001-0.1.0/previous-constitution.json",
+        "not-required:retroactive-current-reviewer-or-new-matrix"
+      ]
+    },
+    {
+      "classification": "PRIMITIVE_WOULD_CLOSE_ENROLLMENT",
+      "conditions": [
+        "primitive constitutionally accepted",
+        "eligible real reviewer independently evidenced",
+        "designation and enrollment/activation canonically effective",
+        "exact bootstrap/current scope satisfied"
+      ],
+      "dependency_id": "accepted-policy:governance/constitutional-successors/EVL-AUTHORITY-ADMISSION-AND-RELIANCE-POLICY-0001-0.1.0/previous-registry.json",
+      "meaning": "enrollment predicate only; construction alone does not close it",
+      "source_support": [
+        "current-policy:accepted-policy:governance/constitutional-successors/EVL-AUTHORITY-ADMISSION-AND-RELIANCE-POLICY-0001-0.1.0/previous-registry.json",
+        "not-required:retroactive-current-reviewer-or-new-matrix"
+      ]
+    },
+    {
+      "classification": "PRIMITIVE_WOULD_CLOSE_ENROLLMENT",
+      "conditions": [
+        "primitive constitutionally accepted",
+        "eligible real reviewer independently evidenced",
+        "designation and enrollment/activation canonically effective",
+        "exact bootstrap/current scope satisfied"
+      ],
+      "dependency_id": "accepted-policy:governance/constitutional-successors/EVL-AUTHORITY-ADMISSION-AND-RELIANCE-POLICY-0001-0.1.0/signature-envelope.json",
+      "meaning": "enrollment predicate only; construction alone does not close it",
+      "source_support": [
+        "current-policy:accepted-policy:governance/constitutional-successors/EVL-AUTHORITY-ADMISSION-AND-RELIANCE-POLICY-0001-0.1.0/signature-envelope.json",
+        "not-required:retroactive-current-reviewer-or-new-matrix"
+      ]
+    },
+    {
+      "classification": "PRIMITIVE_WOULD_CLOSE_ENROLLMENT",
+      "conditions": [
+        "primitive constitutionally accepted",
+        "eligible real reviewer independently evidenced",
+        "designation and enrollment/activation canonically effective",
+        "exact bootstrap/current scope satisfied"
+      ],
+      "dependency_id": "accepted-policy:governance/constitutional-successors/EVL-AUTHORITY-ADMISSION-AND-RELIANCE-POLICY-0001-0.1.0/signature-payload.bin",
+      "meaning": "enrollment predicate only; construction alone does not close it",
+      "source_support": [
+        "current-policy:accepted-policy:governance/constitutional-successors/EVL-AUTHORITY-ADMISSION-AND-RELIANCE-POLICY-0001-0.1.0/signature-payload.bin",
+        "not-required:retroactive-current-reviewer-or-new-matrix"
+      ]
+    },
+    {
+      "classification": "PRIMITIVE_WOULD_CLOSE_ENROLLMENT",
+      "conditions": [
+        "primitive constitutionally accepted",
+        "eligible real reviewer independently evidenced",
+        "designation and enrollment/activation canonically effective",
+        "exact bootstrap/current scope satisfied"
+      ],
+      "dependency_id": "accepted-policy:governance/constitutional-successors/EVL-AUTHORITY-ADMISSION-AND-RELIANCE-POLICY-0001-0.1.0/successor.json",
+      "meaning": "enrollment predicate only; construction alone does not close it",
+      "source_support": [
+        "current-policy:accepted-policy:governance/constitutional-successors/EVL-AUTHORITY-ADMISSION-AND-RELIANCE-POLICY-0001-0.1.0/successor.json",
+        "not-required:retroactive-current-reviewer-or-new-matrix"
+      ]
+    },
+    {
+      "classification": "PRIMITIVE_WOULD_CLOSE_ENROLLMENT",
+      "conditions": [
+        "primitive constitutionally accepted",
+        "eligible real reviewer independently evidenced",
+        "designation and enrollment/activation canonically effective",
+        "exact bootstrap/current scope satisfied"
+      ],
+      "dependency_id": "accepted-policy:governance/constitutional-successors/EVL-AUTHORITY-ADMISSION-AND-RELIANCE-POLICY-0001-0.1.0/vectors.json",
+      "meaning": "enrollment predicate only; construction alone does not close it",
+      "source_support": [
+        "current-policy:accepted-policy:governance/constitutional-successors/EVL-AUTHORITY-ADMISSION-AND-RELIANCE-POLICY-0001-0.1.0/vectors.json",
+        "not-required:retroactive-current-reviewer-or-new-matrix"
+      ]
+    },
+    {
+      "classification": "PRIMITIVE_WOULD_CLOSE_ENROLLMENT",
+      "conditions": [
+        "primitive constitutionally accepted",
+        "eligible real reviewer independently evidenced",
+        "designation and enrollment/activation canonically effective",
+        "exact bootstrap/current scope satisfied"
+      ],
+      "dependency_id": "accepted-policy:governance/registry/authorities.json",
+      "meaning": "enrollment predicate only; construction alone does not close it",
+      "source_support": [
+        "current-policy:accepted-policy:governance/registry/authorities.json",
+        "not-required:retroactive-current-reviewer-or-new-matrix"
+      ]
+    },
+    {
+      "classification": "PRIMITIVE_WOULD_CLOSE_ENROLLMENT",
+      "conditions": [
+        "primitive constitutionally accepted",
+        "eligible real reviewer independently evidenced",
+        "designation and enrollment/activation canonically effective",
+        "exact bootstrap/current scope satisfied"
+      ],
+      "dependency_id": "evidence-gap:reviewer-enrollment",
+      "meaning": "enrollment predicate only; construction alone does not close it",
+      "source_support": [
+        "not-required:retroactive-current-reviewer-or-new-matrix"
+      ]
+    }
+  ]
+}

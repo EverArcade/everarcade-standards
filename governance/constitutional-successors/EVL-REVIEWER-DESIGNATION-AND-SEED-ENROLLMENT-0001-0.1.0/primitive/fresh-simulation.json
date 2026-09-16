@@ -1,0 +1,341 @@
+{
+  "conformance": [
+    {
+      "id": "eligible-new-reviewer",
+      "pass": true,
+      "actual": {
+        "result": "SIMULATED_ACTIVE_REVIEWER",
+        "eligibility": "ELIGIBLE",
+        "real_enrollment": false
+      }
+    },
+    {
+      "id": "conflicted-reviewer",
+      "pass": true,
+      "actual": {
+        "result": "REJECTED",
+        "reason": "INELIGIBLE",
+        "real_enrollment": false
+      }
+    },
+    {
+      "id": "incomplete-evidence",
+      "pass": true,
+      "actual": {
+        "result": "REJECTED",
+        "reason": "EVIDENCE_INCOMPLETE",
+        "real_enrollment": false
+      }
+    },
+    {
+      "id": "unauthorized-designation",
+      "pass": true,
+      "actual": {
+        "result": "REJECTED",
+        "reason": "UNAUTHORIZED_GOVERNANCE_ACTION",
+        "real_enrollment": false
+      }
+    },
+    {
+      "id": "designation-without-enrollment",
+      "pass": true,
+      "actual": {
+        "result": "REJECTED",
+        "reason": "MISSING_ENROLLMENT",
+        "real_enrollment": false
+      }
+    },
+    {
+      "id": "enrollment-without-designation",
+      "pass": true,
+      "actual": {
+        "result": "REJECTED",
+        "reason": "MISSING_DESIGNATION",
+        "real_enrollment": false
+      }
+    },
+    {
+      "id": "wrong-key",
+      "pass": true,
+      "actual": {
+        "result": "REJECTED",
+        "reason": "WRONG_KEY",
+        "real_enrollment": false
+      }
+    },
+    {
+      "id": "backdating",
+      "pass": true,
+      "actual": {
+        "result": "REJECTED",
+        "reason": "BACKDATED",
+        "real_enrollment": false
+      }
+    },
+    {
+      "id": "wrong-lane",
+      "pass": true,
+      "actual": {
+        "result": "REJECTED",
+        "reason": "SCOPE_MISMATCH",
+        "real_enrollment": false
+      }
+    },
+    {
+      "id": "self-enrollment",
+      "pass": true,
+      "actual": {
+        "result": "REJECTED",
+        "reason": "UNAUTHORIZED_GOVERNANCE_ACTION",
+        "real_enrollment": false
+      }
+    },
+    {
+      "id": "operator-private-key-control",
+      "pass": true,
+      "actual": {
+        "result": "REJECTED",
+        "reason": "INELIGIBLE",
+        "real_enrollment": false
+      }
+    },
+    {
+      "id": "revoked-reviewer",
+      "pass": true,
+      "actual": {
+        "result": "REJECTED",
+        "reason": "REVOKED_OR_SUPERSEDED",
+        "real_enrollment": false
+      }
+    },
+    {
+      "id": "superseded-key",
+      "pass": true,
+      "actual": {
+        "result": "REJECTED",
+        "reason": "KEY_INACTIVE",
+        "real_enrollment": false
+      }
+    },
+    {
+      "id": "hidden-bootstrap",
+      "pass": true,
+      "actual": {
+        "result": "REJECTED",
+        "reason": "HIDDEN_BOOTSTRAP",
+        "real_enrollment": false
+      }
+    },
+    {
+      "id": "authority-escalation",
+      "pass": true,
+      "actual": {
+        "result": "REJECTED",
+        "reason": "NON_AUTHORITY_BOUNDARY",
+        "real_enrollment": false
+      }
+    },
+    {
+      "id": "cross-campaign",
+      "pass": true,
+      "actual": {
+        "result": "REJECTED",
+        "reason": "SCOPE_MISMATCH",
+        "real_enrollment": false
+      }
+    },
+    {
+      "id": "designation-after-enrollment",
+      "pass": true,
+      "actual": {
+        "result": "REJECTED",
+        "reason": "RECEIPT_ORDER",
+        "real_enrollment": false
+      }
+    },
+    {
+      "id": "mutable-identity",
+      "pass": true,
+      "actual": {
+        "result": "REJECTED",
+        "reason": "SCHEMA_OR_EVIDENCE_INCOMPLETE",
+        "real_enrollment": false
+      }
+    },
+    {
+      "id": "activation-without-independence",
+      "pass": true,
+      "actual": {
+        "result": "REJECTED",
+        "reason": "SCHEMA_OR_EVIDENCE_INCOMPLETE",
+        "real_enrollment": false
+      }
+    },
+    {
+      "id": "lane-broadening",
+      "pass": true,
+      "actual": {
+        "result": "REJECTED",
+        "reason": "SCOPE_MISMATCH",
+        "real_enrollment": false
+      }
+    },
+    {
+      "id": "self-acceptance-live",
+      "pass": true,
+      "actual": {
+        "result": "REJECTED",
+        "reason": "CANDIDATE_NOT_ACCEPTED",
+        "real_enrollment": false
+      }
+    },
+    {
+      "id": "missing-role-coverage",
+      "pass": true,
+      "actual": {
+        "result": "REJECTED",
+        "reason": "EVIDENCE_INCOMPLETE",
+        "real_enrollment": false
+      }
+    },
+    {
+      "id": "missing-evidence-source",
+      "pass": true,
+      "actual": {
+        "result": "REJECTED",
+        "reason": "MISSING_EVIDENCE_SOURCE",
+        "real_enrollment": false
+      }
+    },
+    {
+      "id": "wrong-canonical-readback",
+      "pass": true,
+      "actual": {
+        "result": "REJECTED",
+        "reason": "CANONICAL_READBACK",
+        "real_enrollment": false
+      }
+    },
+    {
+      "id": "provisioner-is-reviewer",
+      "pass": true,
+      "actual": {
+        "result": "REJECTED",
+        "reason": "AUTHORITY_SEPARATION",
+        "real_enrollment": false
+      }
+    },
+    {
+      "id": "grant-expired",
+      "pass": true,
+      "actual": {
+        "result": "REJECTED",
+        "reason": "AUTHORITY_EXPIRED",
+        "real_enrollment": false
+      }
+    },
+    {
+      "id": "wrong-recipient-receipt",
+      "pass": true,
+      "actual": {
+        "result": "REJECTED",
+        "reason": "RECIPIENT_CONTROL_RECEIPT",
+        "real_enrollment": false
+      }
+    },
+    {
+      "id": "wrong-signature",
+      "pass": true,
+      "actual": {
+        "result": "REJECTED",
+        "reason": "INVALID_SIGNATURE",
+        "real_enrollment": false
+      }
+    },
+    {
+      "id": "unpublished-enrollment",
+      "pass": true,
+      "actual": {
+        "result": "REJECTED",
+        "reason": "NOT_PUBLISHED",
+        "real_enrollment": false
+      }
+    },
+    {
+      "id": "suspended-reviewer",
+      "pass": true,
+      "actual": {
+        "result": "REJECTED",
+        "reason": "REVOKED_OR_SUPERSEDED",
+        "real_enrollment": false
+      }
+    },
+    {
+      "id": "unavailable-identity",
+      "pass": true,
+      "actual": {
+        "result": "REJECTED",
+        "reason": "IDENTITY_UNAVAILABLE",
+        "real_enrollment": false
+      }
+    },
+    {
+      "id": "profile-wildcard",
+      "pass": true,
+      "actual": {
+        "result": "REJECTED",
+        "reason": "PROFILE_SCOPE",
+        "real_enrollment": false
+      }
+    }
+  ],
+  "schema_validation": "PASS",
+  "lifecycle_checks": [
+    {
+      "case": "DESIGNATED",
+      "result": "APPLIED"
+    },
+    {
+      "case": "SEED_ENROLLED",
+      "result": "APPLIED"
+    },
+    {
+      "case": "ACTIVE_REVIEWER",
+      "result": "APPLIED"
+    },
+    {
+      "case": "SUSPENDED",
+      "result": "APPLIED"
+    },
+    {
+      "case": "ACTIVE_REVIEWER",
+      "result": "APPLIED"
+    },
+    {
+      "case": "SUPERSEDED",
+      "result": "APPLIED"
+    },
+    {
+      "case": "terminal-reentry",
+      "result": "REJECT_TRANSITION"
+    },
+    {
+      "case": "stale-predecessor",
+      "result": "REJECT_PREDECESSOR"
+    },
+    {
+      "case": "backward-order",
+      "result": "REJECT_ORDER"
+    },
+    {
+      "case": "wrong-enrollment",
+      "result": "REJECT_TARGET"
+    }
+  ],
+  "idempotence": "PASS",
+  "canonicalization_and_strict_parser": "PASS",
+  "private_keys_required": false,
+  "real_enrollment": false,
+  "context": "disposable package-only copy; public fixture keys/signatures, no source workspace or private keys",
+  "command": "python3 -B package-only conformance/lifecycle/schema runner"
+}

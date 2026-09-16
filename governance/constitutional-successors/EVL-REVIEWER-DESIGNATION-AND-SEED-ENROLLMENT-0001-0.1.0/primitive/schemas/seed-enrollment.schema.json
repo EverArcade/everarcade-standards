@@ -1,0 +1,154 @@
+{
+  "$id": "everarcade.reviewer-seed-enrollment.v1",
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "additionalProperties": false,
+  "properties": {
+    "NO_HISTORICAL_BACKDATING": {
+      "const": true
+    },
+    "bootstrap": {
+      "pattern": "^sha256:[0-9a-f]{64}$",
+      "type": "string"
+    },
+    "canonical_target": {
+      "const": "refs/heads/governance/reviewer-enrollment-q1"
+    },
+    "credential": {
+      "pattern": "^sha256:[0-9a-f]{64}$",
+      "type": "string"
+    },
+    "designation": {
+      "pattern": "^sha256:[0-9a-f]{64}$",
+      "type": "string"
+    },
+    "identity": {
+      "pattern": "^sha256:[0-9a-f]{64}$",
+      "type": "string"
+    },
+    "issuer": {
+      "minLength": 1,
+      "pattern": "^[ -~]+$",
+      "type": "string"
+    },
+    "non_authority_contract": {
+      "pattern": "^sha256:[0-9a-f]{64}$",
+      "type": "string"
+    },
+    "order": {
+      "additionalProperties": false,
+      "properties": {
+        "domain": {
+          "const": "everarcade.reviewer.q1/v1"
+        },
+        "event": {
+          "minimum": 0,
+          "type": "integer"
+        },
+        "sequence": {
+          "minimum": 0,
+          "type": "integer"
+        }
+      },
+      "required": [
+        "domain",
+        "sequence",
+        "event"
+      ],
+      "type": "object"
+    },
+    "predecessor": {
+      "anyOf": [
+        {
+          "pattern": "^sha256:[0-9a-f]{64}$",
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "provisioner": {
+      "minLength": 1,
+      "pattern": "^[ -~]+$",
+      "type": "string"
+    },
+    "recipient_receipt": {
+      "pattern": "^sha256:[0-9a-f]{64}$",
+      "type": "string"
+    },
+    "schema": {
+      "const": "everarcade.reviewer-seed-enrollment.v1"
+    },
+    "scope": {
+      "additionalProperties": false,
+      "properties": {
+        "action": {
+          "minLength": 1,
+          "pattern": "^[ -~]+$",
+          "type": "string"
+        },
+        "campaign": {
+          "minLength": 1,
+          "pattern": "^[ -~]+$",
+          "type": "string"
+        },
+        "candidate": {
+          "minLength": 1,
+          "pattern": "^[ -~]+$",
+          "type": "string"
+        },
+        "domain": {
+          "minLength": 1,
+          "pattern": "^[ -~]+$",
+          "type": "string"
+        },
+        "lane": {
+          "minLength": 1,
+          "pattern": "^[ -~]+$",
+          "type": "string"
+        },
+        "profile": {
+          "minLength": 1,
+          "pattern": "^[ -~]+$",
+          "type": "string"
+        },
+        "repository": {
+          "minLength": 1,
+          "pattern": "^[ -~]+$",
+          "type": "string"
+        }
+      },
+      "required": [
+        "action",
+        "candidate",
+        "lane",
+        "campaign",
+        "profile",
+        "repository",
+        "domain"
+      ],
+      "type": "object"
+    },
+    "status": {
+      "const": "SEED_ENROLLED"
+    }
+  },
+  "required": [
+    "schema",
+    "order",
+    "predecessor",
+    "issuer",
+    "scope",
+    "identity",
+    "designation",
+    "credential",
+    "bootstrap",
+    "recipient_receipt",
+    "provisioner",
+    "status",
+    "NO_HISTORICAL_BACKDATING",
+    "non_authority_contract",
+    "canonical_target"
+  ],
+  "type": "object"
+}

@@ -1,0 +1,20 @@
+{
+  "allowed": [
+    "current-evidence-review",
+    "reviewer-evidence-report"
+  ],
+  "composition_rule": "Identity + designation + enrollment + activation confers none of the forbidden actions; action scope check always applies.",
+  "enrollment_is_authority_grant": false,
+  "forbidden": [
+    "standards_accept",
+    "standards_reject",
+    "authority_delegation",
+    "formation",
+    "world_state_mutation",
+    "publication",
+    "promotion",
+    "qualification_verdict"
+  ],
+  "historical_participation": false,
+  "status": "CANDIDATE \u2014 NOT ACCEPTED"
+}

@@ -1,0 +1,64 @@
+{
+  "allowed_constitutional_mutation_later": [
+    "append exact reviewer annex to constitution version 3.0.0-candidate",
+    "registry v3 schema/profile/role-model registration without actor assignment",
+    "explicit signed order bridge/domain baseline",
+    "Root acceptance/signature records and canonical successor/read-back"
+  ],
+  "classification": "CONSTITUTIONAL_EXTENSION_REQUIRED",
+  "exact_changes": {
+    "acceptance_key": "sha256:4d119d60f4659b42934775ace98424d6326c311f0c94c01bdafea30e1ebc272e",
+    "acceptance_threshold": 1,
+    "accepting_authority": "EVERARCADE-STANDARDS-GOVERNANCE-ROOT-01",
+    "canonical_path": "governance/reviewers/q1",
+    "canonical_ref": "refs/heads/governance/reviewer-enrollment-q1",
+    "constitution": "EVL-GOV-CONSTITUTION-01 / proposed 3.0.0-candidate",
+    "delegation_depth": 0,
+    "migration": "Preserve accepted policy bytes, prior root/ordinary authority entries and historical interpretation; add annex/schema/order bridge only; later separate scoped RPA appointment and reviewer enrollment",
+    "new_power_set": [
+      "reviewer_designate",
+      "reviewer_seed_enroll",
+      "reviewer_activate",
+      "reviewer_suspend",
+      "reviewer_revoke",
+      "reviewer_supersede",
+      "reviewer_rotate"
+    ],
+    "new_role": "Reviewer Provisioning Authority; no actor appointed",
+    "order_bridge": "Root-signed annex activation commits primitive effectiveness and domain baseline; no earlier reviewer event permitted",
+    "order_domain": "everarcade.reviewer.q1/v1",
+    "preexisting_basis": "Constitution C/D/H/I/J and accepted policy P07",
+    "registry": "proposed everarcade.standards.authority-registry/v3"
+  },
+  "forbidden": [
+    "modify accepted authority-policy bytes",
+    "appoint/enroll real reviewer as part of primitive acceptance",
+    "grant ordinary acceptor or coordinator implicit powers",
+    "backdate any event",
+    "change historical production/qualification evidence"
+  ],
+  "later_steps": [
+    "construct frozen constitutional successor/activation package binding this candidate manifest",
+    "existing Root signs through separate acceptance execution task",
+    "canonical publication/read-back verifies primitive effectiveness",
+    "separate scoped RPA appointment if none exists",
+    "separate actual eligibility/designation/enrollment task"
+  ],
+  "no_actor_appointment": true,
+  "no_actual_reviewer": true,
+  "no_policy_bytes_change": true,
+  "objects_to_accept": [
+    "machine primitive",
+    "human normative specification",
+    "13 schemas",
+    "evidence/admission contract",
+    "non-authority contract",
+    "reference predicate and state reducer",
+    "exact Q1 scope/profile",
+    "RPA role/power model",
+    "order-domain bridge and canonical publication transaction requirements"
+  ],
+  "predecessor_commit": "da46b5aaa399bdb8698f739eaf0879c03dd89788",
+  "readiness": "REVIEWER_PRIMITIVE_CONSTITUTIONAL_EXTENSION_REQUIRED",
+  "status": "CANDIDATE \u2014 NOT ACCEPTED"
+}

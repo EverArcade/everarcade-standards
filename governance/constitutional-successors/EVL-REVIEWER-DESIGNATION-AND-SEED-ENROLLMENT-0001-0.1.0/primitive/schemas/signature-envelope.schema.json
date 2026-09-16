@@ -1,0 +1,29 @@
+{
+  "$id": "everarcade.reviewer-signature-envelope.v1",
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "additionalProperties": false,
+  "properties": {
+    "algorithm": {
+      "const": "minisign-ed25519/v1"
+    },
+    "key_id": {
+      "pattern": "^sha256:[0-9a-f]{64}$",
+      "type": "string"
+    },
+    "object_digest": {
+      "pattern": "^sha256:[0-9a-f]{64}$",
+      "type": "string"
+    },
+    "signature": {
+      "minLength": 1,
+      "type": "string"
+    }
+  },
+  "required": [
+    "object_digest",
+    "key_id",
+    "algorithm",
+    "signature"
+  ],
+  "type": "object"
+}

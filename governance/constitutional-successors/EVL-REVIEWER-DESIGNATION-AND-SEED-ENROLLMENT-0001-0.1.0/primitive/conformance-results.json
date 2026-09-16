@@ -1,0 +1,424 @@
+{
+  "passed": 32,
+  "private_keys": "Ephemeral fixture keys deleted with temporary directory; only public keys and test signatures retained",
+  "real_reviewers_enrolled": 0,
+  "schema_count": 13,
+  "tests": [
+    {
+      "expected": {
+        "result": "SIMULATED_ACTIVE_REVIEWER"
+      },
+      "id": "eligible-new-reviewer",
+      "observed": {
+        "eligibility": "ELIGIBLE",
+        "real_enrollment": false,
+        "result": "SIMULATED_ACTIVE_REVIEWER"
+      },
+      "pass": true
+    },
+    {
+      "expected": {
+        "reason": "INELIGIBLE",
+        "result": "REJECTED"
+      },
+      "id": "conflicted-reviewer",
+      "observed": {
+        "real_enrollment": false,
+        "reason": "INELIGIBLE",
+        "result": "REJECTED"
+      },
+      "pass": true
+    },
+    {
+      "expected": {
+        "reason": "EVIDENCE_INCOMPLETE",
+        "result": "REJECTED"
+      },
+      "id": "incomplete-evidence",
+      "observed": {
+        "real_enrollment": false,
+        "reason": "EVIDENCE_INCOMPLETE",
+        "result": "REJECTED"
+      },
+      "pass": true
+    },
+    {
+      "expected": {
+        "reason": "UNAUTHORIZED_GOVERNANCE_ACTION",
+        "result": "REJECTED"
+      },
+      "id": "unauthorized-designation",
+      "observed": {
+        "real_enrollment": false,
+        "reason": "UNAUTHORIZED_GOVERNANCE_ACTION",
+        "result": "REJECTED"
+      },
+      "pass": true
+    },
+    {
+      "expected": {
+        "reason": "MISSING_ENROLLMENT",
+        "result": "REJECTED"
+      },
+      "id": "designation-without-enrollment",
+      "observed": {
+        "real_enrollment": false,
+        "reason": "MISSING_ENROLLMENT",
+        "result": "REJECTED"
+      },
+      "pass": true
+    },
+    {
+      "expected": {
+        "reason": "MISSING_DESIGNATION",
+        "result": "REJECTED"
+      },
+      "id": "enrollment-without-designation",
+      "observed": {
+        "real_enrollment": false,
+        "reason": "MISSING_DESIGNATION",
+        "result": "REJECTED"
+      },
+      "pass": true
+    },
+    {
+      "expected": {
+        "reason": "WRONG_KEY",
+        "result": "REJECTED"
+      },
+      "id": "wrong-key",
+      "observed": {
+        "real_enrollment": false,
+        "reason": "WRONG_KEY",
+        "result": "REJECTED"
+      },
+      "pass": true
+    },
+    {
+      "expected": {
+        "reason": "BACKDATED",
+        "result": "REJECTED"
+      },
+      "id": "backdating",
+      "observed": {
+        "real_enrollment": false,
+        "reason": "BACKDATED",
+        "result": "REJECTED"
+      },
+      "pass": true
+    },
+    {
+      "expected": {
+        "reason": "SCOPE_MISMATCH",
+        "result": "REJECTED"
+      },
+      "id": "wrong-lane",
+      "observed": {
+        "real_enrollment": false,
+        "reason": "SCOPE_MISMATCH",
+        "result": "REJECTED"
+      },
+      "pass": true
+    },
+    {
+      "expected": {
+        "reason": "UNAUTHORIZED_GOVERNANCE_ACTION",
+        "result": "REJECTED"
+      },
+      "id": "self-enrollment",
+      "observed": {
+        "real_enrollment": false,
+        "reason": "UNAUTHORIZED_GOVERNANCE_ACTION",
+        "result": "REJECTED"
+      },
+      "pass": true
+    },
+    {
+      "expected": {
+        "reason": "INELIGIBLE",
+        "result": "REJECTED"
+      },
+      "id": "operator-private-key-control",
+      "observed": {
+        "real_enrollment": false,
+        "reason": "INELIGIBLE",
+        "result": "REJECTED"
+      },
+      "pass": true
+    },
+    {
+      "expected": {
+        "reason": "REVOKED_OR_SUPERSEDED",
+        "result": "REJECTED"
+      },
+      "id": "revoked-reviewer",
+      "observed": {
+        "real_enrollment": false,
+        "reason": "REVOKED_OR_SUPERSEDED",
+        "result": "REJECTED"
+      },
+      "pass": true
+    },
+    {
+      "expected": {
+        "reason": "KEY_INACTIVE",
+        "result": "REJECTED"
+      },
+      "id": "superseded-key",
+      "observed": {
+        "real_enrollment": false,
+        "reason": "KEY_INACTIVE",
+        "result": "REJECTED"
+      },
+      "pass": true
+    },
+    {
+      "expected": {
+        "reason": "HIDDEN_BOOTSTRAP",
+        "result": "REJECTED"
+      },
+      "id": "hidden-bootstrap",
+      "observed": {
+        "real_enrollment": false,
+        "reason": "HIDDEN_BOOTSTRAP",
+        "result": "REJECTED"
+      },
+      "pass": true
+    },
+    {
+      "expected": {
+        "reason": "NON_AUTHORITY_BOUNDARY",
+        "result": "REJECTED"
+      },
+      "id": "authority-escalation",
+      "observed": {
+        "real_enrollment": false,
+        "reason": "NON_AUTHORITY_BOUNDARY",
+        "result": "REJECTED"
+      },
+      "pass": true
+    },
+    {
+      "expected": {
+        "reason": "SCOPE_MISMATCH",
+        "result": "REJECTED"
+      },
+      "id": "cross-campaign",
+      "observed": {
+        "real_enrollment": false,
+        "reason": "SCOPE_MISMATCH",
+        "result": "REJECTED"
+      },
+      "pass": true
+    },
+    {
+      "expected": {
+        "reason": "RECEIPT_ORDER",
+        "result": "REJECTED"
+      },
+      "id": "designation-after-enrollment",
+      "observed": {
+        "real_enrollment": false,
+        "reason": "RECEIPT_ORDER",
+        "result": "REJECTED"
+      },
+      "pass": true
+    },
+    {
+      "expected": {
+        "reason": "SCHEMA_OR_EVIDENCE_INCOMPLETE",
+        "result": "REJECTED"
+      },
+      "id": "mutable-identity",
+      "observed": {
+        "real_enrollment": false,
+        "reason": "SCHEMA_OR_EVIDENCE_INCOMPLETE",
+        "result": "REJECTED"
+      },
+      "pass": true
+    },
+    {
+      "expected": {
+        "reason": "SCHEMA_OR_EVIDENCE_INCOMPLETE",
+        "result": "REJECTED"
+      },
+      "id": "activation-without-independence",
+      "observed": {
+        "real_enrollment": false,
+        "reason": "SCHEMA_OR_EVIDENCE_INCOMPLETE",
+        "result": "REJECTED"
+      },
+      "pass": true
+    },
+    {
+      "expected": {
+        "reason": "SCOPE_MISMATCH",
+        "result": "REJECTED"
+      },
+      "id": "lane-broadening",
+      "observed": {
+        "real_enrollment": false,
+        "reason": "SCOPE_MISMATCH",
+        "result": "REJECTED"
+      },
+      "pass": true
+    },
+    {
+      "expected": {
+        "reason": "CANDIDATE_NOT_ACCEPTED",
+        "result": "REJECTED"
+      },
+      "id": "self-acceptance-live",
+      "observed": {
+        "real_enrollment": false,
+        "reason": "CANDIDATE_NOT_ACCEPTED",
+        "result": "REJECTED"
+      },
+      "pass": true
+    },
+    {
+      "expected": {
+        "reason": "EVIDENCE_INCOMPLETE",
+        "result": "REJECTED"
+      },
+      "id": "missing-role-coverage",
+      "observed": {
+        "real_enrollment": false,
+        "reason": "EVIDENCE_INCOMPLETE",
+        "result": "REJECTED"
+      },
+      "pass": true
+    },
+    {
+      "expected": {
+        "reason": "MISSING_EVIDENCE_SOURCE",
+        "result": "REJECTED"
+      },
+      "id": "missing-evidence-source",
+      "observed": {
+        "real_enrollment": false,
+        "reason": "MISSING_EVIDENCE_SOURCE",
+        "result": "REJECTED"
+      },
+      "pass": true
+    },
+    {
+      "expected": {
+        "reason": "CANONICAL_READBACK",
+        "result": "REJECTED"
+      },
+      "id": "wrong-canonical-readback",
+      "observed": {
+        "real_enrollment": false,
+        "reason": "CANONICAL_READBACK",
+        "result": "REJECTED"
+      },
+      "pass": true
+    },
+    {
+      "expected": {
+        "reason": "AUTHORITY_SEPARATION",
+        "result": "REJECTED"
+      },
+      "id": "provisioner-is-reviewer",
+      "observed": {
+        "real_enrollment": false,
+        "reason": "AUTHORITY_SEPARATION",
+        "result": "REJECTED"
+      },
+      "pass": true
+    },
+    {
+      "expected": {
+        "reason": "AUTHORITY_EXPIRED",
+        "result": "REJECTED"
+      },
+      "id": "grant-expired",
+      "observed": {
+        "real_enrollment": false,
+        "reason": "AUTHORITY_EXPIRED",
+        "result": "REJECTED"
+      },
+      "pass": true
+    },
+    {
+      "expected": {
+        "reason": "RECIPIENT_CONTROL_RECEIPT",
+        "result": "REJECTED"
+      },
+      "id": "wrong-recipient-receipt",
+      "observed": {
+        "real_enrollment": false,
+        "reason": "RECIPIENT_CONTROL_RECEIPT",
+        "result": "REJECTED"
+      },
+      "pass": true
+    },
+    {
+      "expected": {
+        "reason": "INVALID_SIGNATURE",
+        "result": "REJECTED"
+      },
+      "id": "wrong-signature",
+      "observed": {
+        "real_enrollment": false,
+        "reason": "INVALID_SIGNATURE",
+        "result": "REJECTED"
+      },
+      "pass": true
+    },
+    {
+      "expected": {
+        "reason": "NOT_PUBLISHED",
+        "result": "REJECTED"
+      },
+      "id": "unpublished-enrollment",
+      "observed": {
+        "real_enrollment": false,
+        "reason": "NOT_PUBLISHED",
+        "result": "REJECTED"
+      },
+      "pass": true
+    },
+    {
+      "expected": {
+        "reason": "REVOKED_OR_SUPERSEDED",
+        "result": "REJECTED"
+      },
+      "id": "suspended-reviewer",
+      "observed": {
+        "real_enrollment": false,
+        "reason": "REVOKED_OR_SUPERSEDED",
+        "result": "REJECTED"
+      },
+      "pass": true
+    },
+    {
+      "expected": {
+        "reason": "IDENTITY_UNAVAILABLE",
+        "result": "REJECTED"
+      },
+      "id": "unavailable-identity",
+      "observed": {
+        "real_enrollment": false,
+        "reason": "IDENTITY_UNAVAILABLE",
+        "result": "REJECTED"
+      },
+      "pass": true
+    },
+    {
+      "expected": {
+        "reason": "PROFILE_SCOPE",
+        "result": "REJECTED"
+      },
+      "id": "profile-wildcard",
+      "observed": {
+        "real_enrollment": false,
+        "reason": "PROFILE_SCOPE",
+        "result": "REJECTED"
+      },
+      "pass": true
+    }
+  ],
+  "total": 32
+}

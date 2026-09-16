@@ -1,0 +1,33 @@
+{
+  "authority_adapter": {
+    "input": "preexisting accepted Root/constitution, primitive constitutional acceptance, exact scoped RPA grant and key binding, current order bridge and canonical state",
+    "primitive_self_authorization": false,
+    "proofs": [
+      "Root acceptance signature and immutable primitive/schema digests",
+      "RPA appointment grant signed by Root; no onward delegation; exact candidate/lane/profile/repository/action set and interval",
+      "current key and revocation/suspension state",
+      "canonical descriptor and independent acquisition proofs"
+    ],
+    "unknown": "deny admission"
+  },
+  "evidence_assessor": {
+    "authority_granted": [],
+    "reviewer_or_provisioner_as_assessor": false,
+    "role": "registered independent factual-evidence producer, not a new governing authority",
+    "scope": "same exact subject/order/role coverage as reviewer evaluation",
+    "selection": "RPA verifies registered witness key and complete actor/principal/role independence under R11 before admitting evidence",
+    "signature_meaning": "accountable bounded factual assertion, not automatic truth or override"
+  },
+  "evidence_requirements": {
+    "account_host_session": "reviewer account/control record, isolation/access-control attestation, clean-session input/output manifest; no same-controller shortcut",
+    "actor_key_principal": "registered immutable actor/key bindings; independent factual principal/control attestation; key proof alone insufficient",
+    "custody": "reviewer generated/supplied public key, signed bound challenge, reviewer control assertion plus independent custody provenance; operator custody rejects; exclusive custody not inferred from signature",
+    "lane": "campaign/profile bindings and signed prior-result provenance; no prior result contamination for independent lane",
+    "obtainability": "all deciding evidence has canonical or accepted P20 descriptor, byte hash and successful retrieval; local-only path insufficient",
+    "organization": "identity evidence and explicit profile rule; no universal organization-separation inference",
+    "roles": "signed completeness inventory over all nine prohibited roles and exact candidate/repository/order interval; source Git history plus identity mapping, signed formation/grants/lifecycle and result/publication/promotion references; unknown roles fail"
+  },
+  "reference_implementation_boundary": "verify.py is an executable candidate fixture verifier, not an enrollment executor. Live mode rejects this unaccepted candidate. Existing-policy admission adapter and constitutional acceptance must precede any future production implementation; no test root is allowed as live trust root.",
+  "status": "CANDIDATE \u2014 NOT ACCEPTED",
+  "synthetic_context": "vectors bind test authority/key maps with ephemeral Root fixture signatures; this tests the primitive predicates, not real governance approval."
+}

@@ -1,0 +1,116 @@
+{
+  "$id": "everarcade.reviewer-receipt.v1",
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "additionalProperties": false,
+  "properties": {
+    "bootstrap": {
+      "pattern": "^sha256:[0-9a-f]{64}$",
+      "type": "string"
+    },
+    "credential": {
+      "pattern": "^sha256:[0-9a-f]{64}$",
+      "type": "string"
+    },
+    "issuer": {
+      "minLength": 1,
+      "pattern": "^[ -~]+$",
+      "type": "string"
+    },
+    "order": {
+      "additionalProperties": false,
+      "properties": {
+        "domain": {
+          "const": "everarcade.reviewer.q1/v1"
+        },
+        "event": {
+          "minimum": 0,
+          "type": "integer"
+        },
+        "sequence": {
+          "minimum": 0,
+          "type": "integer"
+        }
+      },
+      "required": [
+        "domain",
+        "sequence",
+        "event"
+      ],
+      "type": "object"
+    },
+    "predecessor": {
+      "anyOf": [
+        {
+          "pattern": "^sha256:[0-9a-f]{64}$",
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "schema": {
+      "const": "everarcade.reviewer-receipt.v1"
+    },
+    "scope": {
+      "additionalProperties": false,
+      "properties": {
+        "action": {
+          "minLength": 1,
+          "pattern": "^[ -~]+$",
+          "type": "string"
+        },
+        "campaign": {
+          "minLength": 1,
+          "pattern": "^[ -~]+$",
+          "type": "string"
+        },
+        "candidate": {
+          "minLength": 1,
+          "pattern": "^[ -~]+$",
+          "type": "string"
+        },
+        "domain": {
+          "minLength": 1,
+          "pattern": "^[ -~]+$",
+          "type": "string"
+        },
+        "lane": {
+          "minLength": 1,
+          "pattern": "^[ -~]+$",
+          "type": "string"
+        },
+        "profile": {
+          "minLength": 1,
+          "pattern": "^[ -~]+$",
+          "type": "string"
+        },
+        "repository": {
+          "minLength": 1,
+          "pattern": "^[ -~]+$",
+          "type": "string"
+        }
+      },
+      "required": [
+        "action",
+        "candidate",
+        "lane",
+        "campaign",
+        "profile",
+        "repository",
+        "domain"
+      ],
+      "type": "object"
+    }
+  },
+  "required": [
+    "schema",
+    "order",
+    "predecessor",
+    "issuer",
+    "scope",
+    "bootstrap",
+    "credential"
+  ],
+  "type": "object"
+}

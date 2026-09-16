@@ -1,0 +1,122 @@
+{
+  "acceptance_executed": false,
+  "files": [
+    {
+      "path": "112-node-interaction.json",
+      "sha256": "sha256:5a4878a0080ba53558fddbfe1cbd470f53b0c627c0d3a538dfa4a4662954ec7b"
+    },
+    {
+      "path": "124-node-semantics.json",
+      "sha256": "sha256:a469343d6eae862d3a4b6f02c3fde9394f59be8ab9e9535c5d6a4c9dfbb607da"
+    },
+    {
+      "path": "EVIDENCE-AND-ADMISSION-CONTRACT.json",
+      "sha256": "sha256:25e62f7003eaab73e3750b2249b977872973ca7df3bc2f2ba2589c3942cc007b"
+    },
+    {
+      "path": "GOVERNANCE-ACCEPTANCE-HANDOFF.md",
+      "sha256": "sha256:edf826152c8f438f067a311ce22a104cd62633f5c7b480374751a8f899b78ba7"
+    },
+    {
+      "path": "REVIEWER-NON-AUTHORITY-CONTRACT.json",
+      "sha256": "sha256:9a58ae0b4665f8a9f7347619aacd2be71b8b543c92fe94a336683c0208a3f673"
+    },
+    {
+      "path": "WORLD-EVR-V1-Q1-GOVERNED-REVIEWER-PRIMITIVE-v1.json",
+      "sha256": "sha256:6c090b88a36939bed828b338c366ec06bd551e313ba838a193704b4887833180"
+    },
+    {
+      "path": "WORLD-EVR-V1-Q1-GOVERNED-REVIEWER-PRIMITIVE-v1.md",
+      "sha256": "sha256:b7eaac5e4c31fb46a744fcbeab0a9438c2d52a17f15c6cdb5333bff70c9b8b89"
+    },
+    {
+      "path": "accepting-authority-proof.json",
+      "sha256": "sha256:b21ff0a7d87677cbb046c0e6f21f450e600185e04982ae2e68c124ff8b24ee01"
+    },
+    {
+      "path": "candidate-evaluations.json",
+      "sha256": "sha256:aff58e495fb71e538dee718e03f26fee83ca1e50051028d27a8b0cb26e15d0de"
+    },
+    {
+      "path": "conformance-results.json",
+      "sha256": "sha256:cf37e320840bda1c56b17d065553332cbd1144d4a322c2ab4792fc70e947b8b0"
+    },
+    {
+      "path": "fresh-simulation.json",
+      "sha256": "sha256:7324b3edfcf63ebefd04a4bf3cb2ada6dc3a49748029455679e9a8f3bf3f74fc"
+    },
+    {
+      "path": "governance-integration.json",
+      "sha256": "sha256:99d224c473b3a67fcc4e7b32a987992bc4c9f23875c45d7a320a94f96570cf70"
+    },
+    {
+      "path": "lifecycle.py",
+      "sha256": "sha256:024782cc4179914d1b7231b67c2455c0a9a3e29af5dc0ca14a937d897be9557f"
+    },
+    {
+      "path": "schemas/activation.schema.json",
+      "sha256": "sha256:272569c4f56ee205a2c39cd345d3026acbf5322d733f0b5878a2717680617aec"
+    },
+    {
+      "path": "schemas/bootstrap.schema.json",
+      "sha256": "sha256:38e2a951b4e3718061b3c553be182d874e765203cb863f9bd0cffeca97733aa2"
+    },
+    {
+      "path": "schemas/credential-rotation.schema.json",
+      "sha256": "sha256:ce152f9f134019208a1ad6e1a266f12174bea4ed35a3446d0a7ad25cb538e32d"
+    },
+    {
+      "path": "schemas/credential.schema.json",
+      "sha256": "sha256:61d67ed941bbbfe2991a21f64c90649598028638eb988c981228b423cec93a89"
+    },
+    {
+      "path": "schemas/custody.schema.json",
+      "sha256": "sha256:436c36fbc2f0b6541a3cdef622d1835d392e4cf478411842b0d1e577d1e06aba"
+    },
+    {
+      "path": "schemas/designation.schema.json",
+      "sha256": "sha256:1ad7521ad9a1abc98de5a8794dff1fc9d80dbbca174b1ffee42eb5e74905c392"
+    },
+    {
+      "path": "schemas/identity.schema.json",
+      "sha256": "sha256:0f9e3dabc243ca0effecd23257e780785e8f54be4ed52c7c34095035d9efbdb8"
+    },
+    {
+      "path": "schemas/independence-evidence.schema.json",
+      "sha256": "sha256:7b1ef05ca428594ca64431067ce6524ca22dde44c69350ec8d70fc14852c78d5"
+    },
+    {
+      "path": "schemas/lifecycle-event.schema.json",
+      "sha256": "sha256:761ab5bb5779449bf675785ff88ea2d7ebc06a0738144b922fd31c4d9f801890"
+    },
+    {
+      "path": "schemas/receipt.schema.json",
+      "sha256": "sha256:25606dcabba94f8f3077c2abd482b9508f73a7f260186ea18f04481f8d6ac445"
+    },
+    {
+      "path": "schemas/role-inventory.schema.json",
+      "sha256": "sha256:83505dc79b797e9b397f23a9dd3dd732e64380b29f7ed92491c26cf74cff458f"
+    },
+    {
+      "path": "schemas/seed-enrollment.schema.json",
+      "sha256": "sha256:875ba7307204eb2500d745e0558d9c741b7ce40fe12a61407d0867355bf675a9"
+    },
+    {
+      "path": "schemas/signature-envelope.schema.json",
+      "sha256": "sha256:4d2b57665819c7b9d18b5a1377904e830154b72f3b6ec082887dadf985490491"
+    },
+    {
+      "path": "vectors.json",
+      "sha256": "sha256:34ad76ec0bbe51fe08cb485739f44b4db3473ca9de5a13175a367dadfd49c55d"
+    },
+    {
+      "path": "verify.py",
+      "sha256": "sha256:389315558c87dcee25ffe94c99b812d8a752488bbf2d6475653c5742a9c1cde0"
+    }
+  ],
+  "package_id": "WORLD-EVR-V1-Q1-GOVERNED-REVIEWER-DESIGNATION-AND-SEED-ENROLLMENT-PRIMITIVE-CONSTRUCTION-01",
+  "policy_predecessor": "da46b5aaa399bdb8698f739eaf0879c03dd89788",
+  "real_actor_appointment": false,
+  "real_enrollment": false,
+  "status": "CANDIDATE \u2014 NOT ACCEPTED"
+}

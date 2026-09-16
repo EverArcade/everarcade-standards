@@ -1,0 +1,74 @@
+{
+  "counts": {
+    "WOULD_BE_INELIGIBLE": 2,
+    "WOULD_REQUIRE_MORE_EVIDENCE": 2
+  },
+  "design_validation_only": true,
+  "examples": [
+    {
+      "actor_id": "everarcade-standards:governance-root-01",
+      "basis": "Proposed R04 prohibits self-review of policy acceptance; Root signed the exact policy being reviewed",
+      "binding": false,
+      "enrolled": false,
+      "predecessor_classification": "REVIEWER_INDEPENDENCE_EVIDENCE_INCOMPLETE",
+      "result": "WOULD_BE_INELIGIBLE",
+      "selected": false,
+      "source": {
+        "commit": "0c2eff892ac7beeeb2898e4c47209cc80436d950",
+        "git_blob": "08219b80d151b9ae4a5802818765215bb9b2e9d4",
+        "path": "governance/identity-key-registry/actor-identities/everarcade-standards__governance-root-01.json",
+        "sha256": "sha256:b5fc28ebb40936dbf7f3fb2433364d5d9819e5b9c5823da2cdaf078495b65a73",
+        "source_repository": "everarcade-standards/.git"
+      }
+    },
+    {
+      "actor_id": "world.evr:integrated-successor-candidate-formation-executor-01",
+      "basis": "R04 / formation signer",
+      "binding": false,
+      "enrolled": false,
+      "predecessor_classification": "REVIEWER_INELIGIBLE",
+      "result": "WOULD_BE_INELIGIBLE",
+      "selected": false,
+      "source": {
+        "commit": "0c2eff892ac7beeeb2898e4c47209cc80436d950",
+        "git_blob": "9c92d99ffa9c220113cdf133ee87a0a256557477",
+        "path": "governance/identity-key-registry/actor-identities/world.evr__integrated-successor-candidate-formation-executor-01.json",
+        "sha256": "sha256:393a666e8e8eb5ea500fbeb316794aa8b737670fe1db63627f2d49fb136d1557",
+        "source_repository": "everarcade-standards/.git"
+      }
+    },
+    {
+      "actor_id": "world.evr:integrated-successor-candidate-formation-issuer-01",
+      "basis": "Complete registered principal/role/custody/profile evidence not established; no inferred PASS",
+      "binding": false,
+      "enrolled": false,
+      "predecessor_classification": "REVIEWER_INDEPENDENCE_EVIDENCE_INCOMPLETE",
+      "result": "WOULD_REQUIRE_MORE_EVIDENCE",
+      "selected": false,
+      "source": {
+        "commit": "0c2eff892ac7beeeb2898e4c47209cc80436d950",
+        "git_blob": "7fda085677cd9a42ba96f8c110ab2fac608c09be",
+        "path": "governance/identity-key-registry/actor-identities/world.evr__integrated-successor-candidate-formation-issuer-01.json",
+        "sha256": "sha256:98a8f141b1e38ee3fbdbbc01a5d833c4e8dcce36a1d2c4b8fb97da10685ddf74",
+        "source_repository": "everarcade-standards/.git"
+      }
+    },
+    {
+      "actor_id": "evl-founder-shawn-adair",
+      "basis": "Complete registered principal/role/custody/profile evidence not established; no inferred PASS",
+      "binding": false,
+      "enrolled": false,
+      "predecessor_classification": "REVIEWER_INDEPENDENCE_EVIDENCE_INCOMPLETE",
+      "result": "WOULD_REQUIRE_MORE_EVIDENCE",
+      "selected": false,
+      "source": {
+        "commit": "da46b5aaa399bdb8698f739eaf0879c03dd89788",
+        "git_blob": "90cd20f67b0209b8db4e85aaa2c3fb575575c6ec",
+        "path": "governance/registry/authorities.json",
+        "sha256": "sha256:f4644aeafa3e2daa9cced62cc08d576b656b08d207efbdbc1aa47be99e2327a5",
+        "source_repository": "WORLD-EVR-V1-Q1-CURRENT-REVIEWER-ENROLLMENT-MECHANISM-AND-DESIGNATION-01/fresh-remote.git"
+      }
+    }
+  ],
+  "note": "The additional Root conflict is a proposed prospective self-review restriction, not a retroactive change to predecessor/current-policy results. No eligible real candidate is required for primitive construction."
+}

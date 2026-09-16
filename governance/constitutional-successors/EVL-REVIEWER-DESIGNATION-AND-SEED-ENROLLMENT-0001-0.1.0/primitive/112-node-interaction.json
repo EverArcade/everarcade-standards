@@ -1,0 +1,1541 @@
+{
+  "count": 112,
+  "fully_cleared_by_enrollment_alone": 0,
+  "overlapping_gap_counts": {
+    "evidence-gap:historical-order": 60,
+    "evidence-gap:historical-revocation-completeness": 60,
+    "evidence-gap:historical-schema-admission": 74,
+    "evidence-gap:historical-separation": 1,
+    "evidence-gap:historical-store-scope": 9,
+    "evidence-gap:historical-transaction-scope": 9
+  },
+  "records": [
+    {
+      "admitted_facts_available_for_reevaluation": [
+        "recovered:governance/authority-delegations/integrated-successor-candidate-formation-issuance/world.evr__integrated-successor-candidate-formation-issuer-01.json",
+        "derived:sequence44-activation-ancestry",
+        "recovered:sequence44-grant-activation:governance/authority-delegations/integrated-successor-candidate-formation-issuance/world.evr__integrated-successor-candidate-formation-issuer-01.json",
+        "not-required:retroactive-current-reviewer-or-new-matrix"
+      ],
+      "classification": "ENROLLMENT_NOT_SUFFICIENT",
+      "dependency_id": "governance/authority-delegations/integrated-successor-candidate-formation-issuance/world.evr__integrated-successor-candidate-formation-issuer-01.json",
+      "next": "historical evidence admission/derivation closure before full reliance",
+      "remaining_obligations": [
+        "evidence-gap:historical-order",
+        "evidence-gap:historical-revocation-completeness",
+        "evidence-gap:historical-schema-admission"
+      ]
+    },
+    {
+      "admitted_facts_available_for_reevaluation": [
+        "recovered:governance/authority-delegations/integrated-successor-candidate-formation-transaction-signing/world.evr__integrated-successor-candidate-formation-executor-01.json",
+        "derived:sequence44-activation-ancestry",
+        "recovered:sequence44-grant-activation:governance/authority-delegations/integrated-successor-candidate-formation-transaction-signing/world.evr__integrated-successor-candidate-formation-executor-01.json",
+        "derived:issuance-scope-digest",
+        "not-required:retroactive-current-reviewer-or-new-matrix"
+      ],
+      "classification": "ENROLLMENT_NOT_SUFFICIENT",
+      "dependency_id": "governance/authority-delegations/integrated-successor-candidate-formation-transaction-signing/world.evr__integrated-successor-candidate-formation-executor-01.json",
+      "next": "historical evidence admission/derivation closure before full reliance",
+      "remaining_obligations": [
+        "evidence-gap:historical-order",
+        "evidence-gap:historical-revocation-completeness",
+        "evidence-gap:historical-schema-admission",
+        "evidence-gap:historical-transaction-scope"
+      ]
+    },
+    {
+      "admitted_facts_available_for_reevaluation": [
+        "recovered:governance/authority-delegations/integrated-successor-candidate-store-transition-admission/world.evr__integrated-successor-candidate-formation-executor-01.json",
+        "derived:sequence44-activation-ancestry",
+        "recovered:sequence44-grant-activation:governance/authority-delegations/integrated-successor-candidate-store-transition-admission/world.evr__integrated-successor-candidate-formation-executor-01.json",
+        "derived:issuance-scope-digest",
+        "not-required:retroactive-current-reviewer-or-new-matrix"
+      ],
+      "classification": "ENROLLMENT_NOT_SUFFICIENT",
+      "dependency_id": "governance/authority-delegations/integrated-successor-candidate-store-transition-admission/world.evr__integrated-successor-candidate-formation-executor-01.json",
+      "next": "historical evidence admission/derivation closure before full reliance",
+      "remaining_obligations": [
+        "evidence-gap:historical-order",
+        "evidence-gap:historical-revocation-completeness",
+        "evidence-gap:historical-schema-admission",
+        "evidence-gap:historical-store-scope"
+      ]
+    },
+    {
+      "admitted_facts_available_for_reevaluation": [
+        "recovered:governance/fixed-point-compiler/SHARED-SCHEMA-SUCCESSOR-BYTE-MATERIALIZER-IMPLEMENTATION-CLOSURE-01-SEQUENCE37-FINAL-RESUME/SEQUENCE37-EXECUTOR-STORE-DELEGATION-SIGNATURE-PREIMAGE.bin",
+        "derived:sequence44-activation-ancestry",
+        "derived:issuance-scope-digest",
+        "not-required:retroactive-current-reviewer-or-new-matrix"
+      ],
+      "classification": "ENROLLMENT_NOT_SUFFICIENT",
+      "dependency_id": "governance/fixed-point-compiler/SHARED-SCHEMA-SUCCESSOR-BYTE-MATERIALIZER-IMPLEMENTATION-CLOSURE-01-SEQUENCE37-FINAL-RESUME/SEQUENCE37-EXECUTOR-STORE-DELEGATION-SIGNATURE-PREIMAGE.bin",
+      "next": "historical evidence admission/derivation closure before full reliance",
+      "remaining_obligations": [
+        "evidence-gap:historical-order",
+        "evidence-gap:historical-revocation-completeness",
+        "evidence-gap:historical-schema-admission",
+        "evidence-gap:historical-store-scope"
+      ]
+    },
+    {
+      "admitted_facts_available_for_reevaluation": [
+        "recovered:governance/fixed-point-compiler/SHARED-SCHEMA-SUCCESSOR-BYTE-MATERIALIZER-IMPLEMENTATION-CLOSURE-01-SEQUENCE37-FINAL-RESUME/SEQUENCE37-EXECUTOR-STORE-DELEGATION-SIGNATURE-PREIMAGE.bin.minisig",
+        "not-required:retroactive-current-reviewer-or-new-matrix"
+      ],
+      "classification": "ENROLLMENT_NOT_SUFFICIENT",
+      "dependency_id": "governance/fixed-point-compiler/SHARED-SCHEMA-SUCCESSOR-BYTE-MATERIALIZER-IMPLEMENTATION-CLOSURE-01-SEQUENCE37-FINAL-RESUME/SEQUENCE37-EXECUTOR-STORE-DELEGATION-SIGNATURE-PREIMAGE.bin.minisig",
+      "next": "historical evidence admission/derivation closure before full reliance",
+      "remaining_obligations": [
+        "evidence-gap:historical-schema-admission"
+      ]
+    },
+    {
+      "admitted_facts_available_for_reevaluation": [
+        "recovered:governance/fixed-point-compiler/SHARED-SCHEMA-SUCCESSOR-BYTE-MATERIALIZER-IMPLEMENTATION-CLOSURE-01-SEQUENCE37-FINAL-RESUME/SEQUENCE37-EXECUTOR-STORE-DELEGATION-UNSIGNED.json",
+        "derived:sequence44-activation-ancestry",
+        "derived:issuance-scope-digest",
+        "not-required:retroactive-current-reviewer-or-new-matrix"
+      ],
+      "classification": "ENROLLMENT_NOT_SUFFICIENT",
+      "dependency_id": "governance/fixed-point-compiler/SHARED-SCHEMA-SUCCESSOR-BYTE-MATERIALIZER-IMPLEMENTATION-CLOSURE-01-SEQUENCE37-FINAL-RESUME/SEQUENCE37-EXECUTOR-STORE-DELEGATION-UNSIGNED.json",
+      "next": "historical evidence admission/derivation closure before full reliance",
+      "remaining_obligations": [
+        "evidence-gap:historical-order",
+        "evidence-gap:historical-revocation-completeness",
+        "evidence-gap:historical-schema-admission",
+        "evidence-gap:historical-store-scope"
+      ]
+    },
+    {
+      "admitted_facts_available_for_reevaluation": [
+        "recovered:governance/fixed-point-compiler/SHARED-SCHEMA-SUCCESSOR-BYTE-MATERIALIZER-IMPLEMENTATION-CLOSURE-01-SEQUENCE37-FINAL-RESUME/SEQUENCE37-EXECUTOR-TRANSACTION-DELEGATION-SIGNATURE-PREIMAGE.bin",
+        "derived:sequence44-activation-ancestry",
+        "derived:issuance-scope-digest",
+        "not-required:retroactive-current-reviewer-or-new-matrix"
+      ],
+      "classification": "ENROLLMENT_NOT_SUFFICIENT",
+      "dependency_id": "governance/fixed-point-compiler/SHARED-SCHEMA-SUCCESSOR-BYTE-MATERIALIZER-IMPLEMENTATION-CLOSURE-01-SEQUENCE37-FINAL-RESUME/SEQUENCE37-EXECUTOR-TRANSACTION-DELEGATION-SIGNATURE-PREIMAGE.bin",
+      "next": "historical evidence admission/derivation closure before full reliance",
+      "remaining_obligations": [
+        "evidence-gap:historical-order",
+        "evidence-gap:historical-revocation-completeness",
+        "evidence-gap:historical-schema-admission",
+        "evidence-gap:historical-transaction-scope"
+      ]
+    },
+    {
+      "admitted_facts_available_for_reevaluation": [
+        "recovered:governance/fixed-point-compiler/SHARED-SCHEMA-SUCCESSOR-BYTE-MATERIALIZER-IMPLEMENTATION-CLOSURE-01-SEQUENCE37-FINAL-RESUME/SEQUENCE37-EXECUTOR-TRANSACTION-DELEGATION-SIGNATURE-PREIMAGE.bin.minisig",
+        "not-required:retroactive-current-reviewer-or-new-matrix"
+      ],
+      "classification": "ENROLLMENT_NOT_SUFFICIENT",
+      "dependency_id": "governance/fixed-point-compiler/SHARED-SCHEMA-SUCCESSOR-BYTE-MATERIALIZER-IMPLEMENTATION-CLOSURE-01-SEQUENCE37-FINAL-RESUME/SEQUENCE37-EXECUTOR-TRANSACTION-DELEGATION-SIGNATURE-PREIMAGE.bin.minisig",
+      "next": "historical evidence admission/derivation closure before full reliance",
+      "remaining_obligations": [
+        "evidence-gap:historical-schema-admission"
+      ]
+    },
+    {
+      "admitted_facts_available_for_reevaluation": [
+        "recovered:governance/fixed-point-compiler/SHARED-SCHEMA-SUCCESSOR-BYTE-MATERIALIZER-IMPLEMENTATION-CLOSURE-01-SEQUENCE37-FINAL-RESUME/SEQUENCE37-EXECUTOR-TRANSACTION-DELEGATION-UNSIGNED.json",
+        "derived:sequence44-activation-ancestry",
+        "derived:issuance-scope-digest",
+        "not-required:retroactive-current-reviewer-or-new-matrix"
+      ],
+      "classification": "ENROLLMENT_NOT_SUFFICIENT",
+      "dependency_id": "governance/fixed-point-compiler/SHARED-SCHEMA-SUCCESSOR-BYTE-MATERIALIZER-IMPLEMENTATION-CLOSURE-01-SEQUENCE37-FINAL-RESUME/SEQUENCE37-EXECUTOR-TRANSACTION-DELEGATION-UNSIGNED.json",
+      "next": "historical evidence admission/derivation closure before full reliance",
+      "remaining_obligations": [
+        "evidence-gap:historical-order",
+        "evidence-gap:historical-revocation-completeness",
+        "evidence-gap:historical-schema-admission",
+        "evidence-gap:historical-transaction-scope"
+      ]
+    },
+    {
+      "admitted_facts_available_for_reevaluation": [
+        "recovered:governance/fixed-point-compiler/SHARED-SCHEMA-SUCCESSOR-BYTE-MATERIALIZER-IMPLEMENTATION-CLOSURE-01-SEQUENCE37-FINAL-RESUME/SEQUENCE37-FORMATION-AUTHORITY-SIGNATURE-PREIMAGE.bin",
+        "derived:sequence44-activation-ancestry",
+        "not-required:retroactive-current-reviewer-or-new-matrix"
+      ],
+      "classification": "ENROLLMENT_NOT_SUFFICIENT",
+      "dependency_id": "governance/fixed-point-compiler/SHARED-SCHEMA-SUCCESSOR-BYTE-MATERIALIZER-IMPLEMENTATION-CLOSURE-01-SEQUENCE37-FINAL-RESUME/SEQUENCE37-FORMATION-AUTHORITY-SIGNATURE-PREIMAGE.bin",
+      "next": "historical evidence admission/derivation closure before full reliance",
+      "remaining_obligations": [
+        "evidence-gap:historical-order",
+        "evidence-gap:historical-revocation-completeness",
+        "evidence-gap:historical-schema-admission"
+      ]
+    },
+    {
+      "admitted_facts_available_for_reevaluation": [
+        "recovered:governance/fixed-point-compiler/SHARED-SCHEMA-SUCCESSOR-BYTE-MATERIALIZER-IMPLEMENTATION-CLOSURE-01-SEQUENCE37-FINAL-RESUME/SEQUENCE37-FORMATION-AUTHORITY-SIGNATURE-PREIMAGE.bin.minisig",
+        "not-required:retroactive-current-reviewer-or-new-matrix"
+      ],
+      "classification": "ENROLLMENT_NOT_SUFFICIENT",
+      "dependency_id": "governance/fixed-point-compiler/SHARED-SCHEMA-SUCCESSOR-BYTE-MATERIALIZER-IMPLEMENTATION-CLOSURE-01-SEQUENCE37-FINAL-RESUME/SEQUENCE37-FORMATION-AUTHORITY-SIGNATURE-PREIMAGE.bin.minisig",
+      "next": "historical evidence admission/derivation closure before full reliance",
+      "remaining_obligations": [
+        "evidence-gap:historical-schema-admission"
+      ]
+    },
+    {
+      "admitted_facts_available_for_reevaluation": [
+        "recovered:governance/fixed-point-compiler/SHARED-SCHEMA-SUCCESSOR-BYTE-MATERIALIZER-IMPLEMENTATION-CLOSURE-01-SEQUENCE37-FINAL-RESUME/SEQUENCE37-FORMATION-AUTHORITY-UNSIGNED.json",
+        "derived:sequence44-activation-ancestry",
+        "not-required:retroactive-current-reviewer-or-new-matrix"
+      ],
+      "classification": "ENROLLMENT_NOT_SUFFICIENT",
+      "dependency_id": "governance/fixed-point-compiler/SHARED-SCHEMA-SUCCESSOR-BYTE-MATERIALIZER-IMPLEMENTATION-CLOSURE-01-SEQUENCE37-FINAL-RESUME/SEQUENCE37-FORMATION-AUTHORITY-UNSIGNED.json",
+      "next": "historical evidence admission/derivation closure before full reliance",
+      "remaining_obligations": [
+        "evidence-gap:historical-order",
+        "evidence-gap:historical-revocation-completeness",
+        "evidence-gap:historical-schema-admission"
+      ]
+    },
+    {
+      "admitted_facts_available_for_reevaluation": [
+        "recovered:governance/fixed-point-compiler/SHARED-SCHEMA-SUCCESSOR-BYTE-MATERIALIZER-IMPLEMENTATION-CLOSURE-01-SEQUENCE37-FINAL-RESUME/SEQUENCE37-FORMATION-ISSUANCE-DELEGATION-SIGNATURE-PREIMAGE.bin",
+        "derived:sequence44-activation-ancestry",
+        "not-required:retroactive-current-reviewer-or-new-matrix"
+      ],
+      "classification": "ENROLLMENT_NOT_SUFFICIENT",
+      "dependency_id": "governance/fixed-point-compiler/SHARED-SCHEMA-SUCCESSOR-BYTE-MATERIALIZER-IMPLEMENTATION-CLOSURE-01-SEQUENCE37-FINAL-RESUME/SEQUENCE37-FORMATION-ISSUANCE-DELEGATION-SIGNATURE-PREIMAGE.bin",
+      "next": "historical evidence admission/derivation closure before full reliance",
+      "remaining_obligations": [
+        "evidence-gap:historical-order",
+        "evidence-gap:historical-revocation-completeness",
+        "evidence-gap:historical-schema-admission"
+      ]
+    },
+    {
+      "admitted_facts_available_for_reevaluation": [
+        "recovered:governance/fixed-point-compiler/SHARED-SCHEMA-SUCCESSOR-BYTE-MATERIALIZER-IMPLEMENTATION-CLOSURE-01-SEQUENCE37-FINAL-RESUME/SEQUENCE37-FORMATION-ISSUANCE-DELEGATION-SIGNATURE-PREIMAGE.bin.minisig",
+        "not-required:retroactive-current-reviewer-or-new-matrix"
+      ],
+      "classification": "ENROLLMENT_NOT_SUFFICIENT",
+      "dependency_id": "governance/fixed-point-compiler/SHARED-SCHEMA-SUCCESSOR-BYTE-MATERIALIZER-IMPLEMENTATION-CLOSURE-01-SEQUENCE37-FINAL-RESUME/SEQUENCE37-FORMATION-ISSUANCE-DELEGATION-SIGNATURE-PREIMAGE.bin.minisig",
+      "next": "historical evidence admission/derivation closure before full reliance",
+      "remaining_obligations": [
+        "evidence-gap:historical-schema-admission"
+      ]
+    },
+    {
+      "admitted_facts_available_for_reevaluation": [
+        "recovered:governance/fixed-point-compiler/SHARED-SCHEMA-SUCCESSOR-BYTE-MATERIALIZER-IMPLEMENTATION-CLOSURE-01-SEQUENCE37-FINAL-RESUME/SEQUENCE37-FORMATION-ISSUANCE-DELEGATION-UNSIGNED.json",
+        "derived:sequence44-activation-ancestry",
+        "not-required:retroactive-current-reviewer-or-new-matrix"
+      ],
+      "classification": "ENROLLMENT_NOT_SUFFICIENT",
+      "dependency_id": "governance/fixed-point-compiler/SHARED-SCHEMA-SUCCESSOR-BYTE-MATERIALIZER-IMPLEMENTATION-CLOSURE-01-SEQUENCE37-FINAL-RESUME/SEQUENCE37-FORMATION-ISSUANCE-DELEGATION-UNSIGNED.json",
+      "next": "historical evidence admission/derivation closure before full reliance",
+      "remaining_obligations": [
+        "evidence-gap:historical-order",
+        "evidence-gap:historical-revocation-completeness",
+        "evidence-gap:historical-schema-admission"
+      ]
+    },
+    {
+      "admitted_facts_available_for_reevaluation": [
+        "recovered:governance/identity-key-registry/ACTOR-IDENTITY-KEY-REGISTRY-01/ACTOR-ID-DERIVATION.json",
+        "not-required:retroactive-current-reviewer-or-new-matrix"
+      ],
+      "classification": "ENROLLMENT_NOT_SUFFICIENT",
+      "dependency_id": "governance/identity-key-registry/ACTOR-IDENTITY-KEY-REGISTRY-01/ACTOR-ID-DERIVATION.json",
+      "next": "historical evidence admission/derivation closure before full reliance",
+      "remaining_obligations": [
+        "evidence-gap:historical-schema-admission"
+      ]
+    },
+    {
+      "admitted_facts_available_for_reevaluation": [
+        "recovered:governance/identity-key-registry/ACTOR-IDENTITY-KEY-REGISTRY-01/ACTOR-IDENTITY-REGISTRY-SCHEMA.json",
+        "not-required:retroactive-current-reviewer-or-new-matrix"
+      ],
+      "classification": "ENROLLMENT_NOT_SUFFICIENT",
+      "dependency_id": "governance/identity-key-registry/ACTOR-IDENTITY-KEY-REGISTRY-01/ACTOR-IDENTITY-REGISTRY-SCHEMA.json",
+      "next": "historical evidence admission/derivation closure before full reliance",
+      "remaining_obligations": [
+        "evidence-gap:historical-schema-admission"
+      ]
+    },
+    {
+      "admitted_facts_available_for_reevaluation": [
+        "recovered:governance/identity-key-registry/ACTOR-IDENTITY-KEY-REGISTRY-01/IDENTITY-AUTHORITY-SEPARATION-CONTRACT.json",
+        "not-required:retroactive-current-reviewer-or-new-matrix"
+      ],
+      "classification": "ENROLLMENT_NOT_SUFFICIENT",
+      "dependency_id": "governance/identity-key-registry/ACTOR-IDENTITY-KEY-REGISTRY-01/IDENTITY-AUTHORITY-SEPARATION-CONTRACT.json",
+      "next": "historical evidence admission/derivation closure before full reliance",
+      "remaining_obligations": [
+        "evidence-gap:historical-schema-admission"
+      ]
+    },
+    {
+      "admitted_facts_available_for_reevaluation": [
+        "recovered:governance/identity-key-registry/ACTOR-IDENTITY-KEY-REGISTRY-01/IDENTITY-REGISTRY-KEY-PROFILES.json",
+        "not-required:retroactive-current-reviewer-or-new-matrix"
+      ],
+      "classification": "ENROLLMENT_NOT_SUFFICIENT",
+      "dependency_id": "governance/identity-key-registry/ACTOR-IDENTITY-KEY-REGISTRY-01/IDENTITY-REGISTRY-KEY-PROFILES.json",
+      "next": "historical evidence admission/derivation closure before full reliance",
+      "remaining_obligations": [
+        "evidence-gap:historical-schema-admission"
+      ]
+    },
+    {
+      "admitted_facts_available_for_reevaluation": [
+        "recovered:governance/identity-key-registry/ACTOR-IDENTITY-KEY-REGISTRY-01/KEY-CONTROL-PROOF-SCHEMA.json",
+        "not-required:retroactive-current-reviewer-or-new-matrix"
+      ],
+      "classification": "ENROLLMENT_NOT_SUFFICIENT",
+      "dependency_id": "governance/identity-key-registry/ACTOR-IDENTITY-KEY-REGISTRY-01/KEY-CONTROL-PROOF-SCHEMA.json",
+      "next": "historical evidence admission/derivation closure before full reliance",
+      "remaining_obligations": [
+        "evidence-gap:historical-schema-admission"
+      ]
+    },
+    {
+      "admitted_facts_available_for_reevaluation": [
+        "recovered:governance/identity-key-registry/ACTOR-IDENTITY-KEY-REGISTRY-01/KEY-ID-DERIVATION.json",
+        "not-required:retroactive-current-reviewer-or-new-matrix"
+      ],
+      "classification": "ENROLLMENT_NOT_SUFFICIENT",
+      "dependency_id": "governance/identity-key-registry/ACTOR-IDENTITY-KEY-REGISTRY-01/KEY-ID-DERIVATION.json",
+      "next": "historical evidence admission/derivation closure before full reliance",
+      "remaining_obligations": [
+        "evidence-gap:historical-schema-admission"
+      ]
+    },
+    {
+      "admitted_facts_available_for_reevaluation": [
+        "recovered:governance/identity-key-registry/ACTOR-IDENTITY-KEY-REGISTRY-01/VERIFICATION-KEY-REGISTRY-SCHEMA.json",
+        "not-required:retroactive-current-reviewer-or-new-matrix"
+      ],
+      "classification": "ENROLLMENT_NOT_SUFFICIENT",
+      "dependency_id": "governance/identity-key-registry/ACTOR-IDENTITY-KEY-REGISTRY-01/VERIFICATION-KEY-REGISTRY-SCHEMA.json",
+      "next": "historical evidence admission/derivation closure before full reliance",
+      "remaining_obligations": [
+        "evidence-gap:historical-schema-admission"
+      ]
+    },
+    {
+      "admitted_facts_available_for_reevaluation": [
+        "recovered:governance/identity-key-registry/ACTOR-IDENTITY-KEY-REGISTRY-DIGEST-CONTRACT-01/ARTIFACT-DIGEST-CONTRACT-ACTIVATION-PUBLICATION.json",
+        "not-required:retroactive-current-reviewer-or-new-matrix"
+      ],
+      "classification": "ENROLLMENT_NOT_SUFFICIENT",
+      "dependency_id": "governance/identity-key-registry/ACTOR-IDENTITY-KEY-REGISTRY-DIGEST-CONTRACT-01/ARTIFACT-DIGEST-CONTRACT-ACTIVATION-PUBLICATION.json",
+      "next": "historical evidence admission/derivation closure before full reliance",
+      "remaining_obligations": [
+        "evidence-gap:historical-schema-admission"
+      ]
+    },
+    {
+      "admitted_facts_available_for_reevaluation": [
+        "recovered:governance/identity-key-registry/ACTOR-IDENTITY-KEY-REGISTRY-DIGEST-CONTRACT-01/ARTIFACT-DIGEST-CONTRACT-ACTIVATION-PUBLICATION.json.minisig",
+        "not-required:retroactive-current-reviewer-or-new-matrix"
+      ],
+      "classification": "ENROLLMENT_NOT_SUFFICIENT",
+      "dependency_id": "governance/identity-key-registry/ACTOR-IDENTITY-KEY-REGISTRY-DIGEST-CONTRACT-01/ARTIFACT-DIGEST-CONTRACT-ACTIVATION-PUBLICATION.json.minisig",
+      "next": "historical evidence admission/derivation closure before full reliance",
+      "remaining_obligations": [
+        "evidence-gap:historical-schema-admission"
+      ]
+    },
+    {
+      "admitted_facts_available_for_reevaluation": [
+        "recovered:governance/identity-key-registry/ACTOR-IDENTITY-KEY-REGISTRY-DIGEST-CONTRACT-01/ARTIFACT-DIGEST-CONTRACT.json",
+        "not-required:retroactive-current-reviewer-or-new-matrix"
+      ],
+      "classification": "ENROLLMENT_NOT_SUFFICIENT",
+      "dependency_id": "governance/identity-key-registry/ACTOR-IDENTITY-KEY-REGISTRY-DIGEST-CONTRACT-01/ARTIFACT-DIGEST-CONTRACT.json",
+      "next": "historical evidence admission/derivation closure before full reliance",
+      "remaining_obligations": [
+        "evidence-gap:historical-schema-admission"
+      ]
+    },
+    {
+      "admitted_facts_available_for_reevaluation": [
+        "recovered:governance/identity-key-registry/ACTOR-IDENTITY-KEY-REGISTRY-DIGEST-CONTRACT-01/ARTIFACT-DIGEST-DERIVATION-SPEC.md",
+        "not-required:retroactive-current-reviewer-or-new-matrix"
+      ],
+      "classification": "ENROLLMENT_NOT_SUFFICIENT",
+      "dependency_id": "governance/identity-key-registry/ACTOR-IDENTITY-KEY-REGISTRY-DIGEST-CONTRACT-01/ARTIFACT-DIGEST-DERIVATION-SPEC.md",
+      "next": "historical evidence admission/derivation closure before full reliance",
+      "remaining_obligations": [
+        "evidence-gap:historical-schema-admission"
+      ]
+    },
+    {
+      "admitted_facts_available_for_reevaluation": [
+        "recovered:governance/identity-key-registry/ACTOR-IDENTITY-KEY-REGISTRY-DIGEST-CONTRACT-01/ARTIFACT-DIGEST-HOSTILES.json",
+        "not-required:retroactive-current-reviewer-or-new-matrix"
+      ],
+      "classification": "ENROLLMENT_NOT_SUFFICIENT",
+      "dependency_id": "governance/identity-key-registry/ACTOR-IDENTITY-KEY-REGISTRY-DIGEST-CONTRACT-01/ARTIFACT-DIGEST-HOSTILES.json",
+      "next": "historical evidence admission/derivation closure before full reliance",
+      "remaining_obligations": [
+        "evidence-gap:historical-schema-admission"
+      ]
+    },
+    {
+      "admitted_facts_available_for_reevaluation": [
+        "recovered:governance/identity-key-registry/ACTOR-IDENTITY-KEY-REGISTRY-DIGEST-CONTRACT-01/ARTIFACT-DIGEST-TEST-VECTORS.json",
+        "not-required:retroactive-current-reviewer-or-new-matrix"
+      ],
+      "classification": "ENROLLMENT_NOT_SUFFICIENT",
+      "dependency_id": "governance/identity-key-registry/ACTOR-IDENTITY-KEY-REGISTRY-DIGEST-CONTRACT-01/ARTIFACT-DIGEST-TEST-VECTORS.json",
+      "next": "historical evidence admission/derivation closure before full reliance",
+      "remaining_obligations": [
+        "evidence-gap:historical-schema-admission"
+      ]
+    },
+    {
+      "admitted_facts_available_for_reevaluation": [
+        "recovered:governance/identity-key-registry/ACTOR-IDENTITY-KEY-REGISTRY-DIGEST-CONTRACT-01/GOVERNANCE-SUBSTRATE-SYSTEMIC-INVENTORY.json",
+        "not-required:retroactive-current-reviewer-or-new-matrix"
+      ],
+      "classification": "ENROLLMENT_NOT_SUFFICIENT",
+      "dependency_id": "governance/identity-key-registry/ACTOR-IDENTITY-KEY-REGISTRY-DIGEST-CONTRACT-01/GOVERNANCE-SUBSTRATE-SYSTEMIC-INVENTORY.json",
+      "next": "historical evidence admission/derivation closure before full reliance",
+      "remaining_obligations": [
+        "evidence-gap:historical-schema-admission"
+      ]
+    },
+    {
+      "admitted_facts_available_for_reevaluation": [
+        "recovered:governance/identity-key-registry/ACTOR-IDENTITY-KEY-REGISTRY-DIGEST-CONTRACT-01/REGISTRY-SCHEMA-DIGEST-CONTRACT-INTEGRATION.json",
+        "not-required:retroactive-current-reviewer-or-new-matrix"
+      ],
+      "classification": "ENROLLMENT_NOT_SUFFICIENT",
+      "dependency_id": "governance/identity-key-registry/ACTOR-IDENTITY-KEY-REGISTRY-DIGEST-CONTRACT-01/REGISTRY-SCHEMA-DIGEST-CONTRACT-INTEGRATION.json",
+      "next": "historical evidence admission/derivation closure before full reliance",
+      "remaining_obligations": [
+        "evidence-gap:historical-schema-admission"
+      ]
+    },
+    {
+      "admitted_facts_available_for_reevaluation": [
+        "recovered:governance/identity-key-registry/ROOT-NEUTRAL-IDENTITY-KEY-MIGRATION-01/AUTHORITY-IDENTITY-BINDING-DIGEST-CONTRACT.json",
+        "not-required:retroactive-current-reviewer-or-new-matrix"
+      ],
+      "classification": "ENROLLMENT_NOT_SUFFICIENT",
+      "dependency_id": "governance/identity-key-registry/ROOT-NEUTRAL-IDENTITY-KEY-MIGRATION-01/AUTHORITY-IDENTITY-BINDING-DIGEST-CONTRACT.json",
+      "next": "historical evidence admission/derivation closure before full reliance",
+      "remaining_obligations": [
+        "evidence-gap:historical-schema-admission"
+      ]
+    },
+    {
+      "admitted_facts_available_for_reevaluation": [
+        "recovered:governance/identity-key-registry/ROOT-NEUTRAL-IDENTITY-KEY-MIGRATION-01/AUTHORITY-NEUTRAL-IDENTITY-BINDING-SCHEMA.json",
+        "not-required:retroactive-current-reviewer-or-new-matrix"
+      ],
+      "classification": "ENROLLMENT_NOT_SUFFICIENT",
+      "dependency_id": "governance/identity-key-registry/ROOT-NEUTRAL-IDENTITY-KEY-MIGRATION-01/AUTHORITY-NEUTRAL-IDENTITY-BINDING-SCHEMA.json",
+      "next": "historical evidence admission/derivation closure before full reliance",
+      "remaining_obligations": [
+        "evidence-gap:historical-schema-admission"
+      ]
+    },
+    {
+      "admitted_facts_available_for_reevaluation": [
+        "recovered:governance/identity-key-registry/ROOT-NEUTRAL-IDENTITY-KEY-MIGRATION-01/GOVERNANCE-ROOT-ACTOR-DIGEST-CONTRACT-V2.json",
+        "not-required:retroactive-current-reviewer-or-new-matrix"
+      ],
+      "classification": "ENROLLMENT_NOT_SUFFICIENT",
+      "dependency_id": "governance/identity-key-registry/ROOT-NEUTRAL-IDENTITY-KEY-MIGRATION-01/GOVERNANCE-ROOT-ACTOR-DIGEST-CONTRACT-V2.json",
+      "next": "historical evidence admission/derivation closure before full reliance",
+      "remaining_obligations": [
+        "evidence-gap:historical-schema-admission"
+      ]
+    },
+    {
+      "admitted_facts_available_for_reevaluation": [
+        "recovered:governance/identity-key-registry/ROOT-NEUTRAL-IDENTITY-KEY-MIGRATION-01/GOVERNANCE-ROOT-ACTOR-IDENTITY-SCHEMA-V2.json",
+        "not-required:retroactive-current-reviewer-or-new-matrix"
+      ],
+      "classification": "ENROLLMENT_NOT_SUFFICIENT",
+      "dependency_id": "governance/identity-key-registry/ROOT-NEUTRAL-IDENTITY-KEY-MIGRATION-01/GOVERNANCE-ROOT-ACTOR-IDENTITY-SCHEMA-V2.json",
+      "next": "historical evidence admission/derivation closure before full reliance",
+      "remaining_obligations": [
+        "evidence-gap:historical-schema-admission"
+      ]
+    },
+    {
+      "admitted_facts_available_for_reevaluation": [
+        "recovered:governance/identity-key-registry/authority-identity-bindings/EVERARCADE-STANDARDS-GOVERNANCE-ROOT-01.json",
+        "derived:sequence44-activation-ancestry",
+        "not-required:retroactive-current-reviewer-or-new-matrix"
+      ],
+      "classification": "ENROLLMENT_NOT_SUFFICIENT",
+      "dependency_id": "governance/identity-key-registry/authority-identity-bindings/EVERARCADE-STANDARDS-GOVERNANCE-ROOT-01.json",
+      "next": "historical evidence admission/derivation closure before full reliance",
+      "remaining_obligations": [
+        "evidence-gap:historical-order",
+        "evidence-gap:historical-revocation-completeness"
+      ]
+    },
+    {
+      "admitted_facts_available_for_reevaluation": [
+        "recovered:governance/identity-key-registry/verification-keys/194eabab9d0bd66c3c5940afcd7fbeebbf792d156ff06ef19da9b3f04f2a9d61.json",
+        "key-fingerprint:governance/identity-key-registry/verification-keys/194eabab9d0bd66c3c5940afcd7fbeebbf792d156ff06ef19da9b3f04f2a9d61.json",
+        "derived:sequence44-activation-ancestry",
+        "not-required:retroactive-current-reviewer-or-new-matrix"
+      ],
+      "classification": "ENROLLMENT_NOT_SUFFICIENT",
+      "dependency_id": "governance/identity-key-registry/verification-keys/194eabab9d0bd66c3c5940afcd7fbeebbf792d156ff06ef19da9b3f04f2a9d61.json",
+      "next": "historical evidence admission/derivation closure before full reliance",
+      "remaining_obligations": [
+        "evidence-gap:historical-order",
+        "evidence-gap:historical-revocation-completeness"
+      ]
+    },
+    {
+      "admitted_facts_available_for_reevaluation": [
+        "recovered:governance/identity-key-registry/verification-keys/4d119d60f4659b42934775ace98424d6326c311f0c94c01bdafea30e1ebc272e.json",
+        "key-fingerprint:governance/identity-key-registry/verification-keys/4d119d60f4659b42934775ace98424d6326c311f0c94c01bdafea30e1ebc272e.json",
+        "derived:sequence44-activation-ancestry",
+        "not-required:retroactive-current-reviewer-or-new-matrix"
+      ],
+      "classification": "ENROLLMENT_NOT_SUFFICIENT",
+      "dependency_id": "governance/identity-key-registry/verification-keys/4d119d60f4659b42934775ace98424d6326c311f0c94c01bdafea30e1ebc272e.json",
+      "next": "historical evidence admission/derivation closure before full reliance",
+      "remaining_obligations": [
+        "evidence-gap:historical-order",
+        "evidence-gap:historical-revocation-completeness"
+      ]
+    },
+    {
+      "admitted_facts_available_for_reevaluation": [
+        "recovered:governance/identity-key-registry/verification-keys/83736f0e3bdd798c0264559f7325e49137acda1b18b11bdfc188751fc1f8578b.json",
+        "key-fingerprint:governance/identity-key-registry/verification-keys/83736f0e3bdd798c0264559f7325e49137acda1b18b11bdfc188751fc1f8578b.json",
+        "derived:sequence44-activation-ancestry",
+        "not-required:retroactive-current-reviewer-or-new-matrix"
+      ],
+      "classification": "ENROLLMENT_NOT_SUFFICIENT",
+      "dependency_id": "governance/identity-key-registry/verification-keys/83736f0e3bdd798c0264559f7325e49137acda1b18b11bdfc188751fc1f8578b.json",
+      "next": "historical evidence admission/derivation closure before full reliance",
+      "remaining_obligations": [
+        "evidence-gap:historical-order",
+        "evidence-gap:historical-revocation-completeness"
+      ]
+    },
+    {
+      "admitted_facts_available_for_reevaluation": [
+        "recovered:governance/integrated-successor/ARTIFACT-SCHEMA-COMPLETENESS-CLOSURE-01/FORMATION-AUTHORITY-SIGNATURE-CONTRACT.json",
+        "not-required:retroactive-current-reviewer-or-new-matrix"
+      ],
+      "classification": "ENROLLMENT_NOT_SUFFICIENT",
+      "dependency_id": "governance/integrated-successor/ARTIFACT-SCHEMA-COMPLETENESS-CLOSURE-01/FORMATION-AUTHORITY-SIGNATURE-CONTRACT.json",
+      "next": "historical evidence admission/derivation closure before full reliance",
+      "remaining_obligations": [
+        "evidence-gap:historical-schema-admission"
+      ]
+    },
+    {
+      "admitted_facts_available_for_reevaluation": [
+        "recovered:governance/integrated-successor/ATOMIC-SEQUENCE-21-SIGNER-SCHEMAS-AUTHORIZATION-CURRENTNESS-TRANSITION-01/AUTHORITY-DELEGATION-SCHEMA-V3-CORRECTED.json",
+        "not-required:retroactive-current-reviewer-or-new-matrix"
+      ],
+      "classification": "ENROLLMENT_NOT_SUFFICIENT",
+      "dependency_id": "governance/integrated-successor/ATOMIC-SEQUENCE-21-SIGNER-SCHEMAS-AUTHORIZATION-CURRENTNESS-TRANSITION-01/AUTHORITY-DELEGATION-SCHEMA-V3-CORRECTED.json",
+      "next": "historical evidence admission/derivation closure before full reliance",
+      "remaining_obligations": [
+        "evidence-gap:historical-schema-admission"
+      ]
+    },
+    {
+      "admitted_facts_available_for_reevaluation": [
+        "recovered:governance/integrated-successor/ATOMIC-SEQUENCE-21-SIGNER-SCHEMAS-AUTHORIZATION-CURRENTNESS-TRANSITION-01/INTEGRATED-SUCCESSOR-CANDIDATE-FORMATION-TRANSACTION-SCHEMA-V2.json",
+        "not-required:retroactive-current-reviewer-or-new-matrix"
+      ],
+      "classification": "ENROLLMENT_NOT_SUFFICIENT",
+      "dependency_id": "governance/integrated-successor/ATOMIC-SEQUENCE-21-SIGNER-SCHEMAS-AUTHORIZATION-CURRENTNESS-TRANSITION-01/INTEGRATED-SUCCESSOR-CANDIDATE-FORMATION-TRANSACTION-SCHEMA-V2.json",
+      "next": "historical evidence admission/derivation closure before full reliance",
+      "remaining_obligations": [
+        "evidence-gap:historical-schema-admission"
+      ]
+    },
+    {
+      "admitted_facts_available_for_reevaluation": [
+        "recovered:governance/integrated-successor/ATOMIC-SEQUENCE-21-SIGNER-SCHEMAS-AUTHORIZATION-CURRENTNESS-TRANSITION-01/INTEGRATED-SUCCESSOR-CANDIDATE-STORE-TRANSITION-SCHEMA-V2-SEQUENCE21.json",
+        "not-required:retroactive-current-reviewer-or-new-matrix"
+      ],
+      "classification": "ENROLLMENT_NOT_SUFFICIENT",
+      "dependency_id": "governance/integrated-successor/ATOMIC-SEQUENCE-21-SIGNER-SCHEMAS-AUTHORIZATION-CURRENTNESS-TRANSITION-01/INTEGRATED-SUCCESSOR-CANDIDATE-STORE-TRANSITION-SCHEMA-V2-SEQUENCE21.json",
+      "next": "historical evidence admission/derivation closure before full reliance",
+      "remaining_obligations": [
+        "evidence-gap:historical-schema-admission"
+      ]
+    },
+    {
+      "admitted_facts_available_for_reevaluation": [
+        "recovered:governance/integrated-successor/AUTHORITY-DELEGATION-SCHEMA-V2-COMPATIBILITY-01/AUTHORITY-DELEGATION-V2-DIGEST-SIGNATURE-CONTRACT.json",
+        "not-required:retroactive-current-reviewer-or-new-matrix"
+      ],
+      "classification": "ENROLLMENT_NOT_SUFFICIENT",
+      "dependency_id": "governance/integrated-successor/AUTHORITY-DELEGATION-SCHEMA-V2-COMPATIBILITY-01/AUTHORITY-DELEGATION-V2-DIGEST-SIGNATURE-CONTRACT.json",
+      "next": "historical evidence admission/derivation closure before full reliance",
+      "remaining_obligations": [
+        "evidence-gap:historical-schema-admission"
+      ]
+    },
+    {
+      "admitted_facts_available_for_reevaluation": [
+        "recovered:governance/integrated-successor/CANDIDATE-38B4AC8B-FULL-QUALIFICATION-01/CANDIDATE-38B4AC8B-FORMATION-REDERIVATION.json",
+        "not-required:retroactive-current-reviewer-or-new-matrix"
+      ],
+      "classification": "ENROLLMENT_NOT_SUFFICIENT",
+      "dependency_id": "governance/integrated-successor/CANDIDATE-38B4AC8B-FULL-QUALIFICATION-01/CANDIDATE-38B4AC8B-FORMATION-REDERIVATION.json",
+      "next": "historical evidence admission/derivation closure before full reliance",
+      "remaining_obligations": [
+        "evidence-gap:historical-schema-admission"
+      ]
+    },
+    {
+      "admitted_facts_available_for_reevaluation": [
+        "recovered:governance/integrated-successor/CANDIDATE-38B4AC8B-RELEASE-ATTESTATION-REV9-01/CANDIDATE-38B4AC8B-RELEASE-ATTESTATION-REV9-SIGNATURE-PREIMAGE.bin",
+        "derived:sequence44-activation-ancestry",
+        "not-required:retroactive-current-reviewer-or-new-matrix"
+      ],
+      "classification": "ENROLLMENT_NOT_SUFFICIENT",
+      "dependency_id": "governance/integrated-successor/CANDIDATE-38B4AC8B-RELEASE-ATTESTATION-REV9-01/CANDIDATE-38B4AC8B-RELEASE-ATTESTATION-REV9-SIGNATURE-PREIMAGE.bin",
+      "next": "historical evidence admission/derivation closure before full reliance",
+      "remaining_obligations": [
+        "evidence-gap:historical-order",
+        "evidence-gap:historical-revocation-completeness"
+      ]
+    },
+    {
+      "admitted_facts_available_for_reevaluation": [
+        "recovered:governance/integrated-successor/CANDIDATE-FORMATION-AFTER-EXACT-RELEASE-VOTING-COMMAND-DEFECT-01-SEQUENCE37-FINAL-RESUME/SUCCESSOR-CANDIDATE-FORMATION-TRANSACTION-SIGNATURE-PREIMAGE.bin",
+        "derived:sequence44-activation-ancestry",
+        "not-required:retroactive-current-reviewer-or-new-matrix"
+      ],
+      "classification": "ENROLLMENT_NOT_SUFFICIENT",
+      "dependency_id": "governance/integrated-successor/CANDIDATE-FORMATION-AFTER-EXACT-RELEASE-VOTING-COMMAND-DEFECT-01-SEQUENCE37-FINAL-RESUME/SUCCESSOR-CANDIDATE-FORMATION-TRANSACTION-SIGNATURE-PREIMAGE.bin",
+      "next": "historical evidence admission/derivation closure before full reliance",
+      "remaining_obligations": [
+        "evidence-gap:historical-order",
+        "evidence-gap:historical-revocation-completeness"
+      ]
+    },
+    {
+      "admitted_facts_available_for_reevaluation": [
+        "recovered:governance/integrated-successor/CANDIDATE-FORMATION-AFTER-EXACT-RELEASE-VOTING-COMMAND-DEFECT-01-SEQUENCE37-FINAL-RESUME/SUCCESSOR-CANDIDATE-FORMATION-TRANSACTION.json",
+        "derived:sequence44-activation-ancestry",
+        "not-required:retroactive-current-reviewer-or-new-matrix"
+      ],
+      "classification": "ENROLLMENT_NOT_SUFFICIENT",
+      "dependency_id": "governance/integrated-successor/CANDIDATE-FORMATION-AFTER-EXACT-RELEASE-VOTING-COMMAND-DEFECT-01-SEQUENCE37-FINAL-RESUME/SUCCESSOR-CANDIDATE-FORMATION-TRANSACTION.json",
+      "next": "historical evidence admission/derivation closure before full reliance",
+      "remaining_obligations": [
+        "evidence-gap:historical-order",
+        "evidence-gap:historical-revocation-completeness"
+      ]
+    },
+    {
+      "admitted_facts_available_for_reevaluation": [
+        "recovered:governance/integrated-successor/CANDIDATE-STORE-STATE-CURRENTNESS-AND-CURRENT-ROOT-STRICT-SCHEMA-CONTRACT-COMPLETENESS-CLOSURE-01/CANDIDATE-STORE-CURRENT-ROOT-SCHEMA.json",
+        "not-required:retroactive-current-reviewer-or-new-matrix"
+      ],
+      "classification": "ENROLLMENT_NOT_SUFFICIENT",
+      "dependency_id": "governance/integrated-successor/CANDIDATE-STORE-STATE-CURRENTNESS-AND-CURRENT-ROOT-STRICT-SCHEMA-CONTRACT-COMPLETENESS-CLOSURE-01/CANDIDATE-STORE-CURRENT-ROOT-SCHEMA.json",
+      "next": "historical evidence admission/derivation closure before full reliance",
+      "remaining_obligations": [
+        "evidence-gap:historical-schema-admission"
+      ]
+    },
+    {
+      "admitted_facts_available_for_reevaluation": [
+        "recovered:governance/integrated-successor/CANDIDATE-STORE-STATE-CURRENTNESS-AND-CURRENT-ROOT-STRICT-SCHEMA-CONTRACT-COMPLETENESS-CLOSURE-01/CANDIDATE-STORE-STATE-CURRENTNESS-SCHEMA.json",
+        "not-required:retroactive-current-reviewer-or-new-matrix"
+      ],
+      "classification": "ENROLLMENT_NOT_SUFFICIENT",
+      "dependency_id": "governance/integrated-successor/CANDIDATE-STORE-STATE-CURRENTNESS-AND-CURRENT-ROOT-STRICT-SCHEMA-CONTRACT-COMPLETENESS-CLOSURE-01/CANDIDATE-STORE-STATE-CURRENTNESS-SCHEMA.json",
+      "next": "historical evidence admission/derivation closure before full reliance",
+      "remaining_obligations": [
+        "evidence-gap:historical-schema-admission"
+      ]
+    },
+    {
+      "admitted_facts_available_for_reevaluation": [
+        "recovered:governance/integrated-successor/CANDIDATE-STORE-TRANSITION-SCHEMA-SUCCESSOR-AND-SEQUENCE22-CURRENTNESS-ATOMIC-TRANSITION-01/SEQUENCE23-EXECUTOR-STORE-DELEGATION-SIGNATURE-PREIMAGE.bin.minisig",
+        "not-required:retroactive-current-reviewer-or-new-matrix"
+      ],
+      "classification": "ENROLLMENT_NOT_SUFFICIENT",
+      "dependency_id": "governance/integrated-successor/CANDIDATE-STORE-TRANSITION-SCHEMA-SUCCESSOR-AND-SEQUENCE22-CURRENTNESS-ATOMIC-TRANSITION-01/SEQUENCE23-EXECUTOR-STORE-DELEGATION-SIGNATURE-PREIMAGE.bin.minisig",
+      "next": "historical evidence admission/derivation closure before full reliance",
+      "remaining_obligations": [
+        "evidence-gap:historical-schema-admission"
+      ]
+    },
+    {
+      "admitted_facts_available_for_reevaluation": [
+        "recovered:governance/integrated-successor/CANDIDATE-STORE-TRANSITION-SCHEMA-SUCCESSOR-AND-SEQUENCE22-CURRENTNESS-ATOMIC-TRANSITION-01/SEQUENCE23-EXECUTOR-TRANSACTION-DELEGATION-SIGNATURE-PREIMAGE.bin.minisig",
+        "not-required:retroactive-current-reviewer-or-new-matrix"
+      ],
+      "classification": "ENROLLMENT_NOT_SUFFICIENT",
+      "dependency_id": "governance/integrated-successor/CANDIDATE-STORE-TRANSITION-SCHEMA-SUCCESSOR-AND-SEQUENCE22-CURRENTNESS-ATOMIC-TRANSITION-01/SEQUENCE23-EXECUTOR-TRANSACTION-DELEGATION-SIGNATURE-PREIMAGE.bin.minisig",
+      "next": "historical evidence admission/derivation closure before full reliance",
+      "remaining_obligations": [
+        "evidence-gap:historical-schema-admission"
+      ]
+    },
+    {
+      "admitted_facts_available_for_reevaluation": [
+        "recovered:governance/integrated-successor/CANDIDATE-STORE-TRANSITION-SCHEMA-SUCCESSOR-AND-SEQUENCE22-CURRENTNESS-ATOMIC-TRANSITION-01/SEQUENCE23-FORMATION-AUTHORITY-SIGNATURE-PREIMAGE.bin.minisig",
+        "not-required:retroactive-current-reviewer-or-new-matrix"
+      ],
+      "classification": "ENROLLMENT_NOT_SUFFICIENT",
+      "dependency_id": "governance/integrated-successor/CANDIDATE-STORE-TRANSITION-SCHEMA-SUCCESSOR-AND-SEQUENCE22-CURRENTNESS-ATOMIC-TRANSITION-01/SEQUENCE23-FORMATION-AUTHORITY-SIGNATURE-PREIMAGE.bin.minisig",
+      "next": "historical evidence admission/derivation closure before full reliance",
+      "remaining_obligations": [
+        "evidence-gap:historical-schema-admission"
+      ]
+    },
+    {
+      "admitted_facts_available_for_reevaluation": [
+        "recovered:governance/integrated-successor/CANDIDATE-STORE-TRANSITION-SCHEMA-SUCCESSOR-AND-SEQUENCE22-CURRENTNESS-ATOMIC-TRANSITION-01/SEQUENCE23-FORMATION-DELEGATION-SIGNATURE-PREIMAGE.bin.minisig",
+        "not-required:retroactive-current-reviewer-or-new-matrix"
+      ],
+      "classification": "ENROLLMENT_NOT_SUFFICIENT",
+      "dependency_id": "governance/integrated-successor/CANDIDATE-STORE-TRANSITION-SCHEMA-SUCCESSOR-AND-SEQUENCE22-CURRENTNESS-ATOMIC-TRANSITION-01/SEQUENCE23-FORMATION-DELEGATION-SIGNATURE-PREIMAGE.bin.minisig",
+      "next": "historical evidence admission/derivation closure before full reliance",
+      "remaining_obligations": [
+        "evidence-gap:historical-schema-admission"
+      ]
+    },
+    {
+      "admitted_facts_available_for_reevaluation": [
+        "recovered:governance/integrated-successor/FORMATION-AUTHORITY-SCHEMA-SUCCESSOR-AND-CORRECTED-SUBJECT-CURRENTNESS-ATOMIC-TRANSITION-01/SEQUENCE22-EXECUTOR-STORE-DELEGATION-SIGNATURE-PREIMAGE.bin.minisig",
+        "not-required:retroactive-current-reviewer-or-new-matrix"
+      ],
+      "classification": "ENROLLMENT_NOT_SUFFICIENT",
+      "dependency_id": "governance/integrated-successor/FORMATION-AUTHORITY-SCHEMA-SUCCESSOR-AND-CORRECTED-SUBJECT-CURRENTNESS-ATOMIC-TRANSITION-01/SEQUENCE22-EXECUTOR-STORE-DELEGATION-SIGNATURE-PREIMAGE.bin.minisig",
+      "next": "historical evidence admission/derivation closure before full reliance",
+      "remaining_obligations": [
+        "evidence-gap:historical-schema-admission"
+      ]
+    },
+    {
+      "admitted_facts_available_for_reevaluation": [
+        "recovered:governance/integrated-successor/FORMATION-AUTHORITY-SCHEMA-SUCCESSOR-AND-CORRECTED-SUBJECT-CURRENTNESS-ATOMIC-TRANSITION-01/SEQUENCE22-EXECUTOR-TRANSACTION-DELEGATION-SIGNATURE-PREIMAGE.bin.minisig",
+        "not-required:retroactive-current-reviewer-or-new-matrix"
+      ],
+      "classification": "ENROLLMENT_NOT_SUFFICIENT",
+      "dependency_id": "governance/integrated-successor/FORMATION-AUTHORITY-SCHEMA-SUCCESSOR-AND-CORRECTED-SUBJECT-CURRENTNESS-ATOMIC-TRANSITION-01/SEQUENCE22-EXECUTOR-TRANSACTION-DELEGATION-SIGNATURE-PREIMAGE.bin.minisig",
+      "next": "historical evidence admission/derivation closure before full reliance",
+      "remaining_obligations": [
+        "evidence-gap:historical-schema-admission"
+      ]
+    },
+    {
+      "admitted_facts_available_for_reevaluation": [
+        "recovered:governance/integrated-successor/FORMATION-AUTHORITY-SCHEMA-SUCCESSOR-AND-CORRECTED-SUBJECT-CURRENTNESS-ATOMIC-TRANSITION-01/SEQUENCE22-FORMATION-AUTHORITY-SIGNATURE-PREIMAGE.bin.minisig",
+        "not-required:retroactive-current-reviewer-or-new-matrix"
+      ],
+      "classification": "ENROLLMENT_NOT_SUFFICIENT",
+      "dependency_id": "governance/integrated-successor/FORMATION-AUTHORITY-SCHEMA-SUCCESSOR-AND-CORRECTED-SUBJECT-CURRENTNESS-ATOMIC-TRANSITION-01/SEQUENCE22-FORMATION-AUTHORITY-SIGNATURE-PREIMAGE.bin.minisig",
+      "next": "historical evidence admission/derivation closure before full reliance",
+      "remaining_obligations": [
+        "evidence-gap:historical-schema-admission"
+      ]
+    },
+    {
+      "admitted_facts_available_for_reevaluation": [
+        "recovered:governance/integrated-successor/FORMATION-AUTHORITY-SCHEMA-SUCCESSOR-AND-CORRECTED-SUBJECT-CURRENTNESS-ATOMIC-TRANSITION-01/SEQUENCE22-FORMATION-DELEGATION-SIGNATURE-PREIMAGE.bin.minisig",
+        "not-required:retroactive-current-reviewer-or-new-matrix"
+      ],
+      "classification": "ENROLLMENT_NOT_SUFFICIENT",
+      "dependency_id": "governance/integrated-successor/FORMATION-AUTHORITY-SCHEMA-SUCCESSOR-AND-CORRECTED-SUBJECT-CURRENTNESS-ATOMIC-TRANSITION-01/SEQUENCE22-FORMATION-DELEGATION-SIGNATURE-PREIMAGE.bin.minisig",
+      "next": "historical evidence admission/derivation closure before full reliance",
+      "remaining_obligations": [
+        "evidence-gap:historical-schema-admission"
+      ]
+    },
+    {
+      "admitted_facts_available_for_reevaluation": [
+        "recovered:governance/integrated-successor/FORMATION-ISSUANCE-SCOPE-CORRECTION-01/CORRECTED-FORMATION-ISSUANCE-SCOPE-CONTRACT.json",
+        "not-required:retroactive-current-reviewer-or-new-matrix"
+      ],
+      "classification": "ENROLLMENT_NOT_SUFFICIENT",
+      "dependency_id": "governance/integrated-successor/FORMATION-ISSUANCE-SCOPE-CORRECTION-01/CORRECTED-FORMATION-ISSUANCE-SCOPE-CONTRACT.json",
+      "next": "historical evidence admission/derivation closure before full reliance",
+      "remaining_obligations": [
+        "evidence-gap:historical-schema-admission"
+      ]
+    },
+    {
+      "admitted_facts_available_for_reevaluation": [
+        "recovered:governance/integrated-successor/PREFORMATION-SCHEMA-V2-COMPATIBILITY-01/PREFORMATION-ATTESTATION-SCHEMA-V2.1.json",
+        "not-required:retroactive-current-reviewer-or-new-matrix"
+      ],
+      "classification": "ENROLLMENT_NOT_SUFFICIENT",
+      "dependency_id": "governance/integrated-successor/PREFORMATION-SCHEMA-V2-COMPATIBILITY-01/PREFORMATION-ATTESTATION-SCHEMA-V2.1.json",
+      "next": "historical evidence admission/derivation closure before full reliance",
+      "remaining_obligations": [
+        "evidence-gap:historical-schema-admission"
+      ]
+    },
+    {
+      "admitted_facts_available_for_reevaluation": [
+        "recovered:governance/integrated-successor/PREFORMATION-SCHEMA-V2-COMPATIBILITY-01/PREFORMATION-ATTESTATION-SCHEMA-V2.json",
+        "not-required:retroactive-current-reviewer-or-new-matrix"
+      ],
+      "classification": "ENROLLMENT_NOT_SUFFICIENT",
+      "dependency_id": "governance/integrated-successor/PREFORMATION-SCHEMA-V2-COMPATIBILITY-01/PREFORMATION-ATTESTATION-SCHEMA-V2.json",
+      "next": "historical evidence admission/derivation closure before full reliance",
+      "remaining_obligations": [
+        "evidence-gap:historical-schema-admission"
+      ]
+    },
+    {
+      "admitted_facts_available_for_reevaluation": [
+        "recovered:governance/integrated-successor/PRODUCTION-INSTALL-CANDIDATE-EXACT-VERIFIER-SUCCESSOR-IMPLEMENTATION-AND-CANDIDATE-FORMATION-01-FINAL/SUCCESSOR-CANDIDATE-FORMATION-TRANSACTION-SIGNATURE-PREIMAGE.bin",
+        "derived:sequence44-activation-ancestry",
+        "not-required:retroactive-current-reviewer-or-new-matrix"
+      ],
+      "classification": "ENROLLMENT_NOT_SUFFICIENT",
+      "dependency_id": "governance/integrated-successor/PRODUCTION-INSTALL-CANDIDATE-EXACT-VERIFIER-SUCCESSOR-IMPLEMENTATION-AND-CANDIDATE-FORMATION-01-FINAL/SUCCESSOR-CANDIDATE-FORMATION-TRANSACTION-SIGNATURE-PREIMAGE.bin",
+      "next": "historical evidence admission/derivation closure before full reliance",
+      "remaining_obligations": [
+        "evidence-gap:historical-order",
+        "evidence-gap:historical-revocation-completeness"
+      ]
+    },
+    {
+      "admitted_facts_available_for_reevaluation": [
+        "recovered:governance/integrated-successor/PRODUCTION-INSTALL-CANDIDATE-EXACT-VERIFIER-SUCCESSOR-IMPLEMENTATION-AND-CANDIDATE-FORMATION-01-FINAL/SUCCESSOR-CANDIDATE-FORMATION-TRANSACTION.json",
+        "derived:sequence44-activation-ancestry",
+        "not-required:retroactive-current-reviewer-or-new-matrix"
+      ],
+      "classification": "ENROLLMENT_NOT_SUFFICIENT",
+      "dependency_id": "governance/integrated-successor/PRODUCTION-INSTALL-CANDIDATE-EXACT-VERIFIER-SUCCESSOR-IMPLEMENTATION-AND-CANDIDATE-FORMATION-01-FINAL/SUCCESSOR-CANDIDATE-FORMATION-TRANSACTION.json",
+      "next": "historical evidence admission/derivation closure before full reliance",
+      "remaining_obligations": [
+        "evidence-gap:historical-order",
+        "evidence-gap:historical-revocation-completeness"
+      ]
+    },
+    {
+      "admitted_facts_available_for_reevaluation": [
+        "recovered:governance/integrated-successor/PRODUCTION-INSTALL-CANDIDATE-EXACT-VERIFIER-SUCCESSOR-IMPLEMENTATION-AND-CANDIDATE-FORMATION-01-FINAL/SUCCESSOR-CANDIDATE-STORE-TRANSITION-SIGNATURE-PREIMAGE.bin",
+        "derived:sequence44-activation-ancestry",
+        "not-required:retroactive-current-reviewer-or-new-matrix"
+      ],
+      "classification": "ENROLLMENT_NOT_SUFFICIENT",
+      "dependency_id": "governance/integrated-successor/PRODUCTION-INSTALL-CANDIDATE-EXACT-VERIFIER-SUCCESSOR-IMPLEMENTATION-AND-CANDIDATE-FORMATION-01-FINAL/SUCCESSOR-CANDIDATE-STORE-TRANSITION-SIGNATURE-PREIMAGE.bin",
+      "next": "historical evidence admission/derivation closure before full reliance",
+      "remaining_obligations": [
+        "evidence-gap:historical-order",
+        "evidence-gap:historical-revocation-completeness"
+      ]
+    },
+    {
+      "admitted_facts_available_for_reevaluation": [
+        "recovered:governance/integrated-successor/PRODUCTION-INSTALL-CANDIDATE-EXACT-VERIFIER-SUCCESSOR-IMPLEMENTATION-AND-CANDIDATE-FORMATION-01-FINAL/SUCCESSOR-CANDIDATE-STORE-TRANSITION.json",
+        "derived:sequence44-activation-ancestry",
+        "not-required:retroactive-current-reviewer-or-new-matrix"
+      ],
+      "classification": "ENROLLMENT_NOT_SUFFICIENT",
+      "dependency_id": "governance/integrated-successor/PRODUCTION-INSTALL-CANDIDATE-EXACT-VERIFIER-SUCCESSOR-IMPLEMENTATION-AND-CANDIDATE-FORMATION-01-FINAL/SUCCESSOR-CANDIDATE-STORE-TRANSITION.json",
+      "next": "historical evidence admission/derivation closure before full reliance",
+      "remaining_obligations": [
+        "evidence-gap:historical-order",
+        "evidence-gap:historical-revocation-completeness"
+      ]
+    },
+    {
+      "admitted_facts_available_for_reevaluation": [
+        "recovered:governance/integrated-successor/RELEASE-ATTESTATION-REV9-SELF-IDENTITY-SUCCESSOR-01/RELEASE-ATTESTATION-REV9-SUCCESSOR-SCHEMA.json",
+        "not-required:retroactive-current-reviewer-or-new-matrix"
+      ],
+      "classification": "ENROLLMENT_NOT_SUFFICIENT",
+      "dependency_id": "governance/integrated-successor/RELEASE-ATTESTATION-REV9-SELF-IDENTITY-SUCCESSOR-01/RELEASE-ATTESTATION-REV9-SUCCESSOR-SCHEMA.json",
+      "next": "historical evidence admission/derivation closure before full reliance",
+      "remaining_obligations": [
+        "evidence-gap:historical-schema-admission"
+      ]
+    },
+    {
+      "admitted_facts_available_for_reevaluation": [
+        "recovered:governance/integrated-successor/SUCCESSOR-SUBJECT-FORMATION-AUTHORITY-FIXED-POINT-ACTIVATION-01/SEQUENCE44-EXECUTOR-STORE-DELEGATION-SIGNATURE-PREIMAGE.bin",
+        "derived:sequence44-activation-ancestry",
+        "derived:issuance-scope-digest",
+        "not-required:retroactive-current-reviewer-or-new-matrix"
+      ],
+      "classification": "ENROLLMENT_NOT_SUFFICIENT",
+      "dependency_id": "governance/integrated-successor/SUCCESSOR-SUBJECT-FORMATION-AUTHORITY-FIXED-POINT-ACTIVATION-01/SEQUENCE44-EXECUTOR-STORE-DELEGATION-SIGNATURE-PREIMAGE.bin",
+      "next": "historical evidence admission/derivation closure before full reliance",
+      "remaining_obligations": [
+        "evidence-gap:historical-order",
+        "evidence-gap:historical-revocation-completeness",
+        "evidence-gap:historical-schema-admission",
+        "evidence-gap:historical-store-scope"
+      ]
+    },
+    {
+      "admitted_facts_available_for_reevaluation": [
+        "recovered:governance/integrated-successor/SUCCESSOR-SUBJECT-FORMATION-AUTHORITY-FIXED-POINT-ACTIVATION-01/SEQUENCE44-EXECUTOR-STORE-DELEGATION-UNSIGNED.json",
+        "derived:sequence44-activation-ancestry",
+        "recovered:sequence44-grant-activation:governance/integrated-successor/SUCCESSOR-SUBJECT-FORMATION-AUTHORITY-FIXED-POINT-ACTIVATION-01/SEQUENCE44-EXECUTOR-STORE-DELEGATION-UNSIGNED.json",
+        "derived:issuance-scope-digest",
+        "not-required:retroactive-current-reviewer-or-new-matrix"
+      ],
+      "classification": "ENROLLMENT_NOT_SUFFICIENT",
+      "dependency_id": "governance/integrated-successor/SUCCESSOR-SUBJECT-FORMATION-AUTHORITY-FIXED-POINT-ACTIVATION-01/SEQUENCE44-EXECUTOR-STORE-DELEGATION-UNSIGNED.json",
+      "next": "historical evidence admission/derivation closure before full reliance",
+      "remaining_obligations": [
+        "evidence-gap:historical-order",
+        "evidence-gap:historical-revocation-completeness",
+        "evidence-gap:historical-schema-admission",
+        "evidence-gap:historical-store-scope"
+      ]
+    },
+    {
+      "admitted_facts_available_for_reevaluation": [
+        "recovered:governance/integrated-successor/SUCCESSOR-SUBJECT-FORMATION-AUTHORITY-FIXED-POINT-ACTIVATION-01/SEQUENCE44-EXECUTOR-TRANSACTION-DELEGATION-SIGNATURE-PREIMAGE.bin",
+        "derived:sequence44-activation-ancestry",
+        "derived:issuance-scope-digest",
+        "not-required:retroactive-current-reviewer-or-new-matrix"
+      ],
+      "classification": "ENROLLMENT_NOT_SUFFICIENT",
+      "dependency_id": "governance/integrated-successor/SUCCESSOR-SUBJECT-FORMATION-AUTHORITY-FIXED-POINT-ACTIVATION-01/SEQUENCE44-EXECUTOR-TRANSACTION-DELEGATION-SIGNATURE-PREIMAGE.bin",
+      "next": "historical evidence admission/derivation closure before full reliance",
+      "remaining_obligations": [
+        "evidence-gap:historical-order",
+        "evidence-gap:historical-revocation-completeness",
+        "evidence-gap:historical-schema-admission",
+        "evidence-gap:historical-transaction-scope"
+      ]
+    },
+    {
+      "admitted_facts_available_for_reevaluation": [
+        "recovered:governance/integrated-successor/SUCCESSOR-SUBJECT-FORMATION-AUTHORITY-FIXED-POINT-ACTIVATION-01/SEQUENCE44-EXECUTOR-TRANSACTION-DELEGATION-UNSIGNED.json",
+        "derived:sequence44-activation-ancestry",
+        "recovered:sequence44-grant-activation:governance/integrated-successor/SUCCESSOR-SUBJECT-FORMATION-AUTHORITY-FIXED-POINT-ACTIVATION-01/SEQUENCE44-EXECUTOR-TRANSACTION-DELEGATION-UNSIGNED.json",
+        "derived:issuance-scope-digest",
+        "not-required:retroactive-current-reviewer-or-new-matrix"
+      ],
+      "classification": "ENROLLMENT_NOT_SUFFICIENT",
+      "dependency_id": "governance/integrated-successor/SUCCESSOR-SUBJECT-FORMATION-AUTHORITY-FIXED-POINT-ACTIVATION-01/SEQUENCE44-EXECUTOR-TRANSACTION-DELEGATION-UNSIGNED.json",
+      "next": "historical evidence admission/derivation closure before full reliance",
+      "remaining_obligations": [
+        "evidence-gap:historical-order",
+        "evidence-gap:historical-revocation-completeness",
+        "evidence-gap:historical-schema-admission",
+        "evidence-gap:historical-transaction-scope"
+      ]
+    },
+    {
+      "admitted_facts_available_for_reevaluation": [
+        "recovered:governance/integrated-successor/SUCCESSOR-SUBJECT-FORMATION-AUTHORITY-FIXED-POINT-ACTIVATION-01/SEQUENCE44-FORMATION-AUTHORITY-SIGNATURE-PREIMAGE.bin",
+        "derived:sequence44-activation-ancestry",
+        "not-required:retroactive-current-reviewer-or-new-matrix"
+      ],
+      "classification": "ENROLLMENT_NOT_SUFFICIENT",
+      "dependency_id": "governance/integrated-successor/SUCCESSOR-SUBJECT-FORMATION-AUTHORITY-FIXED-POINT-ACTIVATION-01/SEQUENCE44-FORMATION-AUTHORITY-SIGNATURE-PREIMAGE.bin",
+      "next": "historical evidence admission/derivation closure before full reliance",
+      "remaining_obligations": [
+        "evidence-gap:historical-order",
+        "evidence-gap:historical-revocation-completeness"
+      ]
+    },
+    {
+      "admitted_facts_available_for_reevaluation": [
+        "recovered:governance/integrated-successor/SUCCESSOR-SUBJECT-FORMATION-AUTHORITY-FIXED-POINT-ACTIVATION-01/SEQUENCE44-FORMATION-AUTHORITY-UNSIGNED.json",
+        "derived:sequence44-activation-ancestry",
+        "not-required:retroactive-current-reviewer-or-new-matrix"
+      ],
+      "classification": "ENROLLMENT_NOT_SUFFICIENT",
+      "dependency_id": "governance/integrated-successor/SUCCESSOR-SUBJECT-FORMATION-AUTHORITY-FIXED-POINT-ACTIVATION-01/SEQUENCE44-FORMATION-AUTHORITY-UNSIGNED.json",
+      "next": "historical evidence admission/derivation closure before full reliance",
+      "remaining_obligations": [
+        "evidence-gap:historical-order",
+        "evidence-gap:historical-revocation-completeness"
+      ]
+    },
+    {
+      "admitted_facts_available_for_reevaluation": [
+        "recovered:governance/integrated-successor/SUCCESSOR-SUBJECT-FORMATION-AUTHORITY-FIXED-POINT-ACTIVATION-01/SEQUENCE44-FORMATION-ISSUANCE-DELEGATION-SIGNATURE-PREIMAGE.bin",
+        "derived:sequence44-activation-ancestry",
+        "not-required:retroactive-current-reviewer-or-new-matrix"
+      ],
+      "classification": "ENROLLMENT_NOT_SUFFICIENT",
+      "dependency_id": "governance/integrated-successor/SUCCESSOR-SUBJECT-FORMATION-AUTHORITY-FIXED-POINT-ACTIVATION-01/SEQUENCE44-FORMATION-ISSUANCE-DELEGATION-SIGNATURE-PREIMAGE.bin",
+      "next": "historical evidence admission/derivation closure before full reliance",
+      "remaining_obligations": [
+        "evidence-gap:historical-order",
+        "evidence-gap:historical-revocation-completeness",
+        "evidence-gap:historical-schema-admission"
+      ]
+    },
+    {
+      "admitted_facts_available_for_reevaluation": [
+        "recovered:governance/integrated-successor/SUCCESSOR-SUBJECT-FORMATION-AUTHORITY-FIXED-POINT-ACTIVATION-01/SEQUENCE44-FORMATION-ISSUANCE-DELEGATION-UNSIGNED.json",
+        "derived:sequence44-activation-ancestry",
+        "recovered:sequence44-grant-activation:governance/integrated-successor/SUCCESSOR-SUBJECT-FORMATION-AUTHORITY-FIXED-POINT-ACTIVATION-01/SEQUENCE44-FORMATION-ISSUANCE-DELEGATION-UNSIGNED.json",
+        "not-required:retroactive-current-reviewer-or-new-matrix"
+      ],
+      "classification": "ENROLLMENT_NOT_SUFFICIENT",
+      "dependency_id": "governance/integrated-successor/SUCCESSOR-SUBJECT-FORMATION-AUTHORITY-FIXED-POINT-ACTIVATION-01/SEQUENCE44-FORMATION-ISSUANCE-DELEGATION-UNSIGNED.json",
+      "next": "historical evidence admission/derivation closure before full reliance",
+      "remaining_obligations": [
+        "evidence-gap:historical-order",
+        "evidence-gap:historical-revocation-completeness",
+        "evidence-gap:historical-schema-admission"
+      ]
+    },
+    {
+      "admitted_facts_available_for_reevaluation": [
+        "recovered:governance/integrated-successor/SUCCESSOR-SUBJECT-FORMATION-AUTHORITY-FIXED-POINT-ACTIVATION-01/SEQUENCE44-PREFORMATION-ATTESTATION-SIGNATURE-PREIMAGE.bin",
+        "derived:sequence44-activation-ancestry",
+        "not-required:retroactive-current-reviewer-or-new-matrix"
+      ],
+      "classification": "ENROLLMENT_NOT_SUFFICIENT",
+      "dependency_id": "governance/integrated-successor/SUCCESSOR-SUBJECT-FORMATION-AUTHORITY-FIXED-POINT-ACTIVATION-01/SEQUENCE44-PREFORMATION-ATTESTATION-SIGNATURE-PREIMAGE.bin",
+      "next": "historical evidence admission/derivation closure before full reliance",
+      "remaining_obligations": [
+        "evidence-gap:historical-order",
+        "evidence-gap:historical-revocation-completeness"
+      ]
+    },
+    {
+      "admitted_facts_available_for_reevaluation": [
+        "recovered:governance/integrated-successor/SUCCESSOR-SUBJECT-FORMATION-AUTHORITY-FIXED-POINT-ACTIVATION-01/SEQUENCE44-PREFORMATION-ATTESTATION-UNSIGNED.json",
+        "derived:sequence44-activation-ancestry",
+        "not-required:retroactive-current-reviewer-or-new-matrix"
+      ],
+      "classification": "ENROLLMENT_NOT_SUFFICIENT",
+      "dependency_id": "governance/integrated-successor/SUCCESSOR-SUBJECT-FORMATION-AUTHORITY-FIXED-POINT-ACTIVATION-01/SEQUENCE44-PREFORMATION-ATTESTATION-UNSIGNED.json",
+      "next": "historical evidence admission/derivation closure before full reliance",
+      "remaining_obligations": [
+        "evidence-gap:historical-order",
+        "evidence-gap:historical-revocation-completeness"
+      ]
+    },
+    {
+      "admitted_facts_available_for_reevaluation": [
+        "recovered:governance/integrated-successor/SYSTEMIC-SUBSTRATE-CLOSURE-01/AUTHORITY-DELEGATION-DIGEST-SIGNATURE-CONTRACT.json",
+        "not-required:retroactive-current-reviewer-or-new-matrix"
+      ],
+      "classification": "ENROLLMENT_NOT_SUFFICIENT",
+      "dependency_id": "governance/integrated-successor/SYSTEMIC-SUBSTRATE-CLOSURE-01/AUTHORITY-DELEGATION-DIGEST-SIGNATURE-CONTRACT.json",
+      "next": "historical evidence admission/derivation closure before full reliance",
+      "remaining_obligations": [
+        "evidence-gap:historical-schema-admission"
+      ]
+    },
+    {
+      "admitted_facts_available_for_reevaluation": [
+        "recovered:governance/integrated-successor/SYSTEMIC-SUBSTRATE-CLOSURE-01/AUTHORITY-SCOPE-ENCODING-CONTRACT.json",
+        "not-required:retroactive-current-reviewer-or-new-matrix"
+      ],
+      "classification": "ENROLLMENT_NOT_SUFFICIENT",
+      "dependency_id": "governance/integrated-successor/SYSTEMIC-SUBSTRATE-CLOSURE-01/AUTHORITY-SCOPE-ENCODING-CONTRACT.json",
+      "next": "historical evidence admission/derivation closure before full reliance",
+      "remaining_obligations": [
+        "evidence-gap:historical-schema-admission"
+      ]
+    },
+    {
+      "admitted_facts_available_for_reevaluation": [
+        "recovered:governance/integrated-successor/SYSTEMIC-SUBSTRATE-CLOSURE-01/GOVERNANCE-REVOCATION-SUPERSESSION-CONTRACT.json",
+        "not-required:retroactive-current-reviewer-or-new-matrix"
+      ],
+      "classification": "ENROLLMENT_NOT_SUFFICIENT",
+      "dependency_id": "governance/integrated-successor/SYSTEMIC-SUBSTRATE-CLOSURE-01/GOVERNANCE-REVOCATION-SUPERSESSION-CONTRACT.json",
+      "next": "historical evidence admission/derivation closure before full reliance",
+      "remaining_obligations": [
+        "evidence-gap:historical-schema-admission"
+      ]
+    },
+    {
+      "admitted_facts_available_for_reevaluation": [
+        "recovered:governance/integrated-successor/SYSTEMIC-SUBSTRATE-CLOSURE-01/GOVERNANCE-SIGNATURE-DOMAIN-SEPARATION.json",
+        "not-required:retroactive-current-reviewer-or-new-matrix"
+      ],
+      "classification": "ENROLLMENT_NOT_SUFFICIENT",
+      "dependency_id": "governance/integrated-successor/SYSTEMIC-SUBSTRATE-CLOSURE-01/GOVERNANCE-SIGNATURE-DOMAIN-SEPARATION.json",
+      "next": "historical evidence admission/derivation closure before full reliance",
+      "remaining_obligations": [
+        "evidence-gap:historical-schema-admission"
+      ]
+    },
+    {
+      "admitted_facts_available_for_reevaluation": [
+        "recovered:governance/integrated-successor/candidate-formation-transactions/38b4ac8b157f4e015cd0dd5acf9780de13b80fed1ffe61e6aeece062d9d83cdb.json",
+        "derived:sequence44-activation-ancestry",
+        "not-required:retroactive-current-reviewer-or-new-matrix"
+      ],
+      "classification": "ENROLLMENT_NOT_SUFFICIENT",
+      "dependency_id": "governance/integrated-successor/candidate-formation-transactions/38b4ac8b157f4e015cd0dd5acf9780de13b80fed1ffe61e6aeece062d9d83cdb.json",
+      "next": "historical evidence admission/derivation closure before full reliance",
+      "remaining_obligations": [
+        "evidence-gap:historical-order",
+        "evidence-gap:historical-revocation-completeness"
+      ]
+    },
+    {
+      "admitted_facts_available_for_reevaluation": [
+        "recovered:governance/integrated-successor/candidate-formation-transactions/50f465fd4c089e83788c3047a8c44ac9fccb14f02b7baba14df8d1193c1a3831.json",
+        "derived:sequence44-activation-ancestry",
+        "not-required:retroactive-current-reviewer-or-new-matrix"
+      ],
+      "classification": "ENROLLMENT_NOT_SUFFICIENT",
+      "dependency_id": "governance/integrated-successor/candidate-formation-transactions/50f465fd4c089e83788c3047a8c44ac9fccb14f02b7baba14df8d1193c1a3831.json",
+      "next": "historical evidence admission/derivation closure before full reliance",
+      "remaining_obligations": [
+        "evidence-gap:historical-order",
+        "evidence-gap:historical-revocation-completeness"
+      ]
+    },
+    {
+      "admitted_facts_available_for_reevaluation": [
+        "recovered:governance/integrated-successor/candidate-store/transitions/a2737478d9089c82e507bf9bbaa37c6726a205b97e8e5147fa024f77ef056a8c.json",
+        "derived:sequence44-activation-ancestry",
+        "not-required:retroactive-current-reviewer-or-new-matrix"
+      ],
+      "classification": "ENROLLMENT_NOT_SUFFICIENT",
+      "dependency_id": "governance/integrated-successor/candidate-store/transitions/a2737478d9089c82e507bf9bbaa37c6726a205b97e8e5147fa024f77ef056a8c.json",
+      "next": "historical evidence admission/derivation closure before full reliance",
+      "remaining_obligations": [
+        "evidence-gap:historical-order",
+        "evidence-gap:historical-revocation-completeness"
+      ]
+    },
+    {
+      "admitted_facts_available_for_reevaluation": [
+        "recovered:governance/integrated-successor/formation-authorities/56ed82b62d0de8eecfafcd2560cb2f6de311d2e98a4eb2069c71f1e5d4a28e11.json",
+        "derived:sequence44-activation-ancestry",
+        "not-required:retroactive-current-reviewer-or-new-matrix"
+      ],
+      "classification": "ENROLLMENT_NOT_SUFFICIENT",
+      "dependency_id": "governance/integrated-successor/formation-authorities/56ed82b62d0de8eecfafcd2560cb2f6de311d2e98a4eb2069c71f1e5d4a28e11.json",
+      "next": "historical evidence admission/derivation closure before full reliance",
+      "remaining_obligations": [
+        "evidence-gap:historical-order",
+        "evidence-gap:historical-revocation-completeness"
+      ]
+    },
+    {
+      "admitted_facts_available_for_reevaluation": [
+        "recovered:governance/integrated-successor/formation-authorities/7583463071e1f9b5b67e793b924f66fa5c69fad6ef24e512ea712221cd904df2.json",
+        "derived:sequence44-activation-ancestry",
+        "not-required:retroactive-current-reviewer-or-new-matrix"
+      ],
+      "classification": "ENROLLMENT_NOT_SUFFICIENT",
+      "dependency_id": "governance/integrated-successor/formation-authorities/7583463071e1f9b5b67e793b924f66fa5c69fad6ef24e512ea712221cd904df2.json",
+      "next": "historical evidence admission/derivation closure before full reliance",
+      "remaining_obligations": [
+        "evidence-gap:historical-order",
+        "evidence-gap:historical-revocation-completeness"
+      ]
+    },
+    {
+      "admitted_facts_available_for_reevaluation": [
+        "recovered:governance/integrated-successor/formation-authorities/cebc845ca237582bbdb8143f1b1316be6859f96b70eb7c0c0c138ab53bfe3ad0.json",
+        "derived:sequence44-activation-ancestry",
+        "not-required:retroactive-current-reviewer-or-new-matrix"
+      ],
+      "classification": "ENROLLMENT_NOT_SUFFICIENT",
+      "dependency_id": "governance/integrated-successor/formation-authorities/cebc845ca237582bbdb8143f1b1316be6859f96b70eb7c0c0c138ab53bfe3ad0.json",
+      "next": "historical evidence admission/derivation closure before full reliance",
+      "remaining_obligations": [
+        "evidence-gap:historical-order",
+        "evidence-gap:historical-revocation-completeness"
+      ]
+    },
+    {
+      "admitted_facts_available_for_reevaluation": [
+        "recovered:governance/integrated-successor/formation-authorities/d03e8a4128fc7548ef3aae2a3e77087c6e66aa210e1fc1eff245c65fef225395.json",
+        "derived:sequence44-activation-ancestry",
+        "not-required:retroactive-current-reviewer-or-new-matrix"
+      ],
+      "classification": "ENROLLMENT_NOT_SUFFICIENT",
+      "dependency_id": "governance/integrated-successor/formation-authorities/d03e8a4128fc7548ef3aae2a3e77087c6e66aa210e1fc1eff245c65fef225395.json",
+      "next": "historical evidence admission/derivation closure before full reliance",
+      "remaining_obligations": [
+        "evidence-gap:historical-order",
+        "evidence-gap:historical-revocation-completeness"
+      ]
+    },
+    {
+      "admitted_facts_available_for_reevaluation": [
+        "recovered:governance/integrated-successor/formation-authorities/d372c64f13a2c84a36a01d023b9f7c80dc10c1e870b8d98c8c7825cccc4b510f.json",
+        "derived:sequence44-activation-ancestry",
+        "not-required:retroactive-current-reviewer-or-new-matrix"
+      ],
+      "classification": "ENROLLMENT_NOT_SUFFICIENT",
+      "dependency_id": "governance/integrated-successor/formation-authorities/d372c64f13a2c84a36a01d023b9f7c80dc10c1e870b8d98c8c7825cccc4b510f.json",
+      "next": "historical evidence admission/derivation closure before full reliance",
+      "remaining_obligations": [
+        "evidence-gap:historical-order",
+        "evidence-gap:historical-revocation-completeness"
+      ]
+    },
+    {
+      "admitted_facts_available_for_reevaluation": [
+        "recovered:governance/integrated-successor/formation-authorities/dfc3b9c6c051a6ed6648a2f822143955ae7e773483a827304709370829fe6c88.json",
+        "derived:sequence44-activation-ancestry",
+        "not-required:retroactive-current-reviewer-or-new-matrix"
+      ],
+      "classification": "ENROLLMENT_NOT_SUFFICIENT",
+      "dependency_id": "governance/integrated-successor/formation-authorities/dfc3b9c6c051a6ed6648a2f822143955ae7e773483a827304709370829fe6c88.json",
+      "next": "historical evidence admission/derivation closure before full reliance",
+      "remaining_obligations": [
+        "evidence-gap:historical-order",
+        "evidence-gap:historical-revocation-completeness"
+      ]
+    },
+    {
+      "admitted_facts_available_for_reevaluation": [
+        "recovered:governance/integrated-successor/formation-authorities/ee6d8f0e6bd15d76373dfd7942fe7fde7c0e7815cee9cd8905b49939324cc03e.json",
+        "derived:sequence44-activation-ancestry",
+        "not-required:retroactive-current-reviewer-or-new-matrix"
+      ],
+      "classification": "ENROLLMENT_NOT_SUFFICIENT",
+      "dependency_id": "governance/integrated-successor/formation-authorities/ee6d8f0e6bd15d76373dfd7942fe7fde7c0e7815cee9cd8905b49939324cc03e.json",
+      "next": "historical evidence admission/derivation closure before full reliance",
+      "remaining_obligations": [
+        "evidence-gap:historical-order",
+        "evidence-gap:historical-revocation-completeness"
+      ]
+    },
+    {
+      "admitted_facts_available_for_reevaluation": [
+        "recovered:governance/integrated-successor/preformation-attestations/cebc845ca237582bbdb8143f1b1316be6859f96b70eb7c0c0c138ab53bfe3ad0.json",
+        "derived:sequence44-activation-ancestry",
+        "not-required:retroactive-current-reviewer-or-new-matrix"
+      ],
+      "classification": "ENROLLMENT_NOT_SUFFICIENT",
+      "dependency_id": "governance/integrated-successor/preformation-attestations/cebc845ca237582bbdb8143f1b1316be6859f96b70eb7c0c0c138ab53bfe3ad0.json",
+      "next": "historical evidence admission/derivation closure before full reliance",
+      "remaining_obligations": [
+        "evidence-gap:historical-order",
+        "evidence-gap:historical-revocation-completeness"
+      ]
+    },
+    {
+      "admitted_facts_available_for_reevaluation": [
+        "recovered:governance/integrated-successor/release-attestations/sha256/c6b25c45f58961457aea64da8712e7ac221c40586c881787f57ce5610209ad25.json",
+        "derived:sequence44-activation-ancestry",
+        "not-required:retroactive-current-reviewer-or-new-matrix"
+      ],
+      "classification": "ENROLLMENT_NOT_SUFFICIENT",
+      "dependency_id": "governance/integrated-successor/release-attestations/sha256/c6b25c45f58961457aea64da8712e7ac221c40586c881787f57ce5610209ad25.json",
+      "next": "historical evidence admission/derivation closure before full reliance",
+      "remaining_obligations": [
+        "evidence-gap:historical-order",
+        "evidence-gap:historical-revocation-completeness"
+      ]
+    },
+    {
+      "admitted_facts_available_for_reevaluation": [
+        "recovered:governance/status-head/GOVERNANCE-STATUS-HEAD-01A1/STATUS-HEAD.json",
+        "derived:sequence44-activation-ancestry",
+        "not-required:retroactive-current-reviewer-or-new-matrix"
+      ],
+      "classification": "ENROLLMENT_NOT_SUFFICIENT",
+      "dependency_id": "governance/status-head/GOVERNANCE-STATUS-HEAD-01A1/STATUS-HEAD.json",
+      "next": "historical evidence admission/derivation closure before full reliance",
+      "remaining_obligations": [
+        "evidence-gap:historical-order",
+        "evidence-gap:historical-revocation-completeness"
+      ]
+    },
+    {
+      "admitted_facts_available_for_reevaluation": [
+        "recovered:historical:17bc8ffac50efb8b3f6caaeb6dbec1c8fa1b49af:governance/authority-delegations/integrated-successor-candidate-formation-issuance/world.evr__integrated-successor-candidate-formation-issuer-01.json",
+        "derived:sequence44-activation-ancestry",
+        "not-required:retroactive-current-reviewer-or-new-matrix"
+      ],
+      "classification": "ENROLLMENT_NOT_SUFFICIENT",
+      "dependency_id": "historical:17bc8ffac50efb8b3f6caaeb6dbec1c8fa1b49af:governance/authority-delegations/integrated-successor-candidate-formation-issuance/world.evr__integrated-successor-candidate-formation-issuer-01.json",
+      "next": "historical evidence admission/derivation closure before full reliance",
+      "remaining_obligations": [
+        "evidence-gap:historical-order",
+        "evidence-gap:historical-revocation-completeness"
+      ]
+    },
+    {
+      "admitted_facts_available_for_reevaluation": [
+        "recovered:historical:55c96cb7410ac7088bc627ca46888860e573ea35:governance/authority-delegations/integrated-successor-candidate-formation-issuance/world.evr__integrated-successor-candidate-formation-issuer-01.json",
+        "derived:sequence44-activation-ancestry",
+        "not-required:retroactive-current-reviewer-or-new-matrix"
+      ],
+      "classification": "ENROLLMENT_NOT_SUFFICIENT",
+      "dependency_id": "historical:55c96cb7410ac7088bc627ca46888860e573ea35:governance/authority-delegations/integrated-successor-candidate-formation-issuance/world.evr__integrated-successor-candidate-formation-issuer-01.json",
+      "next": "historical evidence admission/derivation closure before full reliance",
+      "remaining_obligations": [
+        "evidence-gap:historical-order",
+        "evidence-gap:historical-revocation-completeness"
+      ]
+    },
+    {
+      "admitted_facts_available_for_reevaluation": [
+        "recovered:historical:6ada76c232e58c6cba1030a449b5d474a3584528:governance/authority-delegations/integrated-successor-candidate-formation-issuance/world.evr__integrated-successor-candidate-formation-issuer-01.json",
+        "derived:sequence44-activation-ancestry",
+        "not-required:retroactive-current-reviewer-or-new-matrix"
+      ],
+      "classification": "ENROLLMENT_NOT_SUFFICIENT",
+      "dependency_id": "historical:6ada76c232e58c6cba1030a449b5d474a3584528:governance/authority-delegations/integrated-successor-candidate-formation-issuance/world.evr__integrated-successor-candidate-formation-issuer-01.json",
+      "next": "historical evidence admission/derivation closure before full reliance",
+      "remaining_obligations": [
+        "evidence-gap:historical-order",
+        "evidence-gap:historical-revocation-completeness"
+      ]
+    },
+    {
+      "admitted_facts_available_for_reevaluation": [
+        "recovered:historical:a3a0f1272b8e0a812a45079295c4105ee6dd50d3:governance/authority-delegations/integrated-successor-candidate-formation-issuance/world.evr__integrated-successor-candidate-formation-issuer-01.json",
+        "derived:sequence44-activation-ancestry",
+        "not-required:retroactive-current-reviewer-or-new-matrix"
+      ],
+      "classification": "ENROLLMENT_NOT_SUFFICIENT",
+      "dependency_id": "historical:a3a0f1272b8e0a812a45079295c4105ee6dd50d3:governance/authority-delegations/integrated-successor-candidate-formation-issuance/world.evr__integrated-successor-candidate-formation-issuer-01.json",
+      "next": "historical evidence admission/derivation closure before full reliance",
+      "remaining_obligations": [
+        "evidence-gap:historical-order",
+        "evidence-gap:historical-revocation-completeness",
+        "evidence-gap:historical-schema-admission"
+      ]
+    },
+    {
+      "admitted_facts_available_for_reevaluation": [
+        "recovered:historical:a3a0f1272b8e0a812a45079295c4105ee6dd50d3:governance/authority-delegations/integrated-successor-candidate-formation-transaction-signing/world.evr__integrated-successor-candidate-formation-executor-01.json",
+        "derived:sequence44-activation-ancestry",
+        "derived:issuance-scope-digest",
+        "not-required:retroactive-current-reviewer-or-new-matrix"
+      ],
+      "classification": "ENROLLMENT_NOT_SUFFICIENT",
+      "dependency_id": "historical:a3a0f1272b8e0a812a45079295c4105ee6dd50d3:governance/authority-delegations/integrated-successor-candidate-formation-transaction-signing/world.evr__integrated-successor-candidate-formation-executor-01.json",
+      "next": "historical evidence admission/derivation closure before full reliance",
+      "remaining_obligations": [
+        "evidence-gap:historical-order",
+        "evidence-gap:historical-revocation-completeness",
+        "evidence-gap:historical-schema-admission",
+        "evidence-gap:historical-transaction-scope"
+      ]
+    },
+    {
+      "admitted_facts_available_for_reevaluation": [
+        "recovered:historical:a3a0f1272b8e0a812a45079295c4105ee6dd50d3:governance/authority-delegations/integrated-successor-candidate-store-transition-admission/world.evr__integrated-successor-candidate-formation-executor-01.json",
+        "derived:sequence44-activation-ancestry",
+        "derived:issuance-scope-digest",
+        "not-required:retroactive-current-reviewer-or-new-matrix"
+      ],
+      "classification": "ENROLLMENT_NOT_SUFFICIENT",
+      "dependency_id": "historical:a3a0f1272b8e0a812a45079295c4105ee6dd50d3:governance/authority-delegations/integrated-successor-candidate-store-transition-admission/world.evr__integrated-successor-candidate-formation-executor-01.json",
+      "next": "historical evidence admission/derivation closure before full reliance",
+      "remaining_obligations": [
+        "evidence-gap:historical-order",
+        "evidence-gap:historical-revocation-completeness",
+        "evidence-gap:historical-schema-admission",
+        "evidence-gap:historical-store-scope"
+      ]
+    },
+    {
+      "admitted_facts_available_for_reevaluation": [
+        "recovered:historical:a9ba7503be1675ea84f7e1148191d094edbf1946:governance/authority-delegations/integrated-successor-candidate-formation-issuance/world.evr__integrated-successor-candidate-formation-issuer-01.json",
+        "derived:sequence44-activation-ancestry",
+        "not-required:retroactive-current-reviewer-or-new-matrix"
+      ],
+      "classification": "ENROLLMENT_NOT_SUFFICIENT",
+      "dependency_id": "historical:a9ba7503be1675ea84f7e1148191d094edbf1946:governance/authority-delegations/integrated-successor-candidate-formation-issuance/world.evr__integrated-successor-candidate-formation-issuer-01.json",
+      "next": "historical evidence admission/derivation closure before full reliance",
+      "remaining_obligations": [
+        "evidence-gap:historical-order",
+        "evidence-gap:historical-revocation-completeness"
+      ]
+    },
+    {
+      "admitted_facts_available_for_reevaluation": [
+        "recovered:historical:c7140180a95b7ebdcfdf96954ee447d4acb26712:governance/authority-delegations/integrated-successor-candidate-formation-issuance/world.evr__integrated-successor-candidate-formation-issuer-01.json",
+        "derived:sequence44-activation-ancestry",
+        "not-required:retroactive-current-reviewer-or-new-matrix"
+      ],
+      "classification": "ENROLLMENT_NOT_SUFFICIENT",
+      "dependency_id": "historical:c7140180a95b7ebdcfdf96954ee447d4acb26712:governance/authority-delegations/integrated-successor-candidate-formation-issuance/world.evr__integrated-successor-candidate-formation-issuer-01.json",
+      "next": "historical evidence admission/derivation closure before full reliance",
+      "remaining_obligations": [
+        "evidence-gap:historical-order",
+        "evidence-gap:historical-revocation-completeness",
+        "evidence-gap:historical-schema-admission"
+      ]
+    },
+    {
+      "admitted_facts_available_for_reevaluation": [
+        "recovered:historical:c7140180a95b7ebdcfdf96954ee447d4acb26712:governance/authority-delegations/integrated-successor-candidate-formation-transaction-signing/world.evr__integrated-successor-candidate-formation-executor-01.json",
+        "derived:sequence44-activation-ancestry",
+        "derived:issuance-scope-digest",
+        "not-required:retroactive-current-reviewer-or-new-matrix"
+      ],
+      "classification": "ENROLLMENT_NOT_SUFFICIENT",
+      "dependency_id": "historical:c7140180a95b7ebdcfdf96954ee447d4acb26712:governance/authority-delegations/integrated-successor-candidate-formation-transaction-signing/world.evr__integrated-successor-candidate-formation-executor-01.json",
+      "next": "historical evidence admission/derivation closure before full reliance",
+      "remaining_obligations": [
+        "evidence-gap:historical-order",
+        "evidence-gap:historical-revocation-completeness",
+        "evidence-gap:historical-schema-admission",
+        "evidence-gap:historical-transaction-scope"
+      ]
+    },
+    {
+      "admitted_facts_available_for_reevaluation": [
+        "recovered:historical:c7140180a95b7ebdcfdf96954ee447d4acb26712:governance/authority-delegations/integrated-successor-candidate-store-transition-admission/world.evr__integrated-successor-candidate-formation-executor-01.json",
+        "derived:sequence44-activation-ancestry",
+        "derived:issuance-scope-digest",
+        "not-required:retroactive-current-reviewer-or-new-matrix"
+      ],
+      "classification": "ENROLLMENT_NOT_SUFFICIENT",
+      "dependency_id": "historical:c7140180a95b7ebdcfdf96954ee447d4acb26712:governance/authority-delegations/integrated-successor-candidate-store-transition-admission/world.evr__integrated-successor-candidate-formation-executor-01.json",
+      "next": "historical evidence admission/derivation closure before full reliance",
+      "remaining_obligations": [
+        "evidence-gap:historical-order",
+        "evidence-gap:historical-revocation-completeness",
+        "evidence-gap:historical-schema-admission",
+        "evidence-gap:historical-store-scope"
+      ]
+    },
+    {
+      "admitted_facts_available_for_reevaluation": [
+        "recovered:historical:e199f68be25852b426dd653ede80940a167c6f64:governance/authority-delegations/integrated-successor-candidate-formation-issuance/world.evr__integrated-successor-candidate-formation-issuer-01.json",
+        "derived:sequence44-activation-ancestry",
+        "not-required:retroactive-current-reviewer-or-new-matrix"
+      ],
+      "classification": "ENROLLMENT_NOT_SUFFICIENT",
+      "dependency_id": "historical:e199f68be25852b426dd653ede80940a167c6f64:governance/authority-delegations/integrated-successor-candidate-formation-issuance/world.evr__integrated-successor-candidate-formation-issuer-01.json",
+      "next": "historical evidence admission/derivation closure before full reliance",
+      "remaining_obligations": [
+        "evidence-gap:historical-order",
+        "evidence-gap:historical-revocation-completeness"
+      ]
+    },
+    {
+      "admitted_facts_available_for_reevaluation": [
+        "recovered:historical:e5e6cbc641e731ce7869492f00d8453a860fdf49:governance/authority-delegations/integrated-successor-candidate-formation-issuance/world.evr__integrated-successor-candidate-formation-issuer-01.json",
+        "derived:sequence44-activation-ancestry",
+        "not-required:retroactive-current-reviewer-or-new-matrix"
+      ],
+      "classification": "ENROLLMENT_NOT_SUFFICIENT",
+      "dependency_id": "historical:e5e6cbc641e731ce7869492f00d8453a860fdf49:governance/authority-delegations/integrated-successor-candidate-formation-issuance/world.evr__integrated-successor-candidate-formation-issuer-01.json",
+      "next": "historical evidence admission/derivation closure before full reliance",
+      "remaining_obligations": [
+        "evidence-gap:historical-order",
+        "evidence-gap:historical-revocation-completeness",
+        "evidence-gap:historical-schema-admission"
+      ]
+    },
+    {
+      "admitted_facts_available_for_reevaluation": [
+        "recovered:historical:e5e6cbc641e731ce7869492f00d8453a860fdf49:governance/authority-delegations/integrated-successor-candidate-formation-transaction-signing/world.evr__integrated-successor-candidate-formation-executor-01.json",
+        "derived:sequence44-activation-ancestry",
+        "derived:issuance-scope-digest",
+        "not-required:retroactive-current-reviewer-or-new-matrix"
+      ],
+      "classification": "ENROLLMENT_NOT_SUFFICIENT",
+      "dependency_id": "historical:e5e6cbc641e731ce7869492f00d8453a860fdf49:governance/authority-delegations/integrated-successor-candidate-formation-transaction-signing/world.evr__integrated-successor-candidate-formation-executor-01.json",
+      "next": "historical evidence admission/derivation closure before full reliance",
+      "remaining_obligations": [
+        "evidence-gap:historical-order",
+        "evidence-gap:historical-revocation-completeness",
+        "evidence-gap:historical-schema-admission",
+        "evidence-gap:historical-transaction-scope"
+      ]
+    },
+    {
+      "admitted_facts_available_for_reevaluation": [
+        "recovered:historical:e5e6cbc641e731ce7869492f00d8453a860fdf49:governance/authority-delegations/integrated-successor-candidate-store-transition-admission/world.evr__integrated-successor-candidate-formation-executor-01.json",
+        "derived:sequence44-activation-ancestry",
+        "derived:issuance-scope-digest",
+        "not-required:retroactive-current-reviewer-or-new-matrix"
+      ],
+      "classification": "ENROLLMENT_NOT_SUFFICIENT",
+      "dependency_id": "historical:e5e6cbc641e731ce7869492f00d8453a860fdf49:governance/authority-delegations/integrated-successor-candidate-store-transition-admission/world.evr__integrated-successor-candidate-formation-executor-01.json",
+      "next": "historical evidence admission/derivation closure before full reliance",
+      "remaining_obligations": [
+        "evidence-gap:historical-order",
+        "evidence-gap:historical-revocation-completeness",
+        "evidence-gap:historical-schema-admission",
+        "evidence-gap:historical-store-scope"
+      ]
+    },
+    {
+      "admitted_facts_available_for_reevaluation": [
+        "derived:issuance-scope-digest",
+        "not-required:retroactive-current-reviewer-or-new-matrix"
+      ],
+      "classification": "ENROLLMENT_NOT_SUFFICIENT",
+      "dependency_id": "evidence-gap:historical-transaction-scope",
+      "next": "historical evidence admission/derivation closure before full reliance",
+      "remaining_obligations": [
+        "evidence-gap:historical-transaction-scope"
+      ]
+    },
+    {
+      "admitted_facts_available_for_reevaluation": [
+        "derived:issuance-scope-digest",
+        "not-required:retroactive-current-reviewer-or-new-matrix"
+      ],
+      "classification": "ENROLLMENT_NOT_SUFFICIENT",
+      "dependency_id": "evidence-gap:historical-store-scope",
+      "next": "historical evidence admission/derivation closure before full reliance",
+      "remaining_obligations": [
+        "evidence-gap:historical-store-scope"
+      ]
+    },
+    {
+      "admitted_facts_available_for_reevaluation": [
+        "derived:sequence44-activation-ancestry",
+        "not-required:retroactive-current-reviewer-or-new-matrix"
+      ],
+      "classification": "ENROLLMENT_NOT_SUFFICIENT",
+      "dependency_id": "evidence-gap:historical-order",
+      "next": "historical evidence admission/derivation closure before full reliance",
+      "remaining_obligations": [
+        "evidence-gap:historical-order"
+      ]
+    },
+    {
+      "admitted_facts_available_for_reevaluation": [
+        "not-required:retroactive-current-reviewer-or-new-matrix"
+      ],
+      "classification": "ENROLLMENT_NOT_SUFFICIENT",
+      "dependency_id": "evidence-gap:historical-revocation-completeness",
+      "next": "historical evidence admission/derivation closure before full reliance",
+      "remaining_obligations": [
+        "evidence-gap:historical-revocation-completeness"
+      ]
+    },
+    {
+      "admitted_facts_available_for_reevaluation": [
+        "derived:root-ordinary-key-separation",
+        "not-required:retroactive-current-reviewer-or-new-matrix"
+      ],
+      "classification": "ENROLLMENT_NOT_SUFFICIENT",
+      "dependency_id": "evidence-gap:historical-separation",
+      "next": "historical evidence admission/derivation closure before full reliance",
+      "remaining_obligations": [
+        "evidence-gap:historical-separation"
+      ]
+    },
+    {
+      "admitted_facts_available_for_reevaluation": [
+        "not-required:retroactive-current-reviewer-or-new-matrix"
+      ],
+      "classification": "ENROLLMENT_NOT_SUFFICIENT",
+      "dependency_id": "evidence-gap:historical-schema-admission",
+      "next": "historical evidence admission/derivation closure before full reliance",
+      "remaining_obligations": [
+        "evidence-gap:historical-schema-admission"
+      ]
+    }
+  ]
+}

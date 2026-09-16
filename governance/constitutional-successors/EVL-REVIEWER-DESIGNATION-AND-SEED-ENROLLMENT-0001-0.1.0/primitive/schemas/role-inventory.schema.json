@@ -1,0 +1,192 @@
+{
+  "$id": "everarcade.reviewer-role-inventory.v1",
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "additionalProperties": false,
+  "properties": {
+    "complete": {
+      "type": "boolean"
+    },
+    "coverage_end": {
+      "additionalProperties": false,
+      "properties": {
+        "domain": {
+          "const": "everarcade.reviewer.q1/v1"
+        },
+        "event": {
+          "minimum": 0,
+          "type": "integer"
+        },
+        "sequence": {
+          "minimum": 0,
+          "type": "integer"
+        }
+      },
+      "required": [
+        "domain",
+        "sequence",
+        "event"
+      ],
+      "type": "object"
+    },
+    "covered_roles": {
+      "items": {
+        "enum": [
+          "creator",
+          "source_mutator",
+          "formation_signer",
+          "qualifier",
+          "publisher",
+          "promoter",
+          "authority_issuer",
+          "policy_constructor",
+          "policy_acceptor"
+        ]
+      },
+      "type": "array",
+      "uniqueItems": true
+    },
+    "issuer": {
+      "minLength": 1,
+      "pattern": "^[ -~]+$",
+      "type": "string"
+    },
+    "order": {
+      "additionalProperties": false,
+      "properties": {
+        "domain": {
+          "const": "everarcade.reviewer.q1/v1"
+        },
+        "event": {
+          "minimum": 0,
+          "type": "integer"
+        },
+        "sequence": {
+          "minimum": 0,
+          "type": "integer"
+        }
+      },
+      "required": [
+        "domain",
+        "sequence",
+        "event"
+      ],
+      "type": "object"
+    },
+    "predecessor": {
+      "anyOf": [
+        {
+          "pattern": "^sha256:[0-9a-f]{64}$",
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "roles": {
+      "items": {
+        "additionalProperties": false,
+        "properties": {
+          "credential": {
+            "pattern": "^sha256:[0-9a-f]{64}$",
+            "type": "string"
+          },
+          "principal": {
+            "minLength": 1,
+            "type": "string"
+          },
+          "reviewer_actor_id": {
+            "minLength": 1,
+            "type": "string"
+          },
+          "role": {
+            "enum": [
+              "creator",
+              "source_mutator",
+              "formation_signer",
+              "qualifier",
+              "publisher",
+              "promoter",
+              "authority_issuer",
+              "policy_constructor",
+              "policy_acceptor"
+            ]
+          }
+        },
+        "required": [
+          "role",
+          "reviewer_actor_id",
+          "credential",
+          "principal"
+        ],
+        "type": "object"
+      },
+      "type": "array"
+    },
+    "schema": {
+      "const": "everarcade.reviewer-role-inventory.v1"
+    },
+    "scope": {
+      "additionalProperties": false,
+      "properties": {
+        "action": {
+          "minLength": 1,
+          "pattern": "^[ -~]+$",
+          "type": "string"
+        },
+        "campaign": {
+          "minLength": 1,
+          "pattern": "^[ -~]+$",
+          "type": "string"
+        },
+        "candidate": {
+          "minLength": 1,
+          "pattern": "^[ -~]+$",
+          "type": "string"
+        },
+        "domain": {
+          "minLength": 1,
+          "pattern": "^[ -~]+$",
+          "type": "string"
+        },
+        "lane": {
+          "minLength": 1,
+          "pattern": "^[ -~]+$",
+          "type": "string"
+        },
+        "profile": {
+          "minLength": 1,
+          "pattern": "^[ -~]+$",
+          "type": "string"
+        },
+        "repository": {
+          "minLength": 1,
+          "pattern": "^[ -~]+$",
+          "type": "string"
+        }
+      },
+      "required": [
+        "action",
+        "candidate",
+        "lane",
+        "campaign",
+        "profile",
+        "repository",
+        "domain"
+      ],
+      "type": "object"
+    }
+  },
+  "required": [
+    "schema",
+    "order",
+    "predecessor",
+    "issuer",
+    "scope",
+    "complete",
+    "covered_roles",
+    "coverage_end",
+    "roles"
+  ],
+  "type": "object"
+}
