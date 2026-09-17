@@ -1,0 +1,64 @@
+{
+  "NO_HISTORICAL_BACKDATING": true,
+  "authority_route": "UNRESOLVED_FOR_THIS_RECORD_CLASS",
+  "authority_signature": null,
+  "candidates": {
+    "intended_successor_38b": {
+      "candidate_record_digest": "sha256:4b8870f1cb648f47e47213035715342ae30939c5726930bc10e343f4a714e648",
+      "logical_id": "world.evr-candidate:sha256:38b4ac8b157f4e015cd0dd5acf9780de13b80fed1ffe61e6aeece062d9d83cdb",
+      "publication_commit": "704b45b0124e3ca71fd71c25011dc938f24c108b",
+      "publication_ref": "refs/heads/publication/world-evr-v1-candidate-38b4ac8b",
+      "publication_tree": "0b502606bd9313a6059c9cba6beb69a092299ad6",
+      "qualification_seal": "sha256:0dc0c0e5ac807cbf872f6fd7840588790a5c96edfed3ca7b70216cb1afb15abc",
+      "rev9_attestation_sha256": "c6b25c45f58961457aea64da8712e7ac221c40586c881787f57ce5610209ad25",
+      "source_commit": "c1e1cce305e00586fdc303aa64fd11a4cb1f8801",
+      "source_tree": "60ae35ce1487bc11524198354a69e086d5a340b6",
+      "status": "QUALIFIED / ATTESTED / NOT_PRODUCTION_CURRENT"
+    },
+    "predecessor_50f": {
+      "candidate_id": "world.evr-candidate:sha256:50f465fd4c089e83788c3047a8c44ac9fccb14f02b7baba14df8d1193c1a3831",
+      "candidate_record_digest": "sha256:9e0f6e2a988d917edd06bbc9d28301b0f8e351264ead196b16e01c91bbbdc231",
+      "current_head": "sha256:d9966a9ccdf06a19a6253b0e57e91a8eeb1f578e652b0f557ee6579a241bbf45",
+      "current_pointer": "sha256:f84fa3d664ec5a251f8a5e6678f3e49391031ae83cf23d339723712b96b0c18a",
+      "publication_commit": "28346ec26762dec7bce38f802257b7f26c63a8bb",
+      "publication_ref": "refs/heads/publication/world-evr-v1-candidate-50f465fd",
+      "publication_tree": "62c739d81f1b2b136c5dfc1007025fffba72e5cf",
+      "release_attestation": "sha256:4502d06a5977f4bc94bd4163657f3d4290d2e95ab3d97b3d6846c4390b9011eb",
+      "source_commit": "b20a2446e12d32a26987c33c3fa14c0caf822b75",
+      "source_tree": "0b0621ecbb4af3a9afb3b964a024faec9892e0ce",
+      "status": "PRODUCTION_CURRENT"
+    }
+  },
+  "canonical_effective": false,
+  "canonical_target": null,
+  "direction": {
+    "Q1_line": "world.evr-candidate:sha256:38b4ac8b157f4e015cd0dd5acf9780de13b80fed1ffe61e6aeece062d9d83cdb",
+    "Q1_status": "DRAFT_LOCAL_NOT_ACCEPTED",
+    "all_applicable_promotion_prerequisites_required": true,
+    "baseline": "50F_REMAINS_PRODUCTION_CURRENT_PENDING_38B_PREREQUISITE_CLOSURE",
+    "current_production_until_separate_successful_promotion": "world.evr-candidate:sha256:50f465fd4c089e83788c3047a8c44ac9fccb14f02b7baba14df8d1193c1a3831",
+    "historical_records_rewritten": false,
+    "intended_production_successor": "world.evr-candidate:sha256:38b4ac8b157f4e015cd0dd5acf9780de13b80fed1ffe61e6aeece062d9d83cdb",
+    "new_candidate_lifecycle_status_created": false,
+    "production_reliance_transferred": false
+  },
+  "effective_order": null,
+  "effects": {
+    "Q1_acceptance": false,
+    "Q1_retargeting": false,
+    "acquisition_closure": false,
+    "attestation_issuance": false,
+    "authority_evidence_closure": false,
+    "backdating": false,
+    "candidate_mutation": false,
+    "external_review_readiness": false,
+    "prerequisite_waiver": false,
+    "promotion": false,
+    "supersession": false
+  },
+  "owner_instruction_sha256": "sha256:705325bfea41a5f3ccf90b2a5bbfbb93337aef0ab56b8563530faf217937f6b2",
+  "schema": "world.evr.q1.target-alignment-direction.proposed.v1",
+  "selection": "ALIGNMENT_PATH_38B_PROMOTION_REQUIRED",
+  "status": "OWNER_SELECTED_CANONICAL_ACCEPTANCE_PENDING",
+  "task_id": "WORLD-EVR-V1-Q1-TARGET-ALIGNMENT-GOVERNED-DECISION-01"
+}

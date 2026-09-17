@@ -1,0 +1,120 @@
+{
+  "anti_cycle": "Current-production readiness R requires38b actually current; independent review cannot be made an unsupported prerequisite of that same promotion. Any later accepted rule adding such an edge requires a distinct prepromotion candidate-review claim/contract, never waive an edge.",
+  "conditional_edges": [
+    {
+      "condition": "Any unresolved historical gap decides promotion authority, qualification, attestation or public-evidence validity; must close that exact subset. Do not infer all112 external-reliance gaps necessarily gate promotion.",
+      "from": "H",
+      "to": "P"
+    }
+  ],
+  "first_technical_after_binding": {
+    "basis": "Canonical applicability of proposed currentness extensions and exact acquisition/checksum package must be frozen before safely choosing execution. This was the evidence-backed first task in selected predecessor pathB. It may order parallel A/Q/H construction, but executes none here.",
+    "task": "WORLD-EVR-V1-Q1-38B-PROMOTION-PREREQUISITE-CLOSURE-PLAN-01"
+  },
+  "governance_vs_campaign": "G/A/P/M follow promotion-contract prerequisites; Q/H/T/R/I/E follow Q1/external-review spending contract. No binding requirement found imposing newQ1 or independent reviewer completion before promotion itself. All owner-requested classes remain open.",
+  "nodes": [
+    {
+      "id": "D",
+      "ordering": "MUST_CLOSE_BEFORE_NEXT_STEP",
+      "parents": [],
+      "requirement": "Canonical target-direction binding",
+      "status": "OPEN"
+    },
+    {
+      "id": "G",
+      "ordering": "MAY_PROCEED_IN_PARALLEL",
+      "parents": [
+        "D"
+      ],
+      "requirement": "Applicable currentness contract/generic/acyclic successor governance activation and authority route",
+      "status": "OPEN"
+    },
+    {
+      "id": "A",
+      "ordering": "MAY_PROCEED_IN_PARALLEL",
+      "parents": [
+        "D"
+      ],
+      "requirement": "Exact38b distribution, checksum manifest, accepted independent acquisition and deciding public evidence",
+      "status": "OPEN"
+    },
+    {
+      "id": "Q",
+      "ordering": "MAY_PROCEED_IN_PARALLEL",
+      "parents": [
+        "D"
+      ],
+      "requirement": "Acceptable immutable38b Q1 commands/inputs/oracles/timeouts/report contract and nine semantic runners",
+      "status": "OPEN"
+    },
+    {
+      "id": "H",
+      "ordering": "MAY_PROCEED_IN_PARALLEL",
+      "parents": [
+        "D"
+      ],
+      "requirement": "Non-reviewer authority/historical evidence deciding gaps",
+      "status": "OPEN"
+    },
+    {
+      "id": "P",
+      "ordering": "MUST_CLOSE_BEFORE_NEXT_STEP",
+      "parents": [
+        "G",
+        "A"
+      ],
+      "requirement": "Final promotion-specific qualification/attestation/active authority/prestate/CAS/publication gate",
+      "status": "OPEN"
+    },
+    {
+      "id": "T",
+      "ordering": "MUST_CLOSE_BEFORE_NEXT_STEP",
+      "parents": [
+        "A",
+        "Q",
+        "H"
+      ],
+      "requirement": "Clean build/harness/runtime/replay/recovery/hostile/bypass/continuity/report rehearsal",
+      "status": "OPEN"
+    },
+    {
+      "id": "M",
+      "ordering": "PROMOTION_ONLY_AFTER_REQUIRED_PREDECESSORS",
+      "parents": [
+        "P"
+      ],
+      "requirement": "Separate signed atomic38b promotion, canonical publication/read-back",
+      "status": "NOT_AUTHORIZED_HERE"
+    },
+    {
+      "id": "R",
+      "ordering": "MUST_CLOSE_BEFORE_NEXT_STEP",
+      "parents": [
+        "T",
+        "M"
+      ],
+      "requirement": "Fresh current-production pre-independent readiness campaign",
+      "status": "OPEN"
+    },
+    {
+      "id": "I",
+      "ordering": "EXTERNAL_REVIEW_ONLY_AFTER_READY",
+      "parents": [
+        "R"
+      ],
+      "requirement": "Genuinely independent identity/dossier then governed reviewer prerequisites",
+      "status": "OPEN"
+    },
+    {
+      "id": "E",
+      "ordering": "EXTERNAL_REVIEW_ONLY_AFTER_READY",
+      "parents": [
+        "I"
+      ],
+      "requirement": "Independent reviewer scoped evaluation/reliance",
+      "status": "OPEN"
+    }
+  ],
+  "selection": "ALIGNMENT_PATH_38B_PROMOTION_REQUIRED",
+  "spending_gate": "R must return READY_FOR_INDEPENDENT_REVIEW with only INDEPENDENT_REVIEWER_IDENTITY_REQUIRED. RPA/credential/access/executable-profile readiness must be established so identity is truly the only missing predicate; no reviewer engagement before that gate."
+}
