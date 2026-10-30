@@ -1,0 +1,7 @@
+{
+  "defect": "RELEASE_ATTESTATION_SCHEMA_MISSING_REQUIRED_PROMOTION_BINDINGS",
+  "governing_evidence_seal": "7b2cdfc0a1a13802d80aa56a5ee88e629c0d07a3c60e595d8c08b94ee9065a29",
+  "candidate": "world.evr-candidate:sha256:8d30c85f0021725f54a604214b3abbebf0ec2adddb52f1b03177de0183b11631",
+  "governance": "V2 / SEQUENCE 24",
+  "production_current": "WORLD-EVR-V1-PRODUCTION-RC-02.13 / UNCHANGED"
+}

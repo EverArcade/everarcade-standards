@@ -1,0 +1,13 @@
+{
+  "ambiguous_current_head_sources": 0,
+  "attestation_promotion_consumers": "REFRESHED BY ATOMIC MANIFEST",
+  "bypass_capable_legacy_paths": 0,
+  "legacy_governance_pointer": "DOMAIN-SEPARATED / NON-SUBSTITUTABLE",
+  "phase": "PRE_ACTIVATION_SIGNATURE_GATE",
+  "readers_writers": "INVENTORIED",
+  "recovery_publication": "COVERED",
+  "result": "PASS",
+  "task": "WORLD-EVR-V1-PRODUCTION-GOVERNANCE-INTEGRATED-SUCCESSOR-PRODUCTION-CURRENT-HEAD-POINTER-CONTRACT-COMPLETENESS-CLOSURE-01 — FINAL RESUME AFTER RC-02.13 CANONICAL PRODUCTION-RELEASE/CURRENTNESS EVIDENCE RECONSTRUCTION",
+  "undefined_pointer_semantics": 0,
+  "ungoverned_fallbacks": 0
+}

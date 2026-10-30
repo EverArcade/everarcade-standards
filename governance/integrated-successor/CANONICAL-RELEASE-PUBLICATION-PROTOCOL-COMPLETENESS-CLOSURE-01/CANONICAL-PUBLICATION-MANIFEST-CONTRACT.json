@@ -1,0 +1,79 @@
+{
+  "contract_id": "everarcade.canonical-publication-manifest.v1",
+  "schema": {
+    "$schema": "https://json-schema.org/draft/2020-12/schema",
+    "$id": "everarcade.canonical-publication-manifest.v1",
+    "type": "object",
+    "additionalProperties": false,
+    "required": [
+      "schema_id",
+      "schema_version",
+      "release_identity",
+      "publication_tuple_id",
+      "release_manifest_sha256",
+      "checksum_manifest_sha256",
+      "namespace",
+      "locators"
+    ],
+    "properties": {
+      "schema_id": {
+        "const": "everarcade.canonical-publication-manifest.v1"
+      },
+      "schema_version": {
+        "const": 1
+      },
+      "release_identity": {
+        "pattern": "^world\\.evr-release:sha256:[0-9a-f]{64}$"
+      },
+      "publication_tuple_id": {
+        "pattern": "^world\\.evr-publication:sha256:[0-9a-f]{64}$"
+      },
+      "release_manifest_sha256": {
+        "pattern": "^[0-9a-f]{64}$"
+      },
+      "checksum_manifest_sha256": {
+        "pattern": "^[0-9a-f]{64}$"
+      },
+      "namespace": {
+        "type": "string"
+      },
+      "locators": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "release",
+          "manifest",
+          "package",
+          "checksums",
+          "tag"
+        ],
+        "properties": {
+          "release": {
+            "pattern": "^urn:sha256:[0-9a-f]{64}$"
+          },
+          "manifest": {
+            "pattern": "^urn:sha256:[0-9a-f]{64}$"
+          },
+          "package": {
+            "pattern": "^urn:sha256:[0-9a-f]{64}$"
+          },
+          "checksums": {
+            "pattern": "^urn:sha256:[0-9a-f]{64}$"
+          },
+          "tag": {
+            "pattern": "^urn:git-sha1:[0-9a-f]{40}$"
+          }
+        }
+      }
+    }
+  },
+  "serialization": "JCS UTF-8",
+  "digest": "SHA-256(JCS(manifest)); rendered pretty JSON is transport",
+  "self_reference": "manifest does not contain its own digest; immutable locator and externally recorded digest address it",
+  "status": "CANONICAL_TARGET",
+  "governance": {
+    "version": "V2",
+    "sequence": 26,
+    "subject": "sha256:9024a184010d7bf8cbea9dbd32690d1e706d282cfad1cd3983b90a0f114d4ce3"
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "cross_domain_signature_reuse": "NO",
+  "domain_collapse": "NO",
+  "phase": "PRE_ACTIVATION_SIGNATURE_GATE",
+  "pointer": {
+    "actor": "EVL-LABS-AUTHORITY-01",
+    "allowed": "sign exact successor pointer admitted with valid transition",
+    "denied": "promotion authorization",
+    "domain": "everarcade.production-current-pointer.v1",
+    "key": "3BCA5F011596A147",
+    "scope": "PRODUCTION_RELEASE_CURRENT_POINTER_WRITE_V1"
+  },
+  "promotion": {
+    "actor": "EVL-LABS-AUTHORITY-01",
+    "allowed": "sign exact promotion envelope",
+    "denied": "pointer-domain authentication",
+    "domain": "everarcade:governance:signature:PRODUCTION_CURRENTNESS_TRANSITION:v1",
+    "key": "3BCA5F011596A147",
+    "scope": "INTEGRATED_SUCCESSOR_PRODUCTION_CURRENTNESS_TRANSITION"
+  },
+  "result": "PASS",
+  "target_governance": "V2 / SEQUENCE 31",
+  "target_subject": "sha256:98a9024d7368acb11ede078e0cc38b83d62813134980c88be2e43f0397466e80",
+  "task": "WORLD-EVR-V1-PRODUCTION-GOVERNANCE-INTEGRATED-SUCCESSOR-ATOMIC-PRODUCTION-CURRENTNESS-TRANSITION-SUCCESSOR-POINTER-BINDING-AND-DUAL-SIGNATURE-CHOREOGRAPHY-COMPLETENESS-CLOSURE-01",
+  "unexpected_powers": 0
+}

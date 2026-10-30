@@ -1,0 +1,17 @@
+{
+  "admission": "prepare request; authorize exact canonical JSON request; verify signature and physical destination binding; atomically commit under exclusive process lock",
+  "ambiguous_required_inputs": 0,
+  "authority_actor": "run-scoped installation identity default",
+  "authority_key": "current installation key identity and epoch from the run-scoped OperatorAuthorityStore",
+  "currentness": "active predecessor record, exact generation/currentness identity, monotonically incremented generation, unique operation identity",
+  "governance_binding": {
+    "generation": "sha256:81ecc2f7a45f52733be72963c26c10dcb5ffa3dfaa7047fea2091b7ecb3cbe18",
+    "sequence": 9,
+    "version": "V2"
+  },
+  "replay_recovery": "committed operation IDs cannot advance twice; competing stale predecessor requests reject; predecessor history is retained",
+  "schema": "everarcade.production-storage-succession-authorization.v1",
+  "signature_domain": "canonical JSON bytes of ProductionStorageSuccessionRequestV1 under the schema discriminator",
+  "status": "COMPLETE / CURRENT",
+  "successor_bindings": ["storage_generation", "storage_identity", "canonical_path_commitment"]
+}

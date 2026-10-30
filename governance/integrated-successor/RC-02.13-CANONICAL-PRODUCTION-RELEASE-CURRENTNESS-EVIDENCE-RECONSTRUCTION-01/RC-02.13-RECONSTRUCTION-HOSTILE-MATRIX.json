@@ -1,0 +1,21 @@
+{
+  "all_hostiles": "REJECT",
+  "evidence_class": "RECONSTRUCTED_HISTORICAL_EVIDENCE",
+  "hostile_mutation": 0,
+  "result": "PASS",
+  "retroactively_created_original": false,
+  "task": "WORLD-EVR-V1-PRODUCTION-GOVERNANCE-INTEGRATED-SUCCESSOR-RC-02.13-CANONICAL-PRODUCTION-RELEASE-CURRENTNESS-EVIDENCE-RECONSTRUCTION-01",
+  "vectors": [
+    "text summaries only",
+    "Candidate 2 substitution",
+    "guessed tag",
+    "later commit/tree",
+    "fabricated transition",
+    "later authority substitution",
+    "missing predecessor as genesis",
+    "reconstruction presented as original",
+    "ignored contradictory hashes",
+    "unsupported deciding timestamp",
+    "Candidate 2 promotion"
+  ]
+}

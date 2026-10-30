@@ -1,0 +1,19 @@
+{
+  "first_defect_rule": "APPLIED",
+  "gates": {
+    "canonical_tag_formation": "NOT_REACHED / NON_VOTING",
+    "deterministic_package_formation": "NOT_REACHED / NON_VOTING",
+    "content_commitment": "NOT_REACHED / NON_VOTING",
+    "host_build_context": "NOT_REACHED / NON_VOTING",
+    "canonical_origin": "NOT_REACHED / NON_VOTING",
+    "release_manifest": "FAILED BEFORE FORMATION",
+    "canonical_checksums": "NOT_REACHED / NON_VOTING",
+    "publication_tuple_and_locators": "NOT_REACHED / NON_VOTING",
+    "publication_manifest": "NOT_REACHED / NON_VOTING",
+    "hostile_probes": "NOT_REACHED / NON_VOTING",
+    "restart_idempotency": "NOT_REACHED / NON_VOTING",
+    "canonical_formation": "NOT_REACHED / NON_VOTING",
+    "post_formation_verification": "NOT_REACHED / NON_VOTING",
+    "release_attestation_readiness": "NOT_REACHED / NON_VOTING"
+  }
+}

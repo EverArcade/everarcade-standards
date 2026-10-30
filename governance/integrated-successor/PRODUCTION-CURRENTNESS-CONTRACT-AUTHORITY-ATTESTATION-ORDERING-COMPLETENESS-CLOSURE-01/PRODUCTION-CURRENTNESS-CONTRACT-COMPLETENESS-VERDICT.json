@@ -1,0 +1,17 @@
+{
+  "result": "PASS",
+  "defect_class": "PRODUCTION_CURRENTNESS_CONTRACT_EXACT_CANDIDATE_QUALIFICATION_BINDINGS_UNDEFINED / CLOSED",
+  "contract": "COMPLETE / CANONICAL / CURRENT",
+  "qualification_binding": "COMPLETE",
+  "predecessor_cas": "COMPLETE / FAIL-CLOSED",
+  "promotion_authority": "GOVERNED / LEAST-AUTHORITY / CURRENT",
+  "release_attestation_ordering": "A — RELEASE ATTESTATION BEFORE PROMOTION",
+  "transition_schema": "CANONICAL / CURRENT",
+  "digest_signature_contract": "COMPLETE / INDEPENDENTLY REDERIVABLE",
+  "atomic_effects_recovery": "COMPLETE / FAIL-CLOSED",
+  "publication_retrievability": "COMPLETE",
+  "systemic_gaps": 0,
+  "hostile_vectors": "ALL REJECT",
+  "fixed_point": "PASS",
+  "candidate_dry_run": "PASS"
+}

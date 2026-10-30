@@ -1,0 +1,20 @@
+{
+  "agreement": "100% THROUGH FROZEN PREIMAGE",
+  "canonicalization": "UTF-8 / recursively sorted keys / compact separators / no newline",
+  "current_head_digest": "PENDING FINAL POINTER DIGEST",
+  "current_locator": "governance/integrated-successor/production-current-pointers/CURRENT.json",
+  "derivation_paths": [
+    "Python canonical encoder",
+    "jq -cS canonical projection with explicit domain prefix"
+  ],
+  "final_pointer_digest": "PENDING SIGNATURE BYTES",
+  "governance": "V2 / SEQUENCE 29",
+  "immutable_locator": "governance/integrated-successor/production-current-pointers/sha256/<final-pointer-digest>.json",
+  "phase": "POINTER_FORMATION_SIGNATURE_GATE",
+  "preimage_sha256": "sha256:1a99db571b713f62f85ce4df0ba3d42f94896cb3faa6b12e92c03b7a1207861a",
+  "result": "PASS_TO_SIGNATURE_GATE",
+  "signature_domain": "everarcade.production-current-pointer.v1",
+  "subject": "sha256:82fdd0d23ca3788f04fb6d5c19c9a2e86b0323cfdccd759ad82f91589b3330e8",
+  "task": "WORLD-EVR-V1-PRODUCTION-GOVERNANCE-INTEGRATED-SUCCESSOR-PRODUCTION-CURRENT-HEAD-POINTER-CAS-FORMATION-01 — FINAL RESUME AFTER PRODUCTION-CURRENT POINTER CONTRACT COMPLETENESS CLOSURE",
+  "unsigned_byte_agreement": "100%"
+}

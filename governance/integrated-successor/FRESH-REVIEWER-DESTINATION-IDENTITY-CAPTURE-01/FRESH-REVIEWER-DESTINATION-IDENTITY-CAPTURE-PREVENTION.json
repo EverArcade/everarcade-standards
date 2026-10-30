@@ -1,0 +1,1 @@
+{"nonce_acquisition_before_identity_closure":"REJECT","originating_workspace_substitution_accepted":"NO","post_session_reconstruction_accepted":"NO","reject_before_nonce":["environment not live","originating workspace mounted/used","missing canonical path","missing device","missing inode","missing contract provenance","missing independent rederivation"]}

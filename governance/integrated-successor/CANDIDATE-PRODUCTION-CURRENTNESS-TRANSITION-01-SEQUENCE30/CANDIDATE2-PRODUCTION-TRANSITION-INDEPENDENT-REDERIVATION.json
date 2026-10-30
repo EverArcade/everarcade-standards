@@ -1,0 +1,20 @@
+{
+  "agreement": "NOT ESTABLISHABLE",
+  "contract_conflict": {
+    "pointer_authority_denial": "promote a candidate",
+    "pointer_scope": "PRODUCTION_RELEASE_CURRENT_POINTER_WRITE_V1",
+    "pointer_signature_domain": "everarcade.production-current-pointer.v1",
+    "promotion_scope": "INTEGRATED_SUCCESSOR_PRODUCTION_CURRENTNESS_TRANSITION",
+    "promotion_signature_domain": "PRODUCTION_CURRENTNESS_TRANSITION"
+  },
+  "cycles": "UNRESOLVED IF POINTER BINDS TRANSITION DIGEST AND TRANSITION IS EXTENDED TO BIND POINTER DIGEST",
+  "first_defect": "PROMOTION_SCHEMA_SUCCESSOR_POINTER_ATOMIC_BINDING_AND_AUTHENTICATION_UNDEFINED",
+  "governance": "V2 / SEQUENCE 30",
+  "predecessor_cas": "DERIVABLE / PASS",
+  "required_recovery": "governed atomic promotion + successor-pointer formation choreography with acyclic digest/signature bindings",
+  "result": "FAIL",
+  "subject": "sha256:5965464c3420680d28ff99aa80678f6ba9689a48bbae00a95dd2ab4910c54c82",
+  "successor_pointer_bytes": "NOT UNIQUELY DERIVABLE/AUTHENTICATABLE FROM SIGNED TRANSITION",
+  "task": "WORLD-EVR-V1-PRODUCTION-GOVERNANCE-INTEGRATED-SUCCESSOR-CANDIDATE-PRODUCTION-CURRENTNESS-TRANSITION-01",
+  "transition_unsigned_bytes": "DERIVABLE"
+}

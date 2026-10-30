@@ -1,0 +1,1 @@
+{"contract":"everarcade.governance.authority-neutral-identity-binding-digest.v1","hash":"SHA-256","canonicalization":"RFC8785-JCS/UTF-8","preimage":"record excluding exactly top-level artifact_digest","domain":"everarcade:governance:artifact-digest:EXISTING_AUTHORITY_TO_NEUTRAL_IDENTITY_BINDING:v1","separator":"0x00","self_reference":0,"unknown_fields":"REJECT"}

@@ -1,0 +1,11 @@
+{
+  "admission": "PASS",
+  "predecessor_binding": "EXACT",
+  "replay": "DETERMINISTIC / DUPLICATE OPERATION REJECTED",
+  "schema": "PASS",
+  "signature": "VALID",
+  "signed_succession": "PASS",
+  "signer_authority": "CURRENT RUN-SCOPED INSTALLATION AUTHORITY",
+  "successor_binding": "EXACT",
+  "unsigned_succession": "REJECT"
+}

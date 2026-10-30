@@ -1,0 +1,13 @@
+{
+  "atomic_governance_activation": "NOT_REACHED / NON_VOTING",
+  "candidate_formation_readiness": "NOT_REACHED / NON_VOTING",
+  "candidate_formation_signature": "NOT_REACHED / ZERO REQUESTS",
+  "candidate_formation_transaction": "NOT_REACHED / NON_VOTING",
+  "candidate_id_derivation": "NOT_REACHED / NON_VOTING",
+  "candidate_record": "NOT_REACHED / NON_VOTING",
+  "candidate_store_admission": "NOT_REACHED / NON_VOTING",
+  "candidate_store_transition": "NOT_REACHED / NON_VOTING",
+  "post_formation_verification": "NOT_REACHED / NON_VOTING",
+  "store_signature": "NOT_REACHED / ZERO REQUESTS",
+  "successor_candidate": "NOT FORMED"
+}

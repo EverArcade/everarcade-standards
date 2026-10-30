@@ -1,0 +1,8 @@
+{
+  "ambient_local_state_dependency": 0,
+  "current_workspace": {"result": "PASS", "log_sha256": "sha256:1bdf7baea56dd2a1be83a4901e220de7ba98266740e2db8e7c08d05c6c5bd8a9"},
+  "fresh_extraction": {"commit": "1a1d01525ecd9afaaa3188617d553372181c3a30", "result": "PASS"},
+  "fresh_session": {"cleared_environment": ["EVERARCADE_REPRODUCTION_AUTHORITY_ROOT", "EVERARCADE_REPRODUCTION_STORAGE_SUCCESSION_HELPER", "EVERARCADE_OPERATOR_AUTHORITY_SOCKET", "CARGO_TARGET_DIR", "TMPDIR"], "log_sha256": "sha256:a89b435028e54b6a8c99d8e166ab6a1573fafe9053202450ee0286f320b10e34", "result": "PASS"},
+  "independent_agreement": "100%",
+  "semantic_result": {"checksums": true, "evidence_byte_identical": true, "offline_build": true, "recovery_conformance": true, "remediation_conformance": true, "runtime_conformance": true, "static_conformance": true}
+}

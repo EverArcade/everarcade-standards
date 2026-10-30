@@ -1,0 +1,5 @@
+{
+  "result": "NON_VOTING / FORMATION NOT COMPLETED",
+  "protocol_dry_run_identity": "world.evr-release:sha256:78584ffb77806bac40e5ce4bba1742abf1ddad1f3f7676270ffa9699b4573a23",
+  "reason": "downstream canonical artifact graph is circular; no release identity was admitted as a formed publication identity"
+}

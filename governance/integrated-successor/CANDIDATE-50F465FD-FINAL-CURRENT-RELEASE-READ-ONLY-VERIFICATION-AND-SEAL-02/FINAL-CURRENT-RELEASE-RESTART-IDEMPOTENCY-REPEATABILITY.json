@@ -1,0 +1,18 @@
+{
+  "attestation": "CURRENT",
+  "candidate": "world.evr-candidate:sha256:50f465fd4c089e83788c3047a8c44ac9fccb14f02b7baba14df8d1193c1a3831",
+  "candidate_2": "HISTORICAL",
+  "candidate_r20_pointer_head_drift": 0,
+  "current_head": "world.evr-candidate:sha256:50f465fd4c089e83788c3047a8c44ac9fccb14f02b7baba14df8d1193c1a3831",
+  "duplicate_pointers": 0,
+  "duplicate_transitions": 0,
+  "fresh_extraction": "PASS",
+  "fresh_process": "PASS",
+  "fresh_session": "PASS",
+  "identical_promotion_replay": "IDEMPOTENT",
+  "pointer": "CURRENT",
+  "read_only": true,
+  "result_agreement": "100%",
+  "same_process": "PASS",
+  "task": "WORLD-EVR-V1-PRODUCTION-QUALIFICATION-FINAL-CURRENT-RELEASE-READ-ONLY-VERIFICATION-AND-SEAL-02"
+}

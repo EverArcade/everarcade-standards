@@ -1,0 +1,18 @@
+{
+  "task": "WORLD-EVR-V1-PRODUCTION-GOVERNANCE-INTEGRATED-SUCCESSOR-RELEASE-ATTESTATION-SCHEMA-PROMOTION-SCHEMA-ID-CURRENTNESS-CLOSURE-01",
+  "governance": "V2 / SEQUENCE 28",
+  "subject": "sha256:4919370fe358bd6761e866a8ee46f9af2e64e7a9e0de42a2fde08c7467ea90f4",
+  "candidate": "world.evr-candidate:sha256:8d30c85f0021725f54a604214b3abbebf0ec2adddb52f1b03177de0183b11631",
+  "result": "PASS",
+  "defect": "RELEASE_ATTESTATION_SCHEMA_STALE_PROMOTION_SCHEMA_ID_LITERAL / CLOSED",
+  "systemic_class": "STRICT_CROSS_SCHEMA_STALE_CURRENTNESS_REFERENCE / CLOSED",
+  "reference_graph": "COMPLETE / STALE DECIDING REFERENCES 0",
+  "release_attestation_schema": "everarcade.production-release-object-attestation.v3.3 / sha256:eb1a971e1aaa9ef543a3c7e4cdc6919fbc0645f88dd65f77a006d2c6a63b5921",
+  "promotion_schema": "everarcade.governance.integrated-successor-production-currentness-transition.v1.4 / sha256:2e3c830d75fd5bd8956c71f8503a52f35104c1d6a3ff1ec254cfc4ef5b9c0d3c",
+  "formed_release_artifacts": "CANONICAL / UNCHANGED",
+  "attestation_dry_run": "PASS",
+  "promotion_consumption_dry_run": "PASS",
+  "hostile_matrix": "ALL REJECT",
+  "fixed_point": "PASS",
+  "chevron_evidence": "COMPLETE"
+}

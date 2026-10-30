@@ -1,0 +1,13 @@
+{
+  "canonical_production_mutation": 0,
+  "environment_enablement": "NONE",
+  "external_caller_current_profile": "REJECT (release-surface test)",
+  "fail_closed_default": "YES",
+  "feature_misuse_current_profile": "REJECT (release-surface test with feature)",
+  "force_push": "NO",
+  "production_current": "Candidate 2 / PRODUCTION_CURRENT / UNCHANGED",
+  "production_transitions_added": 0,
+  "shipped_default": "rejecting stub",
+  "task": "WORLD-EVR-V1-PRODUCTION-QUALIFICATION-RELEASE-BUILD-INSTALLATION-AUTHORITY-TEST-COMPATIBILITY-CLOSURE-01",
+  "unauthorized_production_reachability": 0
+}

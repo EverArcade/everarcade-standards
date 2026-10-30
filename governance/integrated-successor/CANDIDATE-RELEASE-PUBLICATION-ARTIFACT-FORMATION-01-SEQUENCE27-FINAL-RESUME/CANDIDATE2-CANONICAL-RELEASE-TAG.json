@@ -1,0 +1,16 @@
+{
+  "task": "WORLD-EVR-V1-PRODUCTION-GOVERNANCE-INTEGRATED-SUCCESSOR-CANDIDATE-RELEASE-PUBLICATION-ARTIFACT-FORMATION-01 — FINAL RESUME AFTER CANONICAL RELEASE-PUBLICATION CIRCULAR-IDENTITY DEPENDENCY CLOSURE",
+  "governance": "V2 / SEQUENCE 27",
+  "subject": "sha256:5c481a4ef13f9e4aa74283050589f474baaab15b941616899c1ece0ba0541403",
+  "candidate": "world.evr-candidate:sha256:8d30c85f0021725f54a604214b3abbebf0ec2adddb52f1b03177de0183b11631",
+  "result": "PASS",
+  "tag_name": "release/53875ed67d6f55f6b515bb43054f0ac3ea064f80a30dba26af32a728ccd02ce7",
+  "type": "annotated Git tag object",
+  "target": "a8c7317da814fc417b0f2abd323cbf31dcd824e2",
+  "target_type": "commit",
+  "tag_object": "2add84dc60c6bd081a918d0afc0122b39ccccdb0",
+  "message": "world.evr canonical release world.evr-release:sha256:53875ed67d6f55f6b515bb43054f0ac3ea064f80a30dba26af32a728ccd02ce7",
+  "tagger": "EVL-LABS-AUTHORITY-01 <release@everarcade.invalid> 0 +0000",
+  "signature_policy": "UNSIGNED_TAG_OBJECT / RELEASE ATTESTATION AUTHENTICATES BINDING",
+  "operator_signature_required": false
+}

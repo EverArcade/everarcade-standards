@@ -1,0 +1,7 @@
+{
+  "ambient_fixture_inputs": 0,
+  "current_feature_free_fixture_acquisition": "UNAVAILABLE",
+  "normative_outcome": "OUTCOME A",
+  "required_model": "An explicitly test-scoped fixture path available to optimized integration tests without a separately supplied Cargo feature and unreachable to normal shipped production callers.",
+  "result": "BLOCKED BY CANDIDATE-BOUND SOURCE/BUILD CHANGE"
+}

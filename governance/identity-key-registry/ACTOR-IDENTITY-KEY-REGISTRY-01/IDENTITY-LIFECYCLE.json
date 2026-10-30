@@ -1,0 +1,1 @@
+{"status":"CANONICAL_CANDIDATE_ADMITTED_FOR_ACTIVATION","states":["REGISTERED","SUPERSEDED","REVOKED"],"new_registration_default":"REGISTERED","transitions_require":"GOVERNED_SIGNED_LIFECYCLE_ARTIFACT","revocation_terminal":true}

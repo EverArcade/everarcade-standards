@@ -1,0 +1,18 @@
+{
+  "agreement": "100%",
+  "base_manifest_sha256": "a4d5b21206140d2bb71b0b48383faa8bd657b3afdc2ecbe6d5291a60fb695c0c",
+  "content_commitment": "sha256:724691edb4d41faf1f80f198ab86aa4f7ec838e678e3b694f98849579e1b80ab",
+  "cycles": 0,
+  "governance": "V2 / SEQUENCE 30",
+  "package_sha256": "4ea7c0cc799a907fc938a2dd6f9baa7b06115c7b487c1416127198cf6c30b32f",
+  "phase": "ATTESTATION_SIGNATURE_GATE",
+  "placeholders": 0,
+  "publication_manifest_checksum": "f18380583a5af6b5431af039368dfc9f152dbe42568e76515c230487df52a424",
+  "publication_tuple_id": "world.evr-publication:sha256:bbced7d9142efec8597fbc427ab22be8b6356e3ac9c530171afd7870e25f9f04",
+  "release_id": "world.evr-release:sha256:53875ed67d6f55f6b515bb43054f0ac3ea064f80a30dba26af32a728ccd02ce7",
+  "result": "PASS",
+  "strategy": "C / TWO-LEVEL MANIFEST DAG",
+  "subject": "sha256:5965464c3420680d28ff99aa80678f6ba9689a48bbae00a95dd2ab4910c54c82",
+  "tag_object": "2add84dc60c6bd081a918d0afc0122b39ccccdb0",
+  "task": "WORLD-EVR-V1-PRODUCTION-GOVERNANCE-INTEGRATED-SUCCESSOR-CANDIDATE-RELEASE-ATTESTATION-ISSUANCE-01 — FINAL RESUME AFTER STRICT SELF-IDENTITY/CURRENTNESS CLOSURE AND PRODUCTION-CURRENT POINTER FORMATION"
+}

@@ -1,0 +1,16 @@
+{
+  "first_defect": "RC_02_13_CANONICAL_PRODUCTION_RELEASE_EVIDENCE_ABSENT",
+  "successor_relationship": "NOT_REACHED / NON_VOTING",
+  "pointer_schema": "NOT_REACHED / NON_VOTING",
+  "serialization_digest_contract": "NOT_REACHED / NON_VOTING",
+  "subject_binding_contract": "NOT_REACHED / NON_VOTING",
+  "authority_contract": "NOT_REACHED / NON_VOTING",
+  "unique_head_supersession_cas": "NOT_REACHED / NON_VOTING",
+  "recovery_publication_downstream_compatibility": "NOT_REACHED / NON_VOTING",
+  "hostile_systemic_chevron": "NOT_REACHED / NON_VOTING",
+  "sequence_fixed_point": "NOT_REACHED / NON_VOTING",
+  "operator_signature_gate": "NOT_REACHED / NON_VOTING",
+  "activation": "NOT_REACHED / NON_VOTING",
+  "rc_02_13_pointer_dry_run": "NOT_REACHED / NON_VOTING",
+  "closure_verdict": "FAIL"
+}

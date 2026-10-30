@@ -1,0 +1,22 @@
+{
+  "evidence_class": "RECONSTRUCTED_HISTORICAL_EVIDENCE",
+  "invented_inputs": 0,
+  "missing_deciding_evidence": 0,
+  "placeholders": 0,
+  "pointer_subject_inputs": {
+    "attestation_digest": "78d0047e8796718209f5d4a88df10e7223b5abb846c51bc720bc89b7c794c8ce",
+    "authority_key": "a9de2ad01012e9a9aa323e594858707995e04995db35ddb89de05193acca5665",
+    "governance_identity": "05a5d279563eafe5dc6985992244517252117cc58b44b7dc9d411e4521dba2cb",
+    "governance_sequence": 9,
+    "implementation_commit": "f03ef315497595761b3be3cfe10af960e8457e4a",
+    "implementation_tree": "c07a4e37c9563ca47360483b0cceaabd7a40de2f",
+    "predecessor": "WORLD-EVR-V1-PRODUCTION-RC-02.11",
+    "publication_tuple_id": "41c216a4203838342a7848bfae8ed753ac89d3d3834d0c86bdc529f7491310cb",
+    "release_commit": "d3f54f32255c8389e28073cbc3a2d928bd36e960",
+    "release_identity": "WORLD-EVR-V1-PRODUCTION-RC-02.13",
+    "release_tree": "b608f078d375edc1dd4d6addf9e7aa1b696cdf1f"
+  },
+  "production_pointer_contract_closure_readiness": "PASS",
+  "retroactively_created_original": false,
+  "task": "WORLD-EVR-V1-PRODUCTION-GOVERNANCE-INTEGRATED-SUCCESSOR-RC-02.13-CANONICAL-PRODUCTION-RELEASE-CURRENTNESS-EVIDENCE-RECONSTRUCTION-01"
+}

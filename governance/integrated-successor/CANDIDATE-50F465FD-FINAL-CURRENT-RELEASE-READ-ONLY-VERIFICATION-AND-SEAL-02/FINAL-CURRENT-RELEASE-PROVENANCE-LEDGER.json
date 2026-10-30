@@ -1,0 +1,99 @@
+{
+  "candidate": "world.evr-candidate:sha256:50f465fd4c089e83788c3047a8c44ac9fccb14f02b7baba14df8d1193c1a3831",
+  "inputs": [
+    {
+      "acquisition_method": "read-only retrieval",
+      "binding_rule": "exact identity/digest and cross-field verification",
+      "immutable_digest_or_identity": "world.evr-candidate:sha256:50f465fd4c089e83788c3047a8c44ac9fccb14f02b7baba14df8d1193c1a3831",
+      "independent_obtainability": "PASS",
+      "name": "candidate",
+      "source": "canonical current/immutable store",
+      "trust_class": "GOVERNED / CURRENT"
+    },
+    {
+      "acquisition_method": "read-only retrieval",
+      "binding_rule": "exact identity/digest and cross-field verification",
+      "immutable_digest_or_identity": "b20a2446e12d32a26987c33c3fa14c0caf822b75",
+      "independent_obtainability": "PASS",
+      "name": "implementation_commit",
+      "source": "canonical current/immutable store",
+      "trust_class": "GOVERNED / CURRENT"
+    },
+    {
+      "acquisition_method": "read-only retrieval",
+      "binding_rule": "exact identity/digest and cross-field verification",
+      "immutable_digest_or_identity": "0b0621ecbb4af3a9afb3b964a024faec9892e0ce",
+      "independent_obtainability": "PASS",
+      "name": "implementation_tree",
+      "source": "canonical current/immutable store",
+      "trust_class": "GOVERNED / CURRENT"
+    },
+    {
+      "acquisition_method": "read-only retrieval",
+      "binding_rule": "exact identity/digest and cross-field verification",
+      "immutable_digest_or_identity": "sha256:1b9c70b49f323410d27513ee0878dfce63d577132efc49eafd4e92f937dff705",
+      "independent_obtainability": "PASS",
+      "name": "r20",
+      "source": "canonical current/immutable store",
+      "trust_class": "GOVERNED / CURRENT"
+    },
+    {
+      "acquisition_method": "read-only retrieval",
+      "binding_rule": "exact identity/digest and cross-field verification",
+      "immutable_digest_or_identity": "sha256:4502d06a5977f4bc94bd4163657f3d4290d2e95ab3d97b3d6846c4390b9011eb",
+      "independent_obtainability": "PASS",
+      "name": "attestation",
+      "source": "canonical current/immutable store",
+      "trust_class": "GOVERNED / CURRENT"
+    },
+    {
+      "acquisition_method": "read-only retrieval",
+      "binding_rule": "exact identity/digest and cross-field verification",
+      "immutable_digest_or_identity": "sha256:f84fa3d664ec5a251f8a5e6678f3e49391031ae83cf23d339723712b96b0c18a",
+      "independent_obtainability": "PASS",
+      "name": "pointer",
+      "source": "canonical current/immutable store",
+      "trust_class": "GOVERNED / CURRENT"
+    },
+    {
+      "acquisition_method": "read-only retrieval",
+      "binding_rule": "exact identity/digest and cross-field verification",
+      "immutable_digest_or_identity": "sha256:d9966a9ccdf06a19a6253b0e57e91a8eeb1f578e652b0f557ee6579a241bbf45",
+      "independent_obtainability": "PASS",
+      "name": "current_head",
+      "source": "canonical current/immutable store",
+      "trust_class": "GOVERNED / CURRENT"
+    },
+    {
+      "acquisition_method": "read-only retrieval",
+      "binding_rule": "exact identity/digest and cross-field verification",
+      "immutable_digest_or_identity": "sha256:ede74354fb9e2a11d2b6793414a0f501f9867fcf5bee532c27fb0d2068080824",
+      "independent_obtainability": "PASS",
+      "name": "promotion_transition",
+      "source": "canonical current/immutable store",
+      "trust_class": "GOVERNED / CURRENT"
+    },
+    {
+      "acquisition_method": "read-only retrieval",
+      "binding_rule": "exact identity/digest and cross-field verification",
+      "immutable_digest_or_identity": "sha256:a1e56924bc86c6109a39fdd48e3bdc894c10ffada181ed25a0fba5afbfd61fdc",
+      "independent_obtainability": "PASS",
+      "name": "atomic_package",
+      "source": "canonical current/immutable store",
+      "trust_class": "GOVERNED / CURRENT"
+    },
+    {
+      "acquisition_method": "read-only retrieval",
+      "binding_rule": "exact identity/digest and cross-field verification",
+      "immutable_digest_or_identity": "world.evr-candidate:sha256:8d30c85f0021725f54a604214b3abbebf0ec2adddb52f1b03177de0183b11631",
+      "independent_obtainability": "PASS",
+      "name": "predecessor",
+      "source": "canonical current/immutable store",
+      "trust_class": "GOVERNED / CURRENT"
+    }
+  ],
+  "missing_provenance": 0,
+  "read_only": true,
+  "task": "WORLD-EVR-V1-PRODUCTION-QUALIFICATION-FINAL-CURRENT-RELEASE-READ-ONLY-VERIFICATION-AND-SEAL-02",
+  "unbound_deciding_inputs": 0
+}

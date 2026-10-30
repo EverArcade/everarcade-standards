@@ -1,0 +1,10 @@
+{
+  "candidate_bound_bytes_changed": false,
+  "canonical_production_mutation": 0,
+  "classification": "HARNESS_ONLY",
+  "force_push": "NO",
+  "production_current": "Candidate 2 / PRODUCTION_CURRENT / UNCHANGED",
+  "production_transitions_added": 0,
+  "release_archive_changed": false,
+  "task": "WORLD-EVR-V1-PRODUCTION-QUALIFICATION-RELEASE-BUILD-INSTALLATION-AUTHORITY-TEST-COMPATIBILITY-CLOSURE-01"
+}

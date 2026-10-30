@@ -1,0 +1,18 @@
+{
+  "candidate_qualification": "CURRENT",
+  "drift": 0,
+  "governance": "V2 / SEQUENCE 30",
+  "logical_existing_attestations": 0,
+  "phase": "ATTESTATION_SIGNATURE_GATE",
+  "predecessor_current_head_digest": "sha256:eb2a6aa3fd622a4260560245be707e93799ced4eb5c2699823225a493d82334a",
+  "production_pointer": "sha256:156b4d1d197f7612ac374c95d01323f19fcdf2d08dc246663d0507464fa8ecd2 / CURRENT",
+  "production_transitions": 0,
+  "release_artifacts": "CANONICAL / ADDRESSABLE / UNCHANGED",
+  "result": "PASS",
+  "schemas": "V3.5 / V1.6 / CURRENT / SELF-CONSISTENT",
+  "signer_authority": "EVL-LABS-AUTHORITY-01 / 3BCA5F011596A147 / CURRENT",
+  "stale_cross_references": 0,
+  "stale_self_references": 0,
+  "subject": "sha256:5965464c3420680d28ff99aa80678f6ba9689a48bbae00a95dd2ab4910c54c82",
+  "task": "WORLD-EVR-V1-PRODUCTION-GOVERNANCE-INTEGRATED-SUCCESSOR-CANDIDATE-RELEASE-ATTESTATION-ISSUANCE-01 — FINAL RESUME AFTER STRICT SELF-IDENTITY/CURRENTNESS CLOSURE AND PRODUCTION-CURRENT POINTER FORMATION"
+}

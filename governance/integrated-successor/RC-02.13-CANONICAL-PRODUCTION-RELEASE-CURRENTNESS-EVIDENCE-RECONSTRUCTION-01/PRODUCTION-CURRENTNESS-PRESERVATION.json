@@ -1,0 +1,8 @@
+{
+  "candidate_2": "QUALIFIED / NOT_PRODUCTION_CURRENT / UNCHANGED",
+  "force_push": "NO",
+  "production_current": "WORLD-EVR-V1-PRODUCTION-RC-02.13 / ASSERTED CURRENT / NOT TRANSITIONED IN THIS TASK",
+  "production_currentness_transitions": 0,
+  "production_pointer": "NOT FORMED",
+  "release_attestation": "NOT ISSUED"
+}

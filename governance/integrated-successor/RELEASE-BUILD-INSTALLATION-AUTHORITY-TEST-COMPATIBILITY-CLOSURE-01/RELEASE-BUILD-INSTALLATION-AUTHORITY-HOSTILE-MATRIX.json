@@ -1,0 +1,19 @@
+{
+  "all_hostiles": "REJECT",
+  "canonical_production_mutation": 0,
+  "force_push": "NO",
+  "production_current": "Candidate 2 / PRODUCTION_CURRENT / UNCHANGED",
+  "production_transitions_added": 0,
+  "task": "WORLD-EVR-V1-PRODUCTION-QUALIFICATION-RELEASE-BUILD-INSTALLATION-AUTHORITY-TEST-COMPATIBILITY-CLOSURE-01",
+  "vectors": [
+    "environment enablement",
+    "fixture in default shipped binary",
+    "production caller synthetic install",
+    "verifier/raw-state bypass",
+    "broad authority",
+    "skipped voting test",
+    "debug-only success",
+    "stale authority",
+    "fixture currentness mutation"
+  ]
+}

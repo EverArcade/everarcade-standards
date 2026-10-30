@@ -1,0 +1,10 @@
+{
+  "build": "PASS",
+  "clippy_static": "PASS",
+  "format": "PASS",
+  "fresh_release_package": "WORLD-EVR-V1-RELEASE-53875ED67D6F55F6.tar",
+  "review_location": "/tmp/world-evr-final-review.hN2LPm/WORLD-EVR-V1-RELEASE-53875ED67D6F55F6",
+  "runtime_code_catalog": "NOT_REACHED / NON_VOTING",
+  "status": "PARTIAL / NON_FINAL",
+  "task": "WORLD-EVR-V1-PRODUCTION-QUALIFICATION-FINAL-CURRENT-RELEASE-READ-ONLY-VERIFICATION-AND-SEAL-01"
+}

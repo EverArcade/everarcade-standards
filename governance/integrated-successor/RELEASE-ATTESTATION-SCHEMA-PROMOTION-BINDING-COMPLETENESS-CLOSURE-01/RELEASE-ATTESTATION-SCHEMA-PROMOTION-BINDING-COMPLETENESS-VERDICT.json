@@ -1,0 +1,17 @@
+{
+  "result": "PASS",
+  "defect_class": "RELEASE_ATTESTATION_PROMOTION_CRITICAL_BINDING_UNREPRESENTABLE / CLOSED",
+  "schema": "SUCCESSOR / CANONICAL / ACTIVE / CURRENT",
+  "schema_digest": "sha256:9c583d7e8c42355f23d28faec2a24cae84dfef33f64579713b4d888f6e200fc7",
+  "promotion_deciding_bindings": "COMPLETE",
+  "candidate_store_transition_digest": "REQUIRED / REPRESENTABLE",
+  "candidate_post_store_root": "REQUIRED / REPRESENTABLE",
+  "r20_evidence_seal": "REQUIRED / REPRESENTABLE",
+  "field_equivalence": "PASS / UNGOVERNED EQUIVALENCES 0",
+  "signer_authority": "GOVERNED / CURRENT",
+  "digest_signature": "PASS / INDEPENDENTLY REDERIVABLE",
+  "systemic_gaps": 0,
+  "hostiles": "ALL REJECT",
+  "fixed_point": "PASS",
+  "candidate_dry_run": "PASS"
+}

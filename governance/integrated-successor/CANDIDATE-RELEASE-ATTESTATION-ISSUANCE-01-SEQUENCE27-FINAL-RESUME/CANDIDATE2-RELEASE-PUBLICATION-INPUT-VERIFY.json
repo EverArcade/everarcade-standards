@@ -1,0 +1,15 @@
+{
+  "result": "PASS / NON_MUTATING",
+  "canonical_namespace": "governance/integrated-successor/releases/53875ed67d6f55f6b515bb43054f0ac3ea064f80a30dba26af32a728ccd02ce7",
+  "release_identity": "world.evr-release:sha256:53875ed67d6f55f6b515bb43054f0ac3ea064f80a30dba26af32a728ccd02ce7",
+  "tag_object": "2add84dc60c6bd081a918d0afc0122b39ccccdb0",
+  "package_sha256": "4ea7c0cc799a907fc938a2dd6f9baa7b06115c7b487c1416127198cf6c30b32f",
+  "content_commitment": "sha256:724691edb4d41faf1f80f198ab86aa4f7ec838e678e3b694f98849579e1b80ab",
+  "base_manifest_sha256": "a4d5b21206140d2bb71b0b48383faa8bd657b3afdc2ecbe6d5291a60fb695c0c",
+  "publication_tuple_id": "world.evr-publication:sha256:bbced7d9142efec8597fbc427ab22be8b6356e3ac9c530171afd7870e25f9f04",
+  "publication_manifest_sha256": "f18380583a5af6b5431af039368dfc9f152dbe42568e76515c230487df52a424",
+  "agreement_percent": 100,
+  "placeholders": 0,
+  "dag_cycles": 0,
+  "addressability": "PASS"
+}

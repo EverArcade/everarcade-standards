@@ -1,0 +1,20 @@
+{
+  "condition": "unique proven production-current release exists and downstream CAS requires an independently derivable head digest",
+  "derivation": [
+    "canonical pointer bytes",
+    "domain-separated pointer digest",
+    "domain-separated current-head digest",
+    "CAS state"
+  ],
+  "inputs": [
+    "RC-02.13 reconstructed identity/currentness",
+    "authority proof",
+    "RC-02.11 lineage",
+    "Sequence-29 pointer contracts"
+  ],
+  "phase": "PRE_ACTIVATION_SIGNATURE_GATE",
+  "provenance": "canonical reconstruction package plus activated contract objects",
+  "result": "EXECUTABLE PRODUCTION-CURRENT POINTER CONTRACT",
+  "result_to_input_back_edges": 0,
+  "task": "WORLD-EVR-V1-PRODUCTION-GOVERNANCE-INTEGRATED-SUCCESSOR-PRODUCTION-CURRENT-HEAD-POINTER-CONTRACT-COMPLETENESS-CLOSURE-01 — FINAL RESUME AFTER RC-02.13 CANONICAL PRODUCTION-RELEASE/CURRENTNESS EVIDENCE RECONSTRUCTION"
+}

@@ -1,0 +1,16 @@
+{
+  "authority_proof": "VALID / PROVEN",
+  "defect": "RC_02_13_CANONICAL_PRODUCTION_RELEASE_EVIDENCE_ABSENT / CLOSED",
+  "force_push": "NO",
+  "pointer_contract_readiness": "PASS",
+  "pointer_formed": false,
+  "predecessor_lineage": "COMPLETE / UNAMBIGUOUS",
+  "production_transitions": 0,
+  "release_attestation_issued": false,
+  "release_commit": "d3f54f32255c8389e28073cbc3a2d928bd36e960",
+  "release_identity": "WORLD-EVR-V1-PRODUCTION-RC-02.13",
+  "release_tree": "b608f078d375edc1dd4d6addf9e7aa1b696cdf1f",
+  "result": "PASS",
+  "retroactively_invented_deciding_facts": 0,
+  "task": "WORLD-EVR-V1-PRODUCTION-GOVERNANCE-INTEGRATED-SUCCESSOR-RC-02.13-CANONICAL-PRODUCTION-RELEASE-CURRENTNESS-EVIDENCE-RECONSTRUCTION-01"
+}

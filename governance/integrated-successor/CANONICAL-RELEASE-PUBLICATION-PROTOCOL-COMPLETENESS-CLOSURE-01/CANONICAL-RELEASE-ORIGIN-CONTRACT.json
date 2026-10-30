@@ -1,0 +1,16 @@
+{
+  "contract_id": "everarcade.canonical-release-origin.v1",
+  "repository_identity": "everarcade-standards",
+  "canonical_origin": "https://github.com/lj26ft/everarcade-standards.git",
+  "implementation_origin": "https://github.com/lj26ft/r8-external-root-path-budget-impl.git",
+  "accepted_scheme": "https",
+  "normalization": "lowercase scheme and host; preserve case-sensitive path; remove default port; forbid credentials, query, fragment and trailing slash; require .git suffix",
+  "mirrors": "convenience locators only and never canonical identity",
+  "local_only_origin": "FORBIDDEN",
+  "status": "CANONICAL_TARGET",
+  "governance": {
+    "version": "V2",
+    "sequence": 26,
+    "subject": "sha256:9024a184010d7bf8cbea9dbd32690d1e706d282cfad1cd3983b90a0f114d4ce3"
+  }
+}

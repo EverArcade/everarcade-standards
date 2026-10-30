@@ -1,0 +1,17 @@
+{
+  "authorized_effect": "POINTER CONTRACT ACTIVATION ONLY",
+  "frozen_bytes_unchanged": true,
+  "governance": "V2 / SEQUENCE 29",
+  "key_id": "FA08A3ED06F03EE8",
+  "pointer_formation": "NONE",
+  "preimage_sha256": "59c11463d6dd8e3b72fc4a2fba240d4d24f220c7de1aa76aa21014f16274910e",
+  "production_promotion": "NONE",
+  "public_key": "governance/keys/governance-root-FA08A3ED06F03EE8.pub",
+  "release_attestation": "NONE",
+  "result": "PASS",
+  "signature_sha256": "73f029b2c7ad513301361ad77e8c19c7342f2ee081e40e65b477ee8a10847f8c",
+  "signer": "everarcade-standards:governance-root-01",
+  "subject": "sha256:82fdd0d23ca3788f04fb6d5c19c9a2e86b0323cfdccd759ad82f91589b3330e8",
+  "task": "WORLD-EVR-V1-PRODUCTION-GOVERNANCE-INTEGRATED-SUCCESSOR-PRODUCTION-CURRENT-HEAD-POINTER-CONTRACT-COMPLETENESS-CLOSURE-01 — FINAL RESUME AFTER RC-02.13 CANONICAL PRODUCTION-RELEASE/CURRENTNESS EVIDENCE RECONSTRUCTION",
+  "verification": "MINISIGN VALID"
+}

@@ -1,0 +1,1 @@
+{"status":"CANONICAL_CANDIDATE_ADMITTED_FOR_ACTIVATION","allowed":[{"algorithm":"Ed25519","profile":"minisign-ed25519/v1","public_key_encoding":"canonical minisign public-key text","signature_format":"minisign detached signature"}],"unapproved_algorithms":"REJECT","private_key_storage_in_registry":"PROHIBITED","private_key_in_evidence":"PROHIBITED"}

@@ -1,0 +1,21 @@
+{
+  "first_substantive_defect": "CANDIDATE_STORE_TRANSITION_SUCCESSOR_EXACT_FIELD_APPLICATION_MAP_UNGOVERNED",
+  "failed_gate": "SECTION 2 — SHARED RESOLVER RESULT MODEL",
+  "policy": "everarcade.governance.schema-successor-representation-policy.v1 / sha256:834038639ffc9b95b183f6283be6bcc8c0c6ff4106588a5c5c3c778d6230c0b0 / CURRENT",
+  "change_set": "LEGACY-SCHEMA-GOVERNED-CHANGE-SET-CONTRACT.json#candidate-store-transition",
+  "change_set_state": "names target operand categories but does not define their exact JSON Schema property shapes/paths",
+  "predecessor_observation": {
+    "has_governance_sequence": true,
+    "has_target_subject": false,
+    "has_candidate_store_state_schema_binding": false,
+    "has_candidate_store_current_root_schema_binding": false,
+    "has_target_state_currentness_binding": false,
+    "has_target_current_root_binding": false,
+    "has_executor_transaction_authority_binding": false,
+    "executor_store_authority_shape": "signer_authority_digest pattern, not governed target const"
+  },
+  "prohibited_substitution": "The byte materializer cannot invent new properties, their schemas, their requiredness, or a pattern-to-const conversion.",
+  "formation_authority_family_also_materialized": false,
+  "reason_for_atomic_stop": "The task requires both families to use one complete resolver result contract; implementation writes stop at the first incomplete result model.",
+  "required_recovery_boundary": "WORLD-EVR-V1-GOVERNANCE-SCHEMA-SUCCESSOR-CANDIDATE-STORE-TRANSITION-EXACT-FIELD-APPLICATION-MAP-CONTRACT-CLOSURE-01"
+}

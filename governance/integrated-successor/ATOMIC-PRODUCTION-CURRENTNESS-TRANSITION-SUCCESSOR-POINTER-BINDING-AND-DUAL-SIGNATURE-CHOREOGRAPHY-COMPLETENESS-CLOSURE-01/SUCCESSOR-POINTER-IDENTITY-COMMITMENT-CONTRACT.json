@@ -1,0 +1,15 @@
+{
+  "mismatch": "REJECT",
+  "phase": "PRE_ACTIVATION_SIGNATURE_GATE",
+  "result": "PASS",
+  "target_governance": "V2 / SEQUENCE 31",
+  "target_subject": "sha256:98a9024d7368acb11ede078e0cc38b83d62813134980c88be2e43f0397466e80",
+  "task": "WORLD-EVR-V1-PRODUCTION-GOVERNANCE-INTEGRATED-SUCCESSOR-ATOMIC-PRODUCTION-CURRENTNESS-TRANSITION-SUCCESSOR-POINTER-BINDING-AND-DUAL-SIGNATURE-CHOREOGRAPHY-COMPLETENESS-CLOSURE-01",
+  "transition_envelope_required_bindings": [
+    "successor pointer schema ID/version/digest",
+    "successor pointer digest",
+    "successor current-head digest",
+    "pointer authority actor/key/domain",
+    "pointer signature SHA-256"
+  ]
+}

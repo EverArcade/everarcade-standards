@@ -1,0 +1,14 @@
+{
+  "result": "PASS",
+  "schema_digest": "sha256:9c583d7e8c42355f23d28faec2a24cae84dfef33f64579713b4d888f6e200fc7",
+  "canonicalization": "RFC8785-JCS/UTF-8",
+  "digest_domain": "everarcade:governance:artifact-digest:WORLD_EVR_V1_RELEASE_ATTESTATION:v3",
+  "signature_domain": "everarcade:governance:signature:FINAL_V2_RELEASE_ATTESTATION:v3",
+  "preimages": "domain-separated JCS with artifact_digest/signature exclusions preserved from v2",
+  "transition_schema_digest_verification": {
+    "expected": "sha256:0d3a66d8e7bc46f6ac5441c0f03110d35dfc37cd27956a54b60cd8b319fbf2a8",
+    "method": "external currentness contract; value required in attestation"
+  },
+  "cross_version_replay": "REJECT",
+  "independent_derivation_agreement": "100%"
+}

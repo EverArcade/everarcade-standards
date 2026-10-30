@@ -1,0 +1,14 @@
+{
+  "authorized_effect": "PROTOCOL ACTIVATION ONLY",
+  "frozen_bytes_unchanged": true,
+  "governance": "V2 / SEQUENCE 31",
+  "preimage_sha256": "21c55b0d6153875d731d09b6c13216b6997ef88f8f7a0f1022466d33c5e7a293",
+  "production_effect": "NONE",
+  "result": "PASS",
+  "signature_sha256": "1c6ccac29d263c430d625c60d3fffe1c09cd744dc1c53c274f632ad72c511a0a",
+  "signer": "everarcade-standards:governance-root-01 / FA08A3ED06F03EE8",
+  "subject": "sha256:98a9024d7368acb11ede078e0cc38b83d62813134980c88be2e43f0397466e80",
+  "successor_pointer_effect": "NONE",
+  "task": "WORLD-EVR-V1-PRODUCTION-GOVERNANCE-INTEGRATED-SUCCESSOR-ATOMIC-PRODUCTION-CURRENTNESS-TRANSITION-SUCCESSOR-POINTER-BINDING-AND-DUAL-SIGNATURE-CHOREOGRAPHY-COMPLETENESS-CLOSURE-01",
+  "verification": "MINISIGN VALID"
+}

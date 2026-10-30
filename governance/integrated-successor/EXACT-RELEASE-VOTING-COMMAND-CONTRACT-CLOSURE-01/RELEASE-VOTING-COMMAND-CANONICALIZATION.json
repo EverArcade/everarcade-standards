@@ -1,0 +1,13 @@
+{
+  "cargo_executable": "cargo",
+  "environment": {},
+  "features": [],
+  "lockfile": "Candidate 2 Cargo.lock",
+  "package": "graph-runtime",
+  "profile": "release",
+  "test_filter": "verified_evidence_drives_transition_and_raw_caller_state_cannot",
+  "test_target": "world_transition_verifier_v3",
+  "working_directory": "fresh root of canonical Candidate 2 release package",
+  "command": "cargo test --release -p graph-runtime --test world_transition_verifier_v3 verified_evidence_drives_transition_and_raw_caller_state_cannot",
+  "command_canonicalization": "COMPLETE"
+}

@@ -1,0 +1,8 @@
+{
+  "command": "cargo test --release -p graph-runtime --test world_transition_verifier_v3 verified_evidence_drives_transition_and_raw_caller_state_cannot",
+  "command_text_drift": 0,
+  "current_workspace": "PASS",
+  "fresh_extraction": "PASS as part of scripts/reproduce.sh through the full isolated workspace-test stage; overall reproduce gate later failed for a distinct authority-migration defect",
+  "fresh_session": "NOT_REACHED / NON_VOTING after first substantive qualification defect",
+  "raw_caller_state_substitution": "REJECT"
+}

@@ -1,0 +1,23 @@
+{
+  "contract": "everarcade.governance.integrated-successor-production-currentness-authority.v1",
+  "actor_id": "EVL-LABS-AUTHORITY-01",
+  "key_id": "3BCA5F011596A147",
+  "root_basis": "sha256:2368859288ac6d2ccba641f5f557782b20ba941a1c1b3c9432f69079ac498001",
+  "scope_id": "INTEGRATED_SUCCESSOR_PRODUCTION_CURRENTNESS_TRANSITION",
+  "scope_version": 1,
+  "allowed": [
+    "sign exact production-currentness transition after valid release attestation"
+  ],
+  "denied": [
+    "candidate formation",
+    "qualification invention",
+    "release attestation unless independently authorized",
+    "governance root mutation",
+    "onward delegation",
+    "wildcard promotion"
+  ],
+  "revocation": "authority and key must be ACTIVE at admission",
+  "onward_delegation": false,
+  "unexpected_powers": 0,
+  "new_key_required": false
+}

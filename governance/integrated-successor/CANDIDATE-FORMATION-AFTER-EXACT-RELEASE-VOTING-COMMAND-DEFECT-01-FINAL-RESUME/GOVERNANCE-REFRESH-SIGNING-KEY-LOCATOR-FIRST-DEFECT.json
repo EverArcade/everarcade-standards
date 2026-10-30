@@ -1,0 +1,14 @@
+{
+  "authority_actor": "everarcade-standards:governance-root-01",
+  "authority_binding": "sha256:1862469cd820999eb89ac90a12f5cf65c4d3a8b8b812b20215c311c1b1e0e198",
+  "authority_id": "EVERARCADE-STANDARDS-GOVERNANCE-ROOT-01",
+  "first_substantive_defect": "GOVERNANCE_ROOT_PRIVATE_SIGNING_KEY_LOCATOR_UNGOVERNED_OR_UNAVAILABLE",
+  "key_id": "sha256:4d119d60f4659b42934775ace98424d6326c311f0c94c01bdafea30e1ebc272e",
+  "legacy_key_id": "FA08A3ED06F03EE8",
+  "private_key_locator": "ABSENT",
+  "public_verification_locator": "governance/identity-key-registry/verification-keys/4d119d60f4659b42934775ace98424d6326c311f0c94c01bdafea30e1ebc272e.json",
+  "reason": "the governed registries identify the actor and verification key but do not govern a private signing-key locator; no signing-key locator is supplied by the environment or resume authority",
+  "signature_preimage": "NOT FROZEN",
+  "signature_requests": 0,
+  "status": "FAIL_CLOSED"
+}

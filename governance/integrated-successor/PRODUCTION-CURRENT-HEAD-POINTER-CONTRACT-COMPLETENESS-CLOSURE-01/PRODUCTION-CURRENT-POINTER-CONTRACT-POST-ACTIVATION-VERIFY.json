@@ -1,0 +1,18 @@
+{
+  "authority": "GOVERNED / CURRENT",
+  "candidate_2": "QUALIFIED / NOT_PRODUCTION_CURRENT / UNCHANGED",
+  "contract_schema": "CANONICAL / ACTIVE / CURRENT",
+  "downstream_attestation_compatibility": "PASS",
+  "downstream_promotion_compatibility": "PASS",
+  "fixed_point": "PASS",
+  "governance": "V2 / SEQUENCE 29",
+  "pointer_formed": false,
+  "production_transitions": 0,
+  "reconstruction_package": "EXACT / CANONICAL / PROVEN",
+  "release_attestation": "NOT ISSUED",
+  "result": "PASS",
+  "stale_deciding_references": 0,
+  "subject": "sha256:82fdd0d23ca3788f04fb6d5c19c9a2e86b0323cfdccd759ad82f91589b3330e8",
+  "task": "WORLD-EVR-V1-PRODUCTION-GOVERNANCE-INTEGRATED-SUCCESSOR-PRODUCTION-CURRENT-HEAD-POINTER-CONTRACT-COMPLETENESS-CLOSURE-01 — FINAL RESUME AFTER RC-02.13 CANONICAL PRODUCTION-RELEASE/CURRENTNESS EVIDENCE RECONSTRUCTION",
+  "unique_head_cas_supersession": "COMPLETE / FAIL-CLOSED"
+}

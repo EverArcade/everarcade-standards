@@ -1,0 +1,22 @@
+{
+  "committed_successor_transitions": 1,
+  "evidence_class": "RECONSTRUCTED_HISTORICAL_EVIDENCE",
+  "lineage": [
+    "WORLD-EVR-V1-PRODUCTION-RC-02.11",
+    "WORLD-EVR-V1-PRODUCTION-RC-02.13"
+  ],
+  "lineage_ambiguity": 0,
+  "predecessor": {
+    "commit": "45375caac3a509414500284071d745b6d32d62c6",
+    "identity": "WORLD-EVR-V1-PRODUCTION-RC-02.11",
+    "tag_object": "3ac2f3eb7a430211fe992cd7d8c42be301955bec",
+    "tree": "312750eb882f69a9996491d11eb53fb23c09267d",
+    "tuple_id": "780ad64ee135992ae25b135c51ab64f9aef5916302776d6289e2e412746f0e03"
+  },
+  "rc_02_12_in_lineage": false,
+  "result": "PASS",
+  "retroactively_created_original": false,
+  "skipped_heads": 0,
+  "successor_tuple_id": "41c216a4203838342a7848bfae8ed753ac89d3d3834d0c86bdc529f7491310cb",
+  "task": "WORLD-EVR-V1-PRODUCTION-GOVERNANCE-INTEGRATED-SUCCESSOR-RC-02.13-CANONICAL-PRODUCTION-RELEASE-CURRENTNESS-EVIDENCE-RECONSTRUCTION-01"
+}

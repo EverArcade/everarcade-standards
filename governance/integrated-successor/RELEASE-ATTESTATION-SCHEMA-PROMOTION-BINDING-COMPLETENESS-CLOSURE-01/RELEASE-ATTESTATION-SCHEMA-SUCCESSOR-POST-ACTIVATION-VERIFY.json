@@ -1,0 +1,15 @@
+{
+  "result": "PASS",
+  "schema": "SUCCESSOR / CANONICAL / ACTIVE / CURRENT",
+  "governance": "V2 / SEQUENCE 25",
+  "subject": "sha256:59b8b5edcec46ffccd0814099a443f84f14d58474cf48172dbd872187e1ea349",
+  "release_signer_authority": "GOVERNED / CURRENT",
+  "production_currentness_contract": "CURRENT",
+  "promotion_authority": "CURRENT",
+  "qualification_binding": "CURRENT",
+  "fixed_point": "PASS",
+  "candidate": "QUALIFIED / NOT_PRODUCTION_CURRENT",
+  "production_current": "WORLD-EVR-V1-PRODUCTION-RC-02.13",
+  "release_attestation": "NOT ISSUED",
+  "production_transitions": 0
+}

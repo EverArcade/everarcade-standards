@@ -1,0 +1,11 @@
+{
+  "condition": "Candidate 2 qualified, attested and eligible; RC-02.13 uniquely current; predecessor CAS exact",
+  "derivation": "BLOCKED BEFORE SIGNATURE: v1.6 cannot bind or authenticate its required successor pointer",
+  "governance": "V2 / SEQUENCE 30",
+  "inputs": "CANDIDATE / QUALIFICATION / RELEASE / ATTESTATION / SCHEMAS / AUTHORITY / POINTER / CAS",
+  "provenance": "CANONICAL / ADDRESSABLE / DIGEST-BOUND",
+  "result": "FAIL / NO PRODUCTION CURRENTNESS EFFECT",
+  "result_to_input_back_edge": 0,
+  "subject": "sha256:5965464c3420680d28ff99aa80678f6ba9689a48bbae00a95dd2ab4910c54c82",
+  "task": "WORLD-EVR-V1-PRODUCTION-GOVERNANCE-INTEGRATED-SUCCESSOR-CANDIDATE-PRODUCTION-CURRENTNESS-TRANSITION-01"
+}

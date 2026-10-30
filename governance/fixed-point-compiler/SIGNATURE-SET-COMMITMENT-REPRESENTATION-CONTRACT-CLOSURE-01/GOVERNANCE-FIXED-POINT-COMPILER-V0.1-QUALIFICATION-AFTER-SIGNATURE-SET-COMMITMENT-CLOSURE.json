@@ -1,0 +1,1 @@
+{"cycle_safety":"PASS","deterministic_slots":"PASS","domain_separation":"PASS","independent_rederivation":"PASS","ordering_serialization":"PASS","partial_rejection":"PASS","qualification":"PASS","restart_idempotency":"PASS","selected_model":"PASS","systemic_signature_sweep":"PASS","transition_readiness":"PASS"}

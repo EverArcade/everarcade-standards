@@ -1,0 +1,8 @@
+{
+  "closure_commit": "c130cb850a89322cc2a7b3998f7a3142c2f03a75",
+  "closure_evidence_seal": "sha256:2a3a63782dbca12c40358e32b944edfa6fdad22dd94bb6355dbd5b56938ca50e",
+  "closure_harness_command": "cargo test --release -p graph-runtime --features test-authority --test world_transition_verifier_v3 verified_evidence_drives_transition_and_raw_caller_state_cannot",
+  "required_resume_command": "cargo test --release -p graph-runtime --test world_transition_verifier_v3 verified_evidence_drives_transition_and_raw_caller_state_cannot",
+  "agreement": "FAIL",
+  "defect": "HARNESS_CLOSURE_DID_NOT_BIND_REQUIRED_EXACT_FEATURE_FREE_VOTING_COMMAND"
+}

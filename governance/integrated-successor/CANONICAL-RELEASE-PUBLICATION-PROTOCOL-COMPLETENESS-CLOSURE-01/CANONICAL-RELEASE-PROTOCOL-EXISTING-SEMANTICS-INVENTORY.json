@@ -1,0 +1,37 @@
+{
+  "task_id": "WORLD-EVR-V1-PRODUCTION-GOVERNANCE-INTEGRATED-SUCCESSOR-CANONICAL-RELEASE-PUBLICATION-PROTOCOL-COMPLETENESS-CLOSURE-01",
+  "governance_target": "V2 / SEQUENCE 26",
+  "target_subject": "sha256:9024a184010d7bf8cbea9dbd32690d1e706d282cfad1cd3983b90a0f114d4ce3",
+  "candidate": "world.evr-candidate:sha256:8d30c85f0021725f54a604214b3abbebf0ec2adddb52f1b03177de0183b11631",
+  "preservation": {
+    "candidate": "QUALIFIED / NOT_PRODUCTION_CURRENT / UNCHANGED",
+    "release_artifacts": "NOT FORMED",
+    "release_attestation": "NOT ISSUED",
+    "production_current": "WORLD-EVR-V1-PRODUCTION-RC-02.13",
+    "production_currentness_transitions": 0,
+    "force_push": "NO"
+  },
+  "result": "PASS",
+  "sources": [
+    {
+      "source": "EVR-01B",
+      "classification": "GUIDANCE_NON_MANDATORY",
+      "finding": "archive normalization uses SHOULD and is non-voting for canonical bytes"
+    },
+    {
+      "source": "release-attestation successor schema v3",
+      "classification": "CANONICAL_PARTIAL",
+      "finding": "enumerates publication fields without deterministic derivation"
+    },
+    {
+      "source": "publication tuple phase contract",
+      "classification": "CANONICAL_PARTIAL",
+      "finding": "enumerates fields without tuple canonicalization"
+    },
+    {
+      "source": "historical releases and eligibility dry runs",
+      "classification": "HISTORICAL_NON_VOTING"
+    }
+  ],
+  "unclassified": 0
+}

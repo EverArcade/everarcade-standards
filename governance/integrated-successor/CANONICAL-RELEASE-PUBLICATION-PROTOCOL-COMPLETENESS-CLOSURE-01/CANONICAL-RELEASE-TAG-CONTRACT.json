@@ -1,0 +1,19 @@
+{
+  "contract_id": "everarcade.canonical-release-tag.v1",
+  "type": "annotated Git tag object",
+  "name": "release/<release digest lowercase>",
+  "target": "exact release_commit",
+  "target_type": "commit",
+  "tagger": "EVL-LABS-AUTHORITY-01 <release@everarcade.invalid> 0 +0000",
+  "message": "world.evr canonical release <release_identity>\\n",
+  "signature_policy": "UNSIGNED_TAG_OBJECT; governed release-attestation signature authenticates tag binding",
+  "object_identity": "Git SHA-1 over `tag <byte-length>\\0<tag-object-bytes>`",
+  "retargeting": "FORBIDDEN",
+  "immutability": "content addressed; supersession requires a distinct release identity",
+  "status": "CANONICAL_TARGET",
+  "governance": {
+    "version": "V2",
+    "sequence": 26,
+    "subject": "sha256:9024a184010d7bf8cbea9dbd32690d1e706d282cfad1cd3983b90a0f114d4ce3"
+  }
+}

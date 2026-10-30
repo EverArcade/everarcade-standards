@@ -1,0 +1,10 @@
+{
+  "domain_scope": "EXACT",
+  "frozen_byte_drift": 0,
+  "phase": "PROMOTION_SIGNATURE_GATE",
+  "predecessor_cas": "UNCHANGED",
+  "result": "PASS",
+  "signature": "MINISIGN VALID",
+  "signer": "EVL-LABS-AUTHORITY-01 / 3BCA5F011596A147",
+  "task": "WORLD-EVR-V1-PRODUCTION-GOVERNANCE-INTEGRATED-SUCCESSOR-CANDIDATE-50F465FD-PRODUCTION-CURRENTNESS-TRANSITION-01"
+}

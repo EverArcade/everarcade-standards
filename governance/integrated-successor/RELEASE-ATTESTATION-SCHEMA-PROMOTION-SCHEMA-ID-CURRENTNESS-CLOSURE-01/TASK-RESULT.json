@@ -1,0 +1,14 @@
+{
+  "task": "WORLD-EVR-V1-PRODUCTION-GOVERNANCE-INTEGRATED-SUCCESSOR-RELEASE-ATTESTATION-SCHEMA-PROMOTION-SCHEMA-ID-CURRENTNESS-CLOSURE-01",
+  "governance": "V2 / SEQUENCE 28",
+  "subject": "sha256:4919370fe358bd6761e866a8ee46f9af2e64e7a9e0de42a2fde08c7467ea90f4",
+  "candidate": "world.evr-candidate:sha256:8d30c85f0021725f54a604214b3abbebf0ec2adddb52f1b03177de0183b11631",
+  "result": "PASS",
+  "defect": "RELEASE_ATTESTATION_SCHEMA_STALE_PROMOTION_SCHEMA_ID_LITERAL / CLOSED",
+  "systemic_class": "STRICT_CROSS_SCHEMA_STALE_CURRENTNESS_REFERENCE / CLOSED",
+  "formed_release_artifacts": "CANONICAL / UNCHANGED",
+  "release_attestation": "NOT ISSUED",
+  "production_current": "WORLD-EVR-V1-PRODUCTION-RC-02.13 / UNCHANGED",
+  "production_transitions": 0,
+  "force_push": "NO"
+}

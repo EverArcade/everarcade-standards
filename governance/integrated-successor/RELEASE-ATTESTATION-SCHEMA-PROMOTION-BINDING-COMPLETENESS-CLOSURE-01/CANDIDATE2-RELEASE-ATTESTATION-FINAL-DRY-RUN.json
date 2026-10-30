@@ -1,0 +1,15 @@
+{
+  "result": "PASS",
+  "mode": "NON_SIGNED",
+  "candidate": "world.evr-candidate:sha256:8d30c85f0021725f54a604214b3abbebf0ec2adddb52f1b03177de0183b11631",
+  "release_schema_digest": "sha256:9c583d7e8c42355f23d28faec2a24cae84dfef33f64579713b4d888f6e200fc7",
+  "promotion_schema_digest": "sha256:0d3a66d8e7bc46f6ac5441c0f03110d35dfc37cd27956a54b60cd8b319fbf2a8",
+  "all_promotion_bindings_represented": true,
+  "schema": "PASS",
+  "signer_path": "DERIVABLE",
+  "digest_preimage": "INDEPENDENTLY DERIVABLE",
+  "publication_path": "EXECUTABLE",
+  "alias_assumptions": 0,
+  "self_invalidation": 0,
+  "release_issued": false
+}

@@ -1,0 +1,1 @@
+{"required_objects":["formation-issuance delegation","formation authority","preformation attestation","executor transaction-signing delegation","executor store-transition delegation"],"supporting_current_authorities":["governance root identity/key","formation issuer identity/key","formation executor identity/key"],"missing_authority_object_classes":0,"result":"PASS"}

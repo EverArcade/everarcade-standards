@@ -1,0 +1,13 @@
+{
+  "attestation_mutation": 0,
+  "candidate_2": "PRODUCTION_CURRENT / UNCHANGED",
+  "candidate_bytes_changed": 0,
+  "canonical_production_mutation": 0,
+  "force_push": "NO",
+  "governance_mutation": 0,
+  "pointer_mutation": 0,
+  "production_current": "Candidate 2 / PRODUCTION_CURRENT / UNCHANGED",
+  "production_transitions_added": 0,
+  "result": "PASS",
+  "task": "WORLD-EVR-V1-PRODUCTION-QUALIFICATION-RELEASE-BUILD-INSTALLATION-AUTHORITY-TEST-COMPATIBILITY-CLOSURE-01"
+}

@@ -1,0 +1,14 @@
+{
+  "agreement": "100%",
+  "attestation": "CANONICAL / CURRENT / RETRIEVABLE",
+  "candidate": "world.evr-candidate:sha256:50f465fd4c089e83788c3047a8c44ac9fccb14f02b7baba14df8d1193c1a3831",
+  "candidate_store": "CANONICAL / RETRIEVABLE",
+  "current_head": "CANONICAL / CURRENT",
+  "governance_sequence_40": "CANONICAL / RETRIEVABLE",
+  "lineage": "CANONICAL / RETRIEVABLE",
+  "production_pointer": "CANONICAL / CURRENT / RETRIEVABLE",
+  "read_only": true,
+  "result": "PASS",
+  "stale_live_publications": 0,
+  "task": "WORLD-EVR-V1-PRODUCTION-QUALIFICATION-FINAL-CURRENT-RELEASE-READ-ONLY-VERIFICATION-AND-SEAL-02"
+}

@@ -1,0 +1,17 @@
+{
+  "candidate_2": "QUALIFIED / NOT_PRODUCTION_CURRENT / UNCHANGED",
+  "detected_at_gate": "CANDIDATE 2 ATTESTATION READINESS / STRICT V3.4 VALIDATION",
+  "evidence": "release-attestation v3.4 schema properties.release_attestation_schema_id.const equals v3.3",
+  "first_defect": "RELEASE_ATTESTATION_SCHEMA_V3_4_SELF_ID_LITERAL_STALE_V3_3",
+  "governance": "V2 / SEQUENCE 29",
+  "later_gates": "NOT_REACHED / NON_VOTING",
+  "pointer_atomicity": "PASS / PARTIAL FORMATION 0",
+  "pointer_status": "FORMED / CANONICAL / CURRENT",
+  "production_current": "WORLD-EVR-V1-PRODUCTION-RC-02.13 / UNCHANGED",
+  "production_transitions": 0,
+  "release_attestation": "NOT ISSUED",
+  "required_recovery_boundary": "STRICT CROSS-SCHEMA SELF-IDENTITY/CURRENTNESS CLOSURE FOR SEQUENCE-29 RELEASE-ATTESTATION AND PROMOTION SCHEMAS",
+  "result": "FAIL",
+  "subject": "sha256:82fdd0d23ca3788f04fb6d5c19c9a2e86b0323cfdccd759ad82f91589b3330e8",
+  "task": "WORLD-EVR-V1-PRODUCTION-GOVERNANCE-INTEGRATED-SUCCESSOR-PRODUCTION-CURRENT-HEAD-POINTER-CAS-FORMATION-01 — FINAL RESUME AFTER PRODUCTION-CURRENT POINTER CONTRACT COMPLETENESS CLOSURE"
+}

@@ -1,0 +1,23 @@
+{
+  "contract_id": "everarcade.canonical-release-locators.v1",
+  "namespace": "world.evr/releases/sha256/<release digest lowercase>/",
+  "layout": {
+    "release": "release.json",
+    "manifest": "RELEASE-MANIFEST.json",
+    "package": "<release-name>.tar",
+    "checksums": "RELEASE-SHA256SUMS",
+    "publication_manifest": "PUBLICATION-MANIFEST.json",
+    "tag": "refs/tags/release/<release digest lowercase>"
+  },
+  "canonical_locator": "urn:sha256:<artifact digest lowercase>",
+  "retrieval_locator": "immutable repository URL recorded at publication",
+  "identity_rule": "the canonical locator is the immutable content URN; every retrieval URL MUST verify equal to it",
+  "mutable_only_locators": "FORBIDDEN",
+  "mirrors": "allowed only with checksum equality and canonical URN retained",
+  "status": "CANONICAL_TARGET",
+  "governance": {
+    "version": "V2",
+    "sequence": 26,
+    "subject": "sha256:9024a184010d7bf8cbea9dbd32690d1e706d282cfad1cd3983b90a0f114d4ce3"
+  }
+}

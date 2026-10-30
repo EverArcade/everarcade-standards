@@ -1,0 +1,12 @@
+{
+  "basis": "pointer binds its formation-time Sequence-29 contract and is an upstream immutable CAS object",
+  "current_head_digest": "sha256:eb2a6aa3fd622a4260560245be707e93799ced4eb5c2699823225a493d82334a",
+  "phase": "PRE_ACTIVATION_SIGNATURE_GATE",
+  "pointer": "FORMED / CANONICAL / CURRENT / UNCHANGED",
+  "pointer_digest": "sha256:156b4d1d197f7612ac374c95d01323f19fcdf2d08dc246663d0507464fa8ecd2",
+  "pointer_reformation_required": "NO",
+  "result": "PASS",
+  "target_governance": "V2 / SEQUENCE 30",
+  "target_subject": "sha256:5965464c3420680d28ff99aa80678f6ba9689a48bbae00a95dd2ab4910c54c82",
+  "task": "WORLD-EVR-V1-PRODUCTION-GOVERNANCE-INTEGRATED-SUCCESSOR-STRICT-CROSS-SCHEMA-SELF-IDENTITY-CURRENTNESS-CLOSURE-SEQUENCE-29-01"
+}

@@ -1,0 +1,1 @@
+{"conflicting_subject_freeze":"REJECT","exact_retry":"IDEMPOTENT","nonce_bytes_preserved":"6 / 6","restart":"PASS","rng_on_exact_retry":0,"silent_rerandomization":"NO","subject_preserved":"sha256:ff451901d13e94a0788fe0df8e62183a2f153ca5b82d649ada2a752f93bdcfc4","target_drift":"INVALIDATES FREEZE"}

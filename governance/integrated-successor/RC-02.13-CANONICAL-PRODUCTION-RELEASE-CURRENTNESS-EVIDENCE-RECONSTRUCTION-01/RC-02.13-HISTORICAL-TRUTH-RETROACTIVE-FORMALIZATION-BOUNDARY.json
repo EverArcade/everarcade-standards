@@ -1,0 +1,25 @@
+{
+  "downstream_canonical_reference": [
+    "continued RC-02.13 production-predecessor bindings"
+  ],
+  "evidence_class": "RECONSTRUCTED_HISTORICAL_EVIDENCE",
+  "independently_recovered": [
+    "unique current head",
+    "RC-02.11 -> RC-02.13 lineage",
+    "resolver recovery after committed transition"
+  ],
+  "original_contemporaneous": [
+    "annotated tag and Git objects",
+    "release manifest/package/checksums",
+    "detached signed release-object attestation",
+    "publication-store transition phases"
+  ],
+  "result": "PASS",
+  "retroactive_metadata_only": [
+    "this reconstruction namespace and cross-source index"
+  ],
+  "retroactively_created_original": false,
+  "retroactively_invented_deciding_facts": 0,
+  "task": "WORLD-EVR-V1-PRODUCTION-GOVERNANCE-INTEGRATED-SUCCESSOR-RC-02.13-CANONICAL-PRODUCTION-RELEASE-CURRENTNESS-EVIDENCE-RECONSTRUCTION-01",
+  "unrecoverable": []
+}

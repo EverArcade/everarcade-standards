@@ -1,0 +1,17 @@
+{
+  "result": "PASS",
+  "current_governance": "V2 / SEQUENCE 23",
+  "target_governance": "V2 / SEQUENCE 24",
+  "candidate_formation_snapshot": {
+    "governance": "V2 / SEQUENCE 23",
+    "subject": "sha256:dfc3b9c6c051a6ed6648a2f822143955ae7e773483a827304709370829fe6c88",
+    "immutable": true
+  },
+  "contract_currentness": {
+    "governance": "V2 / SEQUENCE 24",
+    "subject": "sha256:e31b8076d01c0cb0853464eb08ac9e1f0f0ec0d2d272fc458564434d7eec0fa6"
+  },
+  "distinction": "promotion validates immutable candidate snapshot and independently validates current contract state",
+  "self_invalidation": 0,
+  "follow_on_currentness_repair": "NO"
+}

@@ -1,0 +1,13 @@
+{
+  "first_defect": "PRODUCTION_CURRENT_POINTER_CONTRACT_UNDEFINED",
+  "production_current_head_rederivation": "NOT_REACHED / NON_VOTING",
+  "subject_state_binding": "NOT_REACHED / NON_VOTING",
+  "pointer_construction": "NOT_REACHED / NON_VOTING",
+  "pointer_signature_gate": "NOT_REACHED / NON_VOTING",
+  "atomic_pointer_formation": "NOT_REACHED / NON_VOTING",
+  "cas_derivation": "NOT_REACHED / NON_VOTING",
+  "restart_idempotency": "NOT_REACHED / NON_VOTING",
+  "hostile_matrix": "NOT_REACHED / NON_VOTING",
+  "systemic_sweep": "NOT_REACHED / NON_VOTING",
+  "downstream_attestation_readiness": "NOT_REACHED / NON_VOTING"
+}

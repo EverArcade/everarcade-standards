@@ -1,0 +1,8 @@
+{
+  "resolved_prefix": ["sequence34_predecessor", "sequence35_target", "sequence35_subject", "implementation", "r20", "candidate_store_state_schema", "candidate_store_current_root_schema", "schema_successor_policy", "legacy_migration_records", "governed_change_sets"],
+  "blocked_frontier": ["formation_issuance_delegation_nonce", "executor_transaction_delegation_nonce", "executor_store_delegation_nonce"],
+  "blocked_descendants": ["formation_issuance_delegation", "executor_transaction_delegation", "executor_store_delegation", "formation_authority_schema_successor", "candidate_store_transition_schema_successor"],
+  "order": "INCOMPLETE / FAIL-CLOSED",
+  "deterministic_resolved_prefix": true,
+  "early_resolver_invocations": 0
+}

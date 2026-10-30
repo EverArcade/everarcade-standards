@@ -1,0 +1,7 @@
+{
+  "command": "cargo test --release -p graph-runtime --test world_transition_verifier_v3 verified_evidence_drives_transition_and_raw_caller_state_cannot",
+  "error": "Rejected(\"isolated test installation authority is unavailable in release builds\")",
+  "fresh_review_location": "/tmp/world-evr-final-resume.Ro6vbD/WORLD-EVR-V1-RELEASE-53875ED67D6F55F6",
+  "log_sha256": "0355849ea42785221c3f92300e7f79a600e6069c17a334a0a4422f7b0ed97edd",
+  "result": "FAIL"
+}

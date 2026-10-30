@@ -1,0 +1,13 @@
+{
+  "classifications": [
+    {"operands": ["target_sequence", "target_subject"], "source_class": "DERIVED_TARGET_INPUT", "source": "post-migration governance/subject derivation", "independently_obtainable": true},
+    {"operands": ["implementation_commit", "implementation_tree", "r20_digest"], "source_class": "ROOT_INPUT", "source": "qualified implementation and R20 evidence", "independently_obtainable": true},
+    {"operands": ["predecessor_schema_path", "predecessor_schema_digest", "predecessor_revision"], "source_class": "PREDECESSOR_BINDING", "source": "current legacy migration records", "independently_obtainable": true},
+    {"operands": ["stable_family_id", "governed_change_set_digest", "schema_successor_policy_digest"], "source_class": "SUPPORTING_CURRENT_INPUT", "source": "current migration and successor-policy registries", "independently_obtainable": true},
+    {"operands": ["candidate_store_state_schema_digest", "candidate_store_current_root_schema_digest"], "source_class": "SUPPORTING_CURRENT_INPUT", "source": "active candidate-store schema currentness", "independently_obtainable": true},
+    {"operands": ["target_formation_issuance_delegation_artifact_digest", "target_executor_transaction_delegation_artifact_digest_if_deciding", "target_executor_store_delegation_artifact_digest", "target_candidate_store_state_currentness_digest", "target_candidate_store_current_root_digest"], "source_class": "DERIVED_TARGET_INPUT", "source": "target fixed-point construction", "independently_obtainable": false}
+  ],
+  "ambiguous_operand_sources": 0,
+  "ambient_operands": 0,
+  "unobtainable_reason": "target authority-delegation artifact digests transitively require fresh nondeterministic nonces not present in root inputs"
+}

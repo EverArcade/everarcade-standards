@@ -1,0 +1,12 @@
+{
+  "bypasses": 0,
+  "corrected_implementation_commit": "b20a2446e12d32a26987c33c3fa14c0caf822b75",
+  "corrected_implementation_tree": "0b0621ecbb4af3a9afb3b964a024faec9892e0ce",
+  "full_workspace_tests": "PASS",
+  "hostile_probes": "PASS",
+  "qualification": "PASS",
+  "recovery": "PASS",
+  "repeatability": "PASS / 100%",
+  "reproduction": "PASS / CURRENT / FRESH EXTRACTION / FRESH SESSION",
+  "runtime_and_static_conformance": "PASS"
+}

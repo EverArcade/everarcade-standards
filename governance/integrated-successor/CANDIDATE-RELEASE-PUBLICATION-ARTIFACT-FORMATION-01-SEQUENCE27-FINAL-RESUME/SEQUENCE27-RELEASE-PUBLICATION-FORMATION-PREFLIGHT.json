@@ -1,0 +1,17 @@
+{
+  "task": "WORLD-EVR-V1-PRODUCTION-GOVERNANCE-INTEGRATED-SUCCESSOR-CANDIDATE-RELEASE-PUBLICATION-ARTIFACT-FORMATION-01 — FINAL RESUME AFTER CANONICAL RELEASE-PUBLICATION CIRCULAR-IDENTITY DEPENDENCY CLOSURE",
+  "governance": "V2 / SEQUENCE 27",
+  "subject": "sha256:5c481a4ef13f9e4aa74283050589f474baaab15b941616899c1ece0ba0541403",
+  "candidate": "QUALIFIED / NOT_PRODUCTION_CURRENT / UNCHANGED",
+  "result": "PASS",
+  "strategy": "STRATEGY C — TWO-LEVEL MANIFESTS",
+  "identity_graph": "DAG / CYCLES 0",
+  "manifest_schema": "sha256:e2c177702ba7dedf8a7246763a7754298fc6d4aacc00f13e0d0a46dc2d74d026 / CURRENT",
+  "release_schema": "sha256:959578e6d8803c32d9f04c3a3d3dabb54b85fd22a860e6c9dcbc8615751e0109 / CURRENT",
+  "promotion_schema": "sha256:befb49fc6294b96b8788e58a6486dab23468eac4e92d922c714105674414f72c / CURRENT",
+  "implementation": "a8c7317da814fc417b0f2abd323cbf31dcd824e2 / d5d210c17a11f758dabafa551739f7a2dc896952",
+  "production_current": "WORLD-EVR-V1-PRODUCTION-RC-02.13 / UNCHANGED",
+  "existing_publications": 0,
+  "release_attestation": "ABSENT",
+  "production_transitions": 0
+}

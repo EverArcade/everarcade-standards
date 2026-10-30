@@ -1,0 +1,7 @@
+{
+  "result": "PASS / NON_MUTATING",
+  "release_commit": "a8c7317da814fc417b0f2abd323cbf31dcd824e2",
+  "release_tree": "d5d210c17a11f758dabafa551739f7a2dc896952",
+  "git_object_rederivation": "PASS",
+  "qualified_implementation_drift": 0
+}

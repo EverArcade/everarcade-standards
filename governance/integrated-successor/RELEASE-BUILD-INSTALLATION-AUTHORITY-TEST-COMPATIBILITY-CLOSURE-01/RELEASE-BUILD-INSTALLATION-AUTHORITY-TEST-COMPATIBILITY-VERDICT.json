@@ -1,0 +1,17 @@
+{
+  "authority_model": "MODEL A",
+  "candidate_impact": "HARNESS_ONLY",
+  "canonical_production_mutation": 0,
+  "defect": "PRODUCTION_RELEASE_VOTING_TEST_REQUIRES_UNAVAILABLE_RELEASE_BUILD_INSTALLATION_AUTHORITY / CLOSED",
+  "force_push": "NO",
+  "full_regression": "PASS",
+  "independent_reproduction": "PASS / 100%",
+  "production_authority": "UNCHANGED / FAIL-CLOSED",
+  "production_current": "Candidate 2 / PRODUCTION_CURRENT / UNCHANGED",
+  "production_transitions_added": 0,
+  "release_mode_voting_test": "PASS",
+  "result": "PASS",
+  "root_cause": "TEST_FIXTURE_LIMITATION",
+  "shipped_test_authority_reachability": 0,
+  "task": "WORLD-EVR-V1-PRODUCTION-QUALIFICATION-RELEASE-BUILD-INSTALLATION-AUTHORITY-TEST-COMPATIBILITY-CLOSURE-01"
+}

@@ -1,0 +1,1 @@
+{"stale_deciding_self_refs":"0 OR REPRESENTED BY EXPLICIT SUCCESSOR","stale_deciding_cross_schema_refs":"0 OR REPRESENTED BY EXPLICIT SUCCESSOR","explicit_successors":["formation-authority schema Sequence-32","candidate-store-transition schema Sequence-32"],"ungoverned_equivalences":0,"circular_successor_references":0,"result":"PASS"}

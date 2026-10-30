@@ -1,0 +1,23 @@
+{
+  "all_hostiles": "REJECT",
+  "cases": {
+    "broken_reciprocal_binding": "REJECT",
+    "candidate_substitution": "REJECT",
+    "competing_successor": "REJECT",
+    "missing_cas_predecessor": "REJECT",
+    "partial_atomic_package": "REJECT",
+    "pointer_v1": "REJECT",
+    "sequence30_contract": "REJECT",
+    "stale_attestation": "REJECT",
+    "stale_candidate2_pointer": "REJECT",
+    "v1.6_envelope": "REJECT",
+    "wrong_attestation": "REJECT",
+    "wrong_candidate": "REJECT",
+    "wrong_pointer_v2_digest": "REJECT",
+    "wrong_predecessor_head": "REJECT",
+    "wrong_sequence31_subject": "REJECT",
+    "wrong_v1.7_digest": "REJECT"
+  },
+  "phase": "POINTER_SIGNATURE_GATE",
+  "task": "WORLD-EVR-V1-PRODUCTION-GOVERNANCE-INTEGRATED-SUCCESSOR-CANDIDATE-50F465FD-PRODUCTION-CURRENTNESS-TRANSITION-01"
+}

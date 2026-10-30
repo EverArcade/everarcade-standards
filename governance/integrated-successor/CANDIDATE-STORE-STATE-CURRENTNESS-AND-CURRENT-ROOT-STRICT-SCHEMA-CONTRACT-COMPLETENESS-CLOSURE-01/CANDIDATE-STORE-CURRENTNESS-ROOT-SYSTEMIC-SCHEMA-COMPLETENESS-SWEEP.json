@@ -1,0 +1,1 @@
+{"scope":"candidate-store state, root, transition, contracts, currentness selectors, recovery, and Sequence-32 consumers","classified_classes":["candidate-store state","candidate-store current root","candidate-store transition"],"residual_strict_schema_gaps":0,"residual_ambiguous_currentness_classes":0,"result":"PASS SUBJECT TO SCHEMA ACTIVATION CURRENTNESS"}

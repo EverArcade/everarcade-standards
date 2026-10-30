@@ -1,0 +1,19 @@
+{
+  "entries": [
+    {
+      "classification": "GOVERNANCE_STATUS_ONLY",
+      "object": "everarcade.governance.status-current.v1",
+      "substitution_allowed": false
+    },
+    {
+      "classification": "PROPOSED_CANONICAL_PRODUCTION_RELEASE_SUCCESSOR",
+      "object": "everarcade.governance.production-release-current-pointer.v1",
+      "separate_domain": true
+    }
+  ],
+  "phase": "PRE_ACTIVATION_SIGNATURE_GATE",
+  "result": "PASS",
+  "schema_aliasing": 0,
+  "task": "WORLD-EVR-V1-PRODUCTION-GOVERNANCE-INTEGRATED-SUCCESSOR-PRODUCTION-CURRENT-HEAD-POINTER-CONTRACT-COMPLETENESS-CLOSURE-01 — FINAL RESUME AFTER RC-02.13 CANONICAL PRODUCTION-RELEASE/CURRENTNESS EVIDENCE RECONSTRUCTION",
+  "unclassified": 0
+}

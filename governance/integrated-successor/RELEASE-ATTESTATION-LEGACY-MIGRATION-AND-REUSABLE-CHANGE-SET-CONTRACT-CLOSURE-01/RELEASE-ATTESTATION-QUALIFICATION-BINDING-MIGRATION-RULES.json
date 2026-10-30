@@ -1,0 +1,1 @@
+{"optionalized":false,"required_instance_fields":["candidate_qualification_evidence_digest","qualification_evidence_seal","qualification_package_locator","r20_evidence_seal"],"substitution":"REJECT","validation":"PASS sealed package, exact candidate and independent rederivation"}

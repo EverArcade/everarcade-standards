@@ -1,0 +1,19 @@
+{
+  "atomic_admission_package": "STRICT / COMPLETE / FAIL-CLOSED",
+  "atomic_effects": "COMPLETE / ALL-OR-NOTHING",
+  "candidate2_full_dry_run": "PASS",
+  "defect": "PROMOTION_SCHEMA_SUCCESSOR_POINTER_ATOMIC_BINDING_AND_AUTHENTICATION_UNDEFINED / CLOSED",
+  "dual_signature_choreography": "COMPLETE / DOMAIN-SEPARATED",
+  "fixed_point": "PASS",
+  "governance": "V2 / SEQUENCE 31",
+  "hostiles": "ALL REJECT",
+  "identity_graph": "DAG / CYCLES 0",
+  "reciprocal_transition_binding": "COMPLETE",
+  "recovery_idempotency": "COMPLETE",
+  "result": "PASS",
+  "subject": "sha256:98a9024d7368acb11ede078e0cc38b83d62813134980c88be2e43f0397466e80",
+  "successor_pointer_binding": "COMPLETE",
+  "systemic_bypass_sweep": "PASS / GAPS 0",
+  "systemic_class": "ATOMIC_PRODUCTION_CURRENTNESS_SUCCESSOR_POINTER_AUTHENTICATION_GAP / CLOSED",
+  "task": "WORLD-EVR-V1-PRODUCTION-GOVERNANCE-INTEGRATED-SUCCESSOR-ATOMIC-PRODUCTION-CURRENTNESS-TRANSITION-SUCCESSOR-POINTER-BINDING-AND-DUAL-SIGNATURE-CHOREOGRAPHY-COMPLETENESS-CLOSURE-01"
+}

@@ -1,0 +1,26 @@
+{
+  "command_authority_ambiguity": 0,
+  "sources": [
+    {
+      "authority": "CANONICAL_NORMATIVE",
+      "command": "cargo test --release -p graph-runtime --test world_transition_verifier_v3 verified_evidence_drives_transition_and_raw_caller_state_cannot",
+      "currentness": "SEALED CANDIDATE 2 RELEASE",
+      "source": ".github/workflows/ci.yml:26",
+      "voting": true
+    },
+    {
+      "authority": "CANONICAL_NORMATIVE",
+      "command": "cargo test --release -p graph-runtime --test world_transition_verifier_v3 verified_evidence_drives_transition_and_raw_caller_state_cannot",
+      "currentness": "CURRENT FINAL VERIFICATION BOUNDARY",
+      "source": "FINAL CURRENT RELEASE READ-ONLY VERIFICATION RESUME",
+      "voting": true
+    },
+    {
+      "authority": "CANONICAL_SUPPORTING",
+      "command": "cargo test --release -p graph-runtime --features test-authority --test world_transition_verifier_v3 verified_evidence_drives_transition_and_raw_caller_state_cannot",
+      "currentness": "COMPATIBILITY CLOSURE HARNESS",
+      "source": "scripts/run_world_transition_verifier_v3_release_qualification.sh",
+      "voting": false
+    }
+  ]
+}

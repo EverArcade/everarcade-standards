@@ -1,0 +1,1 @@
+{"candidate_specific_hardcoding":0,"honest_projection_before_activation":"REQUIRED","late_self_identity_failure_possible":"NO","reject":["revision differs from embedded version const","id/revision metadata disagreement","stale revision-sensitive literal","honest projected instance validation failure"]}

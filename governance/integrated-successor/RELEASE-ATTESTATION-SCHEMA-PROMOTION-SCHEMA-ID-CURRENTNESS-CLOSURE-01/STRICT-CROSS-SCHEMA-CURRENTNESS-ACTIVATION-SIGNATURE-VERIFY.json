@@ -1,0 +1,13 @@
+{
+  "task": "WORLD-EVR-V1-PRODUCTION-GOVERNANCE-INTEGRATED-SUCCESSOR-RELEASE-ATTESTATION-SCHEMA-PROMOTION-SCHEMA-ID-CURRENTNESS-CLOSURE-01",
+  "governance": "V2 / SEQUENCE 28",
+  "subject": "sha256:4919370fe358bd6761e866a8ee46f9af2e64e7a9e0de42a2fde08c7467ea90f4",
+  "candidate": "world.evr-candidate:sha256:8d30c85f0021725f54a604214b3abbebf0ec2adddb52f1b03177de0183b11631",
+  "result": "PASS",
+  "preimage_sha256": "91bc1ade38ca29f8da3a3f0b8e70dffecd0ca4ff90cacc51b43e0ccd668f07ae",
+  "signer": "everarcade-standards:governance-root-01",
+  "public_key": "governance/keys/governance-root-FA08A3ED06F03EE8.pub",
+  "signature": "STRICT-CROSS-SCHEMA-CURRENTNESS-ACTIVATION-SIGNATURE-PREIMAGE.bin.minisig",
+  "verification": "MINISIGN VALID",
+  "frozen_bytes_unchanged": true
+}

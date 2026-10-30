@@ -1,0 +1,27 @@
+{
+  "entries": [
+    {
+      "classification": "EXECUTABLE_FAIL_CLOSED_COMPATIBILITY_STUB",
+      "location": "crates/graph-authority/src/bin/graph-authorityd.rs:411-426",
+      "production_reachability": "command reachable; mutation unreachable because store.migrate always rejects",
+      "replacement": "governed prepare/authorize/verify/commit storage succession",
+      "voting_caller": false
+    },
+    {
+      "classification": "PRODUCTION_FAIL_CLOSED_ABI_STUB",
+      "location": "crates/graph-authority/src/lib.rs:943-953",
+      "production_reachability": "REJECTION_ONLY",
+      "replacement": "NONE; retained to reject historical callers",
+      "voting_caller": false
+    },
+    {
+      "classification": "VOTING_NEGATIVE_TEST",
+      "location": "crates/graph-authority/tests/storage_succession.rs:100-108",
+      "production_reachability": "NONE",
+      "replacement": "NONE; proves unsigned rejection",
+      "voting_caller": true
+    }
+  ],
+  "unclassified_legacy_references": 0,
+  "voting_unsigned_migration_success_paths": 0
+}

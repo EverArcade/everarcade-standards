@@ -1,0 +1,7 @@
+{
+  "command": "cargo test --release -p graph-runtime --test world_transition_verifier_v3 verified_evidence_drives_transition_and_raw_caller_state_cannot",
+  "features": [],
+  "outcome": "OUTCOME A",
+  "profile": "release",
+  "rationale": "The immutable production release CI and current final-verification authority independently specify the same feature-free voting command; a later harness cannot rewrite the sealed release command contract."
+}

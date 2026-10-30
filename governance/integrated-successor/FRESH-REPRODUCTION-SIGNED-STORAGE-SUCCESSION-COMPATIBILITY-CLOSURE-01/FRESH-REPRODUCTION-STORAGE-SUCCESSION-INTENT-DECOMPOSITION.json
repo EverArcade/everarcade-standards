@@ -1,0 +1,8 @@
+{
+  "condition": "fresh reproduction must re-establish each exact fixture storage succession required by the qualified runtime scenario",
+  "derivation": "signed succession request -> run-scoped authority signature -> signature/destination/currentness verification -> atomic storage admission",
+  "inputs": ["active predecessor installation record", "physical successor directory", "unique deterministic operation identity", "run-scoped authority key", "signed-succession contract"],
+  "legacy_migration_deciding_inputs": 0,
+  "provenance": "repository contract and independently provisioned ephemeral authority; all state generated inside the reproduction temporary root",
+  "result": "the same governed storage state is reached without unsigned migration"
+}

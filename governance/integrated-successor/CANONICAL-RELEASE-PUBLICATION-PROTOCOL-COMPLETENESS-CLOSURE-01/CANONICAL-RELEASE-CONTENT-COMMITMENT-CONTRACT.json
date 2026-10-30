@@ -1,0 +1,28 @@
+{
+  "contract_id": "everarcade.canonical-release-content-commitment.v1",
+  "domain": "everarcade:release:content:v1",
+  "preimage": "domain UTF-8 + NUL + JCS object",
+  "fields": [
+    "release_identity",
+    "package_identity",
+    "package_sha256",
+    "release_commit",
+    "release_tree",
+    "canonical_tag_name",
+    "tag_object",
+    "candidate_id",
+    "qualification_evidence_seal",
+    "candidate_record_digest",
+    "candidate_store_transition_digest",
+    "candidate_post_store_root",
+    "r20_evidence_seal"
+  ],
+  "manifest_excluded": "release manifest is downstream and cannot self-reference",
+  "digest": "sha256:<64 lowercase hex>",
+  "status": "CANONICAL_TARGET",
+  "governance": {
+    "version": "V2",
+    "sequence": 26,
+    "subject": "sha256:9024a184010d7bf8cbea9dbd32690d1e706d282cfad1cd3983b90a0f114d4ce3"
+  }
+}

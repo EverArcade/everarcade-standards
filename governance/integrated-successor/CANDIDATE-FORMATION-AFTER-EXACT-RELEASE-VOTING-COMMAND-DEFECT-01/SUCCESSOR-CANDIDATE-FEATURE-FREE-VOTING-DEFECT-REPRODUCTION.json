@@ -1,0 +1,8 @@
+{
+  "candidate_2_commit": "a8c7317da814fc417b0f2abd323cbf31dcd824e2",
+  "candidate_2_tree": "d5d210c17a11f758dabafa551739f7a2dc896952",
+  "command": "cargo test --release -p graph-runtime --test world_transition_verifier_v3 verified_evidence_drives_transition_and_raw_caller_state_cannot",
+  "error": "Rejected(\"isolated test installation authority is unavailable in release builds\")",
+  "failure_reproduced": true,
+  "root_cause": "optimized integration tests compile graph-authority without cfg(test), selecting the release rejecting stub unless the dependency feature is supplied"
+}

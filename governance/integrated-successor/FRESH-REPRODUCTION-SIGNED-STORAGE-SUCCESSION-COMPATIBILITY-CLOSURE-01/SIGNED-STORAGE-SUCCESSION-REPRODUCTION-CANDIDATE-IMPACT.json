@@ -1,0 +1,9 @@
+{
+  "candidate_bound_implementation_commit": "b20a2446e12d32a26987c33c3fa14c0caf822b75",
+  "candidate_bound_implementation_tree": "0b0621ecbb4af3a9afb3b964a024faec9892e0ce",
+  "classification": "QUALIFICATION_SCRIPT_ONLY",
+  "harness_commit": "1a1d01525ecd9afaaa3188617d553372181c3a30",
+  "harness_tree": "a6f686097f0bd273012e06e31eae336b3cf7b4c1",
+  "runtime_crate_changes": 0,
+  "shipped_runtime_effect": "NONE"
+}

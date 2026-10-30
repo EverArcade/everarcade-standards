@@ -1,0 +1,18 @@
+{
+  "all_hostiles": "REJECT",
+  "canonical_mutation": 0,
+  "phase": "PRE_ACTIVATION_SIGNATURE_GATE",
+  "target_governance": "V2 / SEQUENCE 30",
+  "target_subject": "sha256:5965464c3420680d28ff99aa80678f6ba9689a48bbae00a95dd2ab4910c54c82",
+  "task": "WORLD-EVR-V1-PRODUCTION-GOVERNANCE-INTEGRATED-SUCCESSOR-STRICT-CROSS-SCHEMA-SELF-IDENTITY-CURRENTNESS-CLOSURE-SEQUENCE-29-01",
+  "vectors": [
+    "v3.4 claiming v3.3",
+    "correct ID wrong version",
+    "correct version wrong ID",
+    "correct ID/version wrong registry digest",
+    "stale governance/subject/profile",
+    "stale promotion self-ID",
+    "predecessor-schema attestation",
+    "ungoverned self-digest cycle"
+  ]
+}

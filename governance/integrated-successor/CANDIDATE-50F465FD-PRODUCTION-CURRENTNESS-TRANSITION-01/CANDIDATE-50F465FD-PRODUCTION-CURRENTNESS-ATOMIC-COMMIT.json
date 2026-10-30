@@ -1,0 +1,15 @@
+{
+  "atomic_admission_package_digest": "sha256:a1e56924bc86c6109a39fdd48e3bdc894c10ffada181ed25a0fba5afbfd61fdc",
+  "cas": "PASS",
+  "governance": "V2 / SEQUENCE 40",
+  "partial_effects": 0,
+  "production_currentness_transitions": 1,
+  "promotion_contract": "V2 / SEQUENCE 31",
+  "promotion_transition_digest": "sha256:ede74354fb9e2a11d2b6793414a0f501f9867fcf5bee532c27fb0d2068080824",
+  "result": "PASS",
+  "subject": "sha256:98a9024d7368acb11ede078e0cc38b83d62813134980c88be2e43f0397466e80",
+  "successor_current_head_digest": "sha256:d9966a9ccdf06a19a6253b0e57e91a8eeb1f578e652b0f557ee6579a241bbf45",
+  "successor_pointer_digest": "sha256:f84fa3d664ec5a251f8a5e6678f3e49391031ae83cf23d339723712b96b0c18a",
+  "task": "WORLD-EVR-V1-PRODUCTION-GOVERNANCE-INTEGRATED-SUCCESSOR-CANDIDATE-50F465FD-PRODUCTION-CURRENTNESS-TRANSITION-01",
+  "transition": "ATOMIC / ALL-OR-NOTHING"
+}

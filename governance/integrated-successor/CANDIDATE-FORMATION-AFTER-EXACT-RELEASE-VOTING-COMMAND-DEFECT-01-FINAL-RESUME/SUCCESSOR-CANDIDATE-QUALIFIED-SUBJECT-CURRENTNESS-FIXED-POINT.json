@@ -1,0 +1,19 @@
+{
+  "activation_required": true,
+  "follow_on_currentness_repair": "NO after complete atomic refresh",
+  "objects_required": [
+    "Sequence-32 candidate-formation schema/currentness",
+    "Sequence-32 candidate-store-transition schema/currentness",
+    "formation-issuance delegation",
+    "formation authority",
+    "preformation attestation",
+    "executor transaction-signing delegation",
+    "executor store-transition delegation"
+  ],
+  "predecessor_governance": "V2 / SEQUENCE 31 / sha256:98a9024d7368acb11ede078e0cc38b83d62813134980c88be2e43f0397466e80",
+  "self_invalidation": 0,
+  "stale_deciding_references_after_proposed_refresh": 0,
+  "status": "DERIVED / ACTIVATION NOT STARTED",
+  "target_governance": "V2 / SEQUENCE 32",
+  "target_subject": "sha256:7cb220755153b6024338a33b1ca56138690c51260bae74369d9f9022a7b279e2"
+}

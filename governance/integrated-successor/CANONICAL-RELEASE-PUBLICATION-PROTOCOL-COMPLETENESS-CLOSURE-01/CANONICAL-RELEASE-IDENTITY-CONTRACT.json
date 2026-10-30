@@ -1,0 +1,37 @@
+{
+  "contract_id": "everarcade.canonical-release-identity.v1",
+  "namespace": "world.evr-release:sha256",
+  "subject_fields": [
+    "candidate_id",
+    "qualification_seal",
+    "candidate_record_digest",
+    "candidate_store_transition_digest",
+    "candidate_post_store_root",
+    "implementation_commit",
+    "implementation_tree",
+    "r20_evidence_seal",
+    "candidate_governance_version",
+    "candidate_governance_sequence",
+    "candidate_subject_digest",
+    "production_predecessor",
+    "protocol_governance_version",
+    "protocol_governance_sequence",
+    "protocol_subject_digest",
+    "release_attestation_schema_digest",
+    "promotion_schema_digest"
+  ],
+  "serialization": "RFC 8785 JSON Canonicalization Scheme (JCS), UTF-8, no trailing newline",
+  "digest": "SHA-256(domain UTF-8 + NUL + JCS(subject)); domain=everarcade:release:subject:v1",
+  "identity": "world.evr-release:sha256:<64 lowercase hex>",
+  "version": "sha256-<first 16 digest hex>",
+  "name": "WORLD-EVR-V1-RELEASE-<first 16 digest hex uppercase>",
+  "time_dependence": 0,
+  "randomness": 0,
+  "ambient_state": 0,
+  "status": "CANONICAL_TARGET",
+  "governance": {
+    "version": "V2",
+    "sequence": 26,
+    "subject": "sha256:9024a184010d7bf8cbea9dbd32690d1e706d282cfad1cd3983b90a0f114d4ce3"
+  }
+}

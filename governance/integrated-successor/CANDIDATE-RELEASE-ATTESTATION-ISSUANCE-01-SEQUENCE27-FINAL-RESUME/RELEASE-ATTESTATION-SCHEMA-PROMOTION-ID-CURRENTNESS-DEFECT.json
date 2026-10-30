@@ -1,0 +1,12 @@
+{
+  "result": "FAIL",
+  "defect": "RELEASE_ATTESTATION_SCHEMA_STALE_PROMOTION_SCHEMA_ID_LITERAL",
+  "schema_path": "governance/integrated-successor/CANONICAL-RELEASE-PUBLICATION-PROTOCOL-CIRCULAR-IDENTITY-DEPENDENCY-CLOSURE-01/RELEASE-ATTESTATION-SCHEMA-SEQUENCE27.json",
+  "field": "properties.production_currentness_transition_schema_id.const",
+  "stale_value": "everarcade.governance.integrated-successor-production-currentness-transition.v1.1",
+  "current_schema_path": "governance/integrated-successor/CANONICAL-RELEASE-PUBLICATION-PROTOCOL-CIRCULAR-IDENTITY-DEPENDENCY-CLOSURE-01/PRODUCTION-CURRENTNESS-TRANSITION-SCHEMA-SEQUENCE27.json",
+  "current_value": "everarcade.governance.integrated-successor-production-currentness-transition.v1.3",
+  "current_digest": "sha256:befb49fc6294b96b8788e58a6486dab23468eac4e92d922c714105674414f72c",
+  "safe_result": "ATTESTATION CONSTRUCTION AND SIGNATURE REQUEST PROHIBITED",
+  "repair_requirement": "Governed atomic release-attestation schema/currentness successor must bind the exact current promotion schema ID and digest without self-invalidation."
+}

@@ -1,0 +1,29 @@
+{
+  "attestation_dry_run": "PASS",
+  "candidate_2": "QUALIFIED / NOT_PRODUCTION_CURRENT / UNCHANGED",
+  "defect": "RELEASE_ATTESTATION_SCHEMA_V3_4_SELF_ID_LITERAL_STALE_V3_3 / CLOSED",
+  "force_push": "NO",
+  "governance": "V2 / SEQUENCE 30",
+  "hostiles": "ALL REJECT",
+  "pointer": "FORMED / CANONICAL / CURRENT / UNCHANGED",
+  "pointer_digest": "sha256:156b4d1d197f7612ac374c95d01323f19fcdf2d08dc246663d0507464fa8ecd2",
+  "production_predecessor_current_head_digest": "sha256:eb2a6aa3fd622a4260560245be707e93799ced4eb5c2699823225a493d82334a",
+  "production_transitions": 0,
+  "promotion_dry_run": "PASS",
+  "promotion_schema": {
+    "digest": "sha256:8d311430f234282ab5bf9ed877ebbc00cdcb6df162cfa568c4e99d78b588e457",
+    "id": "everarcade.governance.integrated-successor-production-currentness-transition.v1.6"
+  },
+  "release_attestation": "NOT ISSUED",
+  "release_attestation_schema": {
+    "digest": "sha256:22ed9e98d1a9957366873841a6e0a9e3c39b899e7ec49644033481308079f494",
+    "id": "everarcade.production-release-object-attestation.v3.5"
+  },
+  "result": "PASS",
+  "stale_deciding_cross_schema_references": 0,
+  "stale_deciding_self_references": 0,
+  "subject": "sha256:5965464c3420680d28ff99aa80678f6ba9689a48bbae00a95dd2ab4910c54c82",
+  "systemic_class": "STRICT_SCHEMA_SELF_IDENTITY_CURRENTNESS_DRIFT / CLOSED",
+  "systemic_sweep": "PASS / GAPS 0",
+  "task": "WORLD-EVR-V1-PRODUCTION-GOVERNANCE-INTEGRATED-SUCCESSOR-STRICT-CROSS-SCHEMA-SELF-IDENTITY-CURRENTNESS-CLOSURE-SEQUENCE-29-01"
+}

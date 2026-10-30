@@ -1,0 +1,23 @@
+{
+  "type": "RELEASE_ATTESTATION_SCHEMA_SUCCESSOR_ATOMIC_ACTIVATION",
+  "version": 1,
+  "predecessor_governance": "V2 / SEQUENCE 24",
+  "target_governance": "V2 / SEQUENCE 25",
+  "target_subject": "sha256:59b8b5edcec46ffccd0814099a443f84f14d58474cf48172dbd872187e1ea349",
+  "artifacts": {
+    "RELEASE-ATTESTATION-SCHEMA-SUCCESSOR.json": "sha256:d6afd756b0fd5f75ba9613507048ca97f29e41b2acae37fbcf3b45b6b9291dc7",
+    "PRODUCTION-CURRENTNESS-TRANSITION-SCHEMA-SEQUENCE25.json": "sha256:814f3d432bf7ff3eaaef848f790914eaad4ddf418c61a3aef3a199c4eaf0ba4e",
+    "RELEASE-ATTESTATION-SIGNER-AUTHORITY-COMPATIBILITY.json": "sha256:aa6ccfb3846cee0d3c735cc8cf6f66ff6a0eaafdf61f099acdb5d79e7d10f4f3",
+    "RELEASE-ATTESTATION-DIGEST-SIGNATURE-COMPATIBILITY.json": "sha256:e8653af3637fb83a03af6ece12e03c5b6054035314366d037030152224a7c072",
+    "RELEASE-ATTESTATION-FIELD-EQUIVALENCE-AUDIT.json": "sha256:0feebf35c4d071e559dd00c856df909453906216abe0632dfdc386a1491e7f4e"
+  },
+  "release_schema_digest": "sha256:9c583d7e8c42355f23d28faec2a24cae84dfef33f64579713b4d888f6e200fc7",
+  "promotion_transition_schema_digest": "sha256:0d3a66d8e7bc46f6ac5441c0f03110d35dfc37cd27956a54b60cd8b319fbf2a8",
+  "predecessor_release_schema": "HISTORICAL_VERIFICATION_ONLY",
+  "qualification_binding": "REFRESHED_TO_DISTINGUISH_CANDIDATE_SNAPSHOT_AND_CONTRACT_CURRENTNESS",
+  "promotion_authority": "PRESERVED / CURRENT",
+  "production_currentness_effect": "NONE",
+  "release_attestation_issuance_effect": "NONE",
+  "missing_objects": 0,
+  "partial_activation_valid": false
+}

@@ -1,0 +1,11 @@
+{
+  "result": "PASS",
+  "governance": "V2 / SEQUENCE 24",
+  "subject": "sha256:e31b8076d01c0cb0853464eb08ac9e1f0f0ec0d2d272fc458564434d7eec0fa6",
+  "contract": "COMPLETE / CANONICAL / CURRENT",
+  "transition_schema": "sha256:a9f9f8c718caf73c849a6fc354aacee98eb5037b07f889d1a80730a06149b903",
+  "promotion_authority": "EVL-LABS-AUTHORITY-01 / 3BCA5F011596A147",
+  "release_ordering": "A — RELEASE ATTESTATION BEFORE PROMOTION",
+  "activation_commit": "7e8911040dce209cf244523548521bb1758efe16",
+  "closure_seal": "09440d0d95baafb5142f56afd5efa81ac6e467496e6392826027528c88a1cd7d"
+}

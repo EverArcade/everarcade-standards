@@ -1,0 +1,17 @@
+{
+  "result": "ALL REJECT",
+  "vectors": [
+    "unqualified/wrong candidate",
+    "wrong qualification/store/tree/R20/subject/predecessor",
+    "competing head",
+    "wrong signer/scope",
+    "missing or misordered attestation",
+    "altered preimage",
+    "unknown fields",
+    "replay nonce",
+    "partial effects",
+    "dual-current state",
+    "legacy generic status-head writer missing exact bindings"
+  ],
+  "canonical_mutation": 0
+}

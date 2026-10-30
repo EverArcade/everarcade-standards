@@ -1,0 +1,11 @@
+{
+  "candidate_bound_impact": true,
+  "changed_files": ["crates/graph-runtime/Cargo.toml"],
+  "correction": "add graph-authority with feature test-authority to graph-runtime dev-dependencies",
+  "implementation_commit": "b20a2446e12d32a26987c33c3fa14c0caf822b75",
+  "implementation_tree": "0b0621ecbb4af3a9afb3b964a024faec9892e0ce",
+  "lines_added": 1,
+  "production_semantics": "UNCHANGED / FAIL_CLOSED",
+  "shipped_artifact_effect": "NONE; dev-dependency is excluded from ordinary release builds",
+  "unrelated_changes": 0
+}

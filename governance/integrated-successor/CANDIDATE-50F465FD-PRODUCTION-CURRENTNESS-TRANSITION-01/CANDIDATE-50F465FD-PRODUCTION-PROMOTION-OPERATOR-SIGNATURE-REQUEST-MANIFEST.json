@@ -1,0 +1,20 @@
+{
+  "authority_scope": "INTEGRATED_SUCCESSOR_PRODUCTION_CURRENTNESS_TRANSITION",
+  "automatic_signing": "NO",
+  "command": "minisign -S -s /home/lj26ft/.minisign/evl-labs-authority-01.key -m /mnt/everarcade/everarcade-workspace/everarcade-standards/governance/integrated-successor/CANDIDATE-50F465FD-PRODUCTION-CURRENTNESS-TRANSITION-01/CANDIDATE-50F465FD-PRODUCTION-CURRENTNESS-PROMOTION-V1.7-SIGNATURE-PREIMAGE.bin -x /mnt/everarcade/everarcade-workspace/everarcade-standards/governance/integrated-successor/CANDIDATE-50F465FD-PRODUCTION-CURRENTNESS-TRANSITION-01/CANDIDATE-50F465FD-PRODUCTION-CURRENTNESS-PROMOTION-V1.7-SIGNATURE-PREIMAGE.bin.minisig",
+  "completed_gate": "SUCCESSOR_POINTER_SIGNATURE / VALID",
+  "exclusions": [
+    "altering successor pointer",
+    "any different candidate",
+    "any different production transition"
+  ],
+  "key_id": "3BCA5F011596A147",
+  "phase": "PROMOTION_SIGNATURE_GATE",
+  "preimage_path": "/mnt/everarcade/everarcade-workspace/everarcade-standards/governance/integrated-successor/CANDIDATE-50F465FD-PRODUCTION-CURRENTNESS-TRANSITION-01/CANDIDATE-50F465FD-PRODUCTION-CURRENTNESS-PROMOTION-V1.7-SIGNATURE-PREIMAGE.bin",
+  "preimage_sha256": "ad12484f34d1781f6c5bceb1b78de51e8babb3a507c11767f1204f90ecb33d51",
+  "purpose": "exact Candidate 50F465FD production-currentness transition only",
+  "signature_domain": "everarcade:governance:signature:PRODUCTION_CURRENTNESS_TRANSITION:v1",
+  "signer": "EVL-LABS-AUTHORITY-01",
+  "status": "OPERATOR_SIGNATURE_REQUIRED",
+  "task": "WORLD-EVR-V1-PRODUCTION-GOVERNANCE-INTEGRATED-SUCCESSOR-CANDIDATE-50F465FD-PRODUCTION-CURRENTNESS-TRANSITION-01"
+}

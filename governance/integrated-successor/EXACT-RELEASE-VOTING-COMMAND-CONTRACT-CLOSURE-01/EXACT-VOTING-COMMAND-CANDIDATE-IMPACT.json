@@ -1,0 +1,8 @@
+{
+  "classification": "CANDIDATE_BOUND_IMPLEMENTATION_CHANGE",
+  "current_candidate_commit": "a8c7317da814fc417b0f2abd323cbf31dcd824e2",
+  "current_candidate_tree": "d5d210c17a11f758dabafa551739f7a2dc896952",
+  "reason": "The feature-free optimized integration test compiles graph-authority without cfg(test) and selects the rejecting stub. Supplying a test-scoped fixture without a Cargo feature requires changing packaged Rust source or packaged Cargo build configuration, changing the qualified tree, package digest, release identity, and attestation binding.",
+  "production_candidate_patch_permitted": false,
+  "result": "STOP"
+}

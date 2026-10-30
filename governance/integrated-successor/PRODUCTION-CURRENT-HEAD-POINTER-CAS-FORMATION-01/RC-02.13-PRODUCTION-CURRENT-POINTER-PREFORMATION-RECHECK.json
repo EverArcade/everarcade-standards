@@ -1,0 +1,14 @@
+{
+  "authority": "CURRENT",
+  "candidate_2": "NOT_PRODUCTION_CURRENT",
+  "competing_heads": 0,
+  "governance": "V2 / SEQUENCE 29",
+  "pointer_contract": "CURRENT",
+  "preexisting_pointer": 0,
+  "production_transitions": 0,
+  "reconstruction": "UNCHANGED / PROVEN",
+  "result": "PASS",
+  "subject": "sha256:82fdd0d23ca3788f04fb6d5c19c9a2e86b0323cfdccd759ad82f91589b3330e8",
+  "task": "WORLD-EVR-V1-PRODUCTION-GOVERNANCE-INTEGRATED-SUCCESSOR-PRODUCTION-CURRENT-HEAD-POINTER-CAS-FORMATION-01 — FINAL RESUME AFTER PRODUCTION-CURRENT POINTER CONTRACT COMPLETENESS CLOSURE",
+  "unique_production_head": "WORLD-EVR-V1-PRODUCTION-RC-02.13"
+}

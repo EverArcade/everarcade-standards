@@ -1,0 +1,1 @@
+{"materializer_specific_ordering_semantics":0,"object_member_order":"JCS lexicographic UTF-16 code-unit ordering (all keys ASCII)","property_order":"DETERMINISTIC","required_array_order":"UTF-8 lexical order governed by field-map contract"}

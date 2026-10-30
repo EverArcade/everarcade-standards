@@ -1,0 +1,29 @@
+{
+  "contract_id": "everarcade.canonical-release-publication-tuple.v1",
+  "ordered_fields": [
+    "release_identity",
+    "package_identity",
+    "package_sha256",
+    "canonical_tag_name",
+    "tag_object",
+    "canonical_origin",
+    "release_manifest_sha256",
+    "publication_namespace",
+    "release_locator",
+    "manifest_locator",
+    "package_locator",
+    "checksum_locator",
+    "tag_locator",
+    "host_build_context_id",
+    "host_sha256"
+  ],
+  "serialization": "JCS object; field list defines membership, JCS defines byte ordering",
+  "domain": "everarcade:release:publication-tuple:v1",
+  "identity": "world.evr-publication:sha256:<SHA-256(domain + NUL + JCS(tuple))>",
+  "status": "CANONICAL_TARGET",
+  "governance": {
+    "version": "V2",
+    "sequence": 26,
+    "subject": "sha256:9024a184010d7bf8cbea9dbd32690d1e706d282cfad1cd3983b90a0f114d4ce3"
+  }
+}

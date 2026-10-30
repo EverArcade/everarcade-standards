@@ -1,0 +1,17 @@
+{
+  "first_defect_rule": "APPLIED",
+  "gates": {
+    "release_publication_input_verification": "NOT_REACHED / NON_VOTING",
+    "cross_schema_recheck": "NOT_REACHED / NON_VOTING",
+    "chevron_evidence": "NOT_REACHED / NON_VOTING",
+    "v3_3_attestation_construction": "NOT_REACHED / NON_VOTING",
+    "independent_derivation": "NOT_REACHED / NON_VOTING",
+    "signer_key_locator_resolution": "NOT_REACHED / NON_VOTING",
+    "signature_request": "NOT_REACHED / ZERO REQUESTS",
+    "canonical_issuance": "NOT_REACHED / NON_VOTING",
+    "post_issuance_verification": "NOT_REACHED / NON_VOTING",
+    "restart_idempotency": "NOT_REACHED / NON_VOTING",
+    "hostile_probes": "NOT_REACHED / NON_VOTING",
+    "promotion_readiness": "NOT_REACHED / NON_VOTING"
+  }
+}

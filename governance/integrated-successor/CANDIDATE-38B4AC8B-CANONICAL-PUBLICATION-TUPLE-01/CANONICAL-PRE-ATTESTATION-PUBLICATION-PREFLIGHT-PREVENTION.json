@@ -1,0 +1,1 @@
+{"candidate_specific_hardcoding":0,"late_publication_tuple_failure_possible":"NO","reject":["missing immutable reference","missing tuple","local-only source","mutable-only identity","incomplete workspace","tuple/source mismatch","tuple/qualification mismatch","ordering cycle"]}

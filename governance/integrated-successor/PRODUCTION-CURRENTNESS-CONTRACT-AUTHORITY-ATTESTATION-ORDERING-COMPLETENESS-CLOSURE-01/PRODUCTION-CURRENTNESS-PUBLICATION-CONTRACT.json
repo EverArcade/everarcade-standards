@@ -1,0 +1,15 @@
+{
+  "contract": "everarcade.governance.integrated-successor-production-currentness-publication.v1",
+  "required": [
+    "signed transition",
+    "signed final V2 release attestation",
+    "candidate package locator/checksums",
+    "Review Cycle 02 qualification manifest/checksums",
+    "R20 evidence locator",
+    "predecessor and successor head records",
+    "atomic journal/receipt",
+    "canonical origin"
+  ],
+  "retrievability": "all deciding public evidence independently obtainable",
+  "missing_requirements": 0
+}

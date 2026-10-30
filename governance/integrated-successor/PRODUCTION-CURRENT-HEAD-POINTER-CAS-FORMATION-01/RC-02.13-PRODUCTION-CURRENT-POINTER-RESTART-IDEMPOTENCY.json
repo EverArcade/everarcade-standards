@@ -1,0 +1,13 @@
+{
+  "after_immutable_before_index": "SAFE ORPHAN / VERIFY THEN COMPLETE",
+  "after_index_before_ack": "RETRY DISCOVERS EXACT CURRENT POINTER",
+  "before_write": "NO STATE",
+  "conflicting_retry": "REJECT",
+  "deterministic_recovery": "PASS",
+  "duplicate_logical_current_pointer": 0,
+  "exact_retry": "IDEMPOTENT",
+  "governance": "V2 / SEQUENCE 29",
+  "partial_currentness": 0,
+  "subject": "sha256:82fdd0d23ca3788f04fb6d5c19c9a2e86b0323cfdccd759ad82f91589b3330e8",
+  "task": "WORLD-EVR-V1-PRODUCTION-GOVERNANCE-INTEGRATED-SUCCESSOR-PRODUCTION-CURRENT-HEAD-POINTER-CAS-FORMATION-01 — FINAL RESUME AFTER PRODUCTION-CURRENT POINTER CONTRACT COMPLETENESS CLOSURE"
+}

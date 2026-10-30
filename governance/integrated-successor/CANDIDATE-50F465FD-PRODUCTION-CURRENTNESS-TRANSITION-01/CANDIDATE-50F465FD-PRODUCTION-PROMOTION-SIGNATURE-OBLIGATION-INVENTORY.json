@@ -1,0 +1,27 @@
+{
+  "obligations": [
+    {
+      "domain": "everarcade.production-current-pointer.v1",
+      "key_id": "3BCA5F011596A147",
+      "preimage": "CANDIDATE-50F465FD-SUCCESSOR-PRODUCTION-POINTER-V2-SIGNATURE-PREIMAGE.bin",
+      "scope": "PRODUCTION_RELEASE_CURRENT_POINTER_WRITE_V1",
+      "signer": "EVL-LABS-AUTHORITY-01",
+      "slot": "SUCCESSOR_POINTER",
+      "status": "READY"
+    },
+    {
+      "domain": "everarcade:governance:signature:PRODUCTION_CURRENTNESS_TRANSITION:v1",
+      "key_id": "3BCA5F011596A147",
+      "preimage": "DERIVED ONLY AFTER POINTER SIGNATURE VERIFICATION",
+      "scope": "INTEGRATED_SUCCESSOR_PRODUCTION_CURRENTNESS_TRANSITION",
+      "signer": "EVL-LABS-AUTHORITY-01",
+      "slot": "PROMOTION_TRANSITION",
+      "status": "TOPOLOGICALLY DEFERRED"
+    }
+  ],
+  "phase": "POINTER_SIGNATURE_GATE",
+  "signature_domains": "SEPARATE",
+  "signature_reuse_across_domains": "REJECT",
+  "task": "WORLD-EVR-V1-PRODUCTION-GOVERNANCE-INTEGRATED-SUCCESSOR-CANDIDATE-50F465FD-PRODUCTION-CURRENTNESS-TRANSITION-01",
+  "unresolved_signature_obligations": 0
+}

@@ -1,0 +1,1 @@
+{"byte_length":32,"raw_sha256":"sha256:7b1bd5f21431934bbcfd727e0bf3eed8bd211d79b8c011dfc34de38aba5218c7","source":"Linux getrandom(2) via Python os.getrandom","status":"FROZEN","target":"Sequence-37 successor-candidate formation","type":"CSPRNG_NONCE_ACQUISITION","value":"14591b0f127634400c288ea4b2781a29939d3a6b2f828e1be7bc13dda466ebb8","version":1}

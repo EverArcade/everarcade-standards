@@ -1,0 +1,1 @@
+{"preflight_path":["discover","policy lookup","currentness check","migration-input validation"],"materialization_path":["invoke preflight through same Compiler instance","stop unless readiness PASS","canonical emission"],"root_cause":"missing canonical resolver invocation and missing legacy migration-input validation","unexplained_divergence":0,"shared_gate":"Compiler.preflight"}

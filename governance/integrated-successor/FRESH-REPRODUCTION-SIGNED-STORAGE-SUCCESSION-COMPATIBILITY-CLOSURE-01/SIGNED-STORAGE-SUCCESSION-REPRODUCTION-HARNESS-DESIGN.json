@@ -1,0 +1,9 @@
+{
+  "ambient_local_state": 0,
+  "design": "scripts/reproduce.sh builds a temporary non-published helper outside the candidate package; graph-02 invokes it for prepare/authorize/verify/commit with deterministic monotonically unique operation IDs",
+  "hidden_secret_material": 0,
+  "independent_execution": "PASS",
+  "legacy_fallback": "NONE",
+  "private_material": "generated and retained only inside the reproduction temporary authority root, deleted on exit",
+  "synthetic_production_authority": false
+}

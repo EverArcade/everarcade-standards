@@ -1,0 +1,19 @@
+{
+  "task": "WORLD-EVR-V1-PRODUCTION-GOVERNANCE-INTEGRATED-SUCCESSOR-CANDIDATE-RELEASE-PUBLICATION-ARTIFACT-FORMATION-01 — FINAL RESUME AFTER CANONICAL RELEASE-PUBLICATION CIRCULAR-IDENTITY DEPENDENCY CLOSURE",
+  "governance": "V2 / SEQUENCE 27",
+  "subject": "sha256:5c481a4ef13f9e4aa74283050589f474baaab15b941616899c1ece0ba0541403",
+  "candidate": "world.evr-candidate:sha256:8d30c85f0021725f54a604214b3abbebf0ec2adddb52f1b03177de0183b11631",
+  "result": "PASS",
+  "context": {
+    "release_commit": "a8c7317da814fc417b0f2abd323cbf31dcd824e2",
+    "release_tree": "d5d210c17a11f758dabafa551739f7a2dc896952",
+    "package_contract_digest": "sha256:1e2f69e8c7ffdab092e87e66ec81a4550f35d8a8fbc1d9e87e36307f9d70db99",
+    "dependency_lock_digests": [],
+    "toolchain_profile": "POSIX_PAX_GNU_TAR_1_34_V1",
+    "feature_flags": [],
+    "target_triple": "source-archive",
+    "build_profile": "canonical-release-source"
+  },
+  "identity": "world.evr-build-context:sha256:f68c6b0653d193fb785775b2331fe631a1413e8591670c2b67365e0650d979fc",
+  "ungoverned_environment_dependence": 0
+}

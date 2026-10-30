@@ -1,0 +1,106 @@
+{
+  "result": "PASS",
+  "schema_id": "everarcade.production-release-object-attestation.v2",
+  "schema_version": 2,
+  "schema_file_sha256": "sha256:2e38f75366d529f5a5edc8376bd2481ccb5113bc52d556fe0505dbfe9a01eaa5",
+  "properties": [
+    "artifact_digest",
+    "attestation_type",
+    "attestation_version",
+    "candidate_id",
+    "candidate_qualification_evidence_digest",
+    "candidate_record_digest",
+    "canonical_origin",
+    "canonical_tag_name",
+    "formation_authority_digest",
+    "formation_transaction_digest",
+    "governance_sequence",
+    "governance_version",
+    "host_build_context_id",
+    "host_sha256",
+    "implementation_commit",
+    "implementation_tree",
+    "lifecycle_state",
+    "manifest_sha256",
+    "package_identity",
+    "predecessor_production_identity",
+    "preformation_attestation_digest",
+    "publication_tuple",
+    "release_commit",
+    "release_content_commitment",
+    "release_identity",
+    "release_tree",
+    "signature",
+    "successor_subject_digest",
+    "tag_object"
+  ],
+  "required": [
+    "attestation_type",
+    "attestation_version",
+    "candidate_id",
+    "candidate_record_digest",
+    "successor_subject_digest",
+    "formation_authority_digest",
+    "preformation_attestation_digest",
+    "formation_transaction_digest",
+    "implementation_commit",
+    "implementation_tree",
+    "predecessor_production_identity",
+    "governance_version",
+    "governance_sequence",
+    "candidate_qualification_evidence_digest",
+    "release_identity",
+    "release_content_commitment",
+    "manifest_sha256",
+    "release_commit",
+    "release_tree",
+    "canonical_tag_name",
+    "tag_object",
+    "package_identity",
+    "publication_tuple",
+    "host_sha256",
+    "host_build_context_id",
+    "canonical_origin",
+    "artifact_digest",
+    "signature",
+    "lifecycle_state"
+  ],
+  "additionalProperties": false,
+  "candidate_bindings": [
+    "candidate_id",
+    "candidate_record_digest",
+    "formation_transaction_digest"
+  ],
+  "qualification_bindings": [
+    "candidate_qualification_evidence_digest"
+  ],
+  "implementation_bindings": [
+    "implementation_commit",
+    "implementation_tree"
+  ],
+  "r20_bindings": [],
+  "governance_subject_bindings": [
+    "governance_version",
+    "governance_sequence",
+    "successor_subject_digest"
+  ],
+  "production_predecessor_bindings": [
+    "predecessor_production_identity"
+  ],
+  "promotion_contract_bindings": [],
+  "signer_authority_bindings": [],
+  "publication_bindings": [
+    "manifest_sha256",
+    "package_identity",
+    "publication_tuple",
+    "canonical_origin"
+  ],
+  "digest_signature_fields": [
+    "artifact_digest",
+    "signature"
+  ],
+  "lifecycle": [
+    "lifecycle_state"
+  ],
+  "unclassified_fields": 0
+}

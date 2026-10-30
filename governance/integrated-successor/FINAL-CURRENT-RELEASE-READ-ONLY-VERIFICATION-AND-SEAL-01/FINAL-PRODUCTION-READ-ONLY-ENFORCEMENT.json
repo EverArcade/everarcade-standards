@@ -1,0 +1,10 @@
+{
+  "canonical_mutation": 0,
+  "force_push": "NO",
+  "governance_mutation": 0,
+  "production_currentness_transitions_added": 0,
+  "review_location": "/tmp/world-evr-final-review.hN2LPm",
+  "signing_requests": 0,
+  "status": "PASS",
+  "task": "WORLD-EVR-V1-PRODUCTION-QUALIFICATION-FINAL-CURRENT-RELEASE-READ-ONLY-VERIFICATION-AND-SEAL-01"
+}

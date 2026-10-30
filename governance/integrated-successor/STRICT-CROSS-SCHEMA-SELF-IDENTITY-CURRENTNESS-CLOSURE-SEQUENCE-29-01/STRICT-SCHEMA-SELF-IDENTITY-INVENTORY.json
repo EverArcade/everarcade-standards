@@ -1,0 +1,28 @@
+{
+  "phase": "PRE_ACTIVATION_SIGNATURE_GATE",
+  "result": "PASS",
+  "schemas": [
+    {
+      "classification": "STALE",
+      "finding": "$id v3.4 but embedded ID/version v3.3",
+      "id": "everarcade.production-release-object-attestation.v3.4"
+    },
+    {
+      "classification": "CURRENT_WITHOUT_EXPLICIT_SELF_FIELDS",
+      "finding": "successor required to make self identity explicit",
+      "id": "everarcade.governance.integrated-successor-production-currentness-transition.v1.5"
+    },
+    {
+      "classification": "CURRENT / HISTORICAL FORMATION CURRENTNESS",
+      "id": "everarcade.governance.production-release-current-pointer.v1"
+    },
+    {
+      "classification": "CURRENT / SUBJECT-STABLE",
+      "id": "canonical release/publication schemas"
+    }
+  ],
+  "target_governance": "V2 / SEQUENCE 30",
+  "target_subject": "sha256:5965464c3420680d28ff99aa80678f6ba9689a48bbae00a95dd2ab4910c54c82",
+  "task": "WORLD-EVR-V1-PRODUCTION-GOVERNANCE-INTEGRATED-SUCCESSOR-STRICT-CROSS-SCHEMA-SELF-IDENTITY-CURRENTNESS-CLOSURE-SEQUENCE-29-01",
+  "unclassified": 0
+}

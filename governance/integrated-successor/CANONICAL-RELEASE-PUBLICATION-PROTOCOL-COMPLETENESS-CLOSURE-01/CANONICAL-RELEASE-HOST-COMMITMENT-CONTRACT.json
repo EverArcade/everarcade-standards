@@ -1,0 +1,13 @@
+{
+  "contract_id": "everarcade.canonical-release-host-commitment.v1",
+  "classification": "DESCRIPTIVE / NON_DECIDING",
+  "representation": "JCS environment report with os,kernel,architecture,toolchain,runtime,container_image; absent values are null",
+  "digest": "SHA-256(JCS(report)) as 64 lowercase hex",
+  "effect": "MUST NOT affect release identity, package bytes, package identity, or content commitment",
+  "status": "CANONICAL_TARGET",
+  "governance": {
+    "version": "V2",
+    "sequence": 26,
+    "subject": "sha256:9024a184010d7bf8cbea9dbd32690d1e706d282cfad1cd3983b90a0f114d4ce3"
+  }
+}

@@ -1,0 +1,162 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "everarcade.canonical-release-manifest.v1",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_id",
+    "schema_version",
+    "release_identity",
+    "release_version",
+    "release_name",
+    "candidate_id",
+    "qualification_evidence_seal",
+    "candidate_record_digest",
+    "candidate_store_transition_digest",
+    "candidate_post_store_root",
+    "implementation_commit",
+    "implementation_tree",
+    "r20_evidence_seal",
+    "candidate_governance_version",
+    "candidate_governance_sequence",
+    "candidate_subject_digest",
+    "protocol_governance_version",
+    "protocol_governance_sequence",
+    "protocol_subject_digest",
+    "production_predecessor",
+    "release_commit",
+    "release_tree",
+    "canonical_tag_name",
+    "tag_object",
+    "package_identity",
+    "package_sha256",
+    "release_content_commitment",
+    "host_sha256",
+    "host_build_context_id",
+    "canonical_origin",
+    "publication_tuple_id",
+    "release_attestation_schema_digest",
+    "promotion_schema_digest",
+    "artifact_set"
+  ],
+  "properties": {
+    "schema_id": {
+      "const": "everarcade.canonical-release-manifest.v1"
+    },
+    "schema_version": {
+      "const": 1
+    },
+    "release_identity": {
+      "pattern": "^world\\.evr-release:sha256:[0-9a-f]{64}$"
+    },
+    "release_version": {
+      "pattern": "^sha256-[0-9a-f]{16}$"
+    },
+    "release_name": {
+      "pattern": "^WORLD-EVR-V1-RELEASE-[0-9A-F]{16}$"
+    },
+    "candidate_id": {
+      "pattern": "^world\\.evr-candidate:sha256:[0-9a-f]{64}$"
+    },
+    "qualification_evidence_seal": {
+      "pattern": "^[0-9a-f]{64}$"
+    },
+    "candidate_record_digest": {
+      "pattern": "^sha256:[0-9a-f]{64}$"
+    },
+    "candidate_store_transition_digest": {
+      "pattern": "^sha256:[0-9a-f]{64}$"
+    },
+    "candidate_post_store_root": {
+      "pattern": "^sha256:[0-9a-f]{64}$"
+    },
+    "implementation_commit": {
+      "pattern": "^[0-9a-f]{40}$"
+    },
+    "implementation_tree": {
+      "pattern": "^[0-9a-f]{40}$"
+    },
+    "r20_evidence_seal": {
+      "pattern": "^[0-9a-f]{64}$"
+    },
+    "candidate_governance_version": {
+      "type": "string"
+    },
+    "candidate_governance_sequence": {
+      "type": "integer"
+    },
+    "candidate_subject_digest": {
+      "pattern": "^sha256:[0-9a-f]{64}$"
+    },
+    "protocol_governance_version": {
+      "const": "V2"
+    },
+    "protocol_governance_sequence": {
+      "const": 26
+    },
+    "protocol_subject_digest": {
+      "const": "sha256:9024a184010d7bf8cbea9dbd32690d1e706d282cfad1cd3983b90a0f114d4ce3"
+    },
+    "production_predecessor": {
+      "type": "string"
+    },
+    "release_commit": {
+      "pattern": "^[0-9a-f]{40}$"
+    },
+    "release_tree": {
+      "pattern": "^[0-9a-f]{40}$"
+    },
+    "canonical_tag_name": {
+      "type": "string"
+    },
+    "tag_object": {
+      "pattern": "^[0-9a-f]{40}$"
+    },
+    "package_identity": {
+      "pattern": "^world\\.evr-package:sha256:[0-9a-f]{64}$"
+    },
+    "package_sha256": {
+      "pattern": "^[0-9a-f]{64}$"
+    },
+    "release_content_commitment": {
+      "pattern": "^sha256:[0-9a-f]{64}$"
+    },
+    "host_sha256": {
+      "pattern": "^[0-9a-f]{64}$"
+    },
+    "host_build_context_id": {
+      "pattern": "^world\\.evr-build-context:sha256:[0-9a-f]{64}$"
+    },
+    "canonical_origin": {
+      "format": "uri"
+    },
+    "publication_tuple_id": {
+      "pattern": "^world\\.evr-publication:sha256:[0-9a-f]{64}$"
+    },
+    "release_attestation_schema_digest": {
+      "pattern": "^sha256:[0-9a-f]{64}$"
+    },
+    "promotion_schema_digest": {
+      "pattern": "^sha256:[0-9a-f]{64}$"
+    },
+    "artifact_set": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "path",
+          "sha256"
+        ],
+        "properties": {
+          "path": {
+            "type": "string"
+          },
+          "sha256": {
+            "pattern": "^[0-9a-f]{64}$"
+          }
+        }
+      }
+    }
+  }
+}

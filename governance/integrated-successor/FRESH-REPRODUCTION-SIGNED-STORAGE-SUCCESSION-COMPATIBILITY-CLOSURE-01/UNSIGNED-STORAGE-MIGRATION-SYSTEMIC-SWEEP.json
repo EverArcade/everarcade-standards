@@ -1,0 +1,6 @@
+{
+  "ambiguous_succession_paths": 0,
+  "executable_legacy_fallbacks": 0,
+  "retained_references": ["rejecting CLI compatibility surface", "rejecting library ABI stub", "negative test proving rejection"],
+  "voting_unsigned_migration_references": 0
+}

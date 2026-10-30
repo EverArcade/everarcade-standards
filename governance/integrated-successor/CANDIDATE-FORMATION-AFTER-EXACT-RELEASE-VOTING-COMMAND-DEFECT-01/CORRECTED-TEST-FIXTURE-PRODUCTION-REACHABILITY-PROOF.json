@@ -1,0 +1,9 @@
+{
+  "external_caller_enablement": 0,
+  "normal_release_build_includes_dev_dependency": false,
+  "production_authority_expansion": 0,
+  "production_build_gate": "cargo build --release -p graph-runtime / PASS",
+  "release_surface_feature_free": "PASS",
+  "shipped_test_authority_reachability": 0,
+  "trust_boundary": "Cargo test-target dev-dependency resolution; not optimization profile, environment, or runtime caller input"
+}

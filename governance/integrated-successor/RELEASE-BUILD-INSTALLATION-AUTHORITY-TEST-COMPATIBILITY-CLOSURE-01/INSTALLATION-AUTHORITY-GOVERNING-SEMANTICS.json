@@ -1,0 +1,12 @@
+{
+  "canonical_production_mutation": 0,
+  "force_push": "NO",
+  "isolated_authority": "TEST_FIXTURE_ONLY",
+  "optimized_qualification_fixture": "QUALIFICATION_NORMATIVE / explicit test-authority feature",
+  "production_current": "Candidate 2 / PRODUCTION_CURRENT / UNCHANGED",
+  "production_installation": "PRODUCTION_NORMATIVE / pinned current production authority only",
+  "production_transitions_added": 0,
+  "task": "WORLD-EVR-V1-PRODUCTION-QUALIFICATION-RELEASE-BUILD-INSTALLATION-AUTHORITY-TEST-COMPATIBILITY-CLOSURE-01",
+  "test_intent": "verified evidence drives transition; raw caller state cannot",
+  "unresolved_normative_ambiguity": 0
+}

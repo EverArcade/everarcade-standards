@@ -1,0 +1,16 @@
+{
+  "activation_signature": "VALID",
+  "atomic_activation": "PASS",
+  "canonical_namespace": "governance/integrated-successor/strict-schema-self-identity-currentness",
+  "canonical_namespace_seal": "sha256:406db147ede6c9804c5d7dfbf797190852fd86a9b6d86f5ea7ebc35ebf942747",
+  "governance": "V2 / SEQUENCE 30",
+  "partial_activation": 0,
+  "pointer_mutation_effect": "NONE",
+  "promotion_effect": "NONE",
+  "promotion_schema": "everarcade.governance.integrated-successor-production-currentness-transition.v1.6 / CURRENT",
+  "release_attestation_effect": "NONE",
+  "release_attestation_schema": "everarcade.production-release-object-attestation.v3.5 / CURRENT",
+  "subject": "sha256:5965464c3420680d28ff99aa80678f6ba9689a48bbae00a95dd2ab4910c54c82",
+  "task": "WORLD-EVR-V1-PRODUCTION-GOVERNANCE-INTEGRATED-SUCCESSOR-STRICT-CROSS-SCHEMA-SELF-IDENTITY-CURRENTNESS-CLOSURE-SEQUENCE-29-01",
+  "terminal_registry": "CANONICAL / CURRENT"
+}

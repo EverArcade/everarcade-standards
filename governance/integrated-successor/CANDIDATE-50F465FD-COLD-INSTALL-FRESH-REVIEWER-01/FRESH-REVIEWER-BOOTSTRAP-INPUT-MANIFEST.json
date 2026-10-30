@@ -1,0 +1,26 @@
+{
+  "bootstrap_inputs": "MINIMAL / EXPLICIT / PROVENANCE-COMPLETE",
+  "candidate": "world.evr-candidate:sha256:50f465fd4c089e83788c3047a8c44ac9fccb14f02b7baba14df8d1193c1a3831",
+  "expected_final_verdict_supplied_as_deciding_input": false,
+  "expected_intermediate_outputs_supplied": false,
+  "inputs": [
+    {
+      "kind": "canonical repository discovery",
+      "value": "https://github.com/lj26ft/everarcade-standards.git"
+    },
+    {
+      "kind": "target release identity",
+      "value": "world.evr-release:sha256:67d9a77175a2f06a7fe9d910f95dedfca30ae260c1bd4cf9e4e083a6f599bc4c"
+    },
+    {
+      "kind": "target implementation commit",
+      "value": "b20a2446e12d32a26987c33c3fa14c0caf822b75"
+    },
+    {
+      "kind": "sealed evidence commit",
+      "value": "bd3115e3391a08b9fe4a24c39e05d4875dbb8bea"
+    }
+  ],
+  "private_material_supplied": false,
+  "task": "WORLD-EVR-V1-PRODUCTION-RELEASE-COLD-INSTALL-FRESH-REVIEWER-INDEPENDENT-REPRODUCTION-AND-LAUNCH-PROOF-01"
+}

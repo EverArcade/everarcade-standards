@@ -1,0 +1,8 @@
+{
+  "evidence_class": "RECONSTRUCTED_HISTORICAL_EVIDENCE",
+  "implementation_commit": "f03ef315497595761b3be3cfe10af960e8457e4a",
+  "implementation_tree": "c07a4e37c9563ca47360483b0cceaabd7a40de2f",
+  "original_activation_record": false,
+  "release_commit": "d3f54f32255c8389e28073cbc3a2d928bd36e960",
+  "release_tree": "b608f078d375edc1dd4d6addf9e7aa1b696cdf1f"
+}

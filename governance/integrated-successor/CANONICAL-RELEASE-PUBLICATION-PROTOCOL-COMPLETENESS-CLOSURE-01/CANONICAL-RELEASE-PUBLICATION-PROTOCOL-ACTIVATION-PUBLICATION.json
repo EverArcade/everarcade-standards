@@ -1,0 +1,108 @@
+{
+  "activation_type": "CANONICAL_RELEASE_PUBLICATION_PROTOCOL_ATOMIC_ACTIVATION",
+  "activation_version": 1,
+  "predecessor_governance": {
+    "version": "V2",
+    "sequence": 25,
+    "subject": "sha256:59b8b5edcec46ffccd0814099a443f84f14d58474cf48172dbd872187e1ea349"
+  },
+  "target_governance": {
+    "version": "V2",
+    "sequence": 26,
+    "subject": "sha256:9024a184010d7bf8cbea9dbd32690d1e706d282cfad1cd3983b90a0f114d4ce3"
+  },
+  "protocol_id": "everarcade.canonical-release-publication-protocol.v1",
+  "protocol_objects": [
+    {
+      "path": "CANONICAL-RELEASE-IDENTITY-CONTRACT.json",
+      "digest": "sha256:1ed9e4fa0503e2af746f6f1681e29942ca92168a5a08231ae1f4dcbaa6f7c96b"
+    },
+    {
+      "path": "CANONICAL-RELEASE-COMMIT-TREE-CONTRACT.json",
+      "digest": "sha256:8fadf8d6a643a9730e1baa2f171d80b20e1428a461d790e750477b575f4edb67"
+    },
+    {
+      "path": "CANONICAL-RELEASE-TAG-CONTRACT.json",
+      "digest": "sha256:3a8717884e8846e445de955c01eb141a3fd07d2807a9975efc56921b08e1eb08"
+    },
+    {
+      "path": "CANONICAL-RELEASE-PACKAGE-CONTRACT.json",
+      "digest": "sha256:1e2f69e8c7ffdab092e87e66ec81a4550f35d8a8fbc1d9e87e36307f9d70db99"
+    },
+    {
+      "path": "CANONICAL-RELEASE-PACKAGE-IDENTITY-CONTRACT.json",
+      "digest": "sha256:9fc3effd498705f0cd8270f1132cfb717a40291096f14cb2c0c88e6878e113a6"
+    },
+    {
+      "path": "CANONICAL-RELEASE-CONTENT-COMMITMENT-CONTRACT.json",
+      "digest": "sha256:109ac8763c8742cd919bddd2601a6dc8ad771dbba16026b1609aa9f2b8b976eb"
+    },
+    {
+      "path": "CANONICAL-RELEASE-HOST-COMMITMENT-CONTRACT.json",
+      "digest": "sha256:9a9b98ebeb491376aa1c94721da7a5c3a69febc60511a81b89df518e269c6296"
+    },
+    {
+      "path": "CANONICAL-RELEASE-BUILD-CONTEXT-IDENTITY-CONTRACT.json",
+      "digest": "sha256:6fe6d4282eb4a07aac1c9759282ea5ebadb33b5da83a07435e0c9140353395db"
+    },
+    {
+      "path": "CANONICAL-RELEASE-ORIGIN-CONTRACT.json",
+      "digest": "sha256:6e0e883d8437dae991647ccd4dd21574af7ff4fc00aff199c4934ed368fb95b4"
+    },
+    {
+      "path": "CANONICAL-RELEASE-MANIFEST-DIGEST-CONTRACT.json",
+      "digest": "sha256:e41c28ea2a99bc10d8f4dba326b1f735f8b2e4b18db5e83206d65c67211cc802"
+    },
+    {
+      "path": "CANONICAL-RELEASE-CHECKSUM-CONTRACT.json",
+      "digest": "sha256:6b1fff8f2f8114e66911936cd272121a338edd8a38a4e1af6d3163ad4a640e09"
+    },
+    {
+      "path": "CANONICAL-RELEASE-PUBLICATION-TUPLE-CONTRACT.json",
+      "digest": "sha256:1221f2635d46c08563c6df5a4420a78f79328da5cad67b9fa4626a5f56ea9032"
+    },
+    {
+      "path": "CANONICAL-RELEASE-PUBLICATION-NAMESPACE-LOCATOR-CONTRACT.json",
+      "digest": "sha256:d43896d0fabd6a544c3c85612af92f6e505af40a800d6a18cdc2ecfdf9462d7b"
+    },
+    {
+      "path": "CANONICAL-RELEASE-PUBLICATION-RETRIEVABILITY-CONTRACT.json",
+      "digest": "sha256:b3e9424b8f3868473999bad2dca9962071b8101171e4f6d5f66aa47ab5ca568a"
+    },
+    {
+      "path": "CANONICAL-RELEASE-MANIFEST-SCHEMA.json",
+      "digest": "sha256:713eb78751d2610f313e6a4ab585bde451c179e0c0215c9eebbf5eff6fa92d9b"
+    },
+    {
+      "path": "CANONICAL-PUBLICATION-MANIFEST-CONTRACT.json",
+      "digest": "sha256:76b1e19a93cf780dfd31d2e2a9bf4b6e551cc82112582fb7b47e0a163a61102d"
+    },
+    {
+      "path": "CANONICAL-RELEASE-PUBLICATION-CHEVRON-CONTRACT.json",
+      "digest": "sha256:ee2e920c8e45713ba417f323c4dd69889273cec395939ef37671bf4159bae44b"
+    }
+  ],
+  "release_attestation_schema": {
+    "id": "everarcade.production-release-object-attestation.v3.1",
+    "digest": "sha256:61eb1e1714181422828f54c5c722fd3e433b476aec8d333bddf2208061b81a0c"
+  },
+  "promotion_schema": {
+    "id": "everarcade.governance.integrated-successor-production-currentness-transition.v1.2",
+    "digest": "sha256:fb772ec251551e7c750c816595de9424e50ef0a917d6eb1870f40b0c97bf14ab"
+  },
+  "release_signer_authority": {
+    "actor": "EVL-LABS-AUTHORITY-01",
+    "key_id": "3BCA5F011596A147",
+    "status": "CURRENT / SUBJECT-STABLE"
+  },
+  "candidate": {
+    "id": "world.evr-candidate:sha256:8d30c85f0021725f54a604214b3abbebf0ec2adddb52f1b03177de0183b11631",
+    "status": "QUALIFIED / NOT_PRODUCTION_CURRENT / UNCHANGED"
+  },
+  "production_current": "WORLD-EVR-V1-PRODUCTION-RC-02.13",
+  "effects": {
+    "release_artifact_formation": "NONE",
+    "release_attestation_issuance": "NONE",
+    "production_currentness_transition": "NONE"
+  }
+}

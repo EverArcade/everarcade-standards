@@ -1,0 +1,13 @@
+{
+  "identity_graph": "DAG / CYCLES 0",
+  "phase": "PROMOTION_SIGNATURE_GATE",
+  "pointer_signature_sha256": "97b49f2f1a954730947a347b86548cbfd1d616de65e77553ab64015d4bd55f6e",
+  "pointer_to_promotion_binding": "COMPLETE",
+  "promotion_envelope_digest": "sha256:ac9388facab5aafbbe5fde71a336606ec1b34ff699686d608c073e354325a2f1",
+  "promotion_to_pointer_binding": "COMPLETE",
+  "successor_current_head_digest": "sha256:d9966a9ccdf06a19a6253b0e57e91a8eeb1f578e652b0f557ee6579a241bbf45",
+  "successor_pointer_digest": "sha256:f84fa3d664ec5a251f8a5e6678f3e49391031ae83cf23d339723712b96b0c18a",
+  "task": "WORLD-EVR-V1-PRODUCTION-GOVERNANCE-INTEGRATED-SUCCESSOR-CANDIDATE-50F465FD-PRODUCTION-CURRENTNESS-TRANSITION-01",
+  "transition_core_digest": "sha256:b8c49cfd74028725291f65c89cf027452e3c56a80f4055fce847f2d42fce1f14",
+  "unbound_deciding_fields": 0
+}

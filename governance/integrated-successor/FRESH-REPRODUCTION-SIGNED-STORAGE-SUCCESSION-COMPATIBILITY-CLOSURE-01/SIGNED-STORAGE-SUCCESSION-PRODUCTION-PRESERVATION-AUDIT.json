@@ -1,0 +1,9 @@
+{
+  "additional_production_currentness_transitions": 0,
+  "force_push": "NO",
+  "governance_mutation": 0,
+  "production_current_head": "Candidate 2 / PRODUCTION_CURRENT / UNCHANGED",
+  "production_pointer": "UNCHANGED",
+  "release_attestation": "UNCHANGED",
+  "successor_candidate": "NOT FORMED"
+}

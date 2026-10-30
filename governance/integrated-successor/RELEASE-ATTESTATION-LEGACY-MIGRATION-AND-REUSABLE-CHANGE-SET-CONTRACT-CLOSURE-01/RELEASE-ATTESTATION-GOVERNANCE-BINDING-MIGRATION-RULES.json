@@ -1,0 +1,1 @@
+{"mismatch":"REJECT","remove_hardcoded_sequence":23,"required_instance_fields":["governance_version","governance_sequence","candidate_governance_version","candidate_governance_sequence","candidate_subject_digest"],"validation":"exact relied-upon canonical governance"}

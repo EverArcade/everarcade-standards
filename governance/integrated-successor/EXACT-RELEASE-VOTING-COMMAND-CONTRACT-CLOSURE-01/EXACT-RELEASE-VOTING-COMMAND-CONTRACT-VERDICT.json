@@ -1,0 +1,13 @@
+{
+  "candidate_2": "PRODUCTION_CURRENT / UNCHANGED",
+  "canonical_production_mutation": 0,
+  "failed_gate": 6,
+  "first_substantive_defect": "NORMATIVE_FEATURE_FREE_VOTING_COMMAND_REQUIRES_CANDIDATE_BOUND_IMPLEMENTATION_CHANGE",
+  "force_push": "NO",
+  "later_gates": "NOT_REACHED / NON_VOTING",
+  "normative_command": "cargo test --release -p graph-runtime --test world_transition_verifier_v3 verified_evidence_drives_transition_and_raw_caller_state_cannot",
+  "outcome": "OUTCOME A",
+  "production_currentness_transitions_added": 0,
+  "recovery_boundary": "WORLD-EVR-V1-PRODUCTION-GOVERNANCE-INTEGRATED-SUCCESSOR-CANDIDATE-FORMATION-AFTER-EXACT-RELEASE-VOTING-COMMAND-DEFECT-01",
+  "result": "FAIL"
+}

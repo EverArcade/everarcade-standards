@@ -1,0 +1,12 @@
+{
+  "all_hostiles": "REJECT",
+  "candidate": "world.evr-candidate:sha256:50f465fd4c089e83788c3047a8c44ac9fccb14f02b7baba14df8d1193c1a3831",
+  "canonical_origin_substitution": "REJECT",
+  "force_push": "REJECT",
+  "missing_release_tag": "REJECT",
+  "partial_evidence_only_publication": "REJECT",
+  "partial_source_only_publication": "REJECT",
+  "replacement_tag_object": "REJECT",
+  "tag_wrong_commit": "REJECT",
+  "task": "WORLD-EVR-V1-PRODUCTION-RELEASE-CANDIDATE-50F465FD-CANONICAL-SOURCE-TAG-AND-SEALED-EVIDENCE-PUBLICATION-CLOSURE-01"
+}

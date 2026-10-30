@@ -1,0 +1,15 @@
+{
+  "candidate_2": "QUALIFIED / NOT_PRODUCTION_CURRENT / UNCHANGED",
+  "force_push": "NO",
+  "phase": "PRE_ACTIVATION_SIGNATURE_GATE",
+  "pointer_signature_requests": 0,
+  "predecessor_current_head_digest": "sha256:eb2a6aa3fd622a4260560245be707e93799ced4eb5c2699823225a493d82334a / UNCHANGED",
+  "predecessor_pointer": "sha256:156b4d1d197f7612ac374c95d01323f19fcdf2d08dc246663d0507464fa8ecd2 / UNCHANGED",
+  "production_current": "WORLD-EVR-V1-PRODUCTION-RC-02.13 / UNCHANGED",
+  "production_transitions": 0,
+  "promotion_signature_requests": 0,
+  "release_attestation": "sha256:57310a2770d20d66f0c87e7b8d61b4b312db3fae16a994d29bec1b37d831f579 / CURRENT / UNCHANGED",
+  "target_governance": "V2 / SEQUENCE 31",
+  "target_subject": "sha256:98a9024d7368acb11ede078e0cc38b83d62813134980c88be2e43f0397466e80",
+  "task": "WORLD-EVR-V1-PRODUCTION-GOVERNANCE-INTEGRATED-SUCCESSOR-ATOMIC-PRODUCTION-CURRENTNESS-TRANSITION-SUCCESSOR-POINTER-BINDING-AND-DUAL-SIGNATURE-CHOREOGRAPHY-COMPLETENESS-CLOSURE-01"
+}

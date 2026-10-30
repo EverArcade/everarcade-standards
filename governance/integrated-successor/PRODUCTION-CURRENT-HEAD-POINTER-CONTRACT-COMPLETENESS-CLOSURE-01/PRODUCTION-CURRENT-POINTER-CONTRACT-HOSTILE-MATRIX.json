@@ -1,0 +1,20 @@
+{
+  "all_hostiles": "REJECT",
+  "canonical_mutation": 0,
+  "phase": "PRE_ACTIVATION_SIGNATURE_GATE",
+  "task": "WORLD-EVR-V1-PRODUCTION-GOVERNANCE-INTEGRATED-SUCCESSOR-PRODUCTION-CURRENT-HEAD-POINTER-CONTRACT-COMPLETENESS-CLOSURE-01 — FINAL RESUME AFTER RC-02.13 CANONICAL PRODUCTION-RELEASE/CURRENTNESS EVIDENCE RECONSTRUCTION",
+  "vectors": [
+    "governance-status substitution",
+    "Candidate 2 before promotion",
+    "failed Candidate 1",
+    "wrong RC-02.13 commit/tree/tag",
+    "fabricated activation",
+    "wrong authority",
+    "missing RC-02.11 lineage",
+    "stale CAS",
+    "duplicate heads",
+    "mutable locator identity",
+    "provenance stripped",
+    "text-only status"
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "result": "ALL REJECT",
+  "vectors": [
+    "missing candidate store transition digest",
+    "missing post-store root",
+    "missing R20 seal",
+    "wrong candidate/qualification/record",
+    "wrong implementation",
+    "stale governance/subject",
+    "wrong predecessor",
+    "wrong promotion schema/authority/ordering",
+    "ungoverned alias",
+    "unknown field",
+    "malformed digest",
+    "cross-version replay",
+    "stale V2 current use"
+  ]
+}

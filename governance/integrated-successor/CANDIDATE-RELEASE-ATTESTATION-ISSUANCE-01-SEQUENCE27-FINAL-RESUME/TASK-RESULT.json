@@ -1,0 +1,14 @@
+{
+  "task": "WORLD-EVR-V1-PRODUCTION-GOVERNANCE-INTEGRATED-SUCCESSOR-CANDIDATE-RELEASE-ATTESTATION-ISSUANCE-01 — FINAL RESUME AFTER CANONICAL RELEASE-PUBLICATION ARTIFACT FORMATION",
+  "result": "FAIL",
+  "first_substantive_defect": "RELEASE_ATTESTATION_SCHEMA_STALE_PROMOTION_SCHEMA_ID_LITERAL",
+  "later_gates": "NOT_REACHED / NON_VOTING",
+  "release_attestation": "NOT ISSUED",
+  "attestation_signature_requests": 0,
+  "promotion_signature_requests": 0,
+  "production_current": "WORLD-EVR-V1-PRODUCTION-RC-02.13 / UNCHANGED",
+  "production_transitions": 0,
+  "canonical_mutation": 0,
+  "force_push": "NO",
+  "required_recovery_boundary": "WORLD-EVR-V1-PRODUCTION-GOVERNANCE-INTEGRATED-SUCCESSOR-RELEASE-ATTESTATION-SCHEMA-PROMOTION-SCHEMA-ID-CURRENTNESS-CLOSURE-01"
+}

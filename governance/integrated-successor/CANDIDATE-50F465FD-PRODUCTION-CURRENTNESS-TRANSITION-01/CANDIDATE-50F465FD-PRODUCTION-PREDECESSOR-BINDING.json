@@ -1,0 +1,11 @@
+{
+  "candidate_2_identity": "world.evr-candidate:sha256:8d30c85f0021725f54a604214b3abbebf0ec2adddb52f1b03177de0183b11631",
+  "cas_token": "sha256:9bfb999b1fc743f13e3c4972b1f8393f9b208a65b954582ad97e60dd25e6e3fc",
+  "competing_production_heads": 0,
+  "current_head_digest": "sha256:9bfb999b1fc743f13e3c4972b1f8393f9b208a65b954582ad97e60dd25e6e3fc",
+  "phase": "POINTER_SIGNATURE_GATE",
+  "pointer_digest": "sha256:7d2be3c435001a606d751c3b990560b929d341d9ced47504f29b97e712aed070",
+  "pointer_locator": "governance/integrated-successor/production-current-pointers/sha256/7d2be3c435001a606d751c3b990560b929d341d9ced47504f29b97e712aed070.json",
+  "predecessor": "EXACT / CURRENT",
+  "task": "WORLD-EVR-V1-PRODUCTION-GOVERNANCE-INTEGRATED-SUCCESSOR-CANDIDATE-50F465FD-PRODUCTION-CURRENTNESS-TRANSITION-01"
+}

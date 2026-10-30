@@ -1,0 +1,13 @@
+{
+  "result": "PASS",
+  "governance": "V2 / SEQUENCE 24",
+  "subject": "sha256:e31b8076d01c0cb0853464eb08ac9e1f0f0ec0d2d272fc458564434d7eec0fa6",
+  "contract": "CURRENT",
+  "schema": "CURRENT",
+  "authority": "GOVERNED / CURRENT",
+  "ordering": "A — RELEASE ATTESTATION BEFORE PROMOTION",
+  "fixed_point": "PASS",
+  "self_invalidation": 0,
+  "follow_on_currentness_repair": "NO",
+  "production_transitions": 0
+}

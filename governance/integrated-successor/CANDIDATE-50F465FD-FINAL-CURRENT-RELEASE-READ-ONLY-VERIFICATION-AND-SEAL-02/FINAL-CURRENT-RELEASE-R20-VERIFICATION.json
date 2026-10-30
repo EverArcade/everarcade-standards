@@ -1,0 +1,9 @@
+{
+  "candidate": "world.evr-candidate:sha256:50f465fd4c089e83788c3047a8c44ac9fccb14f02b7baba14df8d1193c1a3831",
+  "digest_agreement": "100%",
+  "expected": "sha256:1b9c70b49f323410d27513ee0878dfce63d577132efc49eafd4e92f937dff705",
+  "observed": "sha256:1b9c70b49f323410d27513ee0878dfce63d577132efc49eafd4e92f937dff705",
+  "read_only": true,
+  "status": "PASS",
+  "task": "WORLD-EVR-V1-PRODUCTION-QUALIFICATION-FINAL-CURRENT-RELEASE-READ-ONLY-VERIFICATION-AND-SEAL-02"
+}

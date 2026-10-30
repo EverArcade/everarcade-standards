@@ -1,0 +1,72 @@
+{
+  "$id": "everarcade.governance.atomic-production-currentness-admission-package.v1",
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "additionalProperties": false,
+  "properties": {
+    "atomic_effects_commitment": {
+      "const": "ALL_OR_NOTHING_CAS_V1"
+    },
+    "package_type": {
+      "const": "ATOMIC_PRODUCTION_CURRENTNESS_ADMISSION"
+    },
+    "package_version": {
+      "const": 1
+    },
+    "pointer_signature": {
+      "minLength": 1,
+      "type": "string"
+    },
+    "predecessor_current_head_digest": {
+      "const": "sha256:eb2a6aa3fd622a4260560245be707e93799ced4eb5c2699823225a493d82334a"
+    },
+    "predecessor_pointer_digest": {
+      "const": "sha256:156b4d1d197f7612ac374c95d01323f19fcdf2d08dc246663d0507464fa8ecd2"
+    },
+    "promotion_envelope_digest": {
+      "pattern": "^sha256:[0-9a-f]{64}$"
+    },
+    "promotion_signature": {
+      "minLength": 1,
+      "type": "string"
+    },
+    "qualification_evidence_seal": {
+      "const": "840c3759c4401d858494326bb4b6abbe8c4b67677196157ed6053bc0072206d4"
+    },
+    "release_attestation_digest": {
+      "const": "sha256:57310a2770d20d66f0c87e7b8d61b4b312db3fae16a994d29bec1b37d831f579"
+    },
+    "signed_promotion_envelope": {
+      "type": "object"
+    },
+    "signed_successor_pointer": {
+      "type": "object"
+    },
+    "successor_pointer_digest": {
+      "pattern": "^sha256:[0-9a-f]{64}$"
+    },
+    "transition_core": {
+      "type": "object"
+    },
+    "transition_core_digest": {
+      "pattern": "^sha256:[0-9a-f]{64}$"
+    }
+  },
+  "required": [
+    "package_type",
+    "package_version",
+    "transition_core",
+    "transition_core_digest",
+    "signed_successor_pointer",
+    "successor_pointer_digest",
+    "pointer_signature",
+    "signed_promotion_envelope",
+    "promotion_envelope_digest",
+    "promotion_signature",
+    "predecessor_pointer_digest",
+    "predecessor_current_head_digest",
+    "release_attestation_digest",
+    "qualification_evidence_seal",
+    "atomic_effects_commitment"
+  ],
+  "type": "object"
+}

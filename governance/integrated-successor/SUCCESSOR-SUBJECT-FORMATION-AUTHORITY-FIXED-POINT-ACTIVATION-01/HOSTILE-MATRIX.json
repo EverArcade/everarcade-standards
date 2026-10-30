@@ -1,0 +1,1 @@
+{"all_hostiles":"REJECT","vectors":["predecessor subject","wrong subject","stale governance","wrong implementation/R20","nonce reuse","cross-role nonce","stale authority/delegation/attestation","wrong executor subject","altered object","wrong signer/scope/domain","partial fixed point"]}

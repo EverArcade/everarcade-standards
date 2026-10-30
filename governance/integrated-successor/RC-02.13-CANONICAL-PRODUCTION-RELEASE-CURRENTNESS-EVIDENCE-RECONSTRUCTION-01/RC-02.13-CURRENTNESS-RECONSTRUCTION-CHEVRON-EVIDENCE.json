@@ -1,0 +1,67 @@
+{
+  "condition": "RC-02.13 is asserted current and its local canonical evidence package is missing",
+  "derivation": [
+    "resolve public annotated tag and signed attestation",
+    "verify release and implementation objects",
+    "verify committed publication-store transition",
+    "verify remediation and two fresh unique-head resolutions",
+    "derive exact predecessor lineage"
+  ],
+  "evidence_class": "RECONSTRUCTED_HISTORICAL_EVIDENCE",
+  "inputs": [
+    {
+      "binding": "annotated tag object 4038565425d4c999ece60e6c85a93abf498090f8",
+      "class": "CONTEMPORANEOUS_CANONICAL",
+      "independent": true,
+      "method": "git ls-remote plus local object verification",
+      "source": "https://github.com/lj26ft/everarcade-graph-runtime.git refs/tags/WORLD-EVR-V1-PRODUCTION-RC-02.13"
+    },
+    {
+      "binding": "sha256:c20a35ee06f7766da1845ccb556832b1d19c9a2a603e6f294afec28e7b9e6770",
+      "class": "CONTEMPORANEOUS_CANONICAL",
+      "independent": true,
+      "method": "git object read",
+      "source": "release/WORLD-EVR-V1-PRODUCTION-RC-02.13/WORLD-EVR-V1-PRODUCTION-RC-02.13-MANIFEST.json at d3f54f32255c8389e28073cbc3a2d928bd36e960"
+    },
+    {
+      "binding": "tag 3160fc82208676e8770f0c7f89175b495ed44d7e; signed blob 4dad1bec628d3a26557e92d6e0be7b271f7675e7",
+      "class": "CONTEMPORANEOUS_CANONICAL",
+      "independent": true,
+      "method": "fresh public fetch",
+      "source": "refs/tags/WORLD-EVR-V1-PRODUCTION-RC-02.13-OBJECT-ATTESTATION"
+    },
+    {
+      "binding": "sha256:01993dc8fe7115d75a074c3cf7e1227450d47a0de14f947b73e5699a4e635112",
+      "class": "CONTEMPORANEOUS_INDEPENDENT",
+      "independent": true,
+      "method": "filesystem retrieval plus SHA256SUMS verification",
+      "source": "WORLD-EVR-V1-PRODUCTION-RC-02.13-FINAL-REVIEW-SUCCESSOR-FORMATION-01/reviewer-evidence/CURRENTNESS-TRANSITION.json"
+    },
+    {
+      "binding": "sha256:bfeae959fb7dc17a18c33277577e53d8accc29d50a7ae28e6238cce53b4c7b39",
+      "class": "CONTEMPORANEOUS_INDEPENDENT",
+      "independent": true,
+      "method": "filesystem retrieval plus SHA256SUMS verification",
+      "source": "final-qualification-resume/reviewer-evidence/PUBLICATION-LINEAGE.json"
+    },
+    {
+      "binding": "sha256:c95a76c7e9fe23d949a5ce3cadac7f8786fa6e9fd3a4c26d33b1cbee5d4af7db",
+      "class": "CONTEMPORANEOUS_INDEPENDENT",
+      "independent": true,
+      "method": "filesystem retrieval plus SHA256SUMS verification",
+      "source": "final-qualification-resume/reviewer-evidence/PUBLICATION-STORE-AUTHORITY.json"
+    },
+    {
+      "binding": "both resolve RC-02.13 / tuple 41c216a4203838342a7848bfae8ed753ac89d3d3834d0c86bdc529f7491310cb / head count 1",
+      "class": "CONTEMPORANEOUS_INDEPENDENT",
+      "independent": true,
+      "method": "two separate workspace retrievals",
+      "source": "final-qualification-resume/fresh-A and fresh-B CURRENT-HEAD-VERIFICATION.json"
+    }
+  ],
+  "provenance": "COMPLETE",
+  "result": "RC-02.13 CANONICAL PRODUCTION-RELEASE/CURRENTNESS EVIDENCE = RECONSTRUCTED / PROVEN",
+  "result_to_input_back_edge": false,
+  "retroactively_created_original": false,
+  "task": "WORLD-EVR-V1-PRODUCTION-GOVERNANCE-INTEGRATED-SUCCESSOR-RC-02.13-CANONICAL-PRODUCTION-RELEASE-CURRENTNESS-EVIDENCE-RECONSTRUCTION-01"
+}

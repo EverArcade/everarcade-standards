@@ -5,3 +5,6 @@ __pycache__/
 *.swp
 *~
 
+
+# Release archive distributed separately; manifests and signatures remain tracked.
+/governance/integrated-successor/releases/53875ed67d6f55f6b515bb43054f0ac3ea064f80a30dba26af32a728ccd02ce7/WORLD-EVR-V1-RELEASE-53875ED67D6F55F6.tar

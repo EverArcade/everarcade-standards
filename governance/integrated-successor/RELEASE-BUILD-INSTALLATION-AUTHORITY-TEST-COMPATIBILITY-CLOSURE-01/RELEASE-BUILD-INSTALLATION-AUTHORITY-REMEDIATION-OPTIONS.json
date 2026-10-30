@@ -1,0 +1,14 @@
+{
+  "A": "SELECTED: existing explicit narrow fixture feature in optimized integration-test harness",
+  "B": "unnecessary code relocation",
+  "C": "changes test fixture architecture",
+  "D": "equivalent mechanism already governed as test-authority feature",
+  "E": "rejected: production capability not required",
+  "canonical_production_mutation": 0,
+  "force_push": "NO",
+  "production_current": "Candidate 2 / PRODUCTION_CURRENT / UNCHANGED",
+  "production_transitions_added": 0,
+  "selected": "MODEL A / qualification harness opts into existing test-only feature",
+  "smallest_remedy": "add --features test-authority to this release-mode voting harness",
+  "task": "WORLD-EVR-V1-PRODUCTION-QUALIFICATION-RELEASE-BUILD-INSTALLATION-AUTHORITY-TEST-COMPATIBILITY-CLOSURE-01"
+}

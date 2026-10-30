@@ -1,0 +1,13 @@
+{
+  "task": "WORLD-EVR-V1-PRODUCTION-GOVERNANCE-INTEGRATED-SUCCESSOR-CANDIDATE-RELEASE-ATTESTATION-ISSUANCE-01 — FINAL RESUME AFTER STRICT CROSS-SCHEMA PROMOTION-ID CURRENTNESS CLOSURE",
+  "result": "FAIL",
+  "first_substantive_defect": "PRODUCTION_PREDECESSOR_CURRENT_HEAD_POINTER_UNOBTAINABLE",
+  "later_gates": "NOT_REACHED / NON_VOTING",
+  "release_attestation": "NOT ISSUED",
+  "attestation_signature_requests": 0,
+  "promotion_signature_requests": 0,
+  "production_transitions": 0,
+  "canonical_mutation": 0,
+  "force_push": "NO",
+  "required_recovery_boundary": "WORLD-EVR-V1-PRODUCTION-GOVERNANCE-INTEGRATED-SUCCESSOR-PRODUCTION-CURRENT-HEAD-POINTER-CAS-FORMATION-01"
+}

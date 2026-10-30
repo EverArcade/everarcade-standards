@@ -1,0 +1,12 @@
+{
+  "nodes": ["sequence34_predecessor", "sequence35_target", "sequence35_subject", "implementation", "r20", "replay_protection_contract", "formation_issuance_delegation_nonce", "formation_issuance_delegation", "executor_transaction_delegation_nonce", "executor_transaction_delegation", "executor_store_delegation_nonce", "executor_store_delegation", "candidate_store_state_schema", "candidate_store_current_root_schema", "candidate_store_state_currentness", "candidate_store_current_root", "schema_successor_policy", "legacy_migration_records", "governed_change_sets", "formation_authority_schema_successor", "candidate_store_transition_schema_successor"],
+  "critical_edges": [
+    ["replay_protection_contract", "formation_issuance_delegation_nonce"], ["formation_issuance_delegation_nonce", "formation_issuance_delegation"], ["formation_issuance_delegation", "formation_authority_schema_successor"],
+    ["replay_protection_contract", "executor_transaction_delegation_nonce"], ["executor_transaction_delegation_nonce", "executor_transaction_delegation"],
+    ["replay_protection_contract", "executor_store_delegation_nonce"], ["executor_store_delegation_nonce", "executor_store_delegation"], ["executor_store_delegation", "candidate_store_transition_schema_successor"]
+  ],
+  "graph": "DAG",
+  "cycles": 0,
+  "result_to_input_back_edges": 0,
+  "unresolved_edges": ["formation_issuance_delegation_nonce <- governed exact nonce acquisition", "executor_transaction_delegation_nonce <- governed exact nonce acquisition", "executor_store_delegation_nonce <- governed exact nonce acquisition"]
+}

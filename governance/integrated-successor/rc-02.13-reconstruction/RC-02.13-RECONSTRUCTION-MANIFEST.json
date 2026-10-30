@@ -1,0 +1,18 @@
+{
+  "artifact_names": [
+    "RC-02.13-RECONSTRUCTED-ACTIVATION-EVIDENCE.json",
+    "RC-02.13-RECONSTRUCTED-AUTHORITY-PROOF.json",
+    "RC-02.13-RECONSTRUCTED-COMMIT-TREE.json",
+    "RC-02.13-RECONSTRUCTED-CURRENTNESS-RECORD.json",
+    "RC-02.13-RECONSTRUCTED-PREDECESSOR-LINEAGE.json",
+    "RC-02.13-RECONSTRUCTED-RELEASE-IDENTITY.json",
+    "RC-02.13-RECONSTRUCTED-TAG-EVIDENCE.json",
+    "RC-02.13-RECONSTRUCTION-PROVENANCE.json"
+  ],
+  "classification": "RECONSTRUCTED_HISTORICAL_EVIDENCE",
+  "deciding_facts_proven": true,
+  "original_activation_record": false,
+  "release": "WORLD-EVR-V1-PRODUCTION-RC-02.13",
+  "retroactively_invented_deciding_facts": 0,
+  "schema": "everarcade.governance.reconstructed-production-release-currentness-evidence.v1"
+}

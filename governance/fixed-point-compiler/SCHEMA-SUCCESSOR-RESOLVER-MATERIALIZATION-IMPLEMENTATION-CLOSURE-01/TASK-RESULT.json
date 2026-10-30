@@ -1,0 +1,1 @@
+{"result":"FAIL","first_substantive_defect":"CURRENT_SCHEMA_SUCCESSOR_POLICY_LACKS_LEGACY_PREDECESSOR_MIGRATION_RULES","compiler_change":"shared fail-closed migration-input validation added","policy_changed":false,"materialization":"NOT_REACHED","sequence34_activation":"NOT PERFORMED"}

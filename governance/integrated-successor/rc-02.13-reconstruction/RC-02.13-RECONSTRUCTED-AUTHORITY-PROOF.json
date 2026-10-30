@@ -1,0 +1,9 @@
+{
+  "attestation_digest": "78d0047e8796718209f5d4a88df10e7223b5abb846c51bc720bc89b7c794c8ce",
+  "attestation_reference_object": "3160fc82208676e8770f0c7f89175b495ed44d7e",
+  "evidence_class": "RECONSTRUCTED_HISTORICAL_EVIDENCE",
+  "original_activation_record": false,
+  "publication_store_genesis_authority": "04b308726c5916ea2667d2fcaca222de948eaaa08ca7fbdedea9769dd027758b",
+  "signer_key": "a9de2ad01012e9a9aa323e594858707995e04995db35ddb89de05193acca5665",
+  "valid": true
+}

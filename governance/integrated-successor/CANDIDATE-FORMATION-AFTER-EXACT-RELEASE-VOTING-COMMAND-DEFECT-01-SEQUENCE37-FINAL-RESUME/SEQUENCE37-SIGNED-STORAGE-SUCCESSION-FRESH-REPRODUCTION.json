@@ -1,0 +1,1 @@
+{"command":"cargo test -p graph-authority --test storage_succession","fresh_extraction":"/tmp/sequence37-candidate-repro.<ephemeral>","fresh_reproduction":"PASS","legacy_unsigned_voting_references":0,"signed_storage_succession":"PASS","tests":"7 / 7 PASS","unsigned_storage_migration":"REJECT"}

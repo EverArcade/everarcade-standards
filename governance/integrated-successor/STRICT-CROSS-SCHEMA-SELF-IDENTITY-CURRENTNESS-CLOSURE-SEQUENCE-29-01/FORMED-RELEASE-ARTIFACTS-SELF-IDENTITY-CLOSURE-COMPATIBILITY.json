@@ -1,0 +1,10 @@
+{
+  "bind_downstream_schema_identity": false,
+  "formed_release_artifacts": "CANONICAL / UNCHANGED",
+  "phase": "PRE_ACTIVATION_SIGNATURE_GATE",
+  "reformation_required": "NO",
+  "result": "PASS",
+  "target_governance": "V2 / SEQUENCE 30",
+  "target_subject": "sha256:5965464c3420680d28ff99aa80678f6ba9689a48bbae00a95dd2ab4910c54c82",
+  "task": "WORLD-EVR-V1-PRODUCTION-GOVERNANCE-INTEGRATED-SUCCESSOR-STRICT-CROSS-SCHEMA-SELF-IDENTITY-CURRENTNESS-CLOSURE-SEQUENCE-29-01"
+}

@@ -1,0 +1,14 @@
+{
+  "governance": "V2 / SEQUENCE 34 / UNCHANGED",
+  "target_governance": "V2 / SEQUENCE 35 / NOT ACTIVATED",
+  "target_subject": "sha256:91aa37ba57ecb07f3e2ad6470088867478f987f13fce59a6b7a09fafc1bf5922 / UNCHANGED",
+  "signature_requests": 0,
+  "automatic_signing": false,
+  "successor_candidate": "NOT FORMED",
+  "candidate_2": "PRODUCTION_CURRENT / UNCHANGED",
+  "production_pointer": "UNCHANGED",
+  "release_attestation": "UNCHANGED",
+  "production_currentness_effect": "NONE",
+  "private_key_material_disclosed": false,
+  "force_push": false
+}

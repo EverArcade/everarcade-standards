@@ -1,0 +1,13 @@
+{
+  "ambient_authority": 0,
+  "canonical_production_mutation": 0,
+  "change": "qualification harness explicitly enables test-authority for exact optimized integration test",
+  "environment_escape_hatch": 0,
+  "force_push": "NO",
+  "path": "scripts/run_world_transition_verifier_v3_release_qualification.sh",
+  "production_current": "Candidate 2 / PRODUCTION_CURRENT / UNCHANGED",
+  "production_source_changes": 0,
+  "production_transitions_added": 0,
+  "result": "PASS",
+  "task": "WORLD-EVR-V1-PRODUCTION-QUALIFICATION-RELEASE-BUILD-INSTALLATION-AUTHORITY-TEST-COMPATIBILITY-CLOSURE-01"
+}

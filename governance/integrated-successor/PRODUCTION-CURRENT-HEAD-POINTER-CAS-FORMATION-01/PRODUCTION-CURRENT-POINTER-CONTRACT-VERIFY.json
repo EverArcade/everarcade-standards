@@ -1,0 +1,21 @@
+{
+  "task": "WORLD-EVR-V1-PRODUCTION-GOVERNANCE-INTEGRATED-SUCCESSOR-PRODUCTION-CURRENT-HEAD-POINTER-CAS-FORMATION-01",
+  "expected_path": "artifacts/GOVERNANCE-STATUS-HEAD-01A1/PRODUCTION-CURRENT-POINTER.json",
+  "existing_object_profile": "everarcade.governance.status-current.v1",
+  "existing_object_target_class": "GOVERNANCE_STATUS_HEAD",
+  "existing_object_target": "sha256:61cc974192b7f827e8165cbefb89e7966d4e861cdd6950a9fbb77782dbace2a8",
+  "required_object_target_class": "PRODUCTION_RELEASE_HEAD",
+  "required_object_target": "WORLD-EVR-V1-PRODUCTION-RC-02.13",
+  "cas_contract_locator": "artifacts/GOVERNANCE-STATUS-HEAD-01A1/PRODUCTION-CURRENT-POINTER.json plus canonical successor",
+  "canonical_successor_contract": "ABSENT",
+  "undefined_required_semantics": [
+    "production-release pointer schema and required fields",
+    "canonical serialization",
+    "production current-head digest rule",
+    "successor signer and authority requirements",
+    "production-head uniqueness and supersession representation"
+  ],
+  "undefined_required_semantics_count": 5,
+  "result": "FAIL",
+  "first_defect": "PRODUCTION_CURRENT_POINTER_CONTRACT_UNDEFINED"
+}

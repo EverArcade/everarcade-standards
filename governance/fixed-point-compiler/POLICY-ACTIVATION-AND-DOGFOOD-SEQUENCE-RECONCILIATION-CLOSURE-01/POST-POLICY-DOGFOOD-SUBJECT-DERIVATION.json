@@ -1,0 +1,1 @@
+{"target":"V2 / SEQUENCE 34","subject":"sha256:dbbf227f99152dbeae3daee3b82331125a8ee4da149b10aafdd4bf459bc5d358","derivation":"sha256(domain || 0x00 || RFC8785-JCS(governed subject inputs))","independent_agreement":"100%","sequence33_subject_reuse":"REJECT","implementation":"UNCHANGED","r20":"UNCHANGED"}

@@ -1,0 +1,1 @@
+{"mismatch":"REJECT","required_instance_fields":["candidate_store_transition_digest","candidate_post_store_root"],"validation":"exact canonical candidate-store state/root lineage and candidate identity"}

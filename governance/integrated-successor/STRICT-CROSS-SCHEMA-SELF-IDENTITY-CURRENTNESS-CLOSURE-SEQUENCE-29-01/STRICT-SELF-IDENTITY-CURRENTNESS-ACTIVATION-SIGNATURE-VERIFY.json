@@ -1,0 +1,15 @@
+{
+  "attestation": "NONE",
+  "authorized_effect": "SELF-IDENTITY/CURRENTNESS PROTOCOL ACTIVATION ONLY",
+  "frozen_bytes_unchanged": true,
+  "governance": "V2 / SEQUENCE 30",
+  "pointer_mutation": "NONE",
+  "preimage_sha256": "1bec4f4047401d6d0326b74fd8b74dd405e696bf1ad1b2bc7bd0ac32d4dab010",
+  "promotion": "NONE",
+  "result": "PASS",
+  "signature_sha256": "2a24c8288c12c06e35e012b2c81a783e3b6f58ed0c34861eba71414f2e33d5c2",
+  "signer": "everarcade-standards:governance-root-01 / FA08A3ED06F03EE8",
+  "subject": "sha256:5965464c3420680d28ff99aa80678f6ba9689a48bbae00a95dd2ab4910c54c82",
+  "task": "WORLD-EVR-V1-PRODUCTION-GOVERNANCE-INTEGRATED-SUCCESSOR-STRICT-CROSS-SCHEMA-SELF-IDENTITY-CURRENTNESS-CLOSURE-SEQUENCE-29-01",
+  "verification": "MINISIGN VALID"
+}

@@ -1,0 +1,13 @@
+{
+  "canonical_production_mutation": 0,
+  "force_push": "NO",
+  "production_authority_expansion": 0,
+  "production_build_features": [],
+  "production_constructor": "rejecting stub",
+  "production_current": "Candidate 2 / PRODUCTION_CURRENT / UNCHANGED",
+  "production_transitions_added": 0,
+  "release_surface_with_feature": "PASS / current governed profile unavailable",
+  "release_surface_without_feature": "PASS",
+  "successful_shipped_test_authority_entrypoints": 0,
+  "task": "WORLD-EVR-V1-PRODUCTION-QUALIFICATION-RELEASE-BUILD-INSTALLATION-AUTHORITY-TEST-COMPATIBILITY-CLOSURE-01"
+}

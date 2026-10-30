@@ -1,0 +1,13 @@
+{
+  "contract_id": "everarcade.canonical-release-manifest-digest.v1",
+  "serialization": "RFC 8785 JCS UTF-8 with no trailing newline",
+  "domain": "everarcade:release:manifest:v1",
+  "digest": "SHA-256(domain UTF-8 + NUL + JCS(manifest excluding manifest_sha256))",
+  "rendered_file": "pretty JSON plus LF is transport; digest is over JCS semantic object",
+  "status": "CANONICAL_TARGET",
+  "governance": {
+    "version": "V2",
+    "sequence": 26,
+    "subject": "sha256:9024a184010d7bf8cbea9dbd32690d1e706d282cfad1cd3983b90a0f114d4ce3"
+  }
+}

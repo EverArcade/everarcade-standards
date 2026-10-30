@@ -1,0 +1,1 @@
+{"result":"ALL REJECT","variants":["wrong length","all-zero/unproven source","duplicate roles","predecessor reuse","late generation","post-freeze substitution","wrong domain","historical Sequence-34 target","target subject mismatch","weak source","user-chosen bytes claimed as CSPRNG","missing acquisition record","missing provenance","verifier RNG regeneration"]}

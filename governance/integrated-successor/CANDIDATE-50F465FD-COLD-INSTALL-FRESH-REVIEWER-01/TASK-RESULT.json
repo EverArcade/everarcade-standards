@@ -1,0 +1,16 @@
+{
+  "candidate": "world.evr-candidate:sha256:50f465fd4c089e83788c3047a8c44ac9fccb14f02b7baba14df8d1193c1a3831",
+  "canonical_mutations": 0,
+  "classification": "PACKAGING/PUBLICATION_BOUND",
+  "cold_acquisition": "FAIL",
+  "cold_build": "NOT REACHED",
+  "failure_evidence_seal": "sha256:8d23da33fe4eca260928ce61b1af05f2f4d7275c76d8c977aba4f7a1fd22d11e",
+  "first_substantive_defect": "CURRENT_PRODUCTION_RELEASE_IMPLEMENTATION_AND_SEALED_EVIDENCE_NOT_INDEPENDENTLY_RETRIEVABLE",
+  "force_push": "NO",
+  "inherited_verdict": "NO",
+  "launch": "NOT REACHED",
+  "production_currentness_transitions_added": 0,
+  "result": "FAIL",
+  "signature_requests": 0,
+  "task": "WORLD-EVR-V1-PRODUCTION-RELEASE-COLD-INSTALL-FRESH-REVIEWER-INDEPENDENT-REPRODUCTION-AND-LAUNCH-PROOF-01"
+}

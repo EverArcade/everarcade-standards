@@ -1,0 +1,1 @@
+{"late_digest_cycle_failure_possible":"NO","reject":["any digest cycle","synthetic projection digest","downstream digest required upstream","incomplete placeholder-free derivation","independent rederivation mismatch"],"synthetic_digest_projection_acceptance":"REJECT"}

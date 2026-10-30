@@ -1,0 +1,31 @@
+{
+  "blocker_count": 4,
+  "blockers": [
+    {
+      "evidence": "c70e02f0b30438414cbefc62dd15083006072a54 absent locally and remotely",
+      "id": "FROZEN_RELEASE_TAG_OBJECT_NOT_OBTAINABLE",
+      "impact": "exact authenticated tag cannot be published without reconstruction or substitution"
+    },
+    {
+      "evidence": "b20a2446 is absent from https://github.com/lj26ft/everarcade-standards.git",
+      "id": "DECLARED_CANONICAL_SOURCE_DOES_NOT_CONTAIN_IMPLEMENTATION_COMMIT",
+      "impact": "frozen attestation canonical_origin cannot independently supply source"
+    },
+    {
+      "evidence": "b20a2446 is absent from https://github.com/lj26ft/everarcade-graph-runtime.git",
+      "id": "AVAILABLE_RUNTIME_REMOTE_DOES_NOT_CONTAIN_IMPLEMENTATION_COMMIT",
+      "impact": "no already-current external implementation source"
+    },
+    {
+      "evidence": "bd3115e is absent from declared standards remote",
+      "id": "SEALED_EVIDENCE_COMMIT_NOT_PUBLISHED",
+      "impact": "final evidence is not independently retrievable"
+    }
+  ],
+  "candidate": "world.evr-candidate:sha256:50f465fd4c089e83788c3047a8c44ac9fccb14f02b7baba14df8d1193c1a3831",
+  "classification": "PACKAGING / PUBLICATION CONTRACT BOUND",
+  "external_publication_writes": 0,
+  "first_substantive_defect": "FROZEN_RELEASE_TAG_OBJECT_UNAVAILABLE_AND_CANONICAL_SOURCE_BINDING_UNRESOLVED",
+  "partial_publication": 0,
+  "task": "WORLD-EVR-V1-PRODUCTION-RELEASE-CANDIDATE-50F465FD-CANONICAL-SOURCE-TAG-AND-SEALED-EVIDENCE-PUBLICATION-CLOSURE-01"
+}

@@ -1,0 +1,180 @@
+{
+  "final_schema": {
+    "$id": "everarcade.governance.integrated-successor-production-currentness-transition.v1.6",
+    "$schema": "https://json-schema.org/draft/2020-12/schema",
+    "additionalProperties": false,
+    "predecessor_schema": {
+      "digest": "sha256:955f25fa5e05b23f43e686e14fcccca267f7ce029a2fda433458af11e35eda65",
+      "id": "everarcade.governance.integrated-successor-production-currentness-transition.v1.4"
+    },
+    "properties": {
+      "atomic_result": {
+        "const": "PROMOTE_CANDIDATE_AND_SUPERSEDE_PREDECESSOR"
+      },
+      "candidate_governance_sequence": {
+        "const": 23
+      },
+      "candidate_governance_version": {
+        "const": "V2"
+      },
+      "candidate_id": {
+        "pattern": "^world\\.evr-candidate:sha256:[0-9a-f]{64}$"
+      },
+      "candidate_post_store_root": {
+        "pattern": "^sha256:[0-9a-f]{64}$"
+      },
+      "candidate_record_digest": {
+        "pattern": "^sha256:[0-9a-f]{64}$"
+      },
+      "candidate_store_transition_digest": {
+        "pattern": "^sha256:[0-9a-f]{64}$"
+      },
+      "candidate_subject_digest": {
+        "const": "sha256:dfc3b9c6c051a6ed6648a2f822143955ae7e773483a827304709370829fe6c88"
+      },
+      "contract_governance_sequence": {
+        "const": 30
+      },
+      "contract_governance_version": {
+        "const": "V2"
+      },
+      "contract_subject_digest": {
+        "const": "sha256:5965464c3420680d28ff99aa80678f6ba9689a48bbae00a95dd2ab4910c54c82"
+      },
+      "expected_production_head_digest": {
+        "pattern": "^sha256:[0-9a-f]{64}$"
+      },
+      "expected_production_head_identity": {
+        "const": "WORLD-EVR-V1-PRODUCTION-RC-02.13"
+      },
+      "expected_production_pointer_digest": {
+        "pattern": "^sha256:[0-9a-f]{64}$"
+      },
+      "formation_transaction_digest": {
+        "pattern": "^sha256:[0-9a-f]{64}$"
+      },
+      "implementation_commit": {
+        "pattern": "^[0-9a-f]{40}$"
+      },
+      "implementation_tree": {
+        "pattern": "^[0-9a-f]{40}$"
+      },
+      "nonce": {
+        "pattern": "^[0-9a-f]{64}$"
+      },
+      "predecessor_production_identity": {
+        "const": "WORLD-EVR-V1-PRODUCTION-RC-02.13"
+      },
+      "production_current_pointer_schema_digest": {
+        "const": "sha256:3adfc360cd0d87ad4483b34071481b08fc0f39d5164d3cd34351319565b6a09c"
+      },
+      "production_current_pointer_schema_id": {
+        "const": "everarcade.governance.production-release-current-pointer.v1"
+      },
+      "promotion_authority_actor": {
+        "const": "EVL-LABS-AUTHORITY-01"
+      },
+      "promotion_authority_key": {
+        "const": "3BCA5F011596A147"
+      },
+      "promotion_authority_scope_id": {
+        "const": "INTEGRATED_SUCCESSOR_PRODUCTION_CURRENTNESS_TRANSITION"
+      },
+      "promotion_authority_scope_version": {
+        "const": 1
+      },
+      "qualification_evidence_seal": {
+        "pattern": "^[0-9a-f]{64}$"
+      },
+      "r20_evidence_seal": {
+        "pattern": "^[0-9a-f]{64}$"
+      },
+      "release_attestation_digest": {
+        "pattern": "^sha256:[0-9a-f]{64}$"
+      },
+      "release_attestation_schema_digest": {
+        "const": "sha256:22ed9e98d1a9957366873841a6e0a9e3c39b899e7ec49644033481308079f494"
+      },
+      "release_attestation_schema_id": {
+        "const": "everarcade.production-release-object-attestation.v3.5"
+      },
+      "signature": {
+        "type": "string"
+      },
+      "transition_digest": {
+        "pattern": "^sha256:[0-9a-f]{64}$"
+      },
+      "transition_schema_digest": {
+        "pattern": "^sha256:[0-9a-f]{64}$"
+      },
+      "transition_schema_id": {
+        "const": "everarcade.governance.integrated-successor-production-currentness-transition.v1.6"
+      },
+      "transition_schema_version": {
+        "const": "1.6"
+      },
+      "transition_type": {
+        "const": "INTEGRATED_SUCCESSOR_PRODUCTION_CURRENTNESS_TRANSITION"
+      },
+      "transition_version": {
+        "const": 1
+      }
+    },
+    "required": [
+      "transition_type",
+      "transition_version",
+      "candidate_id",
+      "candidate_record_digest",
+      "formation_transaction_digest",
+      "candidate_store_transition_digest",
+      "candidate_post_store_root",
+      "qualification_evidence_seal",
+      "implementation_commit",
+      "implementation_tree",
+      "r20_evidence_seal",
+      "candidate_governance_version",
+      "candidate_governance_sequence",
+      "candidate_subject_digest",
+      "predecessor_production_identity",
+      "contract_governance_version",
+      "contract_governance_sequence",
+      "contract_subject_digest",
+      "release_attestation_digest",
+      "expected_production_head_identity",
+      "expected_production_head_digest",
+      "promotion_authority_actor",
+      "promotion_authority_key",
+      "promotion_authority_scope_id",
+      "promotion_authority_scope_version",
+      "nonce",
+      "atomic_result",
+      "transition_digest",
+      "signature",
+      "release_attestation_schema_id",
+      "release_attestation_schema_digest",
+      "production_current_pointer_schema_id",
+      "production_current_pointer_schema_digest",
+      "expected_production_pointer_digest",
+      "transition_schema_id",
+      "transition_schema_version",
+      "transition_schema_digest"
+    ],
+    "self_identity_contract": {
+      "circular_dependencies": 0,
+      "model": "TWO_LEVEL_EXTERNAL_REGISTRY",
+      "schema_bytes_exclude_own_digest": true,
+      "verification": "ID/version constants plus digest equality to atomically activated registry"
+    },
+    "type": "object"
+  },
+  "legacy_deciding_binding_loss": 0,
+  "phase": "PRE_ACTIVATION_SIGNATURE_GATE",
+  "result": "PASS",
+  "self_digest": "PASS VIA TWO-LEVEL REGISTRY",
+  "self_id": "PASS",
+  "self_version": "PASS",
+  "target_governance": "V2 / SEQUENCE 30",
+  "target_subject": "sha256:5965464c3420680d28ff99aa80678f6ba9689a48bbae00a95dd2ab4910c54c82",
+  "task": "WORLD-EVR-V1-PRODUCTION-GOVERNANCE-INTEGRATED-SUCCESSOR-STRICT-CROSS-SCHEMA-SELF-IDENTITY-CURRENTNESS-CLOSURE-SEQUENCE-29-01",
+  "unknown_fields": "REJECT"
+}

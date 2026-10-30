@@ -1,0 +1,22 @@
+{
+  "atomic_package": "binds both signed objects and signatures",
+  "phase": "PRE_ACTIVATION_SIGNATURE_GATE",
+  "pointer_commits": "transition core digest and predecessor CAS",
+  "pointer_preimage": "pointer domain || NUL || canonical unsigned successor pointer",
+  "pointer_signature_first": true,
+  "promotion_commits": "signed pointer digest/current-head digest and pointer signature SHA-256",
+  "promotion_preimage": "promotion domain || NUL || envelope digest || NUL || canonical envelope excluding signature",
+  "result": "PASS",
+  "signature_order_ambiguity": 0,
+  "signature_substitution": "REJECT",
+  "single_signature_completion": "INVALID",
+  "target_governance": "V2 / SEQUENCE 31",
+  "target_subject": "sha256:98a9024d7368acb11ede078e0cc38b83d62813134980c88be2e43f0397466e80",
+  "task": "WORLD-EVR-V1-PRODUCTION-GOVERNANCE-INTEGRATED-SUCCESSOR-ATOMIC-PRODUCTION-CURRENTNESS-TRANSITION-SUCCESSOR-POINTER-BINDING-AND-DUAL-SIGNATURE-CHOREOGRAPHY-COMPLETENESS-CLOSURE-01",
+  "verify_before_mutation": [
+    "pointer signature",
+    "promotion signature",
+    "cross-bindings",
+    "predecessor CAS"
+  ]
+}

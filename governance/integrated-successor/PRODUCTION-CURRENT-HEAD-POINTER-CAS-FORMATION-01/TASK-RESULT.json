@@ -1,0 +1,24 @@
+{
+  "candidate_2": "QUALIFIED / NOT_PRODUCTION_CURRENT / UNCHANGED",
+  "completed_before_defect": {
+    "cas_derivation": "PASS / 100%",
+    "hostile_pointer_matrix": "ALL REJECT",
+    "pointer": "FORMED / CANONICAL / CURRENT",
+    "pointer_digest": "sha256:156b4d1d197f7612ac374c95d01323f19fcdf2d08dc246663d0507464fa8ecd2",
+    "production_predecessor_current_head_digest": "sha256:eb2a6aa3fd622a4260560245be707e93799ced4eb5c2699823225a493d82334a",
+    "restart_idempotency": "PASS",
+    "signature": "VALID",
+    "unique_head": "PASS / COMPETING HEADS 0"
+  },
+  "failed_gate": "CANDIDATE 2 RELEASE-ATTESTATION ISSUANCE READINESS",
+  "first_defect": "RELEASE_ATTESTATION_SCHEMA_V3_4_SELF_ID_LITERAL_STALE_V3_3",
+  "force_push": "NO",
+  "governance": "V2 / SEQUENCE 29",
+  "later_gates": "NOT_REACHED / NON_VOTING",
+  "production_current": "WORLD-EVR-V1-PRODUCTION-RC-02.13 / UNCHANGED",
+  "production_transitions": 0,
+  "release_attestation": "NOT ISSUED",
+  "result": "FAIL",
+  "subject": "sha256:82fdd0d23ca3788f04fb6d5c19c9a2e86b0323cfdccd759ad82f91589b3330e8",
+  "task": "WORLD-EVR-V1-PRODUCTION-GOVERNANCE-INTEGRATED-SUCCESSOR-PRODUCTION-CURRENT-HEAD-POINTER-CAS-FORMATION-01 — FINAL RESUME AFTER PRODUCTION-CURRENT POINTER CONTRACT COMPLETENESS CLOSURE"
+}

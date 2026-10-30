@@ -1,0 +1,18 @@
+{
+  "contract": "everarcade.governance.integrated-successor-production-currentness-atomic-effects.v1",
+  "precondition": "exact predecessor CAS and all verification PASS",
+  "effects": [
+    "RC-02.13 lifecycle CURRENT→SUPERSEDED",
+    "candidate lifecycle QUALIFIED_NOT_CURRENT→PRODUCTION_CURRENT",
+    "unique production head pointer replacement",
+    "append immutable transition/attestation references"
+  ],
+  "all_or_none": true,
+  "dual_current_state": "FORBIDDEN",
+  "candidate_history": "PRESERVED",
+  "qualification": "IMMUTABLE",
+  "crash_before_commit": "NO EFFECT / SAFE RETRY",
+  "crash_during_commit": "RECOVER JOURNAL OR FAIL CLOSED",
+  "crash_after_commit": "EXACT RETRY IDEMPOTENT",
+  "rollback": "new governed signed transition; never silent pointer rewind"
+}

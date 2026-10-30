@@ -1,0 +1,1 @@
+{"status":"CANONICAL_CANDIDATE_ADMITTED_FOR_ACTIVATION","type":"GOVERNANCE_VERIFICATION_KEY_CONTROL_PROOF","required_binding":["actor_id","key_id","public_key_fingerprint","registry_purpose","governance_version","governance_sequence","unique_challenge"],"replayable_unbound_proof":false,"proof_can_grant_authority":false,"private_key_fields_prohibited":true}

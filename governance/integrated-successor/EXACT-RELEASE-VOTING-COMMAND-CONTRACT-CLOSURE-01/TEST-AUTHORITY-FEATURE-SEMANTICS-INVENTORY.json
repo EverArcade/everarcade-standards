@@ -1,0 +1,13 @@
+{
+  "cargo_feature": "test-authority",
+  "effects": [
+    "graph-runtime forwards feature to graph-authority",
+    "authenticate_isolated_test_installation returns an IsolatedTest context instead of the release rejecting stub",
+    "other historical/test-only surfaces are feature-gated"
+  ],
+  "externally_selectable_in_release_build": true,
+  "feature_unification_possible": true,
+  "normal_shipped_build_enabled": false,
+  "runtime_semantics_changed": true,
+  "unclassified_feature_effects": 0
+}

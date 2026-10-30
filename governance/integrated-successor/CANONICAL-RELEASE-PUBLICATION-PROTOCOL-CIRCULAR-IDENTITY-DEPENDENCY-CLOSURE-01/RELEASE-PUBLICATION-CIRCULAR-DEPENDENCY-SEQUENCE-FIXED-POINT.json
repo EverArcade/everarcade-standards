@@ -1,0 +1,42 @@
+{
+  "task": "WORLD-EVR-V1-PRODUCTION-GOVERNANCE-INTEGRATED-SUCCESSOR-CANONICAL-RELEASE-PUBLICATION-PROTOCOL-CIRCULAR-IDENTITY-DEPENDENCY-CLOSURE-01",
+  "governance": "V2 / SEQUENCE 27",
+  "subject": "sha256:5c481a4ef13f9e4aa74283050589f474baaab15b941616899c1ece0ba0541403",
+  "candidate": "world.evr-candidate:sha256:8d30c85f0021725f54a604214b3abbebf0ec2adddb52f1b03177de0183b11631",
+  "preservation": {
+    "candidate": "QUALIFIED / NOT_PRODUCTION_CURRENT / UNCHANGED",
+    "release_artifacts": "NOT FORMED",
+    "release_attestation": "NOT ISSUED",
+    "production_current": "WORLD-EVR-V1-PRODUCTION-RC-02.13",
+    "production_transitions": 0,
+    "force_push": "NO"
+  },
+  "current": {
+    "governance": "V2 / SEQUENCE 26",
+    "subject": "sha256:9024a184010d7bf8cbea9dbd32690d1e706d282cfad1cd3983b90a0f114d4ce3"
+  },
+  "target": {
+    "governance": "V2 / SEQUENCE 27",
+    "subject": "sha256:5c481a4ef13f9e4aa74283050589f474baaab15b941616899c1ece0ba0541403"
+  },
+  "subject_derivation": {
+    "domain": "everarcade:governance:integrated-successor-subject:v1",
+    "implementation_commit": "a8c7317da814fc417b0f2abd323cbf31dcd824e2",
+    "implementation_tree": "d5d210c17a11f758dabafa551739f7a2dc896952",
+    "qualification_r20_seal": "962eee5391e57ba6f227fe84ca7c8505059643d99183fd24585d9c9dfcc00f04",
+    "formation_policy_version": 1,
+    "authority_scope_version": 2
+  },
+  "refresh": [
+    "release manifest schema",
+    "publication tuple contract",
+    "publication manifest contract",
+    "release-attestation schema/currentness",
+    "promotion schema/currentness",
+    "eligibility bindings"
+  ],
+  "release_signer_authority": "EVL-LABS-AUTHORITY-01 / 3BCA5F011596A147 / SUBJECT-STABLE",
+  "self_invalidation": 0,
+  "follow_on_currentness_repair": "NO",
+  "fixed_point": "PASS"
+}

@@ -1,0 +1,14 @@
+{
+  "governance": "V2 / SEQUENCE 31",
+  "graph": "DAG / CYCLES 0",
+  "independent_agreement": "100%",
+  "phase": "PROMOTION_SIGNATURE_GATE",
+  "pointer_signature_sha256": "7a4b5372e295dc0c1c2e8048eadec66979e2184894887f71f4787601e92d8fc0",
+  "promotion_envelope_digest": "sha256:a2e2d8c49f0c08c9b6a8adf13dd145c158589c32860c9a11af691360f3e37055",
+  "reciprocal_binding": "PASS",
+  "subject": "sha256:98a9024d7368acb11ede078e0cc38b83d62813134980c88be2e43f0397466e80",
+  "successor_current_head_digest": "sha256:9bfb999b1fc743f13e3c4972b1f8393f9b208a65b954582ad97e60dd25e6e3fc",
+  "successor_pointer_digest": "sha256:7d2be3c435001a606d751c3b990560b929d341d9ced47504f29b97e712aed070",
+  "task": "WORLD-EVR-V1-PRODUCTION-GOVERNANCE-INTEGRATED-SUCCESSOR-CANDIDATE-PRODUCTION-CURRENTNESS-TRANSITION-01",
+  "transition_core_digest": "sha256:0bb53290a4ad7aea3eacb78727319a406abb5e63a919db880b468fee78e31051"
+}

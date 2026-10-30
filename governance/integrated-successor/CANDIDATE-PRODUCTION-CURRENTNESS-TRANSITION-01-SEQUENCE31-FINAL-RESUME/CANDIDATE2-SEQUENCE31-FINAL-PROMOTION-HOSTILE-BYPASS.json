@@ -1,0 +1,22 @@
+{
+  "all_hostiles": "REJECT",
+  "bypasses": 0,
+  "governance": "V2 / SEQUENCE 31",
+  "mutation": 0,
+  "phase": "POINTER_SIGNATURE_GATE",
+  "subject": "sha256:98a9024d7368acb11ede078e0cc38b83d62813134980c88be2e43f0397466e80",
+  "task": "WORLD-EVR-V1-PRODUCTION-GOVERNANCE-INTEGRATED-SUCCESSOR-CANDIDATE-PRODUCTION-CURRENTNESS-TRANSITION-01",
+  "vectors": [
+    "Candidate 1",
+    "stale qualification/attestation",
+    "wrong release or predecessor CAS",
+    "competing head",
+    "wrong pointer/head digest",
+    "cross-domain signature reuse",
+    "wrong signer",
+    "missing signature",
+    "pointer-only/transition-only mutation",
+    "dual-current/partial supersession",
+    "direct current-locator bypass"
+  ]
+}

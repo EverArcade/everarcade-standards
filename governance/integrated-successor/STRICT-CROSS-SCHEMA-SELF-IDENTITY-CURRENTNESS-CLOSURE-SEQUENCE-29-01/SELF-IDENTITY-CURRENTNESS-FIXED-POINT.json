@@ -1,0 +1,49 @@
+{
+  "current": {
+    "governance": "V2 / SEQUENCE 29",
+    "subject": "sha256:82fdd0d23ca3788f04fb6d5c19c9a2e86b0323cfdccd759ad82f91589b3330e8"
+  },
+  "fixed_point": "PASS",
+  "follow_on_cross_schema_repair": "NO",
+  "follow_on_self_identity_repair": "NO",
+  "phase": "PRE_ACTIVATION_SIGNATURE_GATE",
+  "registry": {
+    "current_head_digest": "sha256:eb2a6aa3fd622a4260560245be707e93799ced4eb5c2699823225a493d82334a",
+    "governance": "V2 / SEQUENCE 30",
+    "pointer_digest": "sha256:156b4d1d197f7612ac374c95d01323f19fcdf2d08dc246663d0507464fa8ecd2",
+    "pointer_schema": {
+      "digest": "sha256:3adfc360cd0d87ad4483b34071481b08fc0f39d5164d3cd34351319565b6a09c",
+      "id": "everarcade.governance.production-release-current-pointer.v1"
+    },
+    "promotion_schema": {
+      "digest": "sha256:8d311430f234282ab5bf9ed877ebbc00cdcb6df162cfa568c4e99d78b588e457",
+      "id": "everarcade.governance.integrated-successor-production-currentness-transition.v1.6",
+      "version": "1.6"
+    },
+    "release_attestation_schema": {
+      "digest": "sha256:22ed9e98d1a9957366873841a6e0a9e3c39b899e7ec49644033481308079f494",
+      "id": "everarcade.production-release-object-attestation.v3.5",
+      "version": "3.5"
+    },
+    "schema": "everarcade.governance.strict-schema-self-identity-current.v1",
+    "status": "PROPOSED_ATOMIC_CURRENT",
+    "subject": "sha256:5965464c3420680d28ff99aa80678f6ba9689a48bbae00a95dd2ab4910c54c82"
+  },
+  "self_invalidation": 0,
+  "subject_derivation": {
+    "domain": "everarcade.governance-subject.v2",
+    "preimage": {
+      "activation": "STRICT_SCHEMA_SELF_IDENTITY_CURRENTNESS_V1",
+      "predecessor_governance": "V2 / SEQUENCE 29",
+      "predecessor_subject": "sha256:82fdd0d23ca3788f04fb6d5c19c9a2e86b0323cfdccd759ad82f91589b3330e8",
+      "target_governance": "V2 / SEQUENCE 30"
+    }
+  },
+  "target": {
+    "governance": "V2 / SEQUENCE 30",
+    "subject": "sha256:5965464c3420680d28ff99aa80678f6ba9689a48bbae00a95dd2ab4910c54c82"
+  },
+  "target_governance": "V2 / SEQUENCE 30",
+  "target_subject": "sha256:5965464c3420680d28ff99aa80678f6ba9689a48bbae00a95dd2ab4910c54c82",
+  "task": "WORLD-EVR-V1-PRODUCTION-GOVERNANCE-INTEGRATED-SUCCESSOR-STRICT-CROSS-SCHEMA-SELF-IDENTITY-CURRENTNESS-CLOSURE-SEQUENCE-29-01"
+}

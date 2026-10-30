@@ -1,0 +1,1 @@
+{"cycles":0,"frozen_input_nodes":["FORMATION_ISSUANCE_DELEGATION_NONCE","EXECUTOR_TRANSACTION_SIGNING_DELEGATION_NONCE","EXECUTOR_STORE_TRANSITION_DELEGATION_NONCE"],"graph":"DAG","result_to_input_back_edges":0,"unresolved_edges_total":0,"unresolved_nonce_edges":0}

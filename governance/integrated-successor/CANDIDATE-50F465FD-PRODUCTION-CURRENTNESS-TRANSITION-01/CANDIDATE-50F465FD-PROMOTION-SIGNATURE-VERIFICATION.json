@@ -1,0 +1,12 @@
+{
+  "cross_domain_substitution": "REJECT",
+  "domain_separation": "PASS",
+  "frozen_byte_drift": 0,
+  "governance": "V2 / SEQUENCE 40",
+  "pointer_signature": "MINISIGN VALID",
+  "promotion_contract": "V2 / SEQUENCE 31",
+  "promotion_signature": "MINISIGN VALID",
+  "result": "PASS",
+  "subject": "sha256:98a9024d7368acb11ede078e0cc38b83d62813134980c88be2e43f0397466e80",
+  "task": "WORLD-EVR-V1-PRODUCTION-GOVERNANCE-INTEGRATED-SUCCESSOR-CANDIDATE-50F465FD-PRODUCTION-CURRENTNESS-TRANSITION-01"
+}

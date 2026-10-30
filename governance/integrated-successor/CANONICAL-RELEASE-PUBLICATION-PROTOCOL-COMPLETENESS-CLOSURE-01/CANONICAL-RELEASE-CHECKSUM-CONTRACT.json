@@ -1,0 +1,20 @@
+{
+  "contract_id": "everarcade.canonical-release-checksums.v1",
+  "algorithm": "SHA-256",
+  "line_format": "<64 lowercase hex><two spaces><normalized relative path>\\n",
+  "ordering": "unsigned bytewise UTF-8 normalized path order",
+  "included": "all payload artifacts declared in release manifest artifact_set",
+  "excluded": [
+    "checksum manifest itself",
+    "publication manifest"
+  ],
+  "self_reference": "excluded explicitly",
+  "publication_manifest": "content addressed separately by its own checksum contract",
+  "path_rules": "relative NFC UTF-8; no newline, backslash, absolute, dot, dot-dot",
+  "status": "CANONICAL_TARGET",
+  "governance": {
+    "version": "V2",
+    "sequence": 26,
+    "subject": "sha256:9024a184010d7bf8cbea9dbd32690d1e706d282cfad1cd3983b90a0f114d4ce3"
+  }
+}

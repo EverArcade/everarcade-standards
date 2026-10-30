@@ -1,0 +1,16 @@
+{
+  "task": "WORLD-EVR-V1-PRODUCTION-GOVERNANCE-INTEGRATED-SUCCESSOR-CANDIDATE-RELEASE-ATTESTATION-ISSUANCE-01 — FINAL RESUME AFTER STRICT CROSS-SCHEMA PROMOTION-ID CURRENTNESS CLOSURE",
+  "result": "FAIL",
+  "first_substantive_defect": "PRODUCTION_PREDECESSOR_CURRENT_HEAD_POINTER_UNOBTAINABLE",
+  "governance": "V2 / SEQUENCE 28 / CURRENT",
+  "subject": "sha256:4919370fe358bd6761e866a8ee46f9af2e64e7a9e0de42a2fde08c7467ea90f4 / CURRENT",
+  "release_attestation_schema": "everarcade.production-release-object-attestation.v3.3 / sha256:eb1a971e1aaa9ef543a3c7e4cdc6919fbc0645f88dd65f77a006d2c6a63b5921 / CURRENT",
+  "promotion_schema": "everarcade.governance.integrated-successor-production-currentness-transition.v1.4 / sha256:2e3c830d75fd5bd8956c71f8503a52f35104c1d6a3ff1ec254cfc4ef5b9c0d3c / CURRENT",
+  "stale_deciding_cross_schema_references": 0,
+  "candidate": "world.evr-candidate:sha256:8d30c85f0021725f54a604214b3abbebf0ec2adddb52f1b03177de0183b11631 / QUALIFIED / NOT_PRODUCTION_CURRENT / UNCHANGED",
+  "release_artifacts": "CANONICAL / ADDRESSABLE / UNCHANGED",
+  "production_identity_claim": "WORLD-EVR-V1-PRODUCTION-RC-02.13",
+  "predecessor_cas": "FAIL / CANONICAL CURRENT-HEAD POINTER UNOBTAINABLE",
+  "release_attestation": "NOT ISSUED",
+  "production_transitions": 0
+}

@@ -1,0 +1,30 @@
+{
+  "contract_id": "everarcade.canonical-release-build-context.v1",
+  "classification": "DECIDING",
+  "fields": [
+    "release_commit",
+    "release_tree",
+    "package_contract_digest",
+    "dependency_lock_digests",
+    "toolchain_profile",
+    "feature_flags",
+    "target_triple",
+    "build_profile"
+  ],
+  "package_context": {
+    "dependency_lock_digests": [],
+    "toolchain_profile": "POSIX_PAX_GNU_TAR_1_34_V1",
+    "feature_flags": [],
+    "target_triple": "source-archive",
+    "build_profile": "canonical-release-source"
+  },
+  "serialization": "JCS UTF-8",
+  "identity": "world.evr-build-context:sha256:<SHA-256(domain + NUL + JCS(context))>",
+  "domain": "everarcade:release:build-context:v1",
+  "status": "CANONICAL_TARGET",
+  "governance": {
+    "version": "V2",
+    "sequence": 26,
+    "subject": "sha256:9024a184010d7bf8cbea9dbd32690d1e706d282cfad1cd3983b90a0f114d4ce3"
+  }
+}

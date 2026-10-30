@@ -1,0 +1,14 @@
+{
+  "authority": "CURRENT",
+  "candidate_release_attestation": "UNCHANGED",
+  "frozen_bytes_unchanged": true,
+  "governance": "V2 / SEQUENCE 31",
+  "phase": "PROMOTION_SIGNATURE_GATE",
+  "pointer_digest": "sha256:7d2be3c435001a606d751c3b990560b929d341d9ced47504f29b97e712aed070",
+  "predecessor_cas": "UNCHANGED",
+  "result": "PASS",
+  "signature": "MINISIGN VALID",
+  "signer": "EVL-LABS-AUTHORITY-01 / 3BCA5F011596A147",
+  "subject": "sha256:98a9024d7368acb11ede078e0cc38b83d62813134980c88be2e43f0397466e80",
+  "task": "WORLD-EVR-V1-PRODUCTION-GOVERNANCE-INTEGRATED-SUCCESSOR-CANDIDATE-PRODUCTION-CURRENTNESS-TRANSITION-01"
+}

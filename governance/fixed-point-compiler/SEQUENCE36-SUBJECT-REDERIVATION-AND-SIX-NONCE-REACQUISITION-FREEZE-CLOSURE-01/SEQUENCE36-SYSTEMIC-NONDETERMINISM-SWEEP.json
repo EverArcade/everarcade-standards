@@ -1,0 +1,1 @@
+{"ambient_deciding_nondeterminism":0,"classes":{"deciding_timestamps_clocks":0,"ephemeral_random_identifiers":0,"host_entropy_outside_acquisition":0,"nonces":"6 / FROZEN","random_ordering":0,"salts":0,"uuid_random_ids":0},"residual_randomness_blockers":0,"result":"PASS","unclassified_deciding_nondeterminism":0,"unfrozen_deciding_randomness":0}

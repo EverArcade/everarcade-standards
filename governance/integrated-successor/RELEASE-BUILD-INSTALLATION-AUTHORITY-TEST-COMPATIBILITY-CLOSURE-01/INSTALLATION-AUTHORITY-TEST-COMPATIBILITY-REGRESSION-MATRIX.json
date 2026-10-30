@@ -1,0 +1,16 @@
+{
+  "canonical_production_mutation": 0,
+  "fixture_escape": "REJECT",
+  "force_push": "NO",
+  "normal_profile_voting_test": "PASS",
+  "production_current": "Candidate 2 / PRODUCTION_CURRENT / UNCHANGED",
+  "production_default_fixture_install": "REJECT",
+  "production_transitions_added": 0,
+  "raw_caller_substitution": "REJECT",
+  "release_profile_voting_test": "PASS",
+  "repeated_execution": "PASS",
+  "result": "PASS",
+  "targeted_log_sha256": "f84b060005191d415fb00f4b1817b52c962a18b6e69e9cd756f9f581c2c41b31",
+  "task": "WORLD-EVR-V1-PRODUCTION-QUALIFICATION-RELEASE-BUILD-INSTALLATION-AUTHORITY-TEST-COMPATIBILITY-CLOSURE-01",
+  "wrong_missing_stale_authority": "REJECT"
+}

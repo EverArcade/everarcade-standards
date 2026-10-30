@@ -1,0 +1,22 @@
+{
+  "authority_proof": "RECOVERED / VALID",
+  "evidence_class": "RECONSTRUCTED_HISTORICAL_EVIDENCE",
+  "later_authority_substitution": false,
+  "publication_store": {
+    "bootstrap_record": "a35e5d9141f48a39b5da5fb824f1f682a684133affac03e2f5cbd2b7ded56a82",
+    "caller_selected_authority": 0,
+    "genesis_authority": "04b308726c5916ea2667d2fcaca222de948eaaa08ca7fbdedea9769dd027758b",
+    "schema": "ReleasePublicationStoreV1"
+  },
+  "release_attestation": {
+    "blob_object": "4dad1bec628d3a26557e92d6e0be7b271f7675e7",
+    "digest": "78d0047e8796718209f5d4a88df10e7223b5abb846c51bc720bc89b7c794c8ce",
+    "reference_object": "3160fc82208676e8770f0c7f89175b495ed44d7e",
+    "schema": "everarcade.production-release-object-attestation.v2",
+    "signer_key": "a9de2ad01012e9a9aa323e594858707995e04995db35ddb89de05193acca5665",
+    "verification": "VALID / FRESHLY RETRIEVABLE"
+  },
+  "result": "PASS",
+  "retroactively_created_original": false,
+  "task": "WORLD-EVR-V1-PRODUCTION-GOVERNANCE-INTEGRATED-SUCCESSOR-RC-02.13-CANONICAL-PRODUCTION-RELEASE-CURRENTNESS-EVIDENCE-RECONSTRUCTION-01"
+}

@@ -1,0 +1,1 @@
+{"candidate_50f465fd_specific_hardcoding":0,"contract":"everarcade.production.release-publication-binding.v1 / SEQUENCE 41 / CURRENT","local_only_production_release_publication_possible":"NO","requirements_verified":["external commit/tree","non-local canonical source","remotely verified immutable reference","external sealed evidence","cold-install bootstrap"],"result":"PASS"}

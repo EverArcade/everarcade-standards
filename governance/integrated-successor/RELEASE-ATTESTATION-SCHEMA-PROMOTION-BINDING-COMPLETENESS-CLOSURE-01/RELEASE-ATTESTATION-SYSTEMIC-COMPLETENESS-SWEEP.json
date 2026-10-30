@@ -1,0 +1,17 @@
+{
+  "result": "PASS",
+  "inspected": [
+    "v2/v3 schemas",
+    "digest/signature writers",
+    "publication readers",
+    "promotion consumer",
+    "recovery/replay",
+    "status-head"
+  ],
+  "incomplete_promotion_bindings": 0,
+  "ambiguous_field_equivalence": 0,
+  "stale_currentness_literals": 0,
+  "unclassified_fields": 0,
+  "bypass_capable_legacy_paths": 0,
+  "v2_status": "HISTORICAL_VERIFICATION_ONLY"
+}

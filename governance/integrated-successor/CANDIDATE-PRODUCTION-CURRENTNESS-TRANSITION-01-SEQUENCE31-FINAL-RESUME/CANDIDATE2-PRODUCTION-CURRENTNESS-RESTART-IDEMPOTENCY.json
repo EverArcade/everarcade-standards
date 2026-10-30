@@ -1,0 +1,13 @@
+{
+  "conflicting_retry": "REJECT",
+  "current_index": "ATOMIC CAS COMMIT POINT",
+  "duplicate_current_pointers": 0,
+  "exact_retry": "IDEMPOTENT",
+  "governance": "V2 / SEQUENCE 31",
+  "immutable_objects_before_index": "SAFE / NONCURRENT",
+  "partial_currentness": 0,
+  "recovery": "PASS",
+  "subject": "sha256:98a9024d7368acb11ede078e0cc38b83d62813134980c88be2e43f0397466e80",
+  "task": "WORLD-EVR-V1-PRODUCTION-GOVERNANCE-INTEGRATED-SUCCESSOR-CANDIDATE-PRODUCTION-CURRENTNESS-TRANSITION-01 — FINAL RESUME AFTER SUCCESSOR-POINTER BINDING/DUAL-SIGNATURE CHOREOGRAPHY CLOSURE",
+  "transition_count": 1
+}

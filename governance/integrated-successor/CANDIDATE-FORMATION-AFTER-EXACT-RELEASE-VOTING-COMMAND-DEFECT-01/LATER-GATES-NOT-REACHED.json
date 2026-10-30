@@ -1,0 +1,13 @@
+{
+  "candidate_formation_readiness": "NOT_REACHED / NON_VOTING",
+  "candidate_formation_transaction": "NOT_REACHED / NON_VOTING",
+  "candidate_store_transition": "NOT_REACHED / NON_VOTING",
+  "chevron_closure": "NOT_REACHED / NON_VOTING",
+  "fixed_point_governance_refresh": "NOT_REACHED / NON_VOTING",
+  "formation_signature_gate": "NOT_REACHED / ZERO REQUESTS",
+  "governance_currentness_impact_sweep": "NOT_REACHED / NON_VOTING",
+  "new_r20": "NOT_REACHED / NON_VOTING",
+  "post_formation_verification": "NOT_REACHED / NON_VOTING",
+  "qualified_subject": "NOT_REACHED / NON_VOTING",
+  "successor_candidate": "NOT FORMED"
+}

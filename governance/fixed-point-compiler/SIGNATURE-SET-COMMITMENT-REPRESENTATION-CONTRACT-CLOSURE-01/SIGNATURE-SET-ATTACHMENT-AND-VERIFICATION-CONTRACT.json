@@ -1,0 +1,1 @@
+{"activation":"all required slots valid plus separate transition signature valid","attachment_key":"slot_id","attachment_phase":"after commitment and transition freeze","commitment_after_attachment":"UNCHANGED","domain_separation":"PASS","model":"PREIMAGE_SLOT_SET","slot_substitution":"REJECT","verification":"signature over exact committed preimage using committed key/domain"}

@@ -1,0 +1,16 @@
+{
+  "all_hostiles": "REJECT",
+  "cases": {
+    "altered_successor_root": "REJECT",
+    "direct_storage_mutation": "REJECT",
+    "environment_bypass": "REJECT",
+    "legacy_fallback": "REJECT",
+    "missing_or_corrupt_signature": "REJECT",
+    "replay_wrong_predecessor": "REJECT",
+    "stale_predecessor_root": "REJECT",
+    "unsigned_migration": "REJECT",
+    "wrong_authority_scope": "REJECT",
+    "wrong_signer": "REJECT"
+  },
+  "hostile_mutation": 0
+}

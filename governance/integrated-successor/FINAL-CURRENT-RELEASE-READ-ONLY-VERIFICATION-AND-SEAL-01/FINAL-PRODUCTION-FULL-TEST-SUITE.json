@@ -1,0 +1,10 @@
+{
+  "command": "cargo test --release -p graph-runtime --test world_transition_verifier_v3 verified_evidence_drives_transition_and_raw_caller_state_cannot",
+  "error": "Rejected(\"isolated test installation authority is unavailable in release builds\")",
+  "failed_test": "verified_evidence_drives_transition_and_raw_caller_state_cannot",
+  "first_substantive_defect": "PRODUCTION_RELEASE_VOTING_TEST_REQUIRES_UNAVAILABLE_RELEASE_BUILD_INSTALLATION_AUTHORITY",
+  "full_log_sha256": "d1fabf507c5d5acda9dc82d12413da284e4b186e8c2242dd9af1a5bf48f2b28c",
+  "prior_workspace_tests": "PASS",
+  "result": "FAIL",
+  "task": "WORLD-EVR-V1-PRODUCTION-QUALIFICATION-FINAL-CURRENT-RELEASE-READ-ONLY-VERIFICATION-AND-SEAL-01"
+}

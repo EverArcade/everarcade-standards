@@ -1,0 +1,25 @@
+{
+  "task": "WORLD-EVR-V1-PRODUCTION-GOVERNANCE-INTEGRATED-SUCCESSOR-RELEASE-ATTESTATION-SCHEMA-PROMOTION-SCHEMA-ID-CURRENTNESS-CLOSURE-01",
+  "governance": "V2 / SEQUENCE 28",
+  "subject": "sha256:4919370fe358bd6761e866a8ee46f9af2e64e7a9e0de42a2fde08c7467ea90f4",
+  "candidate": "world.evr-candidate:sha256:8d30c85f0021725f54a604214b3abbebf0ec2adddb52f1b03177de0183b11631",
+  "preservation": {
+    "release_artifacts": "CANONICAL / UNCHANGED",
+    "candidate": "QUALIFIED / NOT_PRODUCTION_CURRENT / UNCHANGED",
+    "release_attestation": "NOT ISSUED",
+    "production_current": "WORLD-EVR-V1-PRODUCTION-RC-02.13",
+    "production_transitions": 0,
+    "force_push": "NO"
+  },
+  "result": "PASS",
+  "canonical_namespace": "governance/integrated-successor/releases/53875ed67d6f55f6b515bb43054f0ac3ea064f80a30dba26af32a728ccd02ce7",
+  "formed_release_protocol_snapshot": "V2 / SEQUENCE 27",
+  "formed_release_schema_bindings": {
+    "release_attestation_schema_digest": "sha256:959578e6d8803c32d9f04c3a3d3dabb54b85fd22a860e6c9dcbc8615751e0109",
+    "promotion_schema_digest": "sha256:befb49fc6294b96b8788e58a6486dab23468eac4e92d922c714105674414f72c"
+  },
+  "classification": "IMMUTABLE HISTORICAL FORMATION BINDINGS; downstream Sequence-28 schema correction does not alter release content",
+  "cryptographically_binds_stale_promotion_id": false,
+  "reformation_required": "NO",
+  "all_hashes_unchanged": true
+}

@@ -1,0 +1,1 @@
+{"status":"CANONICAL_CANDIDATE_ADMITTED_FOR_ACTIVATION","semantic_profile":"everarcade.governance.actor-identity-semantics.v1","meaning":"CANONICAL_ACTOR_IDENTITY_EXISTS","does_not_mean":["trusted","authorized","accepted","production_capable","governance_capable","candidate_formation_capable"],"implicit_trust":false,"implicit_authorization":0,"authority_scope":"NONE"}

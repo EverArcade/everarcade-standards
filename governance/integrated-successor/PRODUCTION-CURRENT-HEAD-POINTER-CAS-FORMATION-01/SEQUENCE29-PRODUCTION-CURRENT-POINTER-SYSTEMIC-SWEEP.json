@@ -1,0 +1,17 @@
+{
+  "ambiguous_pointer_sources": 0,
+  "bypass_capable_legacy_pointer_readers": 0,
+  "canonical_mutation_after_defect": 0,
+  "first_defect": "RELEASE_ATTESTATION_SCHEMA_V3_4_SELF_ID_LITERAL_STALE_V3_3",
+  "governance": "V2 / SEQUENCE 29",
+  "pointer_domain_readers_writers": "PASS",
+  "pointer_recovery_publication": "PASS",
+  "promotion_consumers": "NOT_REACHED / NON_VOTING AFTER DEFECT",
+  "release_attestation_consumers": "FAIL / V3.4 SELF-ID CONST STALE V3.3",
+  "result": "FAIL",
+  "stale_deciding_schema_references": 1,
+  "subject": "sha256:82fdd0d23ca3788f04fb6d5c19c9a2e86b0323cfdccd759ad82f91589b3330e8",
+  "task": "WORLD-EVR-V1-PRODUCTION-GOVERNANCE-INTEGRATED-SUCCESSOR-PRODUCTION-CURRENT-HEAD-POINTER-CAS-FORMATION-01 — FINAL RESUME AFTER PRODUCTION-CURRENT POINTER CONTRACT COMPLETENESS CLOSURE",
+  "ungoverned_textual_fallbacks": 0,
+  "unresolved_pointer_references": 0
+}

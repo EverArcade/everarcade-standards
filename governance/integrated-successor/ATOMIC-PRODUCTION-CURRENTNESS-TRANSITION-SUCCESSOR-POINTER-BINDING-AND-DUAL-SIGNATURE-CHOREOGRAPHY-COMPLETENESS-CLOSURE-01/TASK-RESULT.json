@@ -1,0 +1,19 @@
+{
+  "atomic_package_schema": "v1 / sha256:70a8a14d8ba262b130aad61625c5718985f269b7bf11e668f275609be4a103c6",
+  "candidate2_dry_run": "PASS",
+  "candidate_2": "QUALIFIED / NOT_PRODUCTION_CURRENT / UNCHANGED",
+  "defect": "PROMOTION_SCHEMA_SUCCESSOR_POINTER_ATOMIC_BINDING_AND_AUTHENTICATION_UNDEFINED / CLOSED",
+  "dual_signatures": "COMPLETE / DOMAIN-SEPARATED",
+  "force_push": "NO",
+  "governance": "V2 / SEQUENCE 31",
+  "identity_graph": "DAG / CYCLES 0",
+  "pointer_schema": "everarcade.governance.production-release-current-pointer.v2 / sha256:3ff256afa16c0a5b570ffd65bdae572f5c5877b7f09834e63497be0d30a3cc85",
+  "production_current": "WORLD-EVR-V1-PRODUCTION-RC-02.13 / UNCHANGED",
+  "production_transitions": 0,
+  "promotion_envelope_schema": "v1.7 / sha256:add87e5b3ea72cbfd398c690728a541b8e182c95ad901742df904b4b5e711def",
+  "release_attestation": "sha256:57310a2770d20d66f0c87e7b8d61b4b312db3fae16a994d29bec1b37d831f579 / VALID / CURRENT / UNCHANGED",
+  "result": "PASS",
+  "subject": "sha256:98a9024d7368acb11ede078e0cc38b83d62813134980c88be2e43f0397466e80",
+  "systemic_class": "ATOMIC_PRODUCTION_CURRENTNESS_SUCCESSOR_POINTER_AUTHENTICATION_GAP / CLOSED",
+  "task": "WORLD-EVR-V1-PRODUCTION-GOVERNANCE-INTEGRATED-SUCCESSOR-ATOMIC-PRODUCTION-CURRENTNESS-TRANSITION-SUCCESSOR-POINTER-BINDING-AND-DUAL-SIGNATURE-CHOREOGRAPHY-COMPLETENESS-CLOSURE-01"
+}

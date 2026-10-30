@@ -1,0 +1,11 @@
+{
+  "condition": "Candidate 2 qualified/attested/promotion-ready; RC-02.13 uniquely current; predecessor CAS exact",
+  "derivation": "transition core → pointer signature → signed pointer digest → promotion envelope signature → atomic package",
+  "governance": "V2 / SEQUENCE 31",
+  "inputs": "CANDIDATE / RELEASE / ATTESTATION / PREDECESSOR CAS / SCHEMAS / BOTH AUTHORITIES",
+  "provenance": "CANONICAL / ADDRESSABLE / DIGEST-BOUND",
+  "result": "ATOMIC PRODUCTION-CURRENTNESS TRANSITION PACKAGE PROTOCOL = COMPLETE / DUAL-AUTHENTICATED / CAS-BOUND",
+  "result_to_input_back_edges": 0,
+  "subject": "sha256:98a9024d7368acb11ede078e0cc38b83d62813134980c88be2e43f0397466e80",
+  "task": "WORLD-EVR-V1-PRODUCTION-GOVERNANCE-INTEGRATED-SUCCESSOR-ATOMIC-PRODUCTION-CURRENTNESS-TRANSITION-SUCCESSOR-POINTER-BINDING-AND-DUAL-SIGNATURE-CHOREOGRAPHY-COMPLETENESS-CLOSURE-01"
+}

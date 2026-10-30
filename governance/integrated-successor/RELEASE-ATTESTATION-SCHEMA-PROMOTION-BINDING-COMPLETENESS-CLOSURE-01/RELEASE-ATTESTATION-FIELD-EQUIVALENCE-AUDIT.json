@@ -1,0 +1,31 @@
+{
+  "result": "PASS",
+  "audit": [
+    {
+      "v2": "candidate_qualification_evidence_digest",
+      "successor": "qualification_evidence_seal",
+      "classification": "PARTIAL_EQUIVALENCE",
+      "disposition": "both exact fields required; equality fixed by const and verifier contract"
+    },
+    {
+      "v2": "governance_version/governance_sequence",
+      "successor": "candidate_governance_version/candidate_governance_sequence",
+      "classification": "PARTIAL_EQUIVALENCE",
+      "disposition": "V2 names retained as historical candidate snapshot; explicit promotion currentness added"
+    },
+    {
+      "v2": "successor_subject_digest",
+      "successor": "candidate_subject_digest",
+      "classification": "PARTIAL_EQUIVALENCE",
+      "disposition": "V2 field retained; explicit candidate and promotion subjects added"
+    },
+    {
+      "v2": "predecessor_production_identity",
+      "successor": "production_predecessor",
+      "classification": "EXACT_SEMANTIC_EQUIVALENCE_GOVERNED",
+      "normalization": "exact UTF-8 identity; both required equal by const"
+    }
+  ],
+  "ungoverned_equivalence_claims": 0,
+  "ambiguous_equivalences": 0
+}

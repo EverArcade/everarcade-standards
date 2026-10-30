@@ -1,0 +1,14 @@
+{
+  "authority": "AGREE",
+  "commit_tree": "AGREE",
+  "contradictions": 0,
+  "currentness": "AGREE AFTER RESOLVER REMEDIATION",
+  "evidence_class": "RECONSTRUCTED_HISTORICAL_EVIDENCE",
+  "identity": "AGREE",
+  "lineage": "AGREE",
+  "result": "PASS",
+  "retroactively_created_original": false,
+  "tag": "AGREE",
+  "task": "WORLD-EVR-V1-PRODUCTION-GOVERNANCE-INTEGRATED-SUCCESSOR-RC-02.13-CANONICAL-PRODUCTION-RELEASE-CURRENTNESS-EVIDENCE-RECONSTRUCTION-01",
+  "unresolved_deciding_gaps": 0
+}

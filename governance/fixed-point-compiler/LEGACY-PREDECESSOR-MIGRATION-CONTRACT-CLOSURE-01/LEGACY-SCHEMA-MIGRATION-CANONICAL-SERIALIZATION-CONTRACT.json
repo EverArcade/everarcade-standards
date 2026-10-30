@@ -1,0 +1,1 @@
+{"encoding":"UTF-8","canonicalization":"RFC8785-JCS","field_ordering":"JCS lexicographic","numbers":"I-JSON integers only","strings":"NFC","digest_input":"ASCII(everarcade:governance:legacy-schema-migration:v1) || 0x00 || canonical record bytes","digest":"SHA-256","self_reference":"NONE","ambiguity":0,"independent_byte_reproduction":"PASS / 100%"}

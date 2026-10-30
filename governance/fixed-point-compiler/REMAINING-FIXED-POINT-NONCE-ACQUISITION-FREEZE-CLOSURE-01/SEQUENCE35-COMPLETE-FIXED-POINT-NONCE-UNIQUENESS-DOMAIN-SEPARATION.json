@@ -1,0 +1,1 @@
+{"cross_artifact_substitution":"REJECT","cross_role_substitution":"REJECT","cross_sequence_substitution":"REJECT","cross_subject_substitution":"REJECT","domain_separation":"PASS","intra_target_duplicates":0,"one_role_per_nonce":true,"prohibited_historical_predecessor_reuse":0,"six_distinct_byte_strings":true}

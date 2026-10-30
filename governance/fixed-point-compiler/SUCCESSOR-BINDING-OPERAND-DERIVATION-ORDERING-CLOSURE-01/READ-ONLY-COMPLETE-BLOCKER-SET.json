@@ -1,0 +1,13 @@
+{
+  "complete_blocker_enumeration": "PASS",
+  "blockers": [
+    {"code": "TARGET_NONCE_ACQUISITION_CONTRACT_UNDEFINED", "element": "formation-issuance-delegation", "blocks": ["target delegation artifact digest", "formation-authority schema successor"]},
+    {"code": "TARGET_NONCE_ACQUISITION_CONTRACT_UNDEFINED", "element": "executor-transaction-delegation", "blocks": ["target executor transaction authority digest where deciding"]},
+    {"code": "TARGET_NONCE_ACQUISITION_CONTRACT_UNDEFINED", "element": "executor-store-delegation", "blocks": ["target executor store authority digest", "candidate-store-transition schema successor"]}
+  ],
+  "shared_cause": "The current replay contract governs nonce entropy/format/uniqueness but does not govern an acquisition-and-freeze stage that turns each random value into an exact, provenance-complete compiler input before independent rederivation.",
+  "legacy_migration_blockers": 0,
+  "schema_successor_policy_blockers": 0,
+  "signer_locator_gaps": 0,
+  "materialization_readiness": "BLOCKED"
+}

@@ -1,0 +1,27 @@
+{
+  "contract_id": "everarcade.canonical-release-retrievability.v1",
+  "minimum": [
+    "release subject",
+    "release manifest",
+    "canonical package",
+    "checksum manifest",
+    "publication manifest",
+    "tag object or independently retrievable tag reference",
+    "candidate qualification locator"
+  ],
+  "verification": [
+    "resolve immutable locator",
+    "verify publication-manifest digest",
+    "verify checksum manifest digest",
+    "verify each payload digest",
+    "rederive identities and bindings"
+  ],
+  "unobtainable_deciding_inputs_allowed": "NO",
+  "offline_verification": "all semantic contracts, manifests, tag bytes, and package bytes MUST be downloadable and sufficient without mutable services",
+  "status": "CANONICAL_TARGET",
+  "governance": {
+    "version": "V2",
+    "sequence": 26,
+    "subject": "sha256:9024a184010d7bf8cbea9dbd32690d1e706d282cfad1cd3983b90a0f114d4ce3"
+  }
+}

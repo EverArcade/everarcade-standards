@@ -1,0 +1,32 @@
+{
+  "task_id": "WORLD-EVR-V1-PRODUCTION-GOVERNANCE-INTEGRATED-SUCCESSOR-CANONICAL-RELEASE-PUBLICATION-PROTOCOL-COMPLETENESS-CLOSURE-01",
+  "governance_target": "V2 / SEQUENCE 26",
+  "target_subject": "sha256:9024a184010d7bf8cbea9dbd32690d1e706d282cfad1cd3983b90a0f114d4ce3",
+  "candidate": "world.evr-candidate:sha256:8d30c85f0021725f54a604214b3abbebf0ec2adddb52f1b03177de0183b11631",
+  "preservation": {
+    "candidate": "QUALIFIED / NOT_PRODUCTION_CURRENT / UNCHANGED",
+    "release_artifacts": "NOT FORMED",
+    "release_attestation": "NOT ISSUED",
+    "production_current": "WORLD-EVR-V1-PRODUCTION-RC-02.13",
+    "production_currentness_transitions": 0,
+    "force_push": "NO"
+  },
+  "current": {
+    "governance": "V2 / SEQUENCE 25",
+    "subject": "sha256:59b8b5edcec46ffccd0814099a443f84f14d58474cf48172dbd872187e1ea349"
+  },
+  "target": {
+    "governance": "V2 / SEQUENCE 26",
+    "subject": "sha256:9024a184010d7bf8cbea9dbd32690d1e706d282cfad1cd3983b90a0f114d4ce3"
+  },
+  "sequence_bearing": true,
+  "refresh_required": [
+    "release-attestation schema/currentness",
+    "promotion schema/currentness",
+    "publication protocol registry"
+  ],
+  "candidate_snapshot_remains": "V2 / SEQUENCE 23",
+  "self_invalidation": 0,
+  "follow_on_currentness_repair": "NO",
+  "fixed_point": "PASS"
+}

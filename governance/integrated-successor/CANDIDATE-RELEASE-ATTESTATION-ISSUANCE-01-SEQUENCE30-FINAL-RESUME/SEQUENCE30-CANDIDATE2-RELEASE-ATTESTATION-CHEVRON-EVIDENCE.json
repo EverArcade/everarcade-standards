@@ -1,0 +1,17 @@
+{
+  "condition": "Candidate 2 qualified/current; canonical release and pointer/CAS current; no prior attestation",
+  "derivation": [
+    "canonical bytes",
+    "artifact digest",
+    "signature preimage/hash",
+    "signed immutable object",
+    "current publication"
+  ],
+  "evc_class_assigned": false,
+  "governance": "V2 / SEQUENCE 30",
+  "inputs": "ALL DECIDING CANDIDATE / QUALIFICATION / RELEASE / SCHEMA / AUTHORITY / POINTER / CAS INPUTS",
+  "provenance": "COMPLETE / INDEPENDENTLY OBTAINABLE / DIGEST-BOUND",
+  "result": "RELEASE ATTESTATION = ISSUED / CANONICAL / CURRENT",
+  "subject": "sha256:5965464c3420680d28ff99aa80678f6ba9689a48bbae00a95dd2ab4910c54c82",
+  "task": "WORLD-EVR-V1-PRODUCTION-GOVERNANCE-INTEGRATED-SUCCESSOR-CANDIDATE-RELEASE-ATTESTATION-ISSUANCE-01 — FINAL RESUME AFTER STRICT SELF-IDENTITY/CURRENTNESS CLOSURE AND PRODUCTION-CURRENT POINTER FORMATION"
+}

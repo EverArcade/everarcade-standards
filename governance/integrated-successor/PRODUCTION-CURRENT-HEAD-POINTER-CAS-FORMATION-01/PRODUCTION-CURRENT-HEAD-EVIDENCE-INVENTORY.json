@@ -1,0 +1,32 @@
+{
+  "task": "WORLD-EVR-V1-PRODUCTION-GOVERNANCE-INTEGRATED-SUCCESSOR-PRODUCTION-CURRENT-HEAD-POINTER-CAS-FORMATION-01",
+  "sources": [
+    {
+      "path": "governance/status-head/GOVERNANCE-STATUS-HEAD-01A1/CURRENT-STATUS.json",
+      "classification": "CANONICAL_SUPPORTING",
+      "semantics": "authenticated governance status-current pointer; sequence 1; does not identify a production release head"
+    },
+    {
+      "path": "artifacts/GOVERNANCE-STATUS-HEAD-01A1/PRODUCTION-CURRENT-POINTER.json",
+      "classification": "CANONICAL_SUPPORTING",
+      "semantics": "evidence summary of the governance status-current pointer; target is sha256:61cc974192b7f827e8165cbefb89e7966d4e861cdd6950a9fbb77782dbace2a8, not WORLD-EVR-V1-PRODUCTION-RC-02.13"
+    },
+    {
+      "path": "governance/integrated-successor/PRODUCTION-CURRENTNESS-CONTRACT-AUTHORITY-ATTESTATION-ORDERING-COMPLETENESS-CLOSURE-01/PRODUCTION-CURRENTNESS-PREDECESSOR-CAS-CONTRACT.json",
+      "classification": "CANONICAL_DECIDING",
+      "semantics": "requires exact identity plus exact current-pointer digest plus no competing head; locator says the A1 evidence path plus canonical successor"
+    },
+    {
+      "identity": "WORLD-EVR-V1-PRODUCTION-RC-02.13",
+      "classification": "CANONICAL_SUPPORTING",
+      "semantics": "repeated preserved production-head identity; no governed canonical production-release pointer representation or digest derivation was located"
+    },
+    {
+      "required_canonical_successor_pointer": null,
+      "classification": "ABSENT",
+      "semantics": "no schema, signed payload, writer, or canonical successor pointer defining the production-release current-head object"
+    }
+  ],
+  "unclassified": 0,
+  "result": "FAIL"
+}

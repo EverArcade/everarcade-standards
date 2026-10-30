@@ -1,0 +1,16 @@
+{
+  "canonical_production_mutation": 0,
+  "feature_forwarding": "graph-runtime/test-authority -> graph-authority/test-authority",
+  "fixture_constructor": {
+    "capability": "isolated fixture installation only",
+    "enabled": "cfg(any(debug_assertions, feature = test-authority))",
+    "release_default": "rejecting stub"
+  },
+  "force_push": "NO",
+  "integration_test": "open_production_v9 calls fixture constructor",
+  "production_current": "Candidate 2 / PRODUCTION_CURRENT / UNCHANGED",
+  "production_default": "FAIL-CLOSED",
+  "production_transitions_added": 0,
+  "task": "WORLD-EVR-V1-PRODUCTION-QUALIFICATION-RELEASE-BUILD-INSTALLATION-AUTHORITY-TEST-COMPATIBILITY-CLOSURE-01",
+  "unclassified_paths": 0
+}

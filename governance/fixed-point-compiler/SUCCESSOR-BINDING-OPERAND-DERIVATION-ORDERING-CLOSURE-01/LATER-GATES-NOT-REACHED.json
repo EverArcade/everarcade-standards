@@ -1,0 +1,9 @@
+{
+  "first_defect_gate": "SECTION 4 — OPERAND DEPENDENCY GRAPH / UNRESOLVED EDGES",
+  "sections_6_through_20": "NOT_REACHED / NON_VOTING EXCEPT READ-ONLY COMPLETE BLOCKER ENUMERATION",
+  "formation_authority_successor_materialization": "NOT_REACHED",
+  "candidate_store_transition_successor_materialization": "NOT_REACHED",
+  "full_fixed_point_materialization": "NOT_REACHED",
+  "signature_requests": 0,
+  "sequence35_activation": "NOT_PERFORMED"
+}

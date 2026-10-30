@@ -1,0 +1,8 @@
+{
+  "candidate": "world.evr-candidate:sha256:50f465fd4c089e83788c3047a8c44ac9fccb14f02b7baba14df8d1193c1a3831",
+  "originating_local_state_dependencies": 1,
+  "originating_workspace_required_by_current_publication": true,
+  "reason": "only known implementation origin remote is a local path inside /mnt/everarcade/everarcade-workspace; declared public origin lacks target objects",
+  "result": "FAIL / PROTOCOL DEPENDENCY DISCOVERED",
+  "task": "WORLD-EVR-V1-PRODUCTION-RELEASE-COLD-INSTALL-FRESH-REVIEWER-INDEPENDENT-REPRODUCTION-AND-LAUNCH-PROOF-01"
+}

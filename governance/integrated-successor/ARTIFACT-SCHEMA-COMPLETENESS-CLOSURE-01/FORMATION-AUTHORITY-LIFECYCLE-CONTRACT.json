@@ -1,0 +1,1 @@
+{"contract":"everarcade.governance.integrated-successor-formation-authority-lifecycle.v1","states":["ACTIVE","CONSUMED","SUPERSEDED","REVOKED","EXPIRED"],"new_formation_authorization":{"ACTIVE":true,"CONSUMED":false,"SUPERSEDED":false,"REVOKED":false,"EXPIRED":false},"historical_verification":"PRESERVED","transition":"signed, sequence-bound, atomic","ambiguous_state":"REJECT"}

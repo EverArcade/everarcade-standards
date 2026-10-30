@@ -1,0 +1,13 @@
+{
+  "result": "PASS",
+  "predecessor_governance": "V2 / SEQUENCE 23",
+  "target_governance": "V2 / SEQUENCE 24",
+  "target_subject": "sha256:e31b8076d01c0cb0853464eb08ac9e1f0f0ec0d2d272fc458564434d7eec0fa6",
+  "fixed_point": "PASS",
+  "manifest_complete": true,
+  "signature_valid": true,
+  "candidate": "QUALIFIED / NOT_PRODUCTION_CURRENT / UNCHANGED",
+  "production_current": "WORLD-EVR-V1-PRODUCTION-RC-02.13 / UNCHANGED",
+  "release_attestation": "NOT ISSUED",
+  "promotion_signature_requests": 0
+}

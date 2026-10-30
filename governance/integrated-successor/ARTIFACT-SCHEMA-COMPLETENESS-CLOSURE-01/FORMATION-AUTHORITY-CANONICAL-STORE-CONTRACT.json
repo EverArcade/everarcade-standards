@@ -1,0 +1,1 @@
+{"contract":"everarcade.governance.integrated-successor-formation-authority-store.v1","namespace":"governance/integrated-successor/formation-authorities/<successor-subject-sha256>.json","signature":"adjacent <artifact>.signature-preimage.minisig","write":"artifact and signature atomic","partial_canonical_artifact":0,"conflict":"REJECT","exact_repeat":"IDEMPOTENT"}

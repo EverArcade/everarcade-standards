@@ -1,0 +1,32 @@
+{
+  "blocker_count": 4,
+  "blockers": [
+    {
+      "classification": "PACKAGING/PUBLICATION_BOUND",
+      "evidence": "declared release tag absent from canonical remote refs",
+      "id": "CANONICAL_RELEASE_TAG_NOT_PUBLISHED"
+    },
+    {
+      "classification": "PACKAGING/PUBLICATION_BOUND",
+      "evidence": "git cat-file returned missing object in cold public clone",
+      "id": "IMPLEMENTATION_COMMIT_NOT_REACHABLE_FROM_CANONICAL_SOURCE"
+    },
+    {
+      "classification": "PACKAGING/PUBLICATION_BOUND",
+      "evidence": "sealed predecessor commit absent from cold public clone",
+      "id": "FINAL_EVIDENCE_COMMIT_NOT_REACHABLE_FROM_CANONICAL_SOURCE"
+    },
+    {
+      "classification": "PACKAGING/PUBLICATION_BOUND",
+      "evidence": "canonical clone has no independently acquired Cargo workspace for target implementation",
+      "id": "COLD_BUILD_ROOT_NOT_RETRIEVABLE"
+    }
+  ],
+  "candidate": "world.evr-candidate:sha256:50f465fd4c089e83788c3047a8c44ac9fccb14f02b7baba14df8d1193c1a3831",
+  "candidate_bound_defect": false,
+  "classification": "PACKAGING/PUBLICATION_BOUND",
+  "environment_bound_defect": false,
+  "first_substantive_defect": "CURRENT_PRODUCTION_RELEASE_IMPLEMENTATION_AND_SEALED_EVIDENCE_NOT_INDEPENDENTLY_RETRIEVABLE",
+  "reviewer_harness_bound_defect": false,
+  "task": "WORLD-EVR-V1-PRODUCTION-RELEASE-COLD-INSTALL-FRESH-REVIEWER-INDEPENDENT-REPRODUCTION-AND-LAUNCH-PROOF-01"
+}

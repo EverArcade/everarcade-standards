@@ -1,0 +1,23 @@
+{
+  "result": "PASS",
+  "current_governance": "V2 / SEQUENCE 24",
+  "target_governance": "V2 / SEQUENCE 25",
+  "target_subject": "sha256:59b8b5edcec46ffccd0814099a443f84f14d58474cf48172dbd872187e1ea349",
+  "candidate_snapshot": "V2 / SEQUENCE 23 / sha256:dfc3b9c6c051a6ed6648a2f822143955ae7e773483a827304709370829fe6c88",
+  "release_schema_digest": "sha256:9c583d7e8c42355f23d28faec2a24cae84dfef33f64579713b4d888f6e200fc7",
+  "promotion_transition_schema_digest": "sha256:0d3a66d8e7bc46f6ac5441c0f03110d35dfc37cd27956a54b60cd8b319fbf2a8",
+  "refreshed": [
+    "release schema",
+    "release signer authority currentness binding",
+    "promotion transition schema",
+    "qualification binding currentness",
+    "publication currentness"
+  ],
+  "subject_stable": [
+    "candidate qualification as immutable candidate-snapshot evidence",
+    "promotion authority identity/key",
+    "RC-02.13 CAS locator"
+  ],
+  "self_invalidation": 0,
+  "follow_on_currentness_repair": "NO"
+}

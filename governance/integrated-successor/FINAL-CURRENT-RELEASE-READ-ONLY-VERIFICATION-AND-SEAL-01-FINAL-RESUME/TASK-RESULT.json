@@ -1,0 +1,11 @@
+{
+  "additional_production_currentness_transitions": 0,
+  "canonical_mutation": 0,
+  "failed_gate": 3,
+  "first_substantive_defect": "HARNESS_CLOSURE_DID_NOT_BIND_REQUIRED_EXACT_FEATURE_FREE_VOTING_COMMAND",
+  "force_push": "NO",
+  "later_gates": "NOT_REACHED / NON_VOTING",
+  "production_current_head": "Candidate 2 / PRODUCTION_CURRENT / UNCHANGED",
+  "recovery_boundary": "WORLD-EVR-V1-PRODUCTION-QUALIFICATION-EXACT-RELEASE-VOTING-COMMAND-CONTRACT-CLOSURE-01",
+  "result": "FAIL"
+}

@@ -1,0 +1,13 @@
+{
+  "evidence_class": "RECONSTRUCTED_HISTORICAL_EVIDENCE",
+  "invented_transition": false,
+  "original_activation_record": false,
+  "phases": [
+    "CLAIMED",
+    "OBJECTS_PUBLISHED",
+    "COMMITTED_CURRENT"
+  ],
+  "predecessor": "WORLD-EVR-V1-PRODUCTION-RC-02.11",
+  "recovery_verified": true,
+  "successor": "WORLD-EVR-V1-PRODUCTION-RC-02.13"
+}

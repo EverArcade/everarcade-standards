@@ -1,0 +1,16 @@
+{
+  "agreement": "100%",
+  "canonical_production_mutation": 0,
+  "command": "cargo test --release -p graph-runtime --test world_transition_verifier_v3 verified_evidence_drives_transition_and_raw_caller_state_cannot",
+  "commit": "a8c7317da814fc417b0f2abd323cbf31dcd824e2",
+  "error": "isolated test installation authority is unavailable in release builds",
+  "failure_reproduced": "YES",
+  "features": [],
+  "force_push": "NO",
+  "production_current": "Candidate 2 / PRODUCTION_CURRENT / UNCHANGED",
+  "production_transitions_added": 0,
+  "profile": "release",
+  "source": "crates/graph-authority/src/governance_state_root_configuration.rs:285",
+  "task": "WORLD-EVR-V1-PRODUCTION-QUALIFICATION-RELEASE-BUILD-INSTALLATION-AUTHORITY-TEST-COMPATIBILITY-CLOSURE-01",
+  "tree": "d5d210c17a11f758dabafa551739f7a2dc896952"
+}

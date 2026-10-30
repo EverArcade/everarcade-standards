@@ -1,0 +1,20 @@
+{
+  "actual_pointer_digest": "sha256:156b4d1d197f7612ac374c95d01323f19fcdf2d08dc246663d0507464fa8ecd2",
+  "first_defect": "RELEASE_ATTESTATION_SCHEMA_V3_4_SELF_ID_LITERAL_STALE_V3_3",
+  "governance": "V2 / SEQUENCE 29",
+  "pointer_formation": "COMPLETED BEFORE DEFECT / CANONICAL / CURRENT",
+  "production_predecessor_current_head_digest": "sha256:eb2a6aa3fd622a4260560245be707e93799ced4eb5c2699823225a493d82334a",
+  "release_attestation": "NOT ISSUED",
+  "release_attestation_issuance_readiness": "FAIL",
+  "release_attestation_schema_declared_id": "everarcade.production-release-object-attestation.v3.4",
+  "required_recovery_boundary": "STRICT CROSS-SCHEMA SELF-IDENTITY/CURRENTNESS CLOSURE FOR SEQUENCE-29 RELEASE-ATTESTATION AND PROMOTION SCHEMAS",
+  "result": "FAIL",
+  "schema_validation": "FAIL",
+  "stale_deciding_references": 1,
+  "stale_internal_const": {
+    "field": "release_attestation_schema_id",
+    "value": "everarcade.production-release-object-attestation.v3.3"
+  },
+  "subject": "sha256:82fdd0d23ca3788f04fb6d5c19c9a2e86b0323cfdccd759ad82f91589b3330e8",
+  "task": "WORLD-EVR-V1-PRODUCTION-GOVERNANCE-INTEGRATED-SUCCESSOR-PRODUCTION-CURRENT-HEAD-POINTER-CAS-FORMATION-01 — FINAL RESUME AFTER PRODUCTION-CURRENT POINTER CONTRACT COMPLETENESS CLOSURE"
+}

@@ -1,0 +1,1 @@
+{"affected":["request formation","signature preimage","authorization envelope","authorization verification","install admission"],"defect":"CURRENT_PRODUCTION_INSTALL_AUTHORIZATION_REQUEST_V1_SCHEMA_REQUIRES_LEGACY_RC_ONLY_FIELDS","first_defect_stop":"APPLIED","release_context_v2_alone_sufficient":false,"source_changes_started":0}

@@ -1,0 +1,18 @@
+{
+  "task": "WORLD-EVR-V1-PRODUCTION-GOVERNANCE-INTEGRATED-SUCCESSOR-CANONICAL-RELEASE-PUBLICATION-PROTOCOL-CIRCULAR-IDENTITY-DEPENDENCY-CLOSURE-01",
+  "governance": "V2 / SEQUENCE 27",
+  "subject": "sha256:5c481a4ef13f9e4aa74283050589f474baaab15b941616899c1ece0ba0541403",
+  "candidate": "world.evr-candidate:sha256:8d30c85f0021725f54a604214b3abbebf0ec2adddb52f1b03177de0183b11631",
+  "preservation": {
+    "candidate": "QUALIFIED / NOT_PRODUCTION_CURRENT / UNCHANGED",
+    "release_artifacts": "NOT FORMED",
+    "release_attestation": "NOT ISSUED",
+    "production_current": "WORLD-EVR-V1-PRODUCTION-RC-02.13",
+    "production_transitions": 0,
+    "force_push": "NO"
+  },
+  "result": "AUTHORIZED",
+  "first_defect": "CANONICAL_RELEASE_MANIFEST_PUBLICATION_TUPLE_CIRCULAR_DEPENDENCY",
+  "failure_commit": "da1c3615fb6901b2bbda690f37f2a5d25820bfd1",
+  "failure_seal": "17a9f068ea1cf54dcfa8e20a6435c7d5b22d9470f049d2b49e5a9a13d24bdb21"
+}

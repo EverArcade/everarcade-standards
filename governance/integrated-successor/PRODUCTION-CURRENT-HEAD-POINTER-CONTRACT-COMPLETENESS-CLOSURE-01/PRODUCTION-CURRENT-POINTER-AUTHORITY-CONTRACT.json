@@ -1,0 +1,25 @@
+{
+  "actor": "EVL-LABS-AUTHORITY-01",
+  "allowed": [
+    "form a pointer for an already-proven unique production head",
+    "atomically supersede a pointer only with valid production-currentness transition evidence"
+  ],
+  "contract": "everarcade.governance.production-release-current-pointer-authority.v1",
+  "currentness": "SEQUENCE 29 / ACTIVE",
+  "denied": [
+    "promote a candidate",
+    "issue a release attestation",
+    "alter qualification",
+    "rewrite predecessor history",
+    "onward delegation"
+  ],
+  "key_id": "3BCA5F011596A147",
+  "least_authority": "PASS",
+  "onward_delegation": false,
+  "phase": "PRE_ACTIVATION_SIGNATURE_GATE",
+  "root_basis": "governance/keys/governance-root-FA08A3ED06F03EE8.pub",
+  "scope": "PRODUCTION_RELEASE_CURRENT_POINTER_WRITE_V1",
+  "task": "WORLD-EVR-V1-PRODUCTION-GOVERNANCE-INTEGRATED-SUCCESSOR-PRODUCTION-CURRENT-HEAD-POINTER-CONTRACT-COMPLETENESS-CLOSURE-01 — FINAL RESUME AFTER RC-02.13 CANONICAL PRODUCTION-RELEASE/CURRENTNESS EVIDENCE RECONSTRUCTION",
+  "unexpected_powers": 0,
+  "verification_key": "governance/keys/founding-authority-3BCA5F011596A147.pub"
+}

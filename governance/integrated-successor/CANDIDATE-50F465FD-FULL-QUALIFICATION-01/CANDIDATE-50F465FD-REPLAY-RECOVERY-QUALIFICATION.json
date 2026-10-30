@@ -1,0 +1,1 @@
+{"abrupt_restart_crash_points":"20 / 20 / PASS","ambient_state_dependence":0,"byte_digest_agreement":"100%","duplicate_committed_effects":0,"recovery":"PASS","recovery_hostiles":"89 / 89 / REJECT","replay":"PASS","state_loss":0,"valid_recovery":"15 / 15 / PASS"}

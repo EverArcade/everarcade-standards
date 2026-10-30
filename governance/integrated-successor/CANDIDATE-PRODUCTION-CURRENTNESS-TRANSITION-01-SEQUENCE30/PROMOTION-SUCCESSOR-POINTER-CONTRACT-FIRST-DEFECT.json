@@ -1,0 +1,19 @@
+{
+  "candidate2_promoted": false,
+  "facts": [
+    "v1.6 requires predecessor pointer digest but no successor pointer identity/digest/current-head fields",
+    "pointer v1 requires a pointer-domain signature",
+    "promotion authority and pointer authority are separate scopes even though actor/key are the same",
+    "pointer authority expressly denies promotion; promotion authority only authorizes the transition",
+    "cross-purpose signature reuse is rejected by governed domain separation"
+  ],
+  "first_defect": "PROMOTION_SCHEMA_SUCCESSOR_POINTER_ATOMIC_BINDING_AND_AUTHENTICATION_UNDEFINED",
+  "governance": "V2 / SEQUENCE 30",
+  "later_gates": "NOT_REACHED / NON_VOTING",
+  "production_transitions": 0,
+  "promotion_signature_requested": false,
+  "required_recovery_boundary": "GOVERNED ATOMIC PRODUCTION-CURRENTNESS TRANSITION / SUCCESSOR-POINTER BINDING AND DUAL-SIGNATURE CHOREOGRAPHY COMPLETENESS CLOSURE",
+  "result": "FAIL",
+  "subject": "sha256:5965464c3420680d28ff99aa80678f6ba9689a48bbae00a95dd2ab4910c54c82",
+  "task": "WORLD-EVR-V1-PRODUCTION-GOVERNANCE-INTEGRATED-SUCCESSOR-CANDIDATE-PRODUCTION-CURRENTNESS-TRANSITION-01"
+}

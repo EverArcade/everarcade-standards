@@ -1,0 +1,13 @@
+{
+  "contract_id": "everarcade.canonical-release-package-identity.v1",
+  "archive_digest": "SHA-256 of exact canonical archive bytes",
+  "identity": "world.evr-package:sha256:<archive digest lowercase hex>",
+  "filename_not_identity": true,
+  "mutable_locator_not_identity": true,
+  "status": "CANONICAL_TARGET",
+  "governance": {
+    "version": "V2",
+    "sequence": 26,
+    "subject": "sha256:9024a184010d7bf8cbea9dbd32690d1e706d282cfad1cd3983b90a0f114d4ce3"
+  }
+}

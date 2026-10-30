@@ -1,0 +1,3 @@
+# Candidate 2 production-currentness transition
+
+FAIL before the promotion signature gate. The v1.6 transition binds the predecessor pointer and CAS digest but does not bind an exact successor pointer identity, pointer digest, or successor current-head digest. The active pointer schema separately requires a pointer-domain signature under `PRODUCTION_RELEASE_CURRENT_POINTER_WRITE_V1`, while the promotion signature uses `INTEGRATED_SUCCESSOR_PRODUCTION_CURRENTNESS_TRANSITION`; governed domain separation rejects cross-purpose reuse. Consequently one promotion signature cannot authenticate the successor pointer and the atomic transition cannot commit to the exact pointer it publishes. No canonical state changed.

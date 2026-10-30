@@ -1,0 +1,6 @@
+object a8c7317da814fc417b0f2abd323cbf31dcd824e2
+type commit
+tag release/53875ed67d6f55f6b515bb43054f0ac3ea064f80a30dba26af32a728ccd02ce7
+tagger EVL-LABS-AUTHORITY-01 <release@everarcade.invalid> 0 +0000
+
+world.evr canonical release world.evr-release:sha256:53875ed67d6f55f6b515bb43054f0ac3ea064f80a30dba26af32a728ccd02ce7

@@ -1,0 +1,14 @@
+{
+  "activation_authority_lineage": "EXACT / PROVEN",
+  "candidate": "world.evr-candidate:sha256:8d30c85f0021725f54a604214b3abbebf0ec2adddb52f1b03177de0183b11631 / UNCHANGED",
+  "commit_tree_tag": "EXACT",
+  "drift": 0,
+  "invented_deciding_facts": 0,
+  "phase": "PRE_ACTIVATION_SIGNATURE_GATE",
+  "production_transitions": 0,
+  "reconstruction_evidence_seal": "sha256:342b414ba2a4d3ad2c66161299ada69aaf03fcd0670359b8099bf6dd83bade0c",
+  "reconstruction_package_seal": "sha256:cee2fbfa77e4e50b147a0ddbde057e25fc30119e95272fe5012750b70fe57cd5",
+  "release_attestation": "NOT ISSUED",
+  "result": "PASS",
+  "task": "WORLD-EVR-V1-PRODUCTION-GOVERNANCE-INTEGRATED-SUCCESSOR-PRODUCTION-CURRENT-HEAD-POINTER-CONTRACT-COMPLETENESS-CLOSURE-01 — FINAL RESUME AFTER RC-02.13 CANONICAL PRODUCTION-RELEASE/CURRENTNESS EVIDENCE RECONSTRUCTION"
+}

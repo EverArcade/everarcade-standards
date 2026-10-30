@@ -1,0 +1,21 @@
+{
+  "first_substantive_defect": "SEQUENCE35_TARGET_AUTHORITY_DELEGATION_NONCES_NOT_INDEPENDENTLY_DERIVABLE_FROM_ROOTS",
+  "governing_contracts": {
+    "replay_protection": "governance/integrated-successor/SYSTEMIC-SUBSTRATE-CLOSURE-01/GOVERNANCE-REPLAY-PROTECTION-CONTRACT.json",
+    "digest_signature": "governance/integrated-successor/SYSTEMIC-SUBSTRATE-CLOSURE-01/AUTHORITY-DELEGATION-DIGEST-SIGNATURE-CONTRACT.json"
+  },
+  "proof": {
+    "nonce_generation": "32 CSPRNG bytes encoded as 64 lowercase hex",
+    "nonce_required_for": "authority_delegation",
+    "artifact_digest_preimage": "record excluding exactly artifact_digest and signature",
+    "nonce_in_digest_preimage": true,
+    "deterministic_root_derivation_rule": "ABSENT",
+    "fresh_independent_rederivation_of_same_nonce": "IMPOSSIBLE WITHOUT FIRST FREEZING THE NONCE AS AN INPUT"
+  },
+  "affected_target_artifacts": ["formation-issuance-delegation", "executor-transaction-delegation", "executor-store-delegation"],
+  "blocked_successor_operands": ["target_formation_issuance_delegation_artifact_digest", "target_executor_transaction_delegation_artifact_digest_if_deciding", "target_executor_store_delegation_artifact_digest"],
+  "parameterized_change_set_used_as_target_data": false,
+  "manual_operand_injection": false,
+  "random_nonce_generated": false,
+  "required_recovery_boundary": "WORLD-EVR-V1-GOVERNANCE-FIXED-POINT-COMPILER-V0.1-TARGET-AUTHORITY-DELEGATION-NONCE-ACQUISITION-FREEZE-AND-INDEPENDENT-VERIFICATION-CONTRACT-CLOSURE-01"
+}

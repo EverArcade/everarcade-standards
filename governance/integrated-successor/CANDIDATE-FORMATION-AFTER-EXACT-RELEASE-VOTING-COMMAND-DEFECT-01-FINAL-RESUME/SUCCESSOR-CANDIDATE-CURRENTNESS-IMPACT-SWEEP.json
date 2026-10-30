@@ -1,0 +1,20 @@
+{
+  "affected_bindings": [
+    "candidate-formation issuance delegation",
+    "formation authority",
+    "preformation attestation",
+    "executor transaction-signing delegation",
+    "executor store-transition delegation",
+    "candidate-formation transaction schema/currentness",
+    "candidate-store transition schema/currentness",
+    "candidate-store governance sequence",
+    "implementation commit/tree literals",
+    "R20 seal",
+    "successor subject",
+    "predecessor production candidate identity"
+  ],
+  "current_chain": "SEQUENCE 23 / CANDIDATE 2 SUBJECT / STALE FOR NEW SUCCESSOR",
+  "production_release_attestation_and_pointer": "HISTORICAL CURRENT PRODUCTION EVIDENCE / NO MUTATION REQUIRED",
+  "target_governance": "V2 / SEQUENCE 32",
+  "unclassified_affected_bindings": 0
+}

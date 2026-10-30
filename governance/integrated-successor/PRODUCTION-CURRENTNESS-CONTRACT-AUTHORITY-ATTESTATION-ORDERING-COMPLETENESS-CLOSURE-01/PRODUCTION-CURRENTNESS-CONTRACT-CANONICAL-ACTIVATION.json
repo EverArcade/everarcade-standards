@@ -1,0 +1,13 @@
+{
+  "result": "PASS",
+  "transition": "V2 / SEQUENCE 23 → V2 / SEQUENCE 24",
+  "atomic": true,
+  "contract": "COMPLETE / CANONICAL / ACTIVE / CURRENT",
+  "target_subject": "sha256:e31b8076d01c0cb0853464eb08ac9e1f0f0ec0d2d272fc458564434d7eec0fa6",
+  "transition_schema_digest": "sha256:a9f9f8c718caf73c849a6fc354aacee98eb5037b07f889d1a80730a06149b903",
+  "release_ordering": "A — RELEASE ATTESTATION BEFORE PROMOTION",
+  "candidate_promotion_effect": "NONE",
+  "production_currentness_effect": "NONE",
+  "release_attestation_effect": "NONE",
+  "partial_activation": 0
+}

@@ -1,0 +1,1 @@
+{"conflicting_package":"REJECT","exact_replay":"IDEMPOTENT","restart_after_freeze":"reuse exact frozen bytes","silent_rerandomization":false,"target_drift":"INVALIDATE FREEZE"}

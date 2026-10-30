@@ -1,0 +1,27 @@
+{
+  "task": "WORLD-EVR-V1-PRODUCTION-GOVERNANCE-INTEGRATED-SUCCESSOR-RELEASE-ATTESTATION-SCHEMA-PROMOTION-SCHEMA-ID-CURRENTNESS-CLOSURE-01",
+  "governance": "V2 / SEQUENCE 28",
+  "subject": "sha256:4919370fe358bd6761e866a8ee46f9af2e64e7a9e0de42a2fde08c7467ea90f4",
+  "candidate": "world.evr-candidate:sha256:8d30c85f0021725f54a604214b3abbebf0ec2adddb52f1b03177de0183b11631",
+  "preservation": {
+    "release_artifacts": "CANONICAL / UNCHANGED",
+    "candidate": "QUALIFIED / NOT_PRODUCTION_CURRENT / UNCHANGED",
+    "release_attestation": "NOT ISSUED",
+    "production_current": "WORLD-EVR-V1-PRODUCTION-RC-02.13",
+    "production_transitions": 0,
+    "force_push": "NO"
+  },
+  "result": "ALL REJECT",
+  "vectors": [
+    "promotion v1.1",
+    "promotion v1.2",
+    "wrong v1.3 digest",
+    "correct ID / wrong digest",
+    "wrong ID / correct digest",
+    "stale attestation schema",
+    "stale subject/currentness",
+    "ungoverned alias",
+    "cross-generation release-artifact substitution"
+  ],
+  "canonical_mutation": 0
+}

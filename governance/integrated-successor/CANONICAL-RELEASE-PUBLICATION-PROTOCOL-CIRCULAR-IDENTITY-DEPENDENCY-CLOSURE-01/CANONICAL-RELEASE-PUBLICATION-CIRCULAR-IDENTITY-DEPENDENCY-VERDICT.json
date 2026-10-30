@@ -1,0 +1,23 @@
+{
+  "task": "WORLD-EVR-V1-PRODUCTION-GOVERNANCE-INTEGRATED-SUCCESSOR-CANONICAL-RELEASE-PUBLICATION-PROTOCOL-CIRCULAR-IDENTITY-DEPENDENCY-CLOSURE-01",
+  "governance": "V2 / SEQUENCE 27",
+  "subject": "sha256:5c481a4ef13f9e4aa74283050589f474baaab15b941616899c1ece0ba0541403",
+  "candidate": "world.evr-candidate:sha256:8d30c85f0021725f54a604214b3abbebf0ec2adddb52f1b03177de0183b11631",
+  "result": "PASS",
+  "defect_class": "CANONICAL_RELEASE_MANIFEST_PUBLICATION_TUPLE_CIRCULAR_DEPENDENCY / CLOSED",
+  "selected_strategy": "STRATEGY C — TWO-LEVEL MANIFESTS",
+  "identity_graph": "DAG / CYCLES 0",
+  "release_manifest_schema": "sha256:e2c177702ba7dedf8a7246763a7754298fc6d4aacc00f13e0d0a46dc2d74d026 / CURRENT",
+  "publication_tuple_contract": "ACYCLIC / CANONICAL / CURRENT",
+  "publication_manifest_contract": "ACYCLIC / CANONICAL / CURRENT",
+  "checksum_self_reference": "RESOLVED",
+  "release_attestation_compatibility": "PASS",
+  "promotion_compatibility": "PASS",
+  "chevron_contract": "NO RESULT→INPUT BACK-EDGE",
+  "hostile_cycle_matrix": "ALL REJECT",
+  "systemic_residual_cycles": 0,
+  "independent_rederivation": "PASS / 100%",
+  "fixed_point": "PASS",
+  "candidate2_dry_run": "PASS",
+  "release_artifacts": "NOT FORMED"
+}

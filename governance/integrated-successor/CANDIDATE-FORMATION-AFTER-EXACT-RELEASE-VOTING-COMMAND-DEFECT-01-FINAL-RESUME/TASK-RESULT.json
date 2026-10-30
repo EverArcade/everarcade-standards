@@ -1,0 +1,15 @@
+{
+  "additional_production_currentness_transitions": 0,
+  "candidate_2": "PRODUCTION_CURRENT / UNCHANGED",
+  "corrected_implementation": "b20a2446e12d32a26987c33c3fa14c0caf822b75 / 0b0621ecbb4af3a9afb3b964a024faec9892e0ce / QUALIFIED",
+  "corrected_qualified_subject": "sha256:7cb220755153b6024338a33b1ca56138690c51260bae74369d9f9022a7b279e2 / DERIVED / NOT ACTIVE",
+  "failed_gate": "Sequence-32 governance refresh operator-signature preparation",
+  "first_substantive_defect": "GOVERNANCE_ROOT_PRIVATE_SIGNING_KEY_LOCATOR_UNGOVERNED_OR_UNAVAILABLE",
+  "force_push": "NO",
+  "new_r20": "sha256:1b9c70b49f323410d27513ee0878dfce63d577132efc49eafd4e92f937dff705 / PASS",
+  "production_pointer_and_attestation": "UNCHANGED",
+  "recovery_boundary": "GOVERNED GOVERNANCE-ROOT SIGNING-KEY LOCATOR PROVISION, THEN FINAL RESUME FROM SEQUENCE-32 FIXED-POINT ACTIVATION",
+  "result": "FAIL",
+  "signature_requests": 0,
+  "successor_candidate": "NOT FORMED"
+}

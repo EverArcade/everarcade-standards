@@ -1,0 +1,21 @@
+{
+  "contract": "everarcade.governance.integrated-successor-production-currentness-crypto.v1",
+  "schema_digest": "sha256:a9f9f8c718caf73c849a6fc354aacee98eb5037b07f889d1a80730a06149b903",
+  "canonicalization": "RFC8785-JCS/UTF-8",
+  "digest_domain": "everarcade:governance:artifact-digest:INTEGRATED_SUCCESSOR_PRODUCTION_CURRENTNESS_TRANSITION:v1",
+  "digest_preimage": "ASCII(digest_domain)||0x00||JCS(record excluding transition_digest and signature)",
+  "signature_domain": "everarcade:governance:signature:INTEGRATED_SUCCESSOR_PRODUCTION_CURRENTNESS_TRANSITION:v1",
+  "signature_preimage": "ASCII(signature_domain)||0x00||ASCII(transition_digest)||0x00||JCS(record excluding signature)",
+  "verification_order": [
+    "schema",
+    "qualification bindings",
+    "release attestation",
+    "authority currentness",
+    "predecessor CAS",
+    "digest",
+    "signature",
+    "atomic commit"
+  ],
+  "cross_domain_replay": "REJECT",
+  "independent_derivation_agreement": "100%"
+}

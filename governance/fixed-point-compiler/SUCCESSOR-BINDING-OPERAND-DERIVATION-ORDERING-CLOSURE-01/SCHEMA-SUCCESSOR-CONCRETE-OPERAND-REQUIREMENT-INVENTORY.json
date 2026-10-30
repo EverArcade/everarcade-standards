@@ -1,0 +1,15 @@
+{
+  "target": {"governance_version": "V2", "current_sequence": 34, "target_sequence": 35, "target_subject": "sha256:91aa37ba57ecb07f3e2ad6470088867478f987f13fce59a6b7a09fafc1bf5922"},
+  "successors": [
+    {
+      "stable_id": "formation-authority-schema-successor",
+      "operands": ["target_sequence", "target_subject", "target_formation_issuance_delegation_artifact_digest", "implementation_commit", "implementation_tree", "r20_digest", "predecessor_schema_path", "predecessor_schema_digest", "stable_family_id", "predecessor_revision", "governed_change_set_digest", "schema_successor_policy_digest"]
+    },
+    {
+      "stable_id": "candidate-store-transition-schema-successor",
+      "operands": ["target_sequence", "target_subject", "candidate_store_state_schema_digest", "candidate_store_current_root_schema_digest", "target_candidate_store_state_currentness_digest", "target_candidate_store_current_root_digest", "target_executor_transaction_delegation_artifact_digest_if_deciding", "target_executor_store_delegation_artifact_digest", "predecessor_schema_path", "predecessor_schema_digest", "stable_family_id", "predecessor_revision", "governed_change_set_digest", "schema_successor_policy_digest"]
+    }
+  ],
+  "operand_requirements": "COMPLETE",
+  "unclassified_operands": 0
+}

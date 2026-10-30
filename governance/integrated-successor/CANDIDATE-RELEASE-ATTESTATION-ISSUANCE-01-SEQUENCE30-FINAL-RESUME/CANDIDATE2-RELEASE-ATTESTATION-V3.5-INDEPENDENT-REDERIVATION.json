@@ -1,0 +1,21 @@
+{
+  "artifact_digest": "sha256:57310a2770d20d66f0c87e7b8d61b4b312db3fae16a994d29bec1b37d831f579",
+  "authority_path": "registered ordinary-lifecycle authority → FINAL_V2_RELEASE_ATTESTATION issuance",
+  "canonicalization": "RFC8785-compatible canonical JSON / UTF-8",
+  "derivation_agreement": "100%",
+  "digest_domain": "everarcade:governance:artifact-digest:WORLD_EVR_V1_RELEASE_ATTESTATION:v3",
+  "digest_excluded_fields": [
+    "artifact_digest",
+    "signature"
+  ],
+  "governance": "V2 / SEQUENCE 30",
+  "phase": "ATTESTATION_SIGNATURE_GATE",
+  "publication_locator": "governance/integrated-successor/release-attestations/sha256/<final-attestation-digest>.json",
+  "result": "PASS",
+  "signature_domain": "everarcade:governance:signature:FINAL_V2_RELEASE_ATTESTATION:v3",
+  "signature_preimage_sha256": "sha256:d591c760c5fa1eeb334a03d89177bf807878e81326e861c9a9a7fd9cab4c07ba",
+  "signer_actor": "EVL-LABS-AUTHORITY-01",
+  "signer_key_id": "3BCA5F011596A147",
+  "subject": "sha256:5965464c3420680d28ff99aa80678f6ba9689a48bbae00a95dd2ab4910c54c82",
+  "task": "WORLD-EVR-V1-PRODUCTION-GOVERNANCE-INTEGRATED-SUCCESSOR-CANDIDATE-RELEASE-ATTESTATION-ISSUANCE-01 — FINAL RESUME AFTER STRICT SELF-IDENTITY/CURRENTNESS CLOSURE AND PRODUCTION-CURRENT POINTER FORMATION"
+}

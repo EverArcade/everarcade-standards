@@ -1,0 +1,21 @@
+{
+  "task_id": "WORLD-EVR-V1-PRODUCTION-GOVERNANCE-INTEGRATED-SUCCESSOR-CANONICAL-RELEASE-PUBLICATION-PROTOCOL-COMPLETENESS-CLOSURE-01",
+  "governance": "V2 / SEQUENCE 26",
+  "subject": "sha256:9024a184010d7bf8cbea9dbd32690d1e706d282cfad1cd3983b90a0f114d4ce3",
+  "candidate": "world.evr-candidate:sha256:8d30c85f0021725f54a604214b3abbebf0ec2adddb52f1b03177de0183b11631",
+  "release_schema_digest": "sha256:61eb1e1714181422828f54c5c722fd3e433b476aec8d333bddf2208061b81a0c",
+  "promotion_schema_digest": "sha256:fb772ec251551e7c750c816595de9424e50ef0a917d6eb1870f40b0c97bf14ab",
+  "result": "ACTIVE / CANONICAL / CURRENT",
+  "atomic_transition_count": 1,
+  "protocol": "everarcade.canonical-release-publication-protocol.v1",
+  "contracts": "COMPLETE / CANONICAL / CURRENT",
+  "release_attestation_schema": "ACTIVE / CURRENT",
+  "promotion_schema": "ACTIVE / CURRENT",
+  "governance_root_signature": "VALID",
+  "partial_activation": 0,
+  "effects": {
+    "release_artifact_formation": "NONE",
+    "release_attestation_issuance": "NONE",
+    "production_currentness_transition": "NONE"
+  }
+}

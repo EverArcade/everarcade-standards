@@ -1,0 +1,27 @@
+{
+  "contract": "everarcade.governance.integrated-successor-release-before-promotion.v1",
+  "ordering": "A — RELEASE ATTESTATION BEFORE PROMOTION",
+  "basis": "existing preformation-to-final-v2-release handoff and synthetic chain place final V2 release attestation before production-currentness authorization handoff",
+  "attestation_schema": "everarcade.production-release-object-attestation.v2",
+  "attestation_subject_bindings": [
+    "candidate_id",
+    "candidate_record_digest",
+    "formation_transaction_digest",
+    "candidate_store_transition_digest",
+    "candidate_post_store_root",
+    "qualification_evidence_seal",
+    "implementation_commit",
+    "implementation_tree",
+    "r20_evidence_seal",
+    "candidate_governance_version",
+    "candidate_governance_sequence",
+    "candidate_subject_digest",
+    "predecessor_production_identity"
+  ],
+  "signer_authority": "EVL-LABS-AUTHORITY-01 / 3BCA5F011596A147 under ordinary lifecycle world.evr scope",
+  "digest_domain": "everarcade:governance:artifact-digest:WORLD_EVR_V1_RELEASE_ATTESTATION:v2",
+  "signature_domain": "everarcade:governance:signature:FINAL_V2_RELEASE_ATTESTATION:v2",
+  "promotion_requires": "valid ACTIVE exact-candidate attestation digest",
+  "circularity": 0,
+  "attestation_issued": false
+}

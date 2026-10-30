@@ -1,0 +1,1 @@
+{"deterministic_replay":"PASS","duplicate_effects":0,"legacy_unsigned_voting_references":0,"nondeterministic_input_regeneration":0,"recovery":"PASS","signed_storage_succession":"PASS / 7 OF 7","stale_predecessor_acceptance":0,"state_loss":0,"state_receipt_continuity_agreement":"100%","unsigned_storage_migration":"REJECT"}

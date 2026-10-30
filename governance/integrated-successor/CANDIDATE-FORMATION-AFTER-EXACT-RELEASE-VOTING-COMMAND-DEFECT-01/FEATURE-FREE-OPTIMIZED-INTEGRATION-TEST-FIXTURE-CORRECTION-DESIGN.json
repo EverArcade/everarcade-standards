@@ -1,0 +1,10 @@
+{
+  "ambient_authority": 0,
+  "debug_assertions_used_as_trust_boundary": false,
+  "design": "graph-runtime enables graph-authority/test-authority only through its dev-dependency edge, so Cargo test target resolution supplies the narrow fixture without reviewer-provided features while ordinary release builds exclude dev-dependencies",
+  "environment_escape_hatch": false,
+  "production_default": "FAIL_CLOSED",
+  "raw_caller_state_rejection": "PRESERVED",
+  "selected_option": "Cargo dev-dependency/test-target wiring",
+  "synthetic_authority_scope": "INTEGRATION_TEST_FIXTURE_ONLY"
+}

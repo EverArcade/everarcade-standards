@@ -1,0 +1,8 @@
+{
+  "condition": "Candidate 2 is qualified/current and the Sequence-26 protocol is active/current",
+  "inputs": "candidate, qualification, store, implementation, R20, governance and release protocol inputs acquired from canonical content-addressed evidence",
+  "provenance": "canonical repository objects and sealed evidence; independently obtainable by Git object and SHA-256 verification",
+  "derivation": "STOPPED before artifact derivation because release-manifest identity and publication-tuple identity form a cycle",
+  "result": "FAIL / RELEASE PUBLICATION ARTIFACTS NOT FORMED",
+  "evc_class": "NOT ASSIGNED / NOT GOVERNED"
+}

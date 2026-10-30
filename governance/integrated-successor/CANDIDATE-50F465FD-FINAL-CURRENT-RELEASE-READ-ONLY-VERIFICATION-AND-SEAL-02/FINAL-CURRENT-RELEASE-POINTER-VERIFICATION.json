@@ -1,0 +1,11 @@
+{
+  "candidate": "world.evr-candidate:sha256:50f465fd4c089e83788c3047a8c44ac9fccb14f02b7baba14df8d1193c1a3831",
+  "canonical_digest_recomputation": "PASS",
+  "current_index_agreement": "100%",
+  "pointer_digest": "sha256:f84fa3d664ec5a251f8a5e6678f3e49391031ae83cf23d339723712b96b0c18a",
+  "read_only": true,
+  "result": "SIGNED / CANONICAL / CURRENT",
+  "schema": "V2",
+  "signature": "MINISIGN VALID",
+  "task": "WORLD-EVR-V1-PRODUCTION-QUALIFICATION-FINAL-CURRENT-RELEASE-READ-ONLY-VERIFICATION-AND-SEAL-02"
+}

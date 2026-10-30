@@ -1,0 +1,1 @@
+{"conflicting_bytes":"REJECT","duplicate_retry":"NO NEW ATTACHMENT","formation":"DETERMINISTIC / IDEMPOTENT","restart":"PASS","slot_ids_order":"STABLE","target_drift":"INVALIDATE","valid_attachments":"RETAINED"}

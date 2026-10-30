@@ -1,0 +1,38 @@
+{
+  "result": "PASS",
+  "canonical_complete": [
+    {
+      "mechanism": "status-head authentication/current-pointer CAS",
+      "source": "everarcade.governance.status-head.v1"
+    },
+    {
+      "mechanism": "accepting authority registration",
+      "actor": "EVL-LABS-AUTHORITY-01",
+      "key": "3BCA5F011596A147"
+    },
+    {
+      "mechanism": "final release attestation schema/digest/signature",
+      "version": 2
+    }
+  ],
+  "canonical_partial": [
+    {
+      "mechanism": "generic status-head effective binding",
+      "missing": "exact integrated-successor qualification/store bindings"
+    }
+  ],
+  "historical_non_voting": [
+    "artifact-class completeness assertions"
+  ],
+  "absent_before_closure": [
+    "strict promotion schema",
+    "promotion subject contract",
+    "exact qualification binding",
+    "promotion-specific signature domain",
+    "atomic production effects contract"
+  ],
+  "ambiguous_before_closure": [
+    "release/promotion ordering"
+  ],
+  "unclassified": 0
+}

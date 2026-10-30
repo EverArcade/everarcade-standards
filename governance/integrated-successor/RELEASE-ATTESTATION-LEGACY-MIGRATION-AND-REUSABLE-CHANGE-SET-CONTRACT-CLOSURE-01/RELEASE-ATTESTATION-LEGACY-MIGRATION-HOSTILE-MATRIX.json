@@ -1,0 +1,1 @@
+{"cases":["wrong predecessor digest","wrong stable family","missing or zero revision","candidate-specific family ID","incomplete change set","hard-coded 50F465FD","stale v1.4","ungoverned v1.6 substitution","optional qualification","missing governance","state/root mismatch","manual successor bytes"],"result":"ALL REJECT"}

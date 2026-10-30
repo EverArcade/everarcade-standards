@@ -1,0 +1,18 @@
+{
+  "contract": "everarcade.governance.schema-successor-resolver-result.v1",
+  "required_fields": ["schema_family_id", "predecessor_schema_id", "predecessor_schema_revision", "predecessor_schema_digest", "successor_schema_revision", "canonical_successor_schema_id", "target_governance_sequence", "governed_change_set_application", "exact_field_value_map", "cross_schema_bindings", "currentness_supersession", "authentication_coverage", "policy_identity_digest", "migration_identity_digest", "provenance_references"],
+  "formation_authority_projection": {
+    "status": "REPRESENTABLE FROM EXISTING PREDECESSOR FIELDS",
+    "rebindable_fields": ["$id", "properties.governance_sequence.const", "properties.successor_subject_digest.const", "properties.delegation_digest.const", "properties.implementation_commit.const", "properties.implementation_tree.const", "properties.qualification_evidence_seal.const", "status"],
+    "migration_metadata": ["schema_revision", "x-predecessor-schema-digest", "x-successor-policy-digest"]
+  },
+  "candidate_store_transition_projection": {
+    "status": "UNRESOLVED",
+    "predecessor_path": "governance/integrated-successor/CANDIDATE-STORE-TRANSITION-SCHEMA-SUCCESSOR-AND-SEQUENCE22-CURRENTNESS-ATOMIC-TRANSITION-01/CANDIDATE-STORE-TRANSITION-SCHEMA-SUCCESSOR.json",
+    "missing_governed_field_map": ["target_subject property/required-field rule", "candidate-store state-schema identity/digest properties", "candidate-store current-root-schema identity/digest properties", "target state-currentness identity/digest properties", "target current-root identity/digest properties", "executor transaction-authority property if deciding", "pattern-to-const rule for executor store signer_authority_digest", "exact required-array insertion and ordering rules for new fields"]
+  },
+  "unresolved_fields": 8,
+  "placeholder_values": 0,
+  "dogfood_only_fields": 0,
+  "result": "FAIL / CANNOT EMIT FULLY RESOLVED MODEL"
+}

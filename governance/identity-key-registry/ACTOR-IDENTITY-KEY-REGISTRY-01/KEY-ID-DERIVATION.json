@@ -1,0 +1,1 @@
+{"status":"CANONICAL_CANDIDATE_ADMITTED_FOR_ACTIVATION","profile":"everarcade.governance.verification-key-id.v1","derivation":"sha256(lowercase algorithm profile + NUL + canonical public-key bytes)","deterministic":true,"ambiguous_encoding":0,"cross_algorithm_collision_domain":"SEPARATED","fingerprint":"full lowercase SHA-256 hex","key_id":"sha256:<fingerprint>"}

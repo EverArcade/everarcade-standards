@@ -1,0 +1,11 @@
+{
+  "baseline_hostiles": "REJECT",
+  "bypasses": 1,
+  "first_defect": "PROMOTION_SCHEMA_SUCCESSOR_POINTER_ATOMIC_BINDING_AND_AUTHENTICATION_UNDEFINED",
+  "governance": "V2 / SEQUENCE 30",
+  "mutation": 0,
+  "result": "FAIL",
+  "subject": "sha256:5965464c3420680d28ff99aa80678f6ba9689a48bbae00a95dd2ab4910c54c82",
+  "task": "WORLD-EVR-V1-PRODUCTION-GOVERNANCE-INTEGRATED-SUCCESSOR-CANDIDATE-PRODUCTION-CURRENTNESS-TRANSITION-01",
+  "unresolved_bypass_class": "transition schema does not cryptographically commit to exact successor pointer; direct/different pointer cannot be compared to a signed expected successor digest"
+}

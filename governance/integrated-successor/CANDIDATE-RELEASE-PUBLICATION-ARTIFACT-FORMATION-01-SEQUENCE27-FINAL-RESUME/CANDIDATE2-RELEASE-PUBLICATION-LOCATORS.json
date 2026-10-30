@@ -1,0 +1,18 @@
+{
+  "task": "WORLD-EVR-V1-PRODUCTION-GOVERNANCE-INTEGRATED-SUCCESSOR-CANDIDATE-RELEASE-PUBLICATION-ARTIFACT-FORMATION-01 — FINAL RESUME AFTER CANONICAL RELEASE-PUBLICATION CIRCULAR-IDENTITY DEPENDENCY CLOSURE",
+  "governance": "V2 / SEQUENCE 27",
+  "subject": "sha256:5c481a4ef13f9e4aa74283050589f474baaab15b941616899c1ece0ba0541403",
+  "candidate": "world.evr-candidate:sha256:8d30c85f0021725f54a604214b3abbebf0ec2adddb52f1b03177de0183b11631",
+  "result": "PASS",
+  "namespace": "world.evr/releases/sha256/53875ed67d6f55f6b515bb43054f0ac3ea064f80a30dba26af32a728ccd02ce7/",
+  "locators": {
+    "release": "urn:sha256:a8bd25d15b03798c33b88e94cf777726f5af6e5c19701ee417b334df36cde1c3",
+    "manifest": "urn:sha256:a4d5b21206140d2bb71b0b48383faa8bd657b3afdc2ecbe6d5291a60fb695c0c",
+    "package": "urn:sha256:4ea7c0cc799a907fc938a2dd6f9baa7b06115c7b487c1416127198cf6c30b32f",
+    "checksums": "urn:sha256:74ccfdd88b061ffa2f51da7e9a26278f4f01c1b18e632c78adf94c6f520254f3",
+    "tag": "urn:git-sha1:2add84dc60c6bd081a918d0afc0122b39ccccdb0"
+  },
+  "placeholders": 0,
+  "mutable_only_canonical_locators": 0,
+  "ambiguity": 0
+}

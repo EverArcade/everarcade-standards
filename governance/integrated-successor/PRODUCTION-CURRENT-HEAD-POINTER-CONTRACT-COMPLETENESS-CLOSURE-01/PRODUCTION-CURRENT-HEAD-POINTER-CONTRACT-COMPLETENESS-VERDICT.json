@@ -1,0 +1,22 @@
+{
+  "authority": "GOVERNED / CURRENT",
+  "cas": "COMPLETE / FAIL-CLOSED",
+  "defect_class": "PRODUCTION_CURRENT_POINTER_CONTRACT_UNDEFINED / CLOSED",
+  "downstream_compatibility": "PASS",
+  "fixed_point": "PASS",
+  "governance": "V2 / SEQUENCE 29",
+  "hostiles": "ALL REJECT",
+  "pointer_contract": "COMPLETE / CANONICAL / CURRENT",
+  "pointer_formed": false,
+  "pointer_schema_digest": "sha256:3adfc360cd0d87ad4483b34071481b08fc0f39d5164d3cd34351319565b6a09c",
+  "publication_retrievability": "COMPLETE",
+  "rc_02_13_evidence": "RECONSTRUCTED / CANONICAL / PROVEN",
+  "rc_02_13_pointer_formation_readiness": "PASS",
+  "recovery_idempotency": "COMPLETE",
+  "result": "PASS",
+  "serialization_digest": "COMPLETE / INDEPENDENTLY REDERIVABLE",
+  "subject": "sha256:82fdd0d23ca3788f04fb6d5c19c9a2e86b0323cfdccd759ad82f91589b3330e8",
+  "systemic_gaps": 0,
+  "task": "WORLD-EVR-V1-PRODUCTION-GOVERNANCE-INTEGRATED-SUCCESSOR-PRODUCTION-CURRENT-HEAD-POINTER-CONTRACT-COMPLETENESS-CLOSURE-01 — FINAL RESUME AFTER RC-02.13 CANONICAL PRODUCTION-RELEASE/CURRENTNESS EVIDENCE RECONSTRUCTION",
+  "unique_head_supersession": "COMPLETE / FAIL-CLOSED"
+}

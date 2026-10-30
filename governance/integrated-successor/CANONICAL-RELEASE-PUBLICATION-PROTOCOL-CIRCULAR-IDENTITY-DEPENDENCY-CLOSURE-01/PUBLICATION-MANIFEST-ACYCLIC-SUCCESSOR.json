@@ -1,0 +1,26 @@
+{
+  "contract_id": "everarcade.canonical-publication-manifest.v1.1",
+  "governance": {
+    "version": "V2",
+    "sequence": 27,
+    "subject": "sha256:5c481a4ef13f9e4aa74283050589f474baaab15b941616899c1ece0ba0541403"
+  },
+  "role": "TERMINAL BINDING LAYER",
+  "required": [
+    "schema_id",
+    "schema_version",
+    "release_identity",
+    "release_manifest_sha256",
+    "publication_tuple_id",
+    "checksum_manifest_sha256",
+    "package_identity",
+    "package_sha256",
+    "release_content_commitment",
+    "locators"
+  ],
+  "additionalProperties": false,
+  "serialization": "RFC 8785 JCS UTF-8",
+  "digest": "SHA-256(JCS(publication_manifest)); manifest does not contain its own digest",
+  "reverse_dependencies": "FORBIDDEN; no earlier identity may depend on publication_manifest_sha256",
+  "checksum_self_reference": "publication manifest excluded from base checksum manifest and addressed by its own SHA-256"
+}

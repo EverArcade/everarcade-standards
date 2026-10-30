@@ -1,0 +1,1 @@
+{"collisions":0,"derivation":"sha256(domain || NUL || JCS(purpose, signer_actor, authority_scope, signature_domain, associated_object_digest, preimage_sha256))","different_obligation_same_id":"REJECT","domain":"everarcade:governance:signature-slot:v1","random_ids":false,"same_input":"IDEMPOTENT"}

@@ -1,0 +1,31 @@
+{
+  "contract_id": "everarcade.canonical-release-publication-tuple.v1.1",
+  "governance": {
+    "version": "V2",
+    "sequence": 27,
+    "subject": "sha256:5c481a4ef13f9e4aa74283050589f474baaab15b941616899c1ece0ba0541403"
+  },
+  "inputs": [
+    "release_identity",
+    "package_identity",
+    "package_sha256",
+    "canonical_tag_name",
+    "tag_object",
+    "canonical_origin",
+    "release_manifest_sha256",
+    "publication_namespace",
+    "release_locator",
+    "manifest_locator",
+    "package_locator",
+    "checksum_locator",
+    "tag_locator",
+    "host_build_context_id",
+    "host_sha256"
+  ],
+  "serialization": "RFC 8785 JCS UTF-8",
+  "domain": "everarcade:release:publication-tuple:v1.1",
+  "id": "world.evr-publication:sha256:<SHA-256(domain + NUL + JCS(tuple))>",
+  "manifest_relation": "tuple depends on already completed base release-manifest digest; base manifest MUST NOT depend on tuple or tuple ID",
+  "self_dependency": false,
+  "independent_derivation_percent": 100
+}

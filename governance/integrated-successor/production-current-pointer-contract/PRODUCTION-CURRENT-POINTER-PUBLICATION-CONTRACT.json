@@ -1,0 +1,13 @@
+{
+  "checksums_required": true,
+  "current_convenience_locator": "governance/integrated-successor/production-current-pointers/CURRENT.json",
+  "immutable_object_locator": "governance/integrated-successor/production-current-pointers/sha256/<pointer-digest>.json",
+  "independent_retrieval": "REQUIRED",
+  "legacy_governance_status_path": "artifacts/GOVERNANCE-STATUS-HEAD-01A1/PRODUCTION-CURRENT-POINTER.json",
+  "legacy_path_role": "NOT A PRODUCTION-RELEASE POINTER LOCATOR",
+  "mutable_locator_is_identity": false,
+  "phase": "PRE_ACTIVATION_SIGNATURE_GATE",
+  "result": "PASS",
+  "signature_required": true,
+  "task": "WORLD-EVR-V1-PRODUCTION-GOVERNANCE-INTEGRATED-SUCCESSOR-PRODUCTION-CURRENT-HEAD-POINTER-CONTRACT-COMPLETENESS-CLOSURE-01 — FINAL RESUME AFTER RC-02.13 CANONICAL PRODUCTION-RELEASE/CURRENTNESS EVIDENCE RECONSTRUCTION"
+}

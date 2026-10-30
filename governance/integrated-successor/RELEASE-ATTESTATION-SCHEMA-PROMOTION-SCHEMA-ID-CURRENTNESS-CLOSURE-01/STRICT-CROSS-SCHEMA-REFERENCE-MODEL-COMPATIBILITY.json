@@ -1,0 +1,27 @@
+{
+  "task": "WORLD-EVR-V1-PRODUCTION-GOVERNANCE-INTEGRATED-SUCCESSOR-RELEASE-ATTESTATION-SCHEMA-PROMOTION-SCHEMA-ID-CURRENTNESS-CLOSURE-01",
+  "governance": "V2 / SEQUENCE 28",
+  "subject": "sha256:4919370fe358bd6761e866a8ee46f9af2e64e7a9e0de42a2fde08c7467ea90f4",
+  "candidate": "world.evr-candidate:sha256:8d30c85f0021725f54a604214b3abbebf0ec2adddb52f1b03177de0183b11631",
+  "preservation": {
+    "release_artifacts": "CANONICAL / UNCHANGED",
+    "candidate": "QUALIFIED / NOT_PRODUCTION_CURRENT / UNCHANGED",
+    "release_attestation": "NOT ISSUED",
+    "production_current": "WORLD-EVR-V1-PRODUCTION-RC-02.13",
+    "production_transitions": 0,
+    "force_push": "NO"
+  },
+  "result": "PASS",
+  "model": "existing release-schema transition_schema_currentness_contract",
+  "release_to_promotion": {
+    "id": "EXACT CONST v1.4",
+    "digest": "REQUIRED INSTANCE FIELD validated against atomic currentness record"
+  },
+  "promotion_to_release": {
+    "id": "EXACT CONST v3.3",
+    "digest": "EXACT CONST sha256:eb1a971e1aaa9ef543a3c7e4cdc6919fbc0645f88dd65f77a006d2c6a63b5921"
+  },
+  "reason": "one-direction schema digest embedding plus external currentness validation prevents cryptographic digest cycles",
+  "id_without_digest_trust": "REJECT",
+  "new_indirection_invented": false
+}

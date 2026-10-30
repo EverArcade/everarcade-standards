@@ -1,0 +1,10 @@
+{
+  "corrected_implementation_commit": "b20a2446e12d32a26987c33c3fa14c0caf822b75",
+  "corrected_implementation_tree": "0b0621ecbb4af3a9afb3b964a024faec9892e0ce",
+  "exact_invocation": "graph-authorityd migrate <run-scoped-authority-root> default <runtime-root> governance:canonical-reproduction",
+  "failure_reproduced": true,
+  "rejection": "authority rejected: unsigned storage migration is prohibited",
+  "rejection_class": "UNSIGNED_STORAGE_MIGRATION_PROHIBITED",
+  "source": "crates/graph-authority/src/lib.rs:944-952",
+  "unsigned_preimage": "NONE; legacy caller strings never form an authorized preimage"
+}

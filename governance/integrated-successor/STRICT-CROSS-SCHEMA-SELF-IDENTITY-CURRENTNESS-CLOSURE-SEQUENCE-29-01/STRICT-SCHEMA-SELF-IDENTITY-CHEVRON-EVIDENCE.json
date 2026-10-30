@@ -1,0 +1,27 @@
+{
+  "condition": "active strict schemas identify themselves and currentness exactly",
+  "derivation": "deterministic self/cross-reference resolution plus two-level registry fixed point",
+  "inputs": [
+    "schema bytes",
+    "IDs",
+    "versions",
+    "digests",
+    "currentness registry",
+    "cross-schema references"
+  ],
+  "phase": "PRE_ACTIVATION_SIGNATURE_GATE",
+  "provenance": [
+    {
+      "acquisition": "sealed local Git tree",
+      "binding": "SHA-256 and $id",
+      "independent_obtainability": "canonical commit",
+      "source": "Sequence-29 canonical pointer contract namespace",
+      "trust": "CANONICAL_CURRENT"
+    }
+  ],
+  "result": "PENDING SIGNED ATOMIC ACTIVATION",
+  "result_to_input_back_edges": 0,
+  "target_governance": "V2 / SEQUENCE 30",
+  "target_subject": "sha256:5965464c3420680d28ff99aa80678f6ba9689a48bbae00a95dd2ab4910c54c82",
+  "task": "WORLD-EVR-V1-PRODUCTION-GOVERNANCE-INTEGRATED-SUCCESSOR-STRICT-CROSS-SCHEMA-SELF-IDENTITY-CURRENTNESS-CLOSURE-SEQUENCE-29-01"
+}

@@ -1,0 +1,17 @@
+{
+  "attestation": "sha256:57310a2770d20d66f0c87e7b8d61b4b312db3fae16a994d29bec1b37d831f579 / VALID / CURRENT",
+  "candidate_2": "QUALIFIED / NOT_PRODUCTION_CURRENT",
+  "drift": 0,
+  "governance": "V2 / SEQUENCE 30",
+  "predecessor_current_head_digest": "sha256:eb2a6aa3fd622a4260560245be707e93799ced4eb5c2699823225a493d82334a",
+  "predecessor_pointer": "sha256:156b4d1d197f7612ac374c95d01323f19fcdf2d08dc246663d0507464fa8ecd2 / CURRENT",
+  "prior_candidate2_transitions": 0,
+  "promotion_authority": "EVL-LABS-AUTHORITY-01 / 3BCA5F011596A147 / CURRENT",
+  "release_artifacts": "CANONICAL / UNCHANGED",
+  "result": "PASS",
+  "schemas": "V3.5 / V1.6 / CURRENT / SELF-CONSISTENT",
+  "stale_references": 0,
+  "subject": "sha256:5965464c3420680d28ff99aa80678f6ba9689a48bbae00a95dd2ab4910c54c82",
+  "task": "WORLD-EVR-V1-PRODUCTION-GOVERNANCE-INTEGRATED-SUCCESSOR-CANDIDATE-PRODUCTION-CURRENTNESS-TRANSITION-01",
+  "unique_head": "RC-02.13 / COMPETING HEADS 0"
+}

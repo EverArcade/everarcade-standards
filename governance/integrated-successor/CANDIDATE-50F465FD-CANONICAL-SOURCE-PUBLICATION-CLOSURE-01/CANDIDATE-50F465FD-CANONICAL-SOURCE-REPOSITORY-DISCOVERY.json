@@ -1,0 +1,13 @@
+{
+  "available_external_runtime_repository": "https://github.com/lj26ft/everarcade-graph-runtime.git",
+  "candidate": "world.evr-candidate:sha256:50f465fd4c089e83788c3047a8c44ac9fccb14f02b7baba14df8d1193c1a3831",
+  "candidate_source_local_remote": "/mnt/everarcade/everarcade-workspace/.candidate-review-seq21.V17Zds",
+  "candidate_source_local_remote_is_external": false,
+  "canonical_source_repository": "UNRESOLVED WITHOUT CHANGING FROZEN PUBLICATION BINDING",
+  "complete_buildable_source_externally_available": false,
+  "declared_by_frozen_attestation": "https://github.com/lj26ft/everarcade-standards.git",
+  "declared_repository_contains_target_commit": false,
+  "external_runtime_repository_contains_target_commit": false,
+  "originating_local_path_required": true,
+  "task": "WORLD-EVR-V1-PRODUCTION-RELEASE-CANDIDATE-50F465FD-CANONICAL-SOURCE-TAG-AND-SEALED-EVIDENCE-PUBLICATION-CLOSURE-01"
+}

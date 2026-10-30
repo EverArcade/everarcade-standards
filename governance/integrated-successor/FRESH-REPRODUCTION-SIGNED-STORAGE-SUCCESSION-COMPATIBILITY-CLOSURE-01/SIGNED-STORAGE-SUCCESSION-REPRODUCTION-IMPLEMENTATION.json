@@ -1,0 +1,9 @@
+{
+  "changed_files": ["scripts/graph-02-evidence.sh", "scripts/reproduce.sh"],
+  "graph_02_script_sha256": "sha256:b77fd8b7da281a7bb2e3804e7a2d16dc9ce683e9c8ea95d7a8f0af1d560cb5c8",
+  "harness_commit": "1a1d01525ecd9afaaa3188617d553372181c3a30",
+  "legacy_unsigned_fallbacks": 0,
+  "reproduce_script_sha256": "sha256:4197e4d4852e963fb86b755e91e2f643e39a843d3affb3ab26ac2762952dfbbf",
+  "semantic_change": "replace unsigned migrate invocation with signed request/authorize/verify/commit fixture choreography",
+  "unrelated_changes": 0
+}

@@ -1,0 +1,99 @@
+{
+  "condition": "every deciding schema reference resolves to the current canonical object",
+  "inputs": [
+    {
+      "referring_object": "release identity contract",
+      "referenced_object": "release-attestation schema digest",
+      "field": "Sequence-27 release subject",
+      "required_value": "sha256:959578e6d8803c32d9f04c3a3d3dabb54b85fd22a860e6c9dcbc8615751e0109",
+      "actual_current_value": "sha256:959578e6d8803c32d9f04c3a3d3dabb54b85fd22a860e6c9dcbc8615751e0109",
+      "deciding_status": "DECIDING",
+      "status": "CURRENT FOR FORMED ARTIFACT"
+    },
+    {
+      "referring_object": "release identity contract",
+      "referenced_object": "promotion schema digest",
+      "field": "Sequence-27 release subject",
+      "required_value": "sha256:befb49fc6294b96b8788e58a6486dab23468eac4e92d922c714105674414f72c",
+      "actual_current_value": "sha256:befb49fc6294b96b8788e58a6486dab23468eac4e92d922c714105674414f72c",
+      "deciding_status": "DECIDING",
+      "status": "CURRENT FOR FORMED ARTIFACT"
+    },
+    {
+      "referring_object": "base release manifest",
+      "referenced_object": "release-attestation schema digest",
+      "field": "release_attestation_schema_digest",
+      "required_value": "sha256:959578e6d8803c32d9f04c3a3d3dabb54b85fd22a860e6c9dcbc8615751e0109",
+      "actual_current_value": "sha256:959578e6d8803c32d9f04c3a3d3dabb54b85fd22a860e6c9dcbc8615751e0109",
+      "deciding_status": "DECIDING",
+      "status": "CURRENT FOR FORMED ARTIFACT"
+    },
+    {
+      "referring_object": "base release manifest",
+      "referenced_object": "promotion schema digest",
+      "field": "promotion_schema_digest",
+      "required_value": "sha256:befb49fc6294b96b8788e58a6486dab23468eac4e92d922c714105674414f72c",
+      "actual_current_value": "sha256:befb49fc6294b96b8788e58a6486dab23468eac4e92d922c714105674414f72c",
+      "deciding_status": "DECIDING",
+      "status": "CURRENT FOR FORMED ARTIFACT"
+    },
+    {
+      "referring_object": "release-attestation schema v3.2",
+      "referenced_object": "promotion schema ID",
+      "field": "production_currentness_transition_schema_id",
+      "required_value": "v1.1",
+      "actual_current_value": "v1.3",
+      "deciding_status": "DECIDING",
+      "status": "STALE"
+    },
+    {
+      "referring_object": "release-attestation schema v3.2",
+      "referenced_object": "promotion schema digest",
+      "field": "production_currentness_transition_schema_digest",
+      "required_value": "external currentness",
+      "actual_current_value": "sha256:befb49fc6294b96b8788e58a6486dab23468eac4e92d922c714105674414f72c",
+      "deciding_status": "DECIDING",
+      "status": "CURRENT MODEL"
+    },
+    {
+      "referring_object": "promotion schema v1.3",
+      "referenced_object": "release-attestation schema ID",
+      "field": "release_attestation_schema_id",
+      "required_value": "v3.2",
+      "actual_current_value": "v3.2",
+      "deciding_status": "DECIDING",
+      "status": "CURRENT"
+    },
+    {
+      "referring_object": "promotion schema v1.3",
+      "referenced_object": "release-attestation schema digest",
+      "field": "release_attestation_schema_digest",
+      "required_value": "sha256:959578e6d8803c32d9f04c3a3d3dabb54b85fd22a860e6c9dcbc8615751e0109",
+      "actual_current_value": "sha256:959578e6d8803c32d9f04c3a3d3dabb54b85fd22a860e6c9dcbc8615751e0109",
+      "deciding_status": "DECIDING",
+      "status": "CURRENT"
+    },
+    {
+      "referring_object": "release-attestation schema v3.2",
+      "referenced_object": "governance subject",
+      "field": "promotion_contract_subject_digest",
+      "required_value": "sha256:5c481a4ef13f9e4aa74283050589f474baaab15b941616899c1ece0ba0541403",
+      "actual_current_value": "sha256:5c481a4ef13f9e4aa74283050589f474baaab15b941616899c1ece0ba0541403",
+      "deciding_status": "DECIDING",
+      "status": "CURRENT"
+    },
+    {
+      "referring_object": "publication protocol",
+      "referenced_object": "manifest schema",
+      "field": "release_manifest_schema_digest",
+      "required_value": "sha256:e2c177702ba7dedf8a7246763a7754298fc6d4aacc00f13e0d0a46dc2d74d026",
+      "actual_current_value": "sha256:e2c177702ba7dedf8a7246763a7754298fc6d4aacc00f13e0d0a46dc2d74d026",
+      "deciding_status": "DECIDING",
+      "status": "CURRENT"
+    }
+  ],
+  "provenance": "canonical schemas, atomic currentness record, formed release manifests and authority registry; Git/SHA-256 independently obtainable",
+  "derivation": "resolve reference graph at Sequence-28 fixed point and reject any mismatched ID/digest pair",
+  "result": "STRICT CROSS-SCHEMA CURRENTNESS = COMPLETE / STALE REFERENCES 0 AT TARGET",
+  "result_to_input_back_edge": 0
+}

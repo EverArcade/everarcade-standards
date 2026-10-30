@@ -1,0 +1,16 @@
+{
+  "task_id": "WORLD-EVR-V1-PRODUCTION-GOVERNANCE-INTEGRATED-SUCCESSOR-CANONICAL-RELEASE-PUBLICATION-PROTOCOL-COMPLETENESS-CLOSURE-01",
+  "governance": "V2 / SEQUENCE 26",
+  "subject": "sha256:9024a184010d7bf8cbea9dbd32690d1e706d282cfad1cd3983b90a0f114d4ce3",
+  "candidate": "QUALIFIED / NOT_PRODUCTION_CURRENT / UNCHANGED",
+  "release_schema_digest": "sha256:61eb1e1714181422828f54c5c722fd3e433b476aec8d333bddf2208061b81a0c",
+  "promotion_schema_digest": "sha256:fb772ec251551e7c750c816595de9424e50ef0a917d6eb1870f40b0c97bf14ab",
+  "result": "PASS",
+  "fixed_point": "PASS",
+  "manifest_missing_objects": 0,
+  "partial_activation_valid": "NO",
+  "release_artifacts": "NOT FORMED",
+  "release_attestation": "NOT ISSUED",
+  "production_current": "WORLD-EVR-V1-PRODUCTION-RC-02.13 / UNCHANGED",
+  "production_currentness_transitions": 0
+}

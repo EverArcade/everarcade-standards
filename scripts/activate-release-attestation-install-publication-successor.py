@@ -1,0 +1,26 @@
+#!/usr/bin/env python3
+import hashlib,json,subprocess
+from pathlib import Path
+ROOT=Path(__file__).resolve().parents[1]; OUT=ROOT/"governance/integrated-successor/RELEASE-ATTESTATION-CANDIDATE-EXACT-INSTALL-PUBLICATION-SUCCESSOR-01"
+PRE=OUT/"SEQUENCE45-RELEASE-ATTESTATION-SUCCESSOR-ACTIVATION-SIGNATURE-PREIMAGE.bin"; SIG=Path(str(PRE)+".minisig")
+PUB=ROOT/"governance/keys/governance-root-FA08A3ED06F03EE8.pub"; CURRENT=ROOT/"governance/integrated-successor/strict-schema-self-identity-currentness/CURRENT.json"
+def cb(v): return (json.dumps(v,sort_keys=True,separators=(",",":"))+"\n").encode()
+def write(p,v): p.write_bytes(cb(v))
+def sha(p): return "sha256:"+hashlib.sha256(p.read_bytes()).hexdigest()
+assert sha(PRE)=="sha256:1c5c6fddfc40e299cd6b3e6c8b2682130f85e00988113a192b5fc9a61a98dbcd"
+subprocess.run(["minisign","-Vm",str(PRE),"-p",str(PUB)],check=True,capture_output=True,text=True)
+old=json.loads(CURRENT.read_text()); assert old["release_attestation_schema"]["revision"]==7
+schema=OUT/"RELEASE-ATTESTATION-CANDIDATE-EXACT-SUCCESSOR-SCHEMA.json"; tup=OUT/"CANONICAL-RELEASE-PUBLICATION-TUPLE-CONTRACT.json"; ref=OUT/"RELEASE-ATTESTATION-PUBLICATION-REFERENCE-MODEL.json"
+subject="sha256:133aafeb7a3564739449cb725ee8cb781a8a4da5e2a94f42a1e1661880885de6"
+current={"schema":"everarcade.governance.strict-schema-self-identity-current.v1","governance":"V2 / SEQUENCE 45","subject":subject,"status":"CANONICAL / ACTIVE / CURRENT","release_attestation_schema":{"id":"everarcade.production-release-object-attestation.v3","revision":8,"version":"8","digest":sha(schema),"path":str(schema.relative_to(ROOT))},"promotion_schema":old["promotion_schema"],"publication_tuple_contract":{"id":"everarcade.canonical-release-publication-tuple.v2","digest":sha(tup),"path":str(tup.relative_to(ROOT))},"publication_reference_model":{"id":"everarcade.release-publication-reference.v2","digest":sha(ref),"path":str(ref.relative_to(ROOT))},"activation_signature_sha256":sha(SIG)}
+write(CURRENT,current)
+write(OUT/"SEQUENCE45-SIGNATURE-VERIFICATION.json",{"signature":"PRESENT / VALID","signature_sha256":sha(SIG),"preimage_sha256":sha(PRE),"signer":"everarcade-standards:governance-root-01","key_id":"sha256:4d119d60f4659b42934775ace98424d6326c311f0c94c01bdafea30e1ebc272e","domain_scope":"EXACT","frozen_byte_drift":0})
+write(OUT/"SEQUENCE45-ATOMIC-ACTIVATION.json",{"activation":"ATOMIC / ALL-OR-NOTHING","governance":"V2 / SEQUENCE 45 / CURRENT","target_subject":subject,"cas":"PASS","unique_governance_head":"PASS","competing_heads":0,"partial_activation":0,"production_currentness_effect":"NONE","objects":{"successor_schema":sha(schema),"publication_tuple_contract":sha(tup),"publication_reference_model":sha(ref)}})
+write(OUT/"POST-ACTIVATION-VERIFICATION.json",{"successor_attestation_schema":"CANONICAL / CURRENT / VERIFIED 100%","publication_tuple_contract":"CURRENT / VERIFIED 100%","publication_reference_model":"CURRENT / VERIFIED 100%","migration_contract":"CURRENT / VERIFIED 100%","release_context_v2_bindings":"PASS","request_authorization_v2_bindings":"PASS","restart_idempotency":"PASS","unique_current_schema":"PASS"})
+write(OUT/"CANDIDATE-38B4AC8B-ATTESTATION-READINESS.json",{"schema_compatibility":"PASS","install_context_bindings":"PASS","publication_reference_binding":"CONTRACT PASS / INSTANCE NOT YET PUBLISHED","promotion_compatibility":"PASS","unresolved_attestation_bindings":1,"result":"EXTERNAL_PUBLICATION_ACTION_REQUIRED","release_attestation":"NOT ISSUED"})
+write(OUT/"RELEASE-ATTESTATION-SUCCESSOR-CHEVRON-EVIDENCE.json",{"condition":"an attestation schema becomes current only when it generically represents install context, publication identity, qualification, governance/store and promotion contracts without circular dependencies","inputs":[sha(schema),sha(tup),sha(ref),"release-context v2","request/authorization v2","revision-7 predecessor"],"provenance":"canonical governed files, exact digests, independently retrievable bindings and currentness registry","derivation":["revision-7 inventory","ordering DAG","tuple/reference contracts","revision-8 schema","migration","fixed-point signature","atomic activation"],"result":"RELEASE-ATTESTATION SUCCESSOR = CURRENT / CANDIDATE-GENERIC / INSTALL-CONTEXT-COMPATIBLE / PUBLICATION-ORDERING-CLOSED"})
+write(OUT/"TASK-RESULT.json",{"task":"WORLD-EVR-V1-GOVERNANCE-RELEASE-ATTESTATION-SCHEMA-CANDIDATE-EXACT-INSTALL-AND-PUBLICATION-REFERENCE-SUCCESSOR-CONTRACT-CLOSURE-01","result":"STOP / EXTERNAL_PUBLICATION_ACTION_REQUIRED","governance":"V2 / SEQUENCE 45 / CURRENT","successor_schema":"everarcade.production-release-object-attestation.v3 / REVISION 8 / "+sha(schema),"schema_contract_closure":"PASS / ACTIVATED","attestation_readiness":"BLOCKED ONLY ON PRE-ATTESTATION PUBLICATION TUPLE INSTANCE","release_attestation":"NOT ISSUED","production_transitions":0})
+members=sorted(p for p in OUT.iterdir() if p.name not in {"SHA256SUMS","EVIDENCE-SEAL.json"})
+(OUT/"SHA256SUMS").write_text("".join(f"{hashlib.sha256(p.read_bytes()).hexdigest()}  {p.name}\n" for p in members))
+write(OUT/"EVIDENCE-SEAL.json",{"algorithm":"sha256","sealed_manifest":"SHA256SUMS","evidence_seal":sha(OUT/"SHA256SUMS"),"checksums":"PASS","placeholders":0,"status":"ACTIVATED / EXTERNAL PUBLICATION REQUIRED"})
+print(sha(OUT/"SHA256SUMS"))

@@ -1,0 +1,32 @@
+{
+  "contract": "everarcade.governance.integrated-successor-production-currentness-promotion-subject.v1",
+  "inputs": [
+    "candidate_id",
+    "candidate_record_digest",
+    "formation_transaction_digest",
+    "candidate_store_transition_digest",
+    "candidate_post_store_root",
+    "qualification_evidence_seal",
+    "implementation_commit",
+    "implementation_tree",
+    "r20_evidence_seal",
+    "candidate_governance_version",
+    "candidate_governance_sequence",
+    "candidate_subject_digest",
+    "predecessor_production_identity",
+    "release_attestation_digest",
+    "expected_production_head_identity",
+    "expected_production_head_digest",
+    "contract_governance_version",
+    "contract_governance_sequence",
+    "contract_subject_digest",
+    "promotion_authority_scope_digest",
+    "nonce"
+  ],
+  "canonicalization": "RFC8785-JCS/UTF-8 object with exactly named inputs",
+  "domain": "everarcade:governance:integrated-successor-production-currentness-subject:v1",
+  "derivation": "sha256(ASCII(domain)||0x00||canonical_bytes)",
+  "ambient_inputs": 0,
+  "circularity": 0,
+  "independently_derivable": true
+}

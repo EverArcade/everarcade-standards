@@ -1,0 +1,17 @@
+{
+  "claim_identity": "d9211f26de7f693c7a899b211434798af14782ff8c877d859f71cd5fdeda714d",
+  "committed_phase": "COMMITTED_CURRENT",
+  "evidence_class": "RECONSTRUCTED_HISTORICAL_EVIDENCE",
+  "fresh_a_b_current_head_agreement": "100%",
+  "initial_postcommit_resolver_failure": "PRODUCTION_RESOLVER_REJECTS_EVERY_NON_GENESIS_CURRENT_HEAD",
+  "invented_activation_transition": "NO",
+  "later_resolver_remediation_seal": "c932d3e87f5248c4edae5432257a83f2be3bd9e7e7525ac492861f907abce875",
+  "original_transition_object": "ABSENT",
+  "predecessor": "WORLD-EVR-V1-PRODUCTION-RC-02.11",
+  "result": "RECOVERED / PROVEN",
+  "retroactively_created_original": false,
+  "successor": "WORLD-EVR-V1-PRODUCTION-RC-02.13",
+  "task": "WORLD-EVR-V1-PRODUCTION-GOVERNANCE-INTEGRATED-SUCCESSOR-RC-02.13-CANONICAL-PRODUCTION-RELEASE-CURRENTNESS-EVIDENCE-RECONSTRUCTION-01",
+  "transition_effect": "RECOVERED_FROM_DURABLE_STORE_EVIDENCE",
+  "tuple_id": "41c216a4203838342a7848bfae8ed753ac89d3d3834d0c86bdc529f7491310cb"
+}

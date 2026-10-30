@@ -1,0 +1,23 @@
+{
+  "all_hostiles": "REJECT",
+  "governance": "V2 / SEQUENCE 29",
+  "hostile_canonical_mutation": 0,
+  "subject": "sha256:82fdd0d23ca3788f04fb6d5c19c9a2e86b0323cfdccd759ad82f91589b3330e8",
+  "task": "WORLD-EVR-V1-PRODUCTION-GOVERNANCE-INTEGRATED-SUCCESSOR-PRODUCTION-CURRENT-HEAD-POINTER-CAS-FORMATION-01 — FINAL RESUME AFTER PRODUCTION-CURRENT POINTER CONTRACT COMPLETENESS CLOSURE",
+  "vectors": [
+    "governance-status pointer substitution",
+    "Candidate 2 before promotion",
+    "failed Candidate 1",
+    "wrong commit/tree/tag",
+    "wrong activation evidence",
+    "wrong authority/signature",
+    "missing RC-02.11 lineage",
+    "altered pointer bytes",
+    "wrong digest",
+    "stale Sequence-28 subject",
+    "competing pointer",
+    "mutable locator as identity",
+    "reconstruction provenance stripped",
+    "promotion injection"
+  ]
+}

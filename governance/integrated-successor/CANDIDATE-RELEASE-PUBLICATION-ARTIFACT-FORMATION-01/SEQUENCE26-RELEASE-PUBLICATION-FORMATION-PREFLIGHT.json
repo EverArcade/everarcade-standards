@@ -1,0 +1,16 @@
+{
+  "task": "WORLD-EVR-V1-PRODUCTION-GOVERNANCE-INTEGRATED-SUCCESSOR-CANDIDATE-RELEASE-PUBLICATION-ARTIFACT-FORMATION-01 — FINAL RESUME AFTER CANONICAL RELEASE-PUBLICATION PROTOCOL COMPLETENESS CLOSURE",
+  "result": "PASS",
+  "governance": "V2 / SEQUENCE 26 / CURRENT",
+  "subject": "sha256:9024a184010d7bf8cbea9dbd32690d1e706d282cfad1cd3983b90a0f114d4ce3 / CURRENT",
+  "protocol_activation_commit": "37d73f311effa5820592ba187b7b1286cd4e2d98",
+  "protocol_evidence_seal": "ed4db84a049c947c2555024ceaf3dd5230b81d69ebd6e6967f43b258970996f1",
+  "candidate": "world.evr-candidate:sha256:8d30c85f0021725f54a604214b3abbebf0ec2adddb52f1b03177de0183b11631",
+  "candidate_status": "QUALIFIED / NOT_PRODUCTION_CURRENT / UNCHANGED",
+  "implementation": "a8c7317da814fc417b0f2abd323cbf31dcd824e2 / d5d210c17a11f758dabafa551739f7a2dc896952",
+  "release_attestation": "NOT ISSUED",
+  "production_current": "WORLD-EVR-V1-PRODUCTION-RC-02.13 / UNCHANGED",
+  "production_currentness_transitions": 0,
+  "existing_logical_release_publications": 0,
+  "drift": 0
+}

@@ -1,0 +1,13 @@
+{
+  "candidate": "world.evr-candidate:sha256:50f465fd4c089e83788c3047a8c44ac9fccb14f02b7baba14df8d1193c1a3831",
+  "frozen_tag_object": "c70e02f0b30438414cbefc62dd15083006072a54",
+  "new_tag_would_preserve_object_id": false,
+  "replacement_tag_allowed": false,
+  "result": "FAIL / EXACT GOVERNED TAG OBJECT UNAVAILABLE",
+  "tag_name": "release/67d9a77175a2f06a7fe9d910f95dedfca30ae260c1bd4cf9e4e083a6f599bc4c",
+  "tag_object_in_candidate_source_repository": false,
+  "tag_object_in_relevant_workspace_object_stores": false,
+  "tag_object_in_standards_repository": false,
+  "tag_ref_on_declared_canonical_remote": false,
+  "task": "WORLD-EVR-V1-PRODUCTION-RELEASE-CANDIDATE-50F465FD-CANONICAL-SOURCE-TAG-AND-SEALED-EVIDENCE-PUBLICATION-CLOSURE-01"
+}

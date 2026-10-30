@@ -1,0 +1,1 @@
+{"cas":"PASS","checks":{"attestation_current":true,"candidate38_status":"IDEMPOTENT REPLAY","candidate50_current":true,"competing_heads":0,"predecessor_head_unchanged":true,"predecessor_pointer_unchanged":true,"promotion_contract_current":true,"publication_tuple_current":true,"signatures_valid":true},"mode":"IDEMPOTENT REPLAY"}

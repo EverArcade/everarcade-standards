@@ -1,0 +1,13 @@
+{
+  "after_index_before_ack": "EXACT RETRY DISCOVERS CURRENT",
+  "after_object_before_index": "SAFE IMMUTABLE OBJECT / VERIFY THEN COMPLETE",
+  "before_object_write": "NO STATE",
+  "conflicting_retry": "REJECT",
+  "duplicate_logical_attestations": 0,
+  "exact_retry": "IDEMPOTENT",
+  "governance": "V2 / SEQUENCE 30",
+  "partial_issuance": 0,
+  "recovery": "PASS",
+  "subject": "sha256:5965464c3420680d28ff99aa80678f6ba9689a48bbae00a95dd2ab4910c54c82",
+  "task": "WORLD-EVR-V1-PRODUCTION-GOVERNANCE-INTEGRATED-SUCCESSOR-CANDIDATE-RELEASE-ATTESTATION-ISSUANCE-01 — FINAL RESUME AFTER STRICT SELF-IDENTITY/CURRENTNESS CLOSURE AND PRODUCTION-CURRENT POINTER FORMATION"
+}

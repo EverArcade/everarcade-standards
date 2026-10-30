@@ -1,0 +1,13 @@
+{
+  "attestation_reference_object": "3160fc82208676e8770f0c7f89175b495ed44d7e",
+  "created_new_tag": false,
+  "evidence_class": "RECONSTRUCTED_HISTORICAL_EVIDENCE",
+  "message": "WORLD-EVR-V1-PRODUCTION-RC-02.13 frozen final-review candidate",
+  "result": "PASS",
+  "retroactively_created_original": false,
+  "tag_name": "WORLD-EVR-V1-PRODUCTION-RC-02.13",
+  "tag_object": "4038565425d4c999ece60e6c85a93abf498090f8",
+  "tag_type": "ANNOTATED",
+  "target_commit": "d3f54f32255c8389e28073cbc3a2d928bd36e960",
+  "task": "WORLD-EVR-V1-PRODUCTION-GOVERNANCE-INTEGRATED-SUCCESSOR-RC-02.13-CANONICAL-PRODUCTION-RELEASE-CURRENTNESS-EVIDENCE-RECONSTRUCTION-01"
+}

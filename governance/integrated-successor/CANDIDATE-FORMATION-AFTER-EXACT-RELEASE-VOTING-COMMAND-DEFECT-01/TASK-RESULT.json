@@ -1,0 +1,15 @@
+{
+  "additional_production_currentness_transitions": 0,
+  "candidate_2": "PRODUCTION_CURRENT / UNCHANGED",
+  "corrected_implementation_commit": "b20a2446e12d32a26987c33c3fa14c0caf822b75",
+  "corrected_implementation_tree": "0b0621ecbb4af3a9afb3b964a024faec9892e0ce",
+  "failed_gate": 9,
+  "first_substantive_defect": "FRESH_REPRODUCTION_USES_PROHIBITED_UNSIGNED_STORAGE_MIGRATION",
+  "force_push": "NO",
+  "later_gates": "NOT_REACHED / NON_VOTING",
+  "production_pointer": "UNCHANGED",
+  "release_attestation": "UNCHANGED",
+  "result": "FAIL",
+  "successor_candidate": "NOT FORMED",
+  "recovery_boundary": "WORLD-EVR-V1-PRODUCTION-QUALIFICATION-FRESH-REPRODUCTION-SIGNED-STORAGE-SUCCESSION-COMPATIBILITY-CLOSURE-01"
+}

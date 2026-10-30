@@ -1,0 +1,15 @@
+{
+  "authority_agreement": "100%",
+  "commit_tree_agreement": "100%",
+  "currentness_agreement": "100%",
+  "evidence_class": "RECONSTRUCTED_HISTORICAL_EVIDENCE",
+  "identity_agreement": "100%",
+  "lineage_agreement": "100%",
+  "paths": [
+    "canonical public Git object graph plus signed attestation",
+    "checksum-valid contemporaneous publication-store evidence plus fresh A/B resolver evidence"
+  ],
+  "result": "PASS",
+  "retroactively_created_original": false,
+  "task": "WORLD-EVR-V1-PRODUCTION-GOVERNANCE-INTEGRATED-SUCCESSOR-RC-02.13-CANONICAL-PRODUCTION-RELEASE-CURRENTNESS-EVIDENCE-RECONSTRUCTION-01"
+}

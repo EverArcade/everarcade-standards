@@ -1,0 +1,13 @@
+{
+  "contract_id": "everarcade.canonical-release-commit-tree.v1",
+  "release_commit": "MUST equal qualified implementation commit",
+  "release_tree": "MUST equal qualified implementation tree and the tree resolved from release_commit",
+  "publication_commit": "permitted only as non-release metadata; MUST NOT replace release_commit or change release_tree",
+  "qualified_implementation_drift": 0,
+  "status": "CANONICAL_TARGET",
+  "governance": {
+    "version": "V2",
+    "sequence": 26,
+    "subject": "sha256:9024a184010d7bf8cbea9dbd32690d1e706d282cfad1cd3983b90a0f114d4ce3"
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "authorized_by": "failed production-currentness eligibility review",
+  "defect": "PRODUCTION_CURRENTNESS_CONTRACT_EXACT_CANDIDATE_QUALIFICATION_BINDINGS_UNDEFINED",
+  "failure_seal": "8ac7d65b1a9d1e91f018ad402fb30ae9e5b8d97aa71b8d153bc9d61c945e1be6",
+  "candidate_id": "world.evr-candidate:sha256:8d30c85f0021725f54a604214b3abbebf0ec2adddb52f1b03177de0183b11631",
+  "candidate_record_digest": "sha256:9ce045d2c9a6e971d448572183f2bf5f0b673dd78649f868c231464fcc49b642",
+  "formation_transaction_digest": "sha256:427202a84888259387f0aa17d088c4938273113c4cf9151df9d9c38612910f7e",
+  "candidate_store_transition_digest": "sha256:b7d48c66d3038c375b1c3fc961388a57aee13b921580be817791681fb48557fb",
+  "candidate_post_store_root": "sha256:c449f9185318e0d53203702769ff9c1e97fad0a5fef713aea401b9100e4788be",
+  "qualification_evidence_seal": "840c3759c4401d858494326bb4b6abbe8c4b67677196157ed6053bc0072206d4",
+  "implementation_commit": "a8c7317da814fc417b0f2abd323cbf31dcd824e2",
+  "implementation_tree": "d5d210c17a11f758dabafa551739f7a2dc896952",
+  "r20_evidence_seal": "962eee5391e57ba6f227fe84ca7c8505059643d99183fd24585d9c9dfcc00f04",
+  "candidate_governance_version": "V2",
+  "candidate_governance_sequence": 23,
+  "candidate_subject_digest": "sha256:dfc3b9c6c051a6ed6648a2f822143955ae7e773483a827304709370829fe6c88",
+  "predecessor_production_identity": "WORLD-EVR-V1-PRODUCTION-RC-02.13"
+}

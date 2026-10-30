@@ -1,0 +1,1 @@
+{"scopes":["strict schema constants","target-sequence-sensitive artifacts","subject/R20/implementation-sensitive artifacts","delegation/currentness-sensitive artifacts","candidate-store-sensitive artifacts","activation-sensitive artifacts","task/script consumers"],"residual_omitted_deciding_objects":0,"residual_stale_deciding_references":0,"result":"PASS"}

@@ -1,0 +1,11 @@
+{
+  "acyclic": true,
+  "evidence_class": "RECONSTRUCTED_HISTORICAL_EVIDENCE",
+  "lineage": [
+    "WORLD-EVR-V1-PRODUCTION-RC-02.11",
+    "WORLD-EVR-V1-PRODUCTION-RC-02.13"
+  ],
+  "original_activation_record": false,
+  "predecessor_tuple_id": "780ad64ee135992ae25b135c51ab64f9aef5916302776d6289e2e412746f0e03",
+  "successor_tuple_id": "41c216a4203838342a7848bfae8ed753ac89d3d3834d0c86bdc529f7491310cb"
+}

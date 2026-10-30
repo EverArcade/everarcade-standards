@@ -1,0 +1,1 @@
+{"admission":"atomic compare transition predecessor digest to current root state_digest","concurrency":"successful CAS serializes; loser re-reads","contract":"candidate-store-currentness-cas-v1","lost_update":0,"partial_payload":"not current","restart":"unique COMPLETE chain reconstruction; conflicts reject","retry":"IDEMPOTENT for identical digest and bytes","stale":"REJECT"}

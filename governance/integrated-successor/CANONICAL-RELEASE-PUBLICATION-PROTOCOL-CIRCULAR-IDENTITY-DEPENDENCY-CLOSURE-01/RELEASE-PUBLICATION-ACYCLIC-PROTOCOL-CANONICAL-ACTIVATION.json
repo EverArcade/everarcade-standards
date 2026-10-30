@@ -1,0 +1,18 @@
+{
+  "task": "WORLD-EVR-V1-PRODUCTION-GOVERNANCE-INTEGRATED-SUCCESSOR-CANONICAL-RELEASE-PUBLICATION-PROTOCOL-CIRCULAR-IDENTITY-DEPENDENCY-CLOSURE-01",
+  "governance": "V2 / SEQUENCE 27",
+  "subject": "sha256:5c481a4ef13f9e4aa74283050589f474baaab15b941616899c1ece0ba0541403",
+  "candidate": "world.evr-candidate:sha256:8d30c85f0021725f54a604214b3abbebf0ec2adddb52f1b03177de0183b11631",
+  "result": "ACTIVE / CANONICAL / CURRENT",
+  "atomic_transition_count": 1,
+  "selected_strategy": "STRATEGY C — TWO-LEVEL MANIFESTS",
+  "release_manifest_schema": "sha256:e2c177702ba7dedf8a7246763a7754298fc6d4aacc00f13e0d0a46dc2d74d026 / CURRENT",
+  "release_attestation_schema": "sha256:959578e6d8803c32d9f04c3a3d3dabb54b85fd22a860e6c9dcbc8615751e0109 / CURRENT",
+  "promotion_schema": "sha256:befb49fc6294b96b8788e58a6486dab23468eac4e92d922c714105674414f72c / CURRENT",
+  "partial_activation": 0,
+  "effects": {
+    "release_artifact_formation": "NONE",
+    "release_attestation": "NONE",
+    "production_currentness": "NONE"
+  }
+}

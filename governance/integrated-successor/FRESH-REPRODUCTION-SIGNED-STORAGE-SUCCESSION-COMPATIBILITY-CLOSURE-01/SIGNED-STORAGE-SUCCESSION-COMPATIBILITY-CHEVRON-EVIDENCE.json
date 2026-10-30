@@ -1,0 +1,8 @@
+{
+  "condition": "fresh reproduction must use governed signed storage succession",
+  "derivation": "legacy unsigned call -> fail-closed rejection; signed request -> authority signature -> verified admission -> reproducible qualification state",
+  "inputs": ["b20a2446 corrected implementation", "qualification scripts", "predecessor/successor fixture roots", "run-scoped authority", "signed-succession contract"],
+  "provenance": "repository source and two independently isolated executions; binding by commit, tree, script digests, and result logs",
+  "result": "FRESH REPRODUCTION SIGNED STORAGE SUCCESSION = PASS",
+  "result_to_input_back_edge": false
+}

@@ -1,0 +1,11 @@
+{
+  "contract": "everarcade.governance.integrated-successor-production-head-cas.v1",
+  "current_head_locator": "artifacts/GOVERNANCE-STATUS-HEAD-01A1/PRODUCTION-CURRENT-POINTER.json plus canonical successor",
+  "expected_predecessor_identity": "WORLD-EVR-V1-PRODUCTION-RC-02.13",
+  "comparison": "exact identity + exact current-pointer digest + no competing head",
+  "stale_transition": "REJECT",
+  "conflict": "FAIL_CLOSED",
+  "exact_retry": "IDEMPOTENT_IF_RESULT_IDENTICAL",
+  "competing_heads": "REJECT",
+  "atomic_compare_and_swap": true
+}

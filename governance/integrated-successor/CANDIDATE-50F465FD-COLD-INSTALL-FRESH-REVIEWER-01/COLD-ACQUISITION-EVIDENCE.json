@@ -1,0 +1,16 @@
+{
+  "acquisition": "FAIL / REQUIRED RELEASE BYTES NOT INDEPENDENTLY RETRIEVABLE",
+  "acquisition_command": "git clone --no-local https://github.com/lj26ft/everarcade-standards.git <fresh>/standards",
+  "candidate": "world.evr-candidate:sha256:50f465fd4c089e83788c3047a8c44ac9fccb14f02b7baba14df8d1193c1a3831",
+  "final_evidence_commit": "bd3115e3391a08b9fe4a24c39e05d4875dbb8bea",
+  "final_evidence_commit_reachable": false,
+  "originating_worktree_copies": 0,
+  "public_default_head": "fb6063f81fb38e3e82a388b8ef992ba594a12537",
+  "release_tag_reachable": false,
+  "required_release_tag": "release/67d9a77175a2f06a7fe9d910f95dedfca30ae260c1bd4cf9e4e083a6f599bc4c",
+  "source_uri": "https://github.com/lj26ft/everarcade-standards.git",
+  "target_commit": "b20a2446e12d32a26987c33c3fa14c0caf822b75",
+  "target_commit_reachable": false,
+  "target_tree": "0b0621ecbb4af3a9afb3b964a024faec9892e0ce",
+  "task": "WORLD-EVR-V1-PRODUCTION-RELEASE-COLD-INSTALL-FRESH-REVIEWER-INDEPENDENT-REPRODUCTION-AND-LAUNCH-PROOF-01"
+}

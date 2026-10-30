@@ -1,0 +1,11 @@
+{
+  "candidate": "world.evr-candidate:sha256:8d30c85f0021725f54a604214b3abbebf0ec2adddb52f1b03177de0183b11631 / QUALIFIED / NOT_PRODUCTION_CURRENT / UNCHANGED",
+  "failed_candidate": "UNCHANGED / NOT_QUALIFIED",
+  "release_artifacts": "NOT FORMED",
+  "release_attestation": "NOT ISSUED",
+  "promotion": "NOT PERFORMED",
+  "production_current": "WORLD-EVR-V1-PRODUCTION-RC-02.13 / UNCHANGED",
+  "production_currentness_transitions": 0,
+  "governance": "V2 / SEQUENCE 26 / UNCHANGED",
+  "force_push": "NO"
+}

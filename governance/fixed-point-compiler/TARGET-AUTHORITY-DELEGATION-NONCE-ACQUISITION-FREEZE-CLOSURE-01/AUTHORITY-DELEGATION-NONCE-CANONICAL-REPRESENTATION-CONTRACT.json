@@ -1,0 +1,1 @@
+{"decode":"two hex characters per octet","digest":"SHA-256 over decoded raw octets","json_transport":"64 lowercase hexadecimal characters","malformed_or_ambiguous":"REJECT","raw_form":"exact 32 octets","round_trip_byte_agreement":"100%"}

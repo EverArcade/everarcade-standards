@@ -1,0 +1,12 @@
+{
+  "conflicting_pairs": 0,
+  "evidence_class": "RECONSTRUCTED_HISTORICAL_EVIDENCE",
+  "git_objects_exist": true,
+  "implementation_commit": "f03ef315497595761b3be3cfe10af960e8457e4a",
+  "implementation_tree": "c07a4e37c9563ca47360483b0cceaabd7a40de2f",
+  "release_commit": "d3f54f32255c8389e28073cbc3a2d928bd36e960",
+  "release_tree": "b608f078d375edc1dd4d6addf9e7aa1b696cdf1f",
+  "result": "PASS",
+  "retroactively_created_original": false,
+  "task": "WORLD-EVR-V1-PRODUCTION-GOVERNANCE-INTEGRATED-SUCCESSOR-RC-02.13-CANONICAL-PRODUCTION-RELEASE-CURRENTNESS-EVIDENCE-RECONSTRUCTION-01"
+}

@@ -1,0 +1,15 @@
+{
+  "candidate_impact": "QUALIFICATION_SCRIPT_ONLY",
+  "closed_defect": "FRESH_REPRODUCTION_USES_PROHIBITED_UNSIGNED_STORAGE_MIGRATION",
+  "corrected_implementation": "b20a2446e12d32a26987c33c3fa14c0caf822b75 / 0b0621ecbb4af3a9afb3b964a024faec9892e0ce",
+  "corrected_reproduction_path": "PASS",
+  "fresh_reproduction": "PASS / CURRENT / FRESH EXTRACTION / FRESH SESSION",
+  "hostile_matrix": "ALL REJECT",
+  "implementation_qualification": "PASS",
+  "new_r20_readiness": "PASS",
+  "production_state": "UNCHANGED",
+  "result": "PASS",
+  "signed_storage_succession": "PASS",
+  "systemic_legacy_path_sweep": "PASS / VOTING UNSIGNED REFERENCES 0",
+  "unsigned_storage_migration": "REJECT"
+}

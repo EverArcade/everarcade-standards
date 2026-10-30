@@ -1,0 +1,15 @@
+{
+  "activation_signature": "VALID",
+  "atomic_activation": "PASS",
+  "atomic_package": "V1 / CURRENT",
+  "canonical_namespace": "governance/integrated-successor/atomic-production-currentness-dual-signature",
+  "governance": "V2 / SEQUENCE 31",
+  "namespace_seal": "sha256:6183ca7bde485bc2541bb64427988e712fc7378858676887f399da075f4813ea",
+  "pointer_schema": "V2 / CURRENT",
+  "production_effect": "NONE",
+  "promotion_envelope": "V1.7 / CURRENT",
+  "subject": "sha256:98a9024d7368acb11ede078e0cc38b83d62813134980c88be2e43f0397466e80",
+  "successor_pointer_effect": "NONE",
+  "task": "WORLD-EVR-V1-PRODUCTION-GOVERNANCE-INTEGRATED-SUCCESSOR-ATOMIC-PRODUCTION-CURRENTNESS-TRANSITION-SUCCESSOR-POINTER-BINDING-AND-DUAL-SIGNATURE-CHOREOGRAPHY-COMPLETENESS-CLOSURE-01",
+  "transition_core": "V1.6 / CURRENT / V3.5-ATTESTATION-COMPATIBLE"
+}

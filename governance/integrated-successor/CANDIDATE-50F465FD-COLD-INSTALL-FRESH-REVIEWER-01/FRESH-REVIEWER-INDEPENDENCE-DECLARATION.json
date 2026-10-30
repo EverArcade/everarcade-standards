@@ -1,0 +1,13 @@
+{
+  "candidate": "world.evr-candidate:sha256:50f465fd4c089e83788c3047a8c44ac9fccb14f02b7baba14df8d1193c1a3831",
+  "fresh_reviewer": "PASS FOR PREFLIGHT",
+  "inherited_build_artifacts": false,
+  "inherited_verdict": false,
+  "limitation": "cold acquisition failed before build",
+  "originating_workspace_mount_used_for_acquisition": false,
+  "read_only_public_source_access": true,
+  "reviewer_environment": "isolated /tmp cold clone",
+  "reviewer_role": "FRESH INDEPENDENT RELIANCE REVIEWER",
+  "signer_private_keys_present": false,
+  "task": "WORLD-EVR-V1-PRODUCTION-RELEASE-COLD-INSTALL-FRESH-REVIEWER-INDEPENDENT-REPRODUCTION-AND-LAUNCH-PROOF-01"
+}

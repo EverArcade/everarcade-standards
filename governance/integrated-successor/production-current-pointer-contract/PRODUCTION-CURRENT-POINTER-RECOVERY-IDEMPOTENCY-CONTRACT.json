@@ -1,0 +1,11 @@
+{
+  "conflicting_retry": "REJECT",
+  "duplicate_logical_current_pointers": 0,
+  "exact_retry": "IDEMPOTENT",
+  "index_update": "single atomic CAS",
+  "object_write_before_index": true,
+  "partial_currentness": 0,
+  "phase": "PRE_ACTIVATION_SIGNATURE_GATE",
+  "restart": "verify immutable object then current index; finish only matching pending operation",
+  "task": "WORLD-EVR-V1-PRODUCTION-GOVERNANCE-INTEGRATED-SUCCESSOR-PRODUCTION-CURRENT-HEAD-POINTER-CONTRACT-COMPLETENESS-CLOSURE-01 — FINAL RESUME AFTER RC-02.13 CANONICAL PRODUCTION-RELEASE/CURRENTNESS EVIDENCE RECONSTRUCTION"
+}

@@ -1,0 +1,1 @@
+{"status":"CANONICAL_CANDIDATE_ADMITTED_FOR_ACTIVATION","states":["ACTIVE","SUPERSEDED","REVOKED"],"new_registration_default":"ACTIVE_AFTER_VALID_CONTROL_PROOF_AND_REGISTRATION","revoked_key_accepted_for_new_authority_delegation":false,"superseded_key_ambiguity":0}

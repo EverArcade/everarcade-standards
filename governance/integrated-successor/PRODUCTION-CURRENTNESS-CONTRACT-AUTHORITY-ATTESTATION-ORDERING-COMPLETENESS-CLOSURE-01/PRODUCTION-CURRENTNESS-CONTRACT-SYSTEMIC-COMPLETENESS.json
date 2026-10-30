@@ -1,0 +1,17 @@
+{
+  "result": "PASS",
+  "writers_readers_swept": [
+    "status head",
+    "current pointer",
+    "release attestation",
+    "candidate/qualification readers",
+    "recovery/CAS admission"
+  ],
+  "incomplete_bindings": 0,
+  "absent_schemas": 0,
+  "ambiguous_semantics": 0,
+  "ungoverned_signers": 0,
+  "stale_literals": 0,
+  "unclassified_currentness": 0,
+  "bypass_capable_legacy_writers": 0
+}

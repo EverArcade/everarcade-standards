@@ -1,0 +1,16 @@
+{
+  "bypass_capable_paths": 0,
+  "current_index_writers": "CAS PACKAGE COMMIT ONLY",
+  "legacy_fallbacks": "REJECT",
+  "phase": "PRE_ACTIVATION_SIGNATURE_GATE",
+  "pointer_only_successor_writers": 0,
+  "pointer_writers": "INITIAL FORMATION HISTORICAL; SUCCESSOR VIA ATOMIC PACKAGE ONLY",
+  "promotion_writers": "ATOMIC PACKAGE ONLY",
+  "recovery_operator_automation": "DUAL SIGNATURE REQUIRED",
+  "result": "PASS",
+  "target_governance": "V2 / SEQUENCE 31",
+  "target_subject": "sha256:98a9024d7368acb11ede078e0cc38b83d62813134980c88be2e43f0397466e80",
+  "task": "WORLD-EVR-V1-PRODUCTION-GOVERNANCE-INTEGRATED-SUCCESSOR-ATOMIC-PRODUCTION-CURRENTNESS-TRANSITION-SUCCESSOR-POINTER-BINDING-AND-DUAL-SIGNATURE-CHOREOGRAPHY-COMPLETENESS-CLOSURE-01",
+  "transition_only_writers": 0,
+  "unauthenticated_pointer_writers": 0
+}

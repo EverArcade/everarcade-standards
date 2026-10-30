@@ -1,0 +1,13 @@
+{
+  "result": "PASS",
+  "predecessor_commit": "7e8911040dce209cf244523548521bb1758efe16",
+  "predecessor_governance": "V2 / SEQUENCE 24",
+  "target_governance": "V2 / SEQUENCE 25",
+  "target_subject": "sha256:59b8b5edcec46ffccd0814099a443f84f14d58474cf48172dbd872187e1ea349",
+  "release_schema_digest": "sha256:9c583d7e8c42355f23d28faec2a24cae84dfef33f64579713b4d888f6e200fc7",
+  "promotion_schema_digest": "sha256:0d3a66d8e7bc46f6ac5441c0f03110d35dfc37cd27956a54b60cd8b319fbf2a8",
+  "signature_valid": true,
+  "fixed_point": "PASS",
+  "candidate": "QUALIFIED / NOT_PRODUCTION_CURRENT / UNCHANGED",
+  "production_current": "WORLD-EVR-V1-PRODUCTION-RC-02.13 / UNCHANGED"
+}

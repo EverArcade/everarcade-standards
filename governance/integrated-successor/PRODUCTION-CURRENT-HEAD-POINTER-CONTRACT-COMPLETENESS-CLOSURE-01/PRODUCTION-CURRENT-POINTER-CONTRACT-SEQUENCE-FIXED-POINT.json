@@ -1,0 +1,35 @@
+{
+  "authority_digest": "sha256:a8440f1952016d72f481b57b210985de02a34f1f8b667c14c2caf04b3ec72449",
+  "current": {
+    "governance": "V2 / SEQUENCE 28",
+    "subject": "sha256:4919370fe358bd6761e866a8ee46f9af2e64e7a9e0de42a2fde08c7467ea90f4"
+  },
+  "fixed_point": "PASS",
+  "follow_on_currentness_repair": "NO",
+  "phase": "PRE_ACTIVATION_SIGNATURE_GATE",
+  "pointer_schema_digest": "sha256:3adfc360cd0d87ad4483b34071481b08fc0f39d5164d3cd34351319565b6a09c",
+  "promotion_schema": {
+    "digest": "sha256:9c0f8fec7eddec38d1381c06b0fdea0517f1ecb88f32f9138acb1c9fd296ea9a",
+    "id": "everarcade.governance.integrated-successor-production-currentness-transition.v1.5"
+  },
+  "release_attestation_schema": {
+    "digest": "sha256:ac970dc4ffa19958c97469fcb5dea33a85683e2bb793803222d6687e567ae2ff",
+    "id": "everarcade.production-release-object-attestation.v3.4"
+  },
+  "self_invalidation": 0,
+  "stale_deciding_references": 0,
+  "subject_derivation": {
+    "domain": "everarcade.governance-subject.v2",
+    "preimage": {
+      "activation": "PRODUCTION_CURRENT_POINTER_CONTRACT_V1",
+      "predecessor_governance": "V2 / SEQUENCE 28",
+      "predecessor_subject": "sha256:4919370fe358bd6761e866a8ee46f9af2e64e7a9e0de42a2fde08c7467ea90f4",
+      "target_governance": "V2 / SEQUENCE 29"
+    }
+  },
+  "target": {
+    "governance": "V2 / SEQUENCE 29",
+    "subject": "sha256:82fdd0d23ca3788f04fb6d5c19c9a2e86b0323cfdccd759ad82f91589b3330e8"
+  },
+  "task": "WORLD-EVR-V1-PRODUCTION-GOVERNANCE-INTEGRATED-SUCCESSOR-PRODUCTION-CURRENT-HEAD-POINTER-CONTRACT-COMPLETENESS-CLOSURE-01 — FINAL RESUME AFTER RC-02.13 CANONICAL PRODUCTION-RELEASE/CURRENTNESS EVIDENCE RECONSTRUCTION"
+}

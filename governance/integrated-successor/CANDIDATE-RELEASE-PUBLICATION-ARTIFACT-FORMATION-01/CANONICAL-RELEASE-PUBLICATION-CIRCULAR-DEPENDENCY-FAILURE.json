@@ -1,0 +1,14 @@
+{
+  "result": "FAIL",
+  "first_substantive_defect": "CANONICAL_RELEASE_MANIFEST_PUBLICATION_TUPLE_CIRCULAR_DEPENDENCY",
+  "release_manifest_schema_requirement": "CANONICAL-RELEASE-MANIFEST-SCHEMA.json requires publication_tuple_id",
+  "publication_tuple_requirement": "CANONICAL-RELEASE-PUBLICATION-TUPLE-CONTRACT.json requires release_manifest_sha256",
+  "cycle": "release_manifest -> publication_tuple_id -> publication_tuple -> release_manifest_sha256 -> release_manifest",
+  "circularity": 1,
+  "dry_run_invalidity": "The protocol-closure dry run computed release_manifest_sha256 from a manifestCore that omitted required publication_tuple_id; it therefore did not validate the strict active manifest schema and is NON_VOTING for formation.",
+  "safe_canonical_resolution_required": "Governed protocol successor must split a tuple-independent release-manifest core digest from a downstream publication tuple, or otherwise define a non-circular fixed serialization with strict schemas.",
+  "release_artifacts_formed": "NO",
+  "canonical_tag_created": "NO",
+  "canonical_package_persisted": "NO",
+  "canonical_mutation": 0
+}

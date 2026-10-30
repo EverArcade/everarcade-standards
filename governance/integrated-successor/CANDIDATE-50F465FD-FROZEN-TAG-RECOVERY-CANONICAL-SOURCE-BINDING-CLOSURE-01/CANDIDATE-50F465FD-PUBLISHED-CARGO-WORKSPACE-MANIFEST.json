@@ -1,0 +1,12 @@
+{
+  "canonical_source": "https://github.com/lj26ft/everarcade-graph-runtime.git",
+  "reference": "refs/tags/world-evr-v1-candidate-50f465fd-publication-binding-v1",
+  "workspace_root": ".",
+  "cargo_manifest": "Cargo.toml",
+  "cargo_lock": "Cargo.lock",
+  "workspace_members": ["crates/graph-core","crates/graph-ir","crates/graph-validation","crates/graph-independent-verifier","crates/graph-execution-verifier","crates/graph-recovery-verifier","crates/graph-evidence","crates/graph-checkpoint","crates/graph-runtime","crates/graph-recovery","crates/graph-cli","crates/graph-authority","world-runtime-consumer"],
+  "missing_build_files": 0,
+  "missing_workspace_members": 0,
+  "local_only_source_dependencies": 0,
+  "status": "PUBLISHED / COMPLETE"
+}

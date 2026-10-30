@@ -1,0 +1,16 @@
+{
+  "agreement": "100%",
+  "authority": "PASS",
+  "candidate_qualification_store_r20": "PASS",
+  "cross_schema": "V3.5 → V1.6 / CURRENT",
+  "governance": "V2 / SEQUENCE 30",
+  "locator_lifecycle": "CURRENT / ADDRESSABLE",
+  "pointer_cas": "PASS",
+  "release_artifacts": "PASS",
+  "result": "PASS",
+  "retrieved_attestation_digest": "sha256:57310a2770d20d66f0c87e7b8d61b4b312db3fae16a994d29bec1b37d831f579",
+  "signature": "VALID",
+  "stale_deciding_references": 0,
+  "subject": "sha256:5965464c3420680d28ff99aa80678f6ba9689a48bbae00a95dd2ab4910c54c82",
+  "task": "WORLD-EVR-V1-PRODUCTION-GOVERNANCE-INTEGRATED-SUCCESSOR-CANDIDATE-RELEASE-ATTESTATION-ISSUANCE-01 — FINAL RESUME AFTER STRICT SELF-IDENTITY/CURRENTNESS CLOSURE AND PRODUCTION-CURRENT POINTER FORMATION"
+}

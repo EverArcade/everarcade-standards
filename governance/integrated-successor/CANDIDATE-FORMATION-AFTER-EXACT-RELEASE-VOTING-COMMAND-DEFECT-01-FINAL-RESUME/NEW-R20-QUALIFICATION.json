@@ -1,0 +1,9 @@
+{
+  "canonical_payload": "{\"bypasses\":0,\"current_run_log_sha256\":\"sha256:1bdf7baea56dd2a1be83a4901e220de7ba98266740e2db8e7c08d05c6c5bd8a9\",\"feature_free_voting_command\":\"PASS\",\"fresh_run_log_sha256\":\"sha256:a89b435028e54b6a8c99d8e166ab6a1573fafe9053202450ee0286f320b10e34\",\"full_qualification\":\"PASS\",\"implementation_commit\":\"b20a2446e12d32a26987c33c3fa14c0caf822b75\",\"implementation_tree\":\"0b0621ecbb4af3a9afb3b964a024faec9892e0ce\",\"qualification\":\"R20\",\"reproduction_closure_seal\":\"sha256:6ca456f2914547328e2785a95296f4cb65428f77f50349b3e078907ae6bac9e6\",\"signed_storage_succession\":\"PASS\",\"unsigned_storage_migration\":\"REJECT\"}",
+  "derivation": "sha256(UTF-8 canonical_payload)",
+  "implementation_commit": "b20a2446e12d32a26987c33c3fa14c0caf822b75",
+  "implementation_tree": "0b0621ecbb4af3a9afb3b964a024faec9892e0ce",
+  "old_candidate_2_r20": "HISTORICAL / NON_VOTING FOR SUCCESSOR",
+  "result": "PASS",
+  "r20_evidence_seal": "sha256:1b9c70b49f323410d27513ee0878dfce63d577132efc49eafd4e92f937dff705"
+}

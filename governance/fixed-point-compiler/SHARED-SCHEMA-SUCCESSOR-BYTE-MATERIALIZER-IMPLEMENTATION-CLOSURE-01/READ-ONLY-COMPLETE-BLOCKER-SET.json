@@ -1,0 +1,12 @@
+{
+  "complete_blocker_enumeration": "PASS",
+  "blockers": [
+    {"code": "SUCCESSOR_FIELD_APPLICATION_MAP_UNDEFINED", "family": "candidate-store-transition", "missing": ["target_subject", "state schema", "current-root schema", "state currentness", "current root", "executor transaction authority", "executor store authority exact-const conversion", "required-array integration"]}
+  ],
+  "formation_authority_field_map_blockers": 0,
+  "legacy_migration_blockers": 0,
+  "nonce_blockers": 0,
+  "ordering_cycles": 0,
+  "signer_locator_gaps": 0,
+  "byte_materializer_implementation_readiness": "BLOCKED"
+}

@@ -1,0 +1,12 @@
+{
+  "result": "PASS",
+  "atomic_transition": "V2 / SEQUENCE 24 → V2 / SEQUENCE 25",
+  "release_attestation_schema": "SUCCESSOR / CANONICAL / ACTIVE / CURRENT",
+  "release_schema_digest": "sha256:9c583d7e8c42355f23d28faec2a24cae84dfef33f64579713b4d888f6e200fc7",
+  "promotion_transition_schema": "REFRESHED / CANONICAL / ACTIVE / CURRENT",
+  "promotion_schema_digest": "sha256:0d3a66d8e7bc46f6ac5441c0f03110d35dfc37cd27956a54b60cd8b319fbf2a8",
+  "subject": "sha256:59b8b5edcec46ffccd0814099a443f84f14d58474cf48172dbd872187e1ea349 / CURRENT",
+  "release_attestation_effect": "NONE",
+  "production_currentness_effect": "NONE",
+  "partial_activation": 0
+}

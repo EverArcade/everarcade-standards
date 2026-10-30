@@ -1,0 +1,24 @@
+{
+  "all_hostiles": "REJECT",
+  "governance": "V2 / SEQUENCE 30",
+  "hostile_mutation": 0,
+  "subject": "sha256:5965464c3420680d28ff99aa80678f6ba9689a48bbae00a95dd2ab4910c54c82",
+  "task": "WORLD-EVR-V1-PRODUCTION-GOVERNANCE-INTEGRATED-SUCCESSOR-CANDIDATE-RELEASE-ATTESTATION-ISSUANCE-01 — FINAL RESUME AFTER STRICT SELF-IDENTITY/CURRENTNESS CLOSURE AND PRODUCTION-CURRENT POINTER FORMATION",
+  "vectors": [
+    "Candidate 1",
+    "stale qualification",
+    "altered candidate/store/root/R20/tree",
+    "wrong release artifacts",
+    "stale Sequence-29 subject",
+    "v3.4/v3.3",
+    "promotion v1.5 or earlier",
+    "v1.6 wrong digest",
+    "wrong pointer/CAS",
+    "competing head",
+    "wrong signer/authority",
+    "omitted binding",
+    "altered signed bytes",
+    "duplicate conflict",
+    "promotion injection"
+  ]
+}

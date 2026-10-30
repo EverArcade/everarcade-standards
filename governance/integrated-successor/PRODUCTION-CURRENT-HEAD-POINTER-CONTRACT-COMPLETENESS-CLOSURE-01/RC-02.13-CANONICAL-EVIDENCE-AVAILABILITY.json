@@ -1,0 +1,14 @@
+{
+  "expected_production_head": "WORLD-EVR-V1-PRODUCTION-RC-02.13",
+  "canonical_release_record": "ABSENT",
+  "canonical_currentness_record": "ABSENT",
+  "canonical_release_tag": "ABSENT",
+  "release_commit_tree_binding": "ABSENT",
+  "production_activation_transition": "ABSENT",
+  "production_currentness_authority_proof": "ABSENT",
+  "predecessor_lineage": "ABSENT",
+  "textual_identity_references": "PRESENT / NON_VOTING FOR POINTER SUBJECT DERIVATION",
+  "invented_inputs_permitted": 0,
+  "rc_02_13_pointer_dry_run_executable": false,
+  "result": "FAIL"
+}

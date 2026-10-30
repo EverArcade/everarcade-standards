@@ -1,0 +1,13 @@
+{
+  "result": "PASS",
+  "actor": "EVL-LABS-AUTHORITY-01",
+  "key_id": "3BCA5F011596A147",
+  "registration": "sha256:2368859288ac6d2ccba641f5f557782b20ba941a1c1b3c9432f69079ac498001 / ACTIVE",
+  "scope": "world.evr ordinary lifecycle / FINAL_V2_RELEASE_ATTESTATION issuance",
+  "explicit_basis": "existing release-attestation signature contract plus registered ordinary-lifecycle authority",
+  "least_authority": true,
+  "unexpected_powers": 0,
+  "promotion_authority_substitution": "NO; same actor/key has separately enumerated scopes",
+  "formation_or_executor_substitution": "REJECT",
+  "revocation": "must remain ACTIVE"
+}

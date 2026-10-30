@@ -1,0 +1,42 @@
+{
+  "attestation_v3_5": "PRESERVED / continues to bind current v1.6 core exactly",
+  "current": {
+    "governance": "V2 / SEQUENCE 30",
+    "subject": "sha256:5965464c3420680d28ff99aa80678f6ba9689a48bbae00a95dd2ab4910c54c82"
+  },
+  "fixed_point": "PASS",
+  "follow_on_cross_schema_repair": "NO",
+  "follow_on_self_identity_repair": "NO",
+  "phase": "PRE_ACTIVATION_SIGNATURE_GATE",
+  "registry": {
+    "atomic_package_schema": {
+      "digest": "sha256:70a8a14d8ba262b130aad61625c5718985f269b7bf11e668f275609be4a103c6",
+      "id": "everarcade.governance.atomic-production-currentness-admission-package.v1"
+    },
+    "governance": "V2 / SEQUENCE 31",
+    "promotion_envelope_schema": {
+      "digest": "sha256:add87e5b3ea72cbfd398c690728a541b8e182c95ad901742df904b4b5e711def",
+      "id": "everarcade.governance.integrated-successor-production-currentness-transition-envelope.v1.7"
+    },
+    "schema": "everarcade.governance.atomic-production-currentness-dual-signature-current.v1",
+    "status": "PROPOSED_ATOMIC_CURRENT",
+    "subject": "sha256:98a9024d7368acb11ede078e0cc38b83d62813134980c88be2e43f0397466e80",
+    "successor_pointer_schema": {
+      "digest": "sha256:3ff256afa16c0a5b570ffd65bdae572f5c5877b7f09834e63497be0d30a3cc85",
+      "id": "everarcade.governance.production-release-current-pointer.v2"
+    },
+    "transition_core_schema": {
+      "digest": "sha256:8d311430f234282ab5bf9ed877ebbc00cdcb6df162cfa568c4e99d78b588e457",
+      "id": "everarcade.governance.integrated-successor-production-currentness-transition.v1.6",
+      "status": "CURRENT CORE / ATTESTATION-COMPATIBLE"
+    }
+  },
+  "self_invalidation": 0,
+  "target": {
+    "governance": "V2 / SEQUENCE 31",
+    "subject": "sha256:98a9024d7368acb11ede078e0cc38b83d62813134980c88be2e43f0397466e80"
+  },
+  "target_governance": "V2 / SEQUENCE 31",
+  "target_subject": "sha256:98a9024d7368acb11ede078e0cc38b83d62813134980c88be2e43f0397466e80",
+  "task": "WORLD-EVR-V1-PRODUCTION-GOVERNANCE-INTEGRATED-SUCCESSOR-ATOMIC-PRODUCTION-CURRENTNESS-TRANSITION-SUCCESSOR-POINTER-BINDING-AND-DUAL-SIGNATURE-CHOREOGRAPHY-COMPLETENESS-CLOSURE-01"
+}

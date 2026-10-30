@@ -1,0 +1,18 @@
+{
+  "admission_package": "UNCHANGED",
+  "cas_mode": "EXACT_IDEMPOTENT_RETRY",
+  "checks": {
+    "attestation": true,
+    "candidate_state": "ALREADY_COMMITTED_EXACT_RETRY",
+    "current_head": true,
+    "current_head_digest": true,
+    "current_pointer": true,
+    "pointer_signature": true,
+    "promotion_signature": true
+  },
+  "competing_heads": 0,
+  "governance": "V2 / SEQUENCE 31",
+  "result": "PASS",
+  "subject": "sha256:98a9024d7368acb11ede078e0cc38b83d62813134980c88be2e43f0397466e80",
+  "task": "WORLD-EVR-V1-PRODUCTION-GOVERNANCE-INTEGRATED-SUCCESSOR-CANDIDATE-PRODUCTION-CURRENTNESS-TRANSITION-01 — FINAL RESUME AFTER SUCCESSOR-POINTER BINDING/DUAL-SIGNATURE CHOREOGRAPHY CLOSURE"
+}

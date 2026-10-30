@@ -1,0 +1,23 @@
+{
+  "completed_gates": {
+    "authority_admission_tests": "PASS",
+    "build_release": "PASS",
+    "checkpoint_crash_matrix": "PASS",
+    "clippy_workspace_all_targets_all_features": "PASS",
+    "exact_feature_free_voting_command": "PASS",
+    "format": "PASS",
+    "hostile_and_boundary_sweeps": "PASS",
+    "release_surface_tests": "PASS",
+    "workspace_tests": "PASS"
+  },
+  "failed_gate": "deterministic fresh reproduction",
+  "failure": "authority rejected: unsigned storage migration is prohibited",
+  "failure_log_sha256": "sha256:9266996948ace7d1908c4f20e7b2b8d21dd54a07342f786da19b70e6cdd11e04",
+  "failure_source": {
+    "caller": "scripts/graph-02-evidence.sh:17 invokes graph-authorityd migrate",
+    "rejecting_api": "crates/graph-authority/src/lib.rs:944-952",
+    "reproduction_driver": "scripts/reproduce.sh:99"
+  },
+  "qualification": "FAIL",
+  "first_substantive_defect": "FRESH_REPRODUCTION_USES_PROHIBITED_UNSIGNED_STORAGE_MIGRATION"
+}

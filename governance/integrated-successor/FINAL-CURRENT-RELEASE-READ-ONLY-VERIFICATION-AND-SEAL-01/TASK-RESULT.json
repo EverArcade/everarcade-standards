@@ -1,0 +1,12 @@
+{
+  "canonical_mutation": 0,
+  "failed_gate": 12,
+  "first_substantive_defect": "PRODUCTION_RELEASE_VOTING_TEST_REQUIRES_UNAVAILABLE_RELEASE_BUILD_INSTALLATION_AUTHORITY",
+  "force_push": "NO",
+  "later_gates": "NOT_REACHED / NON_VOTING",
+  "production_current_head": "world.evr-candidate:sha256:8d30c85f0021725f54a604214b3abbebf0ec2adddb52f1b03177de0183b11631 / UNCHANGED",
+  "production_currentness_transitions_added": 0,
+  "recovery_boundary": "WORLD-EVR-V1-PRODUCTION-QUALIFICATION-RELEASE-BUILD-INSTALLATION-AUTHORITY-TEST-COMPATIBILITY-CLOSURE-01",
+  "result": "FAIL",
+  "task": "WORLD-EVR-V1-PRODUCTION-QUALIFICATION-FINAL-CURRENT-RELEASE-READ-ONLY-VERIFICATION-AND-SEAL-01"
+}

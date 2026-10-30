@@ -1,0 +1,10 @@
+{
+  "checksum_verification": "PASS",
+  "evidence_class": "RECONSTRUCTED_HISTORICAL_EVIDENCE",
+  "labeling": "RECONSTRUCTED_HISTORICAL_EVIDENCE",
+  "namespace": "governance/integrated-successor/rc-02.13-reconstruction",
+  "package_sha256s_digest": "sha256:cee2fbfa77e4e50b147a0ddbde057e25fc30119e95272fe5012750b70fe57cd5",
+  "result": "PASS",
+  "retroactively_created_original": false,
+  "task": "WORLD-EVR-V1-PRODUCTION-GOVERNANCE-INTEGRATED-SUCCESSOR-RC-02.13-CANONICAL-PRODUCTION-RELEASE-CURRENTNESS-EVIDENCE-RECONSTRUCTION-01"
+}

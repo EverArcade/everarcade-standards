@@ -1,0 +1,16 @@
+{
+  "build": "PASS",
+  "canonical_production_mutation": 0,
+  "clippy": "PASS",
+  "exact_corrected_release_voting_test": "PASS",
+  "force_push": "NO",
+  "format": "PASS",
+  "production_current": "Candidate 2 / PRODUCTION_CURRENT / UNCHANGED",
+  "production_transitions_added": 0,
+  "regressions": 0,
+  "related_world_transition_verifier_v3": "PASS / 2 tests",
+  "release_surface_default": "PASS",
+  "release_surface_test_authority_feature": "PASS",
+  "task": "WORLD-EVR-V1-PRODUCTION-QUALIFICATION-RELEASE-BUILD-INSTALLATION-AUTHORITY-TEST-COMPATIBILITY-CLOSURE-01",
+  "workspace_tests": "PASS"
+}

@@ -1,0 +1,1 @@
+{"status":"CANONICAL_CANDIDATE_ADMITTED_FOR_ACTIVATION","semantic_profile":"everarcade.governance.verification-key-semantics.v1","meaning":"PUBLIC_KEY_BOUND_TO_ACTOR_FOR_SIGNATURE_VERIFICATION","implicit_trust":false,"implicit_authorization":0,"key_control_equals_authority":false,"key_control_not_authority":"ENFORCED","authority_scope":"NONE"}
