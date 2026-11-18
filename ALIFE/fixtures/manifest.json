@@ -1,0 +1,77 @@
+{
+  "schema_version": "0.1.0-draft",
+  "cases": [
+    {
+      "id": "F-01",
+      "file": "F-01.json",
+      "expected": "ACCEPT",
+      "expected_error": null
+    },
+    {
+      "id": "F-02",
+      "file": "F-02.json",
+      "expected": "REJECT",
+      "expected_error": "terminal_action"
+    },
+    {
+      "id": "F-03",
+      "file": "F-03.json",
+      "expected": "ACCEPT",
+      "expected_error": null
+    },
+    {
+      "id": "F-04",
+      "file": "F-04.json",
+      "expected": "REJECT",
+      "expected_error": "lineage_cycle"
+    },
+    {
+      "id": "F-05",
+      "file": "F-05.json",
+      "expected": "ACCEPT",
+      "expected_error": null
+    },
+    {
+      "id": "F-06",
+      "file": "F-06.json",
+      "expected": "REJECT",
+      "expected_error": "unit_mismatch"
+    },
+    {
+      "id": "F-07",
+      "file": "F-07.json",
+      "expected": "ACCEPT",
+      "expected_error": null
+    },
+    {
+      "id": "F-08",
+      "file": "F-08.json",
+      "expected": "REJECT",
+      "expected_error": "prospective_leakage"
+    },
+    {
+      "id": "F-09",
+      "file": "F-09.json",
+      "expected": "ACCEPT",
+      "expected_error": null
+    },
+    {
+      "id": "F-10",
+      "file": "F-10.json",
+      "expected": "REJECT",
+      "expected_error": "training_leakage"
+    },
+    {
+      "id": "F-11",
+      "file": "F-11.json",
+      "expected": "REJECT",
+      "expected_error": "privacy_leak"
+    },
+    {
+      "id": "F-12",
+      "file": "F-12.json",
+      "expected": "REJECT",
+      "expected_error": "unauthorized_input"
+    }
+  ]
+}

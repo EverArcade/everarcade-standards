@@ -1,0 +1,15 @@
+{
+  "schema_version": "0.1.0-draft",
+  "artifact_digest": "sha256:aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+  "model_digest": "sha256:bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+  "profile": "ALIFE-07",
+  "replay_mode": "deterministic_recomputation",
+  "verification_status": "NOT_TESTED",
+  "scientific_validation_status": "VALIDATED_FOR_CONTEXT",
+  "evidence_refs": [],
+  "events": [],
+  "domain": {
+    "validation_dataset": "training",
+    "calibration_evidence_ref": "evidence:1"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "schema_version": "0.1.0-draft",
+  "artifact_digest": "sha256:aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+  "model_digest": "sha256:bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+  "profile": "ALIFE-06",
+  "replay_mode": "deterministic_recomputation",
+  "verification_status": "NOT_TESTED",
+  "scientific_validation_status": "NOT_TESTED",
+  "evidence_refs": [],
+  "events": [],
+  "domain": {
+    "protocol_digest": "sha256:aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+    "negative_results_declared": 1,
+    "negative_results_preserved": 1,
+    "independent_review": false
+  }
+}

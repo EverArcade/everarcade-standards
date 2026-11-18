@@ -1,0 +1,106 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://everarcade.games/schemas/draft/alife-evidence-record.schema.json",
+  "title": "ALIFE experimental evidence record (draft, noncanonical)",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version",
+    "artifact_digest",
+    "model_digest",
+    "profile",
+    "replay_mode",
+    "verification_status",
+    "scientific_validation_status",
+    "evidence_refs"
+  ],
+  "properties": {
+    "schema_version": {
+      "const": "0.1.0-draft"
+    },
+    "artifact_digest": {
+      "type": "string",
+      "pattern": "^sha256:[a-f0-9]{64}$"
+    },
+    "model_digest": {
+      "type": "string",
+      "pattern": "^sha256:[a-f0-9]{64}$"
+    },
+    "profile": {
+      "type": "string",
+      "minLength": 1
+    },
+    "replay_mode": {
+      "enum": [
+        "deterministic_recomputation",
+        "recorded_trace",
+        "non_reproducible"
+      ]
+    },
+    "verification_status": {
+      "enum": [
+        "NOT_TESTED",
+        "PASS",
+        "FAIL",
+        "INCONCLUSIVE"
+      ]
+    },
+    "scientific_validation_status": {
+      "enum": [
+        "NOT_TESTED",
+        "VALIDATED_FOR_CONTEXT",
+        "FAILED",
+        "INCONCLUSIVE"
+      ]
+    },
+    "evidence_refs": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "uniqueItems": true
+    },
+    "experiment_id": {
+      "type": "string"
+    },
+    "hypothesis": {
+      "type": "string"
+    },
+    "context_of_use": {
+      "type": "string"
+    },
+    "limitations": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "reviewer_independence": {
+      "enum": [
+        "NOT_ASSESSED",
+        "INDEPENDENT",
+        "CONFLICT_DISCLOSED",
+        "NOT_INDEPENDENT"
+      ]
+    },
+    "observation_refs": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "prediction_commit_ref": {
+      "type": "string"
+    },
+    "outcome_ref": {
+      "type": "string"
+    },
+    "data_classification": {
+      "enum": [
+        "public",
+        "restricted",
+        "sensitive"
+      ]
+    }
+  }
+}
