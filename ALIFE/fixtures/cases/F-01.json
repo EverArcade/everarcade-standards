@@ -1,0 +1,20 @@
+{
+  "schema_version": "0.1.0-draft",
+  "artifact_digest": "sha256:aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+  "model_digest": "sha256:bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+  "profile": "ALIFE-01",
+  "replay_mode": "deterministic_recomputation",
+  "verification_status": "NOT_TESTED",
+  "scientific_validation_status": "NOT_TESTED",
+  "evidence_refs": [],
+  "events": [
+    {
+      "t": 1,
+      "kind": "action",
+      "authority_ref": "cap:1"
+    }
+  ],
+  "domain": {
+    "terminal_at": 3
+  }
+}
