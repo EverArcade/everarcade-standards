@@ -1,0 +1,15 @@
+{
+  "schema_version": "0.1-candidate",
+  "twin_id": "store-001",
+  "source_entity_id": "merchant-001",
+  "authority_scope": [],
+  "representation_kind": "replica",
+  "lifecycle_state": "draft",
+  "revision": 0,
+  "evidence": {
+    "claim_level": "synthetic",
+    "source_id": "fixture",
+    "observed_at": "2026-11-18T00:00:00Z",
+    "artifact_digest": "sha256:0000000000000000000000000000000000000000000000000000000000000000"
+  }
+}

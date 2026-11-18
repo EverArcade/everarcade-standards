@@ -1,0 +1,93 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://everarcade.games/standards/evr-dt/twin-envelope/0.1",
+  "title": "EVR-DT candidate twin envelope",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version",
+    "twin_id",
+    "source_entity_id",
+    "owner_ref",
+    "authority_scope",
+    "representation_kind",
+    "lifecycle_state",
+    "revision",
+    "evidence"
+  ],
+  "properties": {
+    "schema_version": {
+      "const": "0.1-candidate"
+    },
+    "twin_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "source_entity_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "owner_ref": {
+      "type": "string",
+      "minLength": 1
+    },
+    "authority_scope": {
+      "type": "array",
+      "uniqueItems": true,
+      "items": {
+        "type": "string"
+      }
+    },
+    "representation_kind": {
+      "enum": [
+        "replica",
+        "shadow",
+        "twin"
+      ]
+    },
+    "lifecycle_state": {
+      "enum": [
+        "draft",
+        "active",
+        "suspended",
+        "retired"
+      ]
+    },
+    "revision": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "evidence": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "claim_level",
+        "source_id",
+        "observed_at",
+        "artifact_digest"
+      ],
+      "properties": {
+        "claim_level": {
+          "enum": [
+            "design",
+            "synthetic",
+            "observed",
+            "independently_replayed"
+          ]
+        },
+        "source_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "observed_at": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "artifact_digest": {
+          "type": "string",
+          "pattern": "^sha256:[a-f0-9]{64}$"
+        }
+      }
+    }
+  }
+}
