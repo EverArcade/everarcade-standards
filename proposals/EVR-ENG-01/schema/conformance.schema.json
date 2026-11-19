@@ -1,0 +1,22 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "EVR-ENG-01 Conformance Record",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["standard_id","standard_version","profile","status","repository","baseline_commit","candidate_commit","toolchain","changed_paths","change_intent","test_runs","reviewer_disposition","invariant_checks","exceptions","artifact_digests"],
+  "properties": {
+    "standard_id":{"const":"EVR-ENG-01"}, "standard_version":{"const":"0.1.0"},
+    "profile":{"enum":["ENG-CORE","ENG-VERIFIED","ENG-CRITICAL"]},
+    "status":{"$ref":"#/$defs/status"}, "repository":{"type":"string","minLength":1},
+    "baseline_commit":{"$ref":"#/$defs/commit"}, "candidate_commit":{"$ref":"#/$defs/commit"},
+    "toolchain":{"type":"string","minLength":1}, "changed_paths":{"type":"array","items":{"type":"string","minLength":1},"uniqueItems":true},
+    "change_intent":{"type":"string","minLength":1},
+    "test_runs":{"type":"array","items":{"$ref":"#/$defs/check"}},
+    "reviewer_disposition":{"enum":["APPROVED","REJECTED","PENDING"]},
+    "invariant_checks":{"type":"array","items":{"allOf":[{"$ref":"#/$defs/check"},{"properties":{"id":{"pattern":"^F(0[1-9]|10)$"}}}]}},
+    "exceptions":{"type":"array","items":{"type":"object","additionalProperties":false,"required":["rule_id","rationale","approval_ref"],"properties":{"rule_id":{"type":"string"},"rationale":{"type":"string","minLength":1},"approval_ref":{"type":"string"}}}},
+    "artifact_digests":{"type":"array","items":{"type":"object","additionalProperties":false,"required":["path","sha256"],"properties":{"path":{"type":"string"},"sha256":{"type":"string","pattern":"^[0-9a-f]{64}$"}}}},
+    "evr01a_record_path":{"type":"string"}, "cross_platform_claim":{"type":"boolean"}, "performance_claim":{"type":"boolean"}
+  },
+  "$defs":{"status":{"enum":["PASS","FAIL","NOT_RUN","BLOCKED","INCONCLUSIVE"]},"commit":{"type":"string","pattern":"^[0-9a-f]{40}$"},"check":{"type":"object","additionalProperties":false,"required":["id","status","evidence_ref"],"properties":{"id":{"type":"string","minLength":1},"status":{"$ref":"#/$defs/status"},"evidence_ref":{"type":"string"}}}}
+}
