@@ -1,0 +1,76 @@
+{
+  "standard_id": "EVR-ENG-01",
+  "standard_version": "0.1.0",
+  "profile": "ENG-CRITICAL",
+  "status": "PASS",
+  "repository": "example/synthetic",
+  "baseline_commit": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+  "candidate_commit": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+  "toolchain": "synthetic fixture only",
+  "changed_paths": [
+    "example.py"
+  ],
+  "change_intent": "Synthetic record for validator self-test; NOT proof of runtime conformance",
+  "test_runs": [
+    {
+      "id": "synthetic",
+      "status": "PASS",
+      "evidence_ref": "synthetic-only"
+    }
+  ],
+  "reviewer_disposition": "APPROVED",
+  "invariant_checks": [
+    {
+      "id": "F01",
+      "status": "PASS",
+      "evidence_ref": "synthetic-only"
+    },
+    {
+      "id": "F02",
+      "status": "PASS",
+      "evidence_ref": "synthetic-only"
+    },
+    {
+      "id": "F03",
+      "status": "PASS",
+      "evidence_ref": "synthetic-only"
+    },
+    {
+      "id": "F04",
+      "status": "PASS",
+      "evidence_ref": "synthetic-only"
+    },
+    {
+      "id": "F05",
+      "status": "PASS",
+      "evidence_ref": "synthetic-only"
+    },
+    {
+      "id": "F06",
+      "status": "PASS",
+      "evidence_ref": "synthetic-only"
+    },
+    {
+      "id": "F07",
+      "status": "PASS",
+      "evidence_ref": "synthetic-only"
+    },
+    {
+      "id": "F08",
+      "status": "PASS",
+      "evidence_ref": "synthetic-only"
+    },
+    {
+      "id": "F09",
+      "status": "PASS",
+      "evidence_ref": "synthetic-only"
+    },
+    {
+      "id": "F10",
+      "status": "PASS",
+      "evidence_ref": "synthetic-only"
+    }
+  ],
+  "exceptions": [],
+  "artifact_digests": []
+}
