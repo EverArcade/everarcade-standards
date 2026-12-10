@@ -11,3 +11,7 @@
 Repository baseline adoption records existing bytes and does not constitute
 technical verification, governance acceptance, release, or promotion.
 
+
+## Interoperability proposals
+
+The [EverArcade interoperability drafts](interop/README.md) map application and adapter contracts above world.evr. Each module is a draft proposal with provisional identification and a named evidence requirement.
