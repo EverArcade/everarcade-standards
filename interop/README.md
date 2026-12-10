@@ -76,6 +76,13 @@ The [game, simulation and artificial-life profiles](world-type-profiles.md) defi
 | [Digital traits and inheritance](modules/alife-inheritance.md) | `alife-organisms`, `schedule` |
 | [Population, lineage and ecology](modules/alife-populations.md) | `alife-organisms`, `model-observation` |
 
+## Digital twins and treasury
+
+| Draft | Pilot |
+| --- | --- |
+| [Digital twin synchronization](modules/twin-synchronization.md) | [Sensor replay](pilots.md#sensor-replay) |
+| [Treasury policy and accounting](modules/treasury-policy-accounting.md) | [Paid world session](pilots.md#paid-world-session) |
+
 ## Standards roadmap
 
 The [standards roadmap](standards-roadmap.md) lists additional builder, world, research and platform contract boundaries with proposed priorities and evidence.
