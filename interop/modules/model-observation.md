@@ -1,6 +1,8 @@
 # Measurements and dataset export
 
-**Lifecycle** Draft proposal  
+**Lifecycle** Candidate Standard  
+**Module key** `model-observation`  
+**Revision** `0.1.0-candidate.1`  
 **Dependencies** [model-run](model-run.md), [evidence](evidence.md)
 
 ## Proposed contract

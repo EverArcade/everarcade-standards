@@ -1,7 +1,8 @@
 # Portable entities, inventory and provenance
 
-**Lifecycle** Draft proposal  
+**Lifecycle** Candidate Standard  
 **Module key** `portable-state`  
+**Revision** `0.1.0-candidate.1`  
 **Profile** `network`  
 **Dependencies** [world-identity](world-identity.md), [authority](authority.md)
 

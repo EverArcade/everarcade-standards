@@ -1,7 +1,8 @@
 # Xahau transitions and XRPL export adapter
 
-**Lifecycle** Draft proposal  
+**Lifecycle** Candidate Standard  
 **Module key** `xahau`  
+**Revision** `0.1.0-candidate.1`  
 **Profile** `adapter`  
 **Dependencies** [effects](effects.md), [evidence](evidence.md), [settlement](settlement.md)
 

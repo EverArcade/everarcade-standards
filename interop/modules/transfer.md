@@ -1,7 +1,8 @@
 # Inter-world asset and state transfer
 
-**Lifecycle** Draft proposal  
+**Lifecycle** Candidate Standard  
 **Module key** `transfer`  
+**Revision** `0.1.0-candidate.1`  
 **Profile** `network`  
 **Dependencies** [portable-state](portable-state.md), [portal](portal.md), [evidence](evidence.md)
 

@@ -1,7 +1,8 @@
 # Archives, operator succession and migration
 
-**Lifecycle** Draft proposal  
+**Lifecycle** Candidate Standard  
 **Module key** `continuity`  
+**Revision** `0.1.0-candidate.1`  
 **Profile** `adapter`  
 **Dependencies** [hosting](hosting.md), [evidence](evidence.md)
 

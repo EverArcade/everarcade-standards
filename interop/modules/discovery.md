@@ -1,7 +1,8 @@
 # Discovery, registry and endpoints
 
-**Lifecycle** Draft proposal  
+**Lifecycle** Candidate Standard  
 **Module key** `discovery`  
+**Revision** `0.1.0-candidate.1`  
 **Profile** `network`  
 **Dependencies** [profiles](profiles.md), [authority](authority.md)
 

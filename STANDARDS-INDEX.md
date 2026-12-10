@@ -12,6 +12,8 @@ Repository baseline adoption records existing bytes and does not constitute
 technical verification, governance acceptance, release, or promotion.
 
 
-## Interoperability proposals
+## Interoperability candidate standards
 
-The [EverArcade interoperability drafts](interop/README.md) map application and adapter contracts above world.evr. Each module is a draft proposal with provisional identification and a named evidence requirement.
+The [interoperability corpus](interop/README.md) contains 40 Candidate Standards at `0.1.0-candidate.1`. The [module registry](interop/module-registry.json) records stable locations, candidate keys, and dependencies. The [roadmap](interop/standards-roadmap.md) tracks proposed work pending specification.
+
+See the [standards lifecycle](GOVERNANCE.md) for evidence and acceptance requirements.

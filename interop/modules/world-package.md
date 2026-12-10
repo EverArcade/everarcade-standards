@@ -1,7 +1,8 @@
 # World package and Factory
 
-**Lifecycle** Draft proposal  
+**Lifecycle** Candidate Standard  
 **Module key** `world-package`  
+**Revision** `0.1.0-candidate.1`  
 **Profile** `core`  
 **Dependencies** Pinned world.evr v1 runtime contract
 

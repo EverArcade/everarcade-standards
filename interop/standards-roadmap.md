@@ -1,6 +1,6 @@
 # Standards roadmap
 
-This inventory adds 36 candidate areas to the 40 module drafts in the [interoperability corpus](README.md). A roadmap entry is a proposed contract boundary. Review whether it belongs in an existing module, as a profile binding, or as its own specification before assigning an identifier.
+This inventory adds 36 candidate areas to the 40 candidate standards in the [interoperability corpus](README.md). A roadmap entry is a proposed contract boundary. Review whether it belongs in an existing module, as a profile binding, or as its own specification before assigning an identifier.
 
 | Priority | When to specify |
 | --- | --- |
@@ -64,7 +64,7 @@ This inventory adds 36 candidate areas to the 40 module drafts in the [interoper
 | Adoption | Federated identity recovery and delegation | Account recovery, issuer changes, delegated rights and cross-world revocation | [passport](modules/passport.md), [authority](modules/authority.md), [privacy](modules/privacy.md) | Recover an account and verify the old grant is denied across participating worlds. |
 | Adoption | Transparency and audit export | Append-only statement history, evidence inclusion and verifier access scope | [evidence](modules/evidence.md), [governance](modules/governance.md), [observability](modules/observability.md) | Independent readers agree on published statement history and detect a missing entry. |
 
-## Drafts with pilot build cards
+## Candidate standards with pilot build cards
 
 - [Digital twin synchronization](modules/twin-synchronization.md) and its [sensor replay pilot](pilots.md#sensor-replay).
 - [Treasury policy and accounting](modules/treasury-policy-accounting.md) and its [paid world session pilot](pilots.md#paid-world-session).

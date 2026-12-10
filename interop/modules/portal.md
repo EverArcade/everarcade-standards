@@ -1,7 +1,8 @@
 # World links and travel
 
-**Lifecycle** Draft proposal  
+**Lifecycle** Candidate Standard  
 **Module key** `portal`  
+**Revision** `0.1.0-candidate.1`  
 **Profile** `network`  
 **Dependencies** [discovery](discovery.md), [session](session.md), [passport](passport.md)
 

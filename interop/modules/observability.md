@@ -1,7 +1,8 @@
 # Health, telemetry and audit export
 
-**Lifecycle** Draft proposal  
+**Lifecycle** Candidate Standard  
 **Module key** `observability`  
+**Revision** `0.1.0-candidate.1`  
 **Profile** `extension`  
 **Dependencies** [hosting](hosting.md), [evidence](evidence.md), [privacy](privacy.md)
 

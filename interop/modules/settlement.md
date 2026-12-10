@@ -1,7 +1,8 @@
 # Settlement and treasury boundaries
 
-**Lifecycle** Draft proposal  
+**Lifecycle** Candidate Standard  
 **Module key** `settlement`  
+**Revision** `0.1.0-candidate.1`  
 **Profile** `commercial`  
 **Dependencies** [effects](effects.md), [authority](authority.md)
 

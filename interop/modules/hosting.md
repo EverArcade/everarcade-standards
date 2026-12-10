@@ -1,7 +1,8 @@
 # Provider placement and operations
 
-**Lifecycle** Draft proposal  
+**Lifecycle** Candidate Standard  
 **Module key** `hosting`  
+**Revision** `0.1.0-candidate.1`  
 **Profile** `adapter`  
 **Dependencies** [profiles](profiles.md), [discovery](discovery.md), [authority](authority.md)
 

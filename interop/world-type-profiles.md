@@ -1,6 +1,6 @@
 # World-type profiles
 
-These proposed profiles describe what a builder needs when they want other tools or worlds to understand their domain-specific data. Each profile includes the [core dependency closure](README.md#profiles). Add network, hosting or commerce features when the world uses them.
+These candidate profiles describe what a builder needs when they want other tools or worlds to understand their domain-specific data. Each profile includes the [core dependency closure](README.md#profiles). Add network, hosting or commerce features when the world uses them.
 
 | Profile | Required domain modules | Conditional modules | First demonstration |
 | --- | --- | --- | --- |

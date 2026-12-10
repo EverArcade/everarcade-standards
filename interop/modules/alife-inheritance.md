@@ -1,6 +1,8 @@
 # Digital traits and inheritance
 
-**Lifecycle** Draft proposal  
+**Lifecycle** Candidate Standard  
+**Module key** `alife-inheritance`  
+**Revision** `0.1.0-candidate.1`  
 **Dependencies** [alife-organisms](alife-organisms.md), [schedule](schedule.md)
 
 ## Proposed contract

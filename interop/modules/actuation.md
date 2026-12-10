@@ -1,6 +1,8 @@
 # Actions, transitions and interventions
 
-**Lifecycle** Draft proposal  
+**Lifecycle** Candidate Standard  
+**Module key** `actuation`  
+**Revision** `0.1.0-candidate.1`  
 **Dependencies** [model-state](model-state.md), [schedule](schedule.md)
 
 ## Proposed contract

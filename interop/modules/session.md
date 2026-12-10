@@ -1,7 +1,8 @@
 # Client join, session and state sync
 
-**Lifecycle** Draft proposal  
+**Lifecycle** Candidate Standard  
 **Module key** `session`  
+**Revision** `0.1.0-candidate.1`  
 **Profile** `network`  
 **Dependencies** [discovery](discovery.md), [commands](commands.md)
 

@@ -1,7 +1,8 @@
 # Learning and partner integrations
 
-**Lifecycle** Draft proposal  
+**Lifecycle** Candidate Standard  
 **Module key** `education`  
+**Revision** `0.1.0-candidate.1`  
 **Profile** `extension`  
 **Dependencies** [passport](passport.md), [governance](governance.md), [privacy](privacy.md)
 

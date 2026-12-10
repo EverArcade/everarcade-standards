@@ -1,4 +1,4 @@
-# EverArcade interoperability drafts
+# EverArcade interoperability candidate standards
 
 Independent builders can use world.evr as a generalized execution substrate and define their own worlds, rules, engines and providers. Worlds that want to join the EverArcade network can share these contracts at the points where clients, worlds and services exchange data or evidence. Compatibility is a claim about a named profile and version, within a declared scope.
 
@@ -12,7 +12,7 @@ Independent builders can use world.evr as a generalized execution substrate and 
 | Adapters and operators | External observations and effects, custody, hosting, data availability and operations. The application receives typed evidence through declared interfaces. |
 | EVR review baseline | Independent review ceremony, packages, records and certificates. See the [standards index](../STANDARDS-INDEX.md). |
 
-The v1 runtime profile needs an immutable release binding and candidate mapping before acceptance. The earlier public preview remains a reference for comparison. Module drafts carry no runtime-release, R3, network or production approval. Repository licensing remains an open governance item.
+The v1 runtime profile needs an immutable release binding and candidate mapping before acceptance. The earlier public preview remains a reference for comparison. See the [standards lifecycle](../GOVERNANCE.md) for evidence and acceptance requirements. Repository licensing remains an open governance item.
 
 ## Profiles
 
@@ -24,11 +24,11 @@ The v1 runtime profile needs an immutable release binding and candidate mapping 
 | Commercial | Core plus selected admission commerce or settlement dependencies. Demonstrate order and entitlement separately from ledger finality. |
 | Extension | Declare each supported extension with its dependency closure. Local features can use separate namespaces. |
 
-The module registry below uses provisional keys. An advertisement declares the supported module and profile revisions, required features and optional features. Consumers must agree on compatible revisions and limits before an irreversible action. Unknown major versions and required extensions produce an explicit refusal. Define error classes for invalid input, unsupported feature, unauthorized scope, expired evidence, conflict, not yet final and unavailable dependencies in each reviewed binding. Errors must preserve idempotency and avoid leaking private data.
+The registry below uses candidate module keys. The [machine-readable registry](module-registry.json) records revisions, lifecycle and dependencies. An advertisement declares the supported module and profile revisions, required features and optional features. Consumers must agree on compatible revisions and limits before an irreversible action. Unknown major versions and required extensions produce an explicit refusal. Define error classes for invalid input, unsupported feature, unauthorized scope, expired evidence, conflict, not yet final and unavailable dependencies in each reviewed binding. Errors must preserve idempotency and avoid leaking private data.
 
 ## Module registry
 
-| Draft | Profile | Dependencies |
+| Candidate standard | Profile | Dependencies |
 | --- | --- | --- |
 | [World package and Factory](modules/world-package.md) | core | Pinned runtime |
 | [World identity and revisions](modules/world-identity.md) | core | `world-package` |
@@ -61,7 +61,7 @@ The module registry below uses provisional keys. An advertisement declares the s
 
 The [game, simulation and artificial-life profiles](world-type-profiles.md) define the domain contracts that build on the interoperability layer.
 
-| Draft | Dependencies |
+| Candidate standard | Dependencies |
 | --- | --- |
 | [Scenario and ruleset manifest](modules/scenario.md) | `world-package`, `profiles` |
 | [Model entities, state and units](modules/model-state.md) | `scenario` |
@@ -78,7 +78,7 @@ The [game, simulation and artificial-life profiles](world-type-profiles.md) defi
 
 ## Digital twins and treasury
 
-| Draft | Pilot |
+| Candidate standard | Pilot |
 | --- | --- |
 | [Digital twin synchronization](modules/twin-synchronization.md) | [Sensor replay](pilots.md#sensor-replay) |
 | [Treasury policy and accounting](modules/treasury-policy-accounting.md) | [Paid world session](pilots.md#paid-world-session) |
@@ -93,7 +93,7 @@ The [standards roadmap](standards-roadmap.md) lists additional builder, world, r
 2. Propose a versioned schema, units and canonical encoding. Specify identity and hash domains, verification order, trust assumptions, retry behavior, failure cases and compatibility across revisions. Bind upstream dependencies by immutable version.
 3. Supply examples and accepted/refused vectors. Include exact bytes or reproducible fixture generation, expected outcomes, a test runner and immutable evidence references. Runtime enforcement claims require an executed test of the pinned runtime.
 4. Validate independent producer and consumer implementations, including offline replay where applicable. Record PASS only with a named test or reviewer artifact bound to the evaluated subject and exact scope. Record missing evidence as NOT_RUN.
-5. Seek review and an explicit lifecycle decision before publishing an accepted specification. Reserve assigned IDs and namespaces in the index at that point.
+5. Seek review and an explicit lifecycle decision before publishing an accepted specification. Record the accepted IDs and namespaces in the index at that point.
 
 ## First integration demonstration
 
@@ -101,7 +101,4 @@ Package two small worlds through the Factory and verify their histories independ
 
 ## Project references
 
-- [Private platform boundary](https://github.com/lj26ft/everarcade/blob/main/PLATFORM_BOUNDARY.md)
 - [Public compiler reference](https://github.com/lj26ft/everarcade-compiler)
-- [v1 coordination](https://github.com/lj26ft/everarcade/issues/113)
-- [World Factory and services coordination](https://github.com/lj26ft/everarcade/issues/117)

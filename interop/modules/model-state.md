@@ -1,6 +1,8 @@
 # Model entities, state and units
 
-**Lifecycle** Draft proposal  
+**Lifecycle** Candidate Standard  
+**Module key** `model-state`  
+**Revision** `0.1.0-candidate.1`  
 **Dependencies** [scenario](scenario.md)
 
 ## Proposed contract

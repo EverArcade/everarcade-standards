@@ -1,7 +1,8 @@
 # External observations and effect reconciliation
 
-**Lifecycle** Draft proposal  
+**Lifecycle** Candidate Standard  
 **Module key** `effects`  
+**Revision** `0.1.0-candidate.1`  
 **Profile** `adapter`  
 **Dependencies** [commands](commands.md), [authority](authority.md)
 

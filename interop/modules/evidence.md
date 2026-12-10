@@ -1,7 +1,8 @@
 # Replay, checkpoints and witness evidence
 
-**Lifecycle** Draft proposal  
+**Lifecycle** Candidate Standard  
 **Module key** `evidence`  
+**Revision** `0.1.0-candidate.1`  
 **Profile** `core`  
 **Dependencies** [commands](commands.md)
 

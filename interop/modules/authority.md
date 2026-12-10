@@ -1,7 +1,8 @@
 # Authority, delegation and signature agility
 
-**Lifecycle** Draft proposal  
+**Lifecycle** Candidate Standard  
 **Module key** `authority`  
+**Revision** `0.1.0-candidate.1`  
 **Profile** `core`  
 **Dependencies** [world-identity](world-identity.md)
 

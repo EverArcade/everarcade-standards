@@ -1,7 +1,8 @@
 # Reproducible simulations and experiments
 
-**Lifecycle** Draft proposal  
+**Lifecycle** Candidate Standard  
 **Module key** `experiments`  
+**Revision** `0.1.0-candidate.1`  
 **Profile** `extension`  
 **Dependencies** [evidence](evidence.md), [portable-state](portable-state.md)
 

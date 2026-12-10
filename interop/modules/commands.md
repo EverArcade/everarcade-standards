@@ -1,7 +1,8 @@
 # Commands, events and receipts
 
-**Lifecycle** Draft proposal  
+**Lifecycle** Candidate Standard  
 **Module key** `commands`  
+**Revision** `0.1.0-candidate.1`  
 **Profile** `core`  
 **Dependencies** [world-package](world-package.md), [world-identity](world-identity.md)
 

@@ -1,7 +1,8 @@
 # Community flows and approvals
 
-**Lifecycle** Draft proposal  
+**Lifecycle** Candidate Standard  
 **Module key** `governance`  
+**Revision** `0.1.0-candidate.1`  
 **Profile** `extension`  
 **Dependencies** [commands](commands.md), [authority](authority.md), [effects](effects.md)
 

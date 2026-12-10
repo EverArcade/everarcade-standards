@@ -1,7 +1,8 @@
 # Treasury policy and accounting
 
-**Lifecycle** Draft proposal  
+**Lifecycle** Candidate Standard  
 **Module key** `treasury-policy-accounting`  
+**Revision** `0.1.0-candidate.1`  
 **Dependencies** [Authority](authority.md), [Governance](governance.md), [Settlement](settlement.md), [External effects](effects.md)
 
 ## Proposed contract

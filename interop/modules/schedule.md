@@ -1,6 +1,8 @@
 # Time, scheduling and randomness
 
-**Lifecycle** Draft proposal  
+**Lifecycle** Candidate Standard  
+**Module key** `schedule`  
+**Revision** `0.1.0-candidate.1`  
 **Dependencies** [scenario](scenario.md), [commands](commands.md)
 
 ## Proposed contract

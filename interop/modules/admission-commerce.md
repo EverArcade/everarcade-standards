@@ -1,7 +1,8 @@
 # Offers, paid admission and entitlements
 
-**Lifecycle** Draft proposal  
+**Lifecycle** Candidate Standard  
 **Module key** `admission-commerce`  
+**Revision** `0.1.0-candidate.1`  
 **Profile** `commercial`  
 **Dependencies** [passport](passport.md), [effects](effects.md)
 

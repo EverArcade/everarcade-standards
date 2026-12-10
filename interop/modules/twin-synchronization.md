@@ -1,7 +1,8 @@
 # Digital twin synchronization
 
-**Lifecycle** Draft proposal  
+**Lifecycle** Candidate Standard  
 **Module key** `twin-synchronization`  
+**Revision** `0.1.0-candidate.1`  
 **Dependencies** [World identity](world-identity.md), [Model state](model-state.md), [External observations](effects.md), [Replay evidence](evidence.md)
 
 ## Proposed contract

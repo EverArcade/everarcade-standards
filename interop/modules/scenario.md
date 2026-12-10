@@ -1,6 +1,8 @@
 # Scenario and ruleset manifest
 
-**Lifecycle** Draft proposal  
+**Lifecycle** Candidate Standard  
+**Module key** `scenario`  
+**Revision** `0.1.0-candidate.1`  
 **Dependencies** [world-package](world-package.md), [profiles](profiles.md)
 
 ## Proposed contract

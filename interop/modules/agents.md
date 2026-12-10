@@ -1,7 +1,8 @@
 # Agent and automation participation
 
-**Lifecycle** Draft proposal  
+**Lifecycle** Candidate Standard  
 **Module key** `agents`  
+**Revision** `0.1.0-candidate.1`  
 **Profile** `extension`  
 **Dependencies** [governance](governance.md), [effects](effects.md), [privacy](privacy.md)
 

@@ -1,7 +1,8 @@
 # World identity and revisions
 
-**Lifecycle** Draft proposal  
+**Lifecycle** Candidate Standard  
 **Module key** `world-identity`  
+**Revision** `0.1.0-candidate.1`  
 **Profile** `core`  
 **Dependencies** [world-package](world-package.md)
 

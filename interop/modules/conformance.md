@@ -1,7 +1,8 @@
 # Conformance and certification claims
 
-**Lifecycle** Draft proposal  
+**Lifecycle** Candidate Standard  
 **Module key** `conformance`  
+**Revision** `0.1.0-candidate.1`  
 **Profile** `core`  
 **Dependencies** [profiles](profiles.md), [evidence](evidence.md), [authority](authority.md)
 

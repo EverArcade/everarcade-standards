@@ -1,6 +1,8 @@
 # Benchmarks, calibration and validation
 
-**Lifecycle** Draft proposal  
+**Lifecycle** Candidate Standard  
+**Module key** `model-validation`  
+**Revision** `0.1.0-candidate.1`  
 **Dependencies** [model-observation](model-observation.md)
 
 ## Proposed contract

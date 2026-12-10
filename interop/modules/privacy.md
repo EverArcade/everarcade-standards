@@ -1,7 +1,8 @@
 # Privacy, disclosure and data portability
 
-**Lifecycle** Draft proposal  
+**Lifecycle** Candidate Standard  
 **Module key** `privacy`  
+**Revision** `0.1.0-candidate.1`  
 **Profile** `extension`  
 **Dependencies** [authority](authority.md), [profiles](profiles.md)
 

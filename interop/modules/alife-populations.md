@@ -1,6 +1,8 @@
 # Population, lineage and ecology
 
-**Lifecycle** Draft proposal  
+**Lifecycle** Candidate Standard  
+**Module key** `alife-populations`  
+**Revision** `0.1.0-candidate.1`  
 **Dependencies** [alife-organisms](alife-organisms.md), [model-observation](model-observation.md)
 
 ## Proposed contract

@@ -1,6 +1,8 @@
 # Objectives, results and scoring
 
-**Lifecycle** Draft proposal  
+**Lifecycle** Candidate Standard  
+**Module key** `game-results`  
+**Revision** `0.1.0-candidate.1`  
 **Dependencies** [game-session](game-session.md), [evidence](evidence.md)
 
 ## Proposed contract

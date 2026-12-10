@@ -1,6 +1,8 @@
 # Digital organisms, environments and lifecycle
 
-**Lifecycle** Draft proposal  
+**Lifecycle** Candidate Standard  
+**Module key** `alife-organisms`  
+**Revision** `0.1.0-candidate.1`  
 **Dependencies** [actuation](actuation.md)
 
 ## Proposed contract

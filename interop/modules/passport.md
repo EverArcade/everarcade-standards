@@ -1,7 +1,8 @@
 # Identity, membership and admission
 
-**Lifecycle** Draft proposal  
+**Lifecycle** Candidate Standard  
 **Module key** `passport`  
+**Revision** `0.1.0-candidate.1`  
 **Profile** `network`  
 **Dependencies** [session](session.md), [authority](authority.md)
 

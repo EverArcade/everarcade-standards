@@ -1,7 +1,8 @@
 # Capabilities and compatibility profiles
 
-**Lifecycle** Draft proposal  
+**Lifecycle** Candidate Standard  
 **Module key** `profiles`  
+**Revision** `0.1.0-candidate.1`  
 **Profile** `core`  
 **Dependencies** [world-identity](world-identity.md)
 

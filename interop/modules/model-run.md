@@ -1,6 +1,8 @@
 # Run plans, ensembles and resume
 
-**Lifecycle** Draft proposal  
+**Lifecycle** Candidate Standard  
+**Module key** `model-run`  
+**Revision** `0.1.0-candidate.1`  
 **Dependencies** [schedule](schedule.md), [model-state](model-state.md), [experiments](experiments.md)
 
 ## Proposed contract

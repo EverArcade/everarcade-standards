@@ -1,7 +1,8 @@
 # Client assets and presentation bindings
 
-**Lifecycle** Draft proposal  
+**Lifecycle** Candidate Standard  
 **Module key** `presentation`  
+**Revision** `0.1.0-candidate.1`  
 **Profile** `extension`  
 **Dependencies** [session](session.md), [portable-state](portable-state.md)
 

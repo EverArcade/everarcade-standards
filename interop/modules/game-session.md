@@ -1,6 +1,8 @@
 # Players, roles and game sessions
 
-**Lifecycle** Draft proposal  
+**Lifecycle** Candidate Standard  
+**Module key** `game-session`  
+**Revision** `0.1.0-candidate.1`  
 **Dependencies** [session](session.md), [actuation](actuation.md)
 
 ## Proposed contract
