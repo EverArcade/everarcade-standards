@@ -13,6 +13,6 @@ This repository describes the shared contracts for building verifiable worlds on
 
 ## Licensing and contributor status
 
-The original interoperability corpus under `interop/` is available under [Apache License 2.0](interop/LICENSE). See [contribution guidelines](CONTRIBUTING.md) and the [candidate adoption record](interop/CANDIDATE-ADOPTION.md).
+The EVR verification standards, interoperability standards, and other material in this repository are available under [Apache License 2.0](LICENSE). The [licensing record](LICENSING.md) documents the repository owner's authorization.
 
-Publication rights for the legacy `EVR/` materials and their baseline evidence remain to be confirmed. See the [baseline provenance report](artifacts/evr-baseline-01/PROVENANCE-REPORT.md). Resolve permission to publish that material and its history before opening the full repository.
+See the [contribution guide](CONTRIBUTING.md) and the [interoperability candidate adoption record](interop/CANDIDATE-ADOPTION.md) for how to build with and contribute to the standards.

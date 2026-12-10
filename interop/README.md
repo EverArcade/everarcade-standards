@@ -12,7 +12,7 @@ Independent builders can use world.evr as a generalized execution substrate and 
 | Adapters and operators | External observations and effects, custody, hosting, data availability and operations. The application receives typed evidence through declared interfaces. |
 | EVR review baseline | Independent review ceremony, packages, records and certificates. See the [standards index](../STANDARDS-INDEX.md). |
 
-The v1 runtime profile needs an immutable release binding and candidate mapping before acceptance. The earlier public preview remains a reference for comparison. See the [standards lifecycle](../GOVERNANCE.md) for evidence and acceptance requirements. The [candidate adoption record](CANDIDATE-ADOPTION.md) defines contributor status, and this corpus uses [Apache-2.0](LICENSE).
+The v1 runtime profile needs an immutable release binding and candidate mapping before acceptance. The earlier public preview remains a reference for comparison. See the [standards lifecycle](../GOVERNANCE.md) for evidence and acceptance requirements. The [candidate adoption record](CANDIDATE-ADOPTION.md) defines contributor status, and this corpus uses [Apache-2.0](../LICENSE).
 
 ## Profiles
 
