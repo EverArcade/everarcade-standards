@@ -57,6 +57,25 @@ The module registry below uses provisional keys. An advertisement declares the s
 | [Learning and partner integrations](modules/education.md) | extension | `passport`, `governance`, `privacy` |
 | [Agent and automation participation](modules/agents.md) | extension | `governance`, `effects`, `privacy` |
 
+## World-type modules
+
+The [game, simulation and artificial-life profiles](world-type-profiles.md) define the domain contracts that build on the interoperability layer.
+
+| Draft | Dependencies |
+| --- | --- |
+| [Scenario and ruleset manifest](modules/scenario.md) | `world-package`, `profiles` |
+| [Model entities, state and units](modules/model-state.md) | `scenario` |
+| [Time, scheduling and randomness](modules/schedule.md) | `scenario`, `commands` |
+| [Actions, transitions and interventions](modules/actuation.md) | `model-state`, `schedule` |
+| [Players, roles and game sessions](modules/game-session.md) | `session`, `actuation` |
+| [Objectives, results and scoring](modules/game-results.md) | `game-session`, `evidence` |
+| [Run plans, ensembles and resume](modules/model-run.md) | `schedule`, `model-state`, `experiments` |
+| [Measurements and dataset export](modules/model-observation.md) | `model-run`, `evidence` |
+| [Benchmarks, calibration and validation](modules/model-validation.md) | `model-observation` |
+| [Digital organisms, environments and lifecycle](modules/alife-organisms.md) | `actuation` |
+| [Digital traits and inheritance](modules/alife-inheritance.md) | `alife-organisms`, `schedule` |
+| [Population, lineage and ecology](modules/alife-populations.md) | `alife-organisms`, `model-observation` |
+
 ## Contributor workflow
 
 1. Pick a module and identify the producer, consumer and world-facing boundary. Mark evidence as proposed, implemented or verified in a named environment.
