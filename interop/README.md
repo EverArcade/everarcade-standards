@@ -76,6 +76,10 @@ The [game, simulation and artificial-life profiles](world-type-profiles.md) defi
 | [Digital traits and inheritance](modules/alife-inheritance.md) | `alife-organisms`, `schedule` |
 | [Population, lineage and ecology](modules/alife-populations.md) | `alife-organisms`, `model-observation` |
 
+## Standards roadmap
+
+The [standards roadmap](standards-roadmap.md) lists additional builder, world, research and platform contract boundaries with proposed priorities and evidence.
+
 ## Contributor workflow
 
 1. Pick a module and identify the producer, consumer and world-facing boundary. Mark evidence as proposed, implemented or verified in a named environment.
