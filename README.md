@@ -11,4 +11,8 @@ This repository describes the shared contracts for building verifiable worlds on
 | [Standards roadmap](interop/standards-roadmap.md) | Proposed work on builder tools, worlds, research, and platform services |
 | [Standards lifecycle](GOVERNANCE.md) | Review, evidence, and acceptance requirements |
 
-The initial EVR baseline has its own [adoption evidence](artifacts/evr-baseline-01/). Repository licensing remains an open governance decision.
+## Licensing and contributor status
+
+The original interoperability corpus under `interop/` is available under [Apache License 2.0](interop/LICENSE). See [contribution guidelines](CONTRIBUTING.md) and the [candidate adoption record](interop/CANDIDATE-ADOPTION.md).
+
+Publication rights for the legacy `EVR/` materials and their baseline evidence remain to be confirmed. See the [baseline provenance report](artifacts/evr-baseline-01/PROVENANCE-REPORT.md). Resolve permission to publish that material and its history before opening the full repository.
