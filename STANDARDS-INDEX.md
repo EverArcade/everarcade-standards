@@ -11,3 +11,11 @@
 Repository baseline adoption records existing bytes and does not constitute
 technical verification, governance acceptance, release, or promotion.
 
+
+## Interoperability candidate standards
+
+The [interoperability corpus](interop/README.md) contains 40 Candidate Standards at `0.1.0-candidate.1`. The [module registry](interop/module-registry.json) records stable locations, candidate keys, and dependencies. The [roadmap](interop/standards-roadmap.md) tracks proposed work pending specification.
+
+See the [standards lifecycle](GOVERNANCE.md) for evidence and acceptance requirements.
+
+The repository is licensed under [Apache License 2.0](LICENSE). See the [licensing record](LICENSING.md) for scope and authorization.

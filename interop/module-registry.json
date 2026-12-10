@@ -1,0 +1,492 @@
+{
+  "schema_version": 1,
+  "modules": [
+    {
+      "id": "world-package",
+      "title": "World package and Factory",
+      "group": "Core",
+      "revision": "0.1.0-candidate.1",
+      "status": "candidate",
+      "path": "modules/world-package.md",
+      "dependencies": [],
+      "external_dependencies": [
+        "Pinned world.evr v1 runtime contract"
+      ]
+    },
+    {
+      "id": "world-identity",
+      "title": "World identity and revisions",
+      "group": "Core",
+      "revision": "0.1.0-candidate.1",
+      "status": "candidate",
+      "path": "modules/world-identity.md",
+      "dependencies": [
+        "world-package"
+      ]
+    },
+    {
+      "id": "profiles",
+      "title": "Capabilities and compatibility profiles",
+      "group": "Core",
+      "revision": "0.1.0-candidate.1",
+      "status": "candidate",
+      "path": "modules/profiles.md",
+      "dependencies": [
+        "world-identity"
+      ]
+    },
+    {
+      "id": "commands",
+      "title": "Commands, events and receipts",
+      "group": "Core",
+      "revision": "0.1.0-candidate.1",
+      "status": "candidate",
+      "path": "modules/commands.md",
+      "dependencies": [
+        "world-package",
+        "world-identity"
+      ]
+    },
+    {
+      "id": "evidence",
+      "title": "Replay, checkpoints and witness evidence",
+      "group": "Core",
+      "revision": "0.1.0-candidate.1",
+      "status": "candidate",
+      "path": "modules/evidence.md",
+      "dependencies": [
+        "commands"
+      ]
+    },
+    {
+      "id": "authority",
+      "title": "Authority, delegation and signature agility",
+      "group": "Core",
+      "revision": "0.1.0-candidate.1",
+      "status": "candidate",
+      "path": "modules/authority.md",
+      "dependencies": [
+        "world-identity"
+      ]
+    },
+    {
+      "id": "conformance",
+      "title": "Conformance and certification claims",
+      "group": "Core",
+      "revision": "0.1.0-candidate.1",
+      "status": "candidate",
+      "path": "modules/conformance.md",
+      "dependencies": [
+        "profiles",
+        "evidence",
+        "authority"
+      ]
+    },
+    {
+      "id": "discovery",
+      "title": "Discovery, registry and endpoints",
+      "group": "Network",
+      "revision": "0.1.0-candidate.1",
+      "status": "candidate",
+      "path": "modules/discovery.md",
+      "dependencies": [
+        "profiles",
+        "authority"
+      ]
+    },
+    {
+      "id": "session",
+      "title": "Client join, session and state sync",
+      "group": "Network",
+      "revision": "0.1.0-candidate.1",
+      "status": "candidate",
+      "path": "modules/session.md",
+      "dependencies": [
+        "discovery",
+        "commands"
+      ]
+    },
+    {
+      "id": "passport",
+      "title": "Identity, membership and admission",
+      "group": "Network",
+      "revision": "0.1.0-candidate.1",
+      "status": "candidate",
+      "path": "modules/passport.md",
+      "dependencies": [
+        "session",
+        "authority"
+      ]
+    },
+    {
+      "id": "portal",
+      "title": "World links and travel",
+      "group": "Network",
+      "revision": "0.1.0-candidate.1",
+      "status": "candidate",
+      "path": "modules/portal.md",
+      "dependencies": [
+        "discovery",
+        "session",
+        "passport"
+      ]
+    },
+    {
+      "id": "portable-state",
+      "title": "Portable entities, inventory and provenance",
+      "group": "Network",
+      "revision": "0.1.0-candidate.1",
+      "status": "candidate",
+      "path": "modules/portable-state.md",
+      "dependencies": [
+        "world-identity",
+        "authority"
+      ]
+    },
+    {
+      "id": "transfer",
+      "title": "Inter-world asset and state transfer",
+      "group": "Network",
+      "revision": "0.1.0-candidate.1",
+      "status": "candidate",
+      "path": "modules/transfer.md",
+      "dependencies": [
+        "portable-state",
+        "portal",
+        "evidence"
+      ]
+    },
+    {
+      "id": "effects",
+      "title": "External observations and effect reconciliation",
+      "group": "Adapters",
+      "revision": "0.1.0-candidate.1",
+      "status": "candidate",
+      "path": "modules/effects.md",
+      "dependencies": [
+        "commands",
+        "authority"
+      ]
+    },
+    {
+      "id": "hosting",
+      "title": "Provider placement and operations",
+      "group": "Adapters",
+      "revision": "0.1.0-candidate.1",
+      "status": "candidate",
+      "path": "modules/hosting.md",
+      "dependencies": [
+        "profiles",
+        "discovery",
+        "authority"
+      ]
+    },
+    {
+      "id": "continuity",
+      "title": "Archives, operator succession and migration",
+      "group": "Adapters",
+      "revision": "0.1.0-candidate.1",
+      "status": "candidate",
+      "path": "modules/continuity.md",
+      "dependencies": [
+        "hosting",
+        "evidence"
+      ]
+    },
+    {
+      "id": "admission-commerce",
+      "title": "Offers, paid admission and entitlements",
+      "group": "Commerce",
+      "revision": "0.1.0-candidate.1",
+      "status": "candidate",
+      "path": "modules/admission-commerce.md",
+      "dependencies": [
+        "passport",
+        "effects"
+      ]
+    },
+    {
+      "id": "settlement",
+      "title": "Settlement and treasury boundaries",
+      "group": "Commerce",
+      "revision": "0.1.0-candidate.1",
+      "status": "candidate",
+      "path": "modules/settlement.md",
+      "dependencies": [
+        "effects",
+        "authority"
+      ]
+    },
+    {
+      "id": "xahau",
+      "title": "Xahau transitions and XRPL export adapter",
+      "group": "Adapters",
+      "revision": "0.1.0-candidate.1",
+      "status": "candidate",
+      "path": "modules/xahau.md",
+      "dependencies": [
+        "effects",
+        "evidence",
+        "settlement"
+      ]
+    },
+    {
+      "id": "governance",
+      "title": "Community flows and approvals",
+      "group": "Extensions",
+      "revision": "0.1.0-candidate.1",
+      "status": "candidate",
+      "path": "modules/governance.md",
+      "dependencies": [
+        "commands",
+        "authority",
+        "effects"
+      ]
+    },
+    {
+      "id": "privacy",
+      "title": "Privacy, disclosure and data portability",
+      "group": "Extensions",
+      "revision": "0.1.0-candidate.1",
+      "status": "candidate",
+      "path": "modules/privacy.md",
+      "dependencies": [
+        "authority",
+        "profiles"
+      ]
+    },
+    {
+      "id": "presentation",
+      "title": "Client assets and presentation bindings",
+      "group": "Extensions",
+      "revision": "0.1.0-candidate.1",
+      "status": "candidate",
+      "path": "modules/presentation.md",
+      "dependencies": [
+        "session",
+        "portable-state"
+      ]
+    },
+    {
+      "id": "experiments",
+      "title": "Reproducible simulations and experiments",
+      "group": "Extensions",
+      "revision": "0.1.0-candidate.1",
+      "status": "candidate",
+      "path": "modules/experiments.md",
+      "dependencies": [
+        "evidence",
+        "portable-state"
+      ]
+    },
+    {
+      "id": "observability",
+      "title": "Health, telemetry and audit export",
+      "group": "Extensions",
+      "revision": "0.1.0-candidate.1",
+      "status": "candidate",
+      "path": "modules/observability.md",
+      "dependencies": [
+        "hosting",
+        "evidence",
+        "privacy"
+      ]
+    },
+    {
+      "id": "education",
+      "title": "Learning and partner integrations",
+      "group": "Extensions",
+      "revision": "0.1.0-candidate.1",
+      "status": "candidate",
+      "path": "modules/education.md",
+      "dependencies": [
+        "passport",
+        "governance",
+        "privacy"
+      ]
+    },
+    {
+      "id": "agents",
+      "title": "Agent and automation participation",
+      "group": "Extensions",
+      "revision": "0.1.0-candidate.1",
+      "status": "candidate",
+      "path": "modules/agents.md",
+      "dependencies": [
+        "governance",
+        "effects",
+        "privacy"
+      ]
+    },
+    {
+      "id": "scenario",
+      "title": "Scenario and ruleset manifest",
+      "group": "World types",
+      "revision": "0.1.0-candidate.1",
+      "status": "candidate",
+      "path": "modules/scenario.md",
+      "dependencies": [
+        "world-package",
+        "profiles"
+      ]
+    },
+    {
+      "id": "model-state",
+      "title": "Model entities, state and units",
+      "group": "World types",
+      "revision": "0.1.0-candidate.1",
+      "status": "candidate",
+      "path": "modules/model-state.md",
+      "dependencies": [
+        "scenario"
+      ]
+    },
+    {
+      "id": "schedule",
+      "title": "Time, scheduling and randomness",
+      "group": "World types",
+      "revision": "0.1.0-candidate.1",
+      "status": "candidate",
+      "path": "modules/schedule.md",
+      "dependencies": [
+        "scenario",
+        "commands"
+      ]
+    },
+    {
+      "id": "actuation",
+      "title": "Actions, transitions and interventions",
+      "group": "World types",
+      "revision": "0.1.0-candidate.1",
+      "status": "candidate",
+      "path": "modules/actuation.md",
+      "dependencies": [
+        "model-state",
+        "schedule"
+      ]
+    },
+    {
+      "id": "game-session",
+      "title": "Players, roles and game sessions",
+      "group": "World types",
+      "revision": "0.1.0-candidate.1",
+      "status": "candidate",
+      "path": "modules/game-session.md",
+      "dependencies": [
+        "session",
+        "actuation"
+      ]
+    },
+    {
+      "id": "game-results",
+      "title": "Objectives, results and scoring",
+      "group": "World types",
+      "revision": "0.1.0-candidate.1",
+      "status": "candidate",
+      "path": "modules/game-results.md",
+      "dependencies": [
+        "game-session",
+        "evidence"
+      ]
+    },
+    {
+      "id": "model-run",
+      "title": "Run plans, ensembles and resume",
+      "group": "World types",
+      "revision": "0.1.0-candidate.1",
+      "status": "candidate",
+      "path": "modules/model-run.md",
+      "dependencies": [
+        "schedule",
+        "model-state",
+        "experiments"
+      ]
+    },
+    {
+      "id": "model-observation",
+      "title": "Measurements and dataset export",
+      "group": "World types",
+      "revision": "0.1.0-candidate.1",
+      "status": "candidate",
+      "path": "modules/model-observation.md",
+      "dependencies": [
+        "model-run",
+        "evidence"
+      ]
+    },
+    {
+      "id": "model-validation",
+      "title": "Benchmarks, calibration and validation",
+      "group": "World types",
+      "revision": "0.1.0-candidate.1",
+      "status": "candidate",
+      "path": "modules/model-validation.md",
+      "dependencies": [
+        "model-observation"
+      ]
+    },
+    {
+      "id": "alife-organisms",
+      "title": "Digital organisms, environments and lifecycle",
+      "group": "World types",
+      "revision": "0.1.0-candidate.1",
+      "status": "candidate",
+      "path": "modules/alife-organisms.md",
+      "dependencies": [
+        "actuation"
+      ]
+    },
+    {
+      "id": "alife-inheritance",
+      "title": "Digital traits and inheritance",
+      "group": "World types",
+      "revision": "0.1.0-candidate.1",
+      "status": "candidate",
+      "path": "modules/alife-inheritance.md",
+      "dependencies": [
+        "alife-organisms",
+        "schedule"
+      ]
+    },
+    {
+      "id": "alife-populations",
+      "title": "Population, lineage and ecology",
+      "group": "World types",
+      "revision": "0.1.0-candidate.1",
+      "status": "candidate",
+      "path": "modules/alife-populations.md",
+      "dependencies": [
+        "alife-organisms",
+        "model-observation"
+      ]
+    },
+    {
+      "id": "twin-synchronization",
+      "title": "Digital twin synchronization",
+      "group": "Digital twins and treasury",
+      "revision": "0.1.0-candidate.1",
+      "status": "candidate",
+      "path": "modules/twin-synchronization.md",
+      "dependencies": [
+        "world-identity",
+        "model-state",
+        "effects",
+        "evidence"
+      ]
+    },
+    {
+      "id": "treasury-policy-accounting",
+      "title": "Treasury policy and accounting",
+      "group": "Digital twins and treasury",
+      "revision": "0.1.0-candidate.1",
+      "status": "candidate",
+      "path": "modules/treasury-policy-accounting.md",
+      "dependencies": [
+        "authority",
+        "governance",
+        "settlement",
+        "effects"
+      ]
+    }
+  ]
+}
