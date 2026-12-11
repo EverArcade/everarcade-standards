@@ -24,6 +24,8 @@ The v1 runtime profile needs an immutable release binding and candidate mapping 
 | Commercial | Core plus selected admission commerce or settlement dependencies. Demonstrate order and entitlement separately from ledger finality. |
 | Extension | Declare each supported extension with its dependency closure. Local features can use separate namespaces. |
 
+A world-facing admission gateway can also claim the [gateway-to-world integration profile](gateway-profile.md), a draft selection of the network profile that fixes the slip vocabulary, outcome codes, atomic single-use redemption and recovery semantics around passport. Its [conformance levels, checklist and example vectors](gateway-profile-conformance.md) are proposed and NOT_RUN.
+
 The registry below uses candidate module keys. The [machine-readable registry](module-registry.json) records revisions, lifecycle and dependencies. An advertisement declares the supported module and profile revisions, required features and optional features. Consumers must agree on compatible revisions and limits before an irreversible action. Unknown major versions and required extensions produce an explicit refusal. Define error classes for invalid input, unsupported feature, unauthorized scope, expired evidence, conflict, not yet final and unavailable dependencies in each reviewed binding. Errors must preserve idempotency and avoid leaking private data.
 
 ## Module registry
