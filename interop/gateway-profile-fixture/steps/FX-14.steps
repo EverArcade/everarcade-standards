@@ -1,0 +1,8 @@
+# SIMULATED. Redemption and supersession race. Either order is allowed. Both must be consistent.
+reset recovery-on
+member m1 eligible
+challenge c1 example-world:enter s1
+issue sl1 c1 m1 => issued
+race-redeem-supersede sl1 example-world:enter s1 m1 => either:admit|revoked
+redeem sl1 example-world:enter s1 => either:used|revoked
+assert-entries-consistent sl1 => ok

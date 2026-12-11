@@ -1,0 +1,9 @@
+# Wrong session. The failed attempt must not spend the grant.
+reset recovery-off
+member m1 eligible
+challenge c1 example-world:enter s1
+issue sl1 c1 m1 => issued
+redeem sl1 example-world:enter s2 => scope-mismatch
+assert-entries 0 => ok
+redeem sl1 example-world:enter s1 => admit
+assert-entries 1 => ok

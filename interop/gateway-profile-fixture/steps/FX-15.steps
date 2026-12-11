@@ -1,0 +1,8 @@
+# No-recovery configuration. No supersession can happen. The slip redeems normally.
+reset recovery-off
+member m1 eligible
+supersede m1 => unsupported
+challenge c1 example-world:enter s1
+issue sl1 c1 m1 => issued
+redeem sl1 example-world:enter s1 => admit
+assert-entries 1 => ok

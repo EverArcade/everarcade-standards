@@ -1,0 +1,15 @@
+wire	profile	stage
+pass	admit	redemption
+slip-invalid	invalid	redemption
+scope-mismatch	scope-mismatch	redemption
+slip-expired	expired	redemption
+slip-consumed	used	redemption
+slip-revoked	revoked	redemption
+status-unavailable	check-unavailable	redemption
+invalid-challenge	invalid	issuance
+bad-signature	invalid	issuance
+challenge-expired	expired	issuance
+challenge-used	used	issuance
+scope-mismatch	scope-mismatch	issuance
+not-eligible	not-eligible	issuance
+status-unavailable	check-unavailable	issuance

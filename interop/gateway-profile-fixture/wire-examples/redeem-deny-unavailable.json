@@ -1,0 +1,1 @@
+{ "result": "deny", "deny_reason": "status-unavailable", "scope": "example-world:enter", "challenge_id": "EXAMPLE-CHALLENGE-ID" }

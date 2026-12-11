@@ -1,0 +1,6 @@
+# Member checked and found not eligible.
+reset recovery-off
+member m2 ineligible
+challenge c1 example-world:enter s1
+issue sl1 c1 m2 => not-eligible
+assert-entries 0 => ok
