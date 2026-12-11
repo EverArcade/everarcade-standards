@@ -1,0 +1,15 @@
+# Lost answer. The issuer consumes the grant, but the answer never reaches the world.
+# The retry may return the original admit or used. Either way there is at most one entry.
+reset recovery-off => ok
+member m1 eligible => ok
+challenge c1 example-world:enter s1 => ok
+issue sl1 c1 m1 => issued
+transport lose-response => ok
+redeem sl1 example-world:enter s1 => check-unavailable
+consumes sl1 => 1
+entries => 0
+transport ok => ok
+redeem sl1 example-world:enter s1 => either:admit|used
+redeem sl1 example-world:enter s1 => after:admit=already-entered,used=used
+consumes sl1 => 1
+entries => after:admit=1,used=0

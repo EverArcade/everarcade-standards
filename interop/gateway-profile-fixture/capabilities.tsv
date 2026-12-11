@@ -1,0 +1,17 @@
+operation	world	gateway
+reset	required	required
+member	required	required
+challenge	required	required
+issue	required	required
+redeem	required	required
+redeem-parallel	required	required
+consumes	required	required
+entries	required	required
+status	required	required
+recovery-setting	required	required
+scan-logs	required	required
+transport	required	optional
+clock	optional	optional
+supersede	optional	optional
+race-redeem-supersede	with-supersede	with-supersede
+commit-order	with-supersede	with-supersede

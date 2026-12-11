@@ -1,8 +1,11 @@
-# SIMULATED. Redemption and supersession race. Either order is allowed. Both must be consistent.
-reset recovery-on
-member m1 eligible
-challenge c1 example-world:enter s1
+# SIMULATED. Redemption and supersession race. Either order may win.
+# Every follow-up result must match the commit order that actually won.
+reset recovery-on => ok
+member m1 eligible => ok
+challenge c1 example-world:enter s1 => ok
 issue sl1 c1 m1 => issued
 race-redeem-supersede sl1 example-world:enter s1 m1 => either:admit|revoked
-redeem sl1 example-world:enter s1 => either:used|revoked
-assert-entries-consistent sl1 => ok
+commit-order sl1 => after:admit=redeem-first,revoked=supersede-first
+redeem sl1 example-world:enter s1 => after:admit=used,revoked=revoked
+consumes sl1 => after:admit=1,revoked=0
+entries => after:admit=1,revoked=0

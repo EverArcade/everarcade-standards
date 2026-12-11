@@ -2,239 +2,156 @@
 
 **Lifecycle** Roadmap proposal (draft for Candidate Standard review)  
 **Profile key** `gateway-to-world`  
-**Revision** `0.1.0-draft.2`  
-**Builds on** [passport](modules/passport.md) at `0.1.0-candidate.1`, [session](modules/session.md), [authority](modules/authority.md), [discovery](modules/discovery.md), [profiles](modules/profiles.md), [conformance](modules/conformance.md) and [privacy](modules/privacy.md)  
+**Revision** `0.1.0-draft.3`  
+**Builds on** [passport](modules/passport.md) at `0.1.0-candidate.1`, [session](modules/session.md), [authority](modules/authority.md), [profiles](modules/profiles.md), [conformance](modules/conformance.md) and [privacy](modules/privacy.md)  
 **Baseline commit** `4309bff0a00c27efe4ad3e3386106213e8c41df2` (the default branch when this draft was started)  
 **Companions** [Passport v1 mapping](gateway-profile-passport-v1-mapping.md), [conformance levels and checklist](gateway-profile-conformance.md), [simulated conformance fixture](gateway-profile-fixture/README.md)
 
-Nothing in this document is implemented, tested or live. Every behavior below is a proposed requirement. Every conformance result is NOT_RUN.
+Nothing in this document is implemented, tested or live. Every behavior below is a proposed requirement. Every conformance result is NOT_RUN. Items that the first gateway operator has not confirmed are listed only in [Open items](#open-items-not-normative) and are not part of the implementer instructions.
 
-## Optional by design
+## Optional and reusable
 
-Passport is an optional integration. A project can use world.evr on its own, with its own admission rules or none, and never touch this profile. A world adopts the profile only when it wants to accept entry slips from an outside gateway, such as a community, a guild, a DAO or a credential issuer. A gateway adopts it only when it wants any conforming world to accept its slips. Neither side needs the other, and neither side needs the rest of the interoperability corpus to use world.evr.
+Passport is an optional integration. world.evr works without it. A project can use world.evr with its own admission rules, or none, and never touch this profile. A world adopts the profile only when it wants to accept entry slips from an outside gateway. A gateway adopts it only when it wants any conforming world to accept its slips.
 
-## Purpose
-
-The profile fixes what any world needs in order to accept a slip from any conforming gateway: the slip fields, how the world finds and trusts the issuer, how it checks destination, action, session and expiry, how it handles an unavailable check, and which component consumes the grant. The intended result is one admission interface for every conforming gateway, so that a world integrates once and the proof type behind a gateway can change without changing the world. This is the property passport already states: ledger holding and shielded proof use one admission interface with distinct trust and privacy profiles.
+The profile is reusable. Any group that runs a membership or eligibility source, such as a community, a guild, a DAO or a credential issuer, can implement the gateway side. Any world can implement the world side. The Commons is the first integration. The Passport operator's slip is the first concrete mapping, and its wire field names are kept exactly. See the [Passport v1 mapping](gateway-profile-passport-v1-mapping.md).
 
 The profile adds no new trust assumption to the [passport](modules/passport.md) module. Where the two differ, passport governs and the difference is a defect in this draft.
 
-The first concrete wire binding is the Passport operator's slip format, preserved exactly as the operator defined it. See the [Passport v1 mapping](gateway-profile-passport-v1-mapping.md). The profile is written so that a second binding from another group can be added the same way.
-
 ## Roles
 
-| Role | Responsibility | Never |
-| --- | --- | --- |
-| Member wallet | Held by the member. Signs one sign-in challenge in a wallet application the member already trusts. | Is never asked for a seed, a key, a payment, a transfer or a permission change. |
-| Passport verifier and issuer | Issues a challenge, checks the member's eligibility under the gateway's declared rule, and issues a signed slip bound to one world, one action and one session. Holds the only link from a challenge to a wallet. | Never places a wallet address or credential ID in a slip, an outcome or a world-visible record. |
-| Gateway operator | Runs the verifier and issuer, publishes the gateway configuration, names the revocation owner and the recovery authority, and names who can observe privacy-relevant records. | Does not decide a world's admission policy. |
-| World or consumer | Starts a challenge for its own world and action, receives the slip, calls the redemption endpoint, and applies its own rules to the result. | Does not learn the wallet or the credential ID. Does not accept a slip for another world, action or session. |
-| Entry component | The part of the world that lets a member in. It grants entry only after the redemption endpoint answers with an admit. | Never grants entry on a slip alone, on a local check alone, or on an unavailable check. |
-| Grant consumer | The component that holds the authoritative grant state and performs the atomic transition from issued to used. See [Grant consumer](#grant-consumer). | Never admits before the transition commits. |
-| Recovery authority | The party the operator names to decide that one membership has superseded another. Present only when the operator enables supersession. | Is not implied. A gateway that names none declares that it has no recovery. |
+| Role | Responsibility |
+| --- | --- |
+| Member wallet | Held by the member. Signs one sign-in challenge in a wallet application the member already trusts. Is never asked for a seed, a key, a payment, a transfer or a permission change. |
+| Issuer | Issues a challenge, checks eligibility under the gateway's declared rule, issues a signed slip bound to one world, one action and one session, and atomically consumes the grant at redemption. Holds the only link from a challenge to a wallet. |
+| Gateway operator | Runs the issuer and states its configuration for worlds: the issuer origin, the redemption endpoint, the binding, the slip lifetime, the recovery setting, the revocation owner, the recovery authority when present, and who can observe privacy-relevant records. |
+| World | Starts a challenge for its own world and action, receives the slip, redeems it online, and applies its own rules to the result. Never learns the wallet or the credential ID. |
+| Entry component | The part of the world that lets a member in. Decides entry only after a successful online redemption, as set out below. |
 
-One organization can fill several roles. The gateway configuration says which party fills each role, so that a world can see where each trust decision sits.
+One organization can fill several roles. The gateway configuration says which party fills each role.
 
 ## Slip fields
 
-The semantic fields come from the passport module. Each binding states the wire names. The profile fixes the meaning, and a binding must not change it.
+The semantic fields come from the passport module. A binding states the wire names, and the profile does not rename them.
 
-| Semantic field | Meaning | Rule |
-| --- | --- | --- |
-| profile revision | Which revision of this profile the issuer follows. | A world pins the revisions it accepts in its configuration. A binding may carry it on the slip or leave it to configuration. |
-| issuer | The party whose key signs the slip and whose redemption endpoint answers. | A world pins the issuers it trusts. A slip from an unpinned issuer is not accepted. |
-| world | The one world the slip admits. | A label shared by two worlds is not a valid world. |
-| action | The one action in that world the slip admits. | |
-| challenge ID | The identifier the issuer generated for the sign-in. Lets a world correlate its request with the slip. | Random and unique. Never part of the wallet signing request. |
-| single-use grant ID | The identifier consumed at the grant consumer. | A binding may use one value for both the challenge ID and the grant ID. The binding must say so. |
-| expiry | The absolute time after which the slip is unusable. | Expired when now is at or after this value, by the clock of the grant consumer. |
-| issued time | When the slip was issued. | Optional for a world. |
-| proof type | How eligibility was shown. | The binding names its values. A world refuses a value it does not support. |
-| session | The world's own session the slip is bound to. | Sent by the world, not carried on the slip unless the binding says so. A bearer slip, usable from any session, must be declared by the issuer, and a world may refuse it. |
-| signature | The issuer's signature over the other slip fields. | Checked by the redemption endpoint. A world that redeems online needs no local check. |
+| Semantic field | Meaning |
+| --- | --- |
+| issuer | The party whose key signs the slip and whose redemption endpoint answers. |
+| world and action | The one world and the one action the slip admits. |
+| challenge ID | The identifier the issuer generated for the sign-in. |
+| single-use grant ID | The identifier the issuer consumes at redemption. A binding may use one value for both IDs and must say so. |
+| expiry | The time at and after which the slip is unusable, by the issuer's clock. |
+| issued time | When the slip was issued. |
+| proof type | How eligibility was shown. |
+| signature | The issuer's signature over the slip. Checked by the issuer at redemption. |
+| session | The world's own session the slip is bound to. Sent by the world on its requests. |
 
-Rules for every slip:
+Every slip, outcome, error text and world-side log is free of wallet addresses, credential or NFT IDs, and values from which either can be derived.
 
-1. The slip carries no wallet address, no credential or NFT ID, and no value from which either can be derived by the world.
-2. Outcome codes, error text and world-side logs carry the same restriction.
-3. The expiry is short. The operator declares the lifetime in the gateway configuration. A world may require a shorter one.
-4. A slip is bound to its world and action. The grant consumer refuses any other.
-5. A presented slip is always an admit slip. A slip with any other result is invalid.
+## Implementer instructions
 
-## Accepting a slip
+These instructions are normative for a world and for an issuer that claim this profile. They hold under every open item listed later.
 
-An implementer of a world needs these five things, in this order.
+### World
 
-### 1. Discovery of the profile revision and the redemption endpoint
+1. **Configuration.** The world operator pins each issuer it accepts, by issuer origin, and the binding it accepts for that issuer. A slip from an unpinned issuer is not accepted. The world reaches the issuer only over an authenticated transport to the pinned origin.
+2. **Start.** The world starts a challenge for its own expected scope, meaning its own world and action, and its own session identifier. It keeps both.
+3. **Redeem online.** When a member presents a slip, the world sends the slip, its own expected scope and its own session identifier to the issuer's redemption endpoint. It always sends the expected scope. It never admits on a slip alone or on a local check alone.
+4. **Recognise an authorization.** The world treats an answer as an authorization only when all of these hold: the answer is a success answer of the binding; it echoes exactly the scope the world expects; and it echoes the challenge ID of the slip the world presented. The authorization is identified by the triple of challenge ID, session identifier and expected scope.
+5. **One entry per authorization.** Before granting entry, the world records the triple locally and marks it entered, in one local step that succeeds at most once per triple. If the triple is already marked entered, the world refuses a second entry, even when the issuer returns success again on a retry. Entry is granted only after the mark succeeds.
+6. **Never admit on failure.** A timeout, a transport failure, a non-success status, an answer that is not of the documented shape, an unknown result, or any denial means no entry. A timeout or an unavailable check reports `check-unavailable`. It is never reported as an eligibility denial.
+7. **After a lost answer.** If an answer was lost, the world may retry the same redemption. It grants entry only if the retry produces an authorization under step 4 for a triple not yet marked entered. Any other result means no entry, and the member asks for a new slip.
+8. **Unknown values.** A deny reason the world does not recognise is a denial. An unknown major revision or a required extension the world does not support is refused with `unsupported`.
 
-The world needs an issuer origin, the redemption endpoint of that issuer, and the profile revision the issuer follows.
+### Issuer
 
-- **Pilot and first binding.** The world operator configures the issuer origin and the revision by hand. The Passport v1 operator build has no discovery document and no version signal at run time. The mapping lists this as a gap pending operator confirmation.
-- **Intended.** A gateway publishes a signed descriptor through [discovery](modules/discovery.md) that carries the revisions it supports, the redemption endpoint, the proof types, the declared slip lifetime, whether slips are session-bound, the recovery setting, and its conformance claim. A world resolves the highest shared revision before any irreversible action, as the [profiles](modules/profiles.md) module requires. This descriptor is PROPOSED and is not provided by the first binding.
-
-A world that finds an unknown major revision or a required extension it does not support refuses with `unsupported`. It does not guess.
-
-### 2. Trust in the issuer
-
-- The world operator pins each issuer it accepts. The pin is the issuer origin, reached over an authenticated transport.
-- The redemption endpoint verifies the slip signature against the issuer key. The world does not need the key, the signed bytes or a signature library to accept a slip online.
-- A world that wants to pre-check a signature locally can do so only after a binding publishes the signed bytes. A local check never replaces redemption.
-- Which worlds an issuer will answer is the issuer's rule. The Passport v1 mapping lists door authentication as pending operator confirmation.
-
-### 3. Checks on destination, action, session and expiry
-
-The world sends the redemption endpoint the slip, the scope it expects and the session it bound. The scope must be sent. A request without it can skip the destination check in the first binding, so a world must always send it.
-
-| Check | Where it runs | Result on failure |
-| --- | --- | --- |
-| World and action equal the world's own | Redemption endpoint, against the world's expected scope and the recorded scope | `scope-mismatch` |
-| Session equals the session the world bound | Redemption endpoint | `scope-mismatch` |
-| Expiry | Redemption endpoint, at the exact boundary, by the issuer's clock | `expired` |
-| Grant state | Redemption endpoint | `used` or `revoked` |
-| Slip well-formed and signature valid | Redemption endpoint | `invalid` |
-
-A world may read `expires_at` to avoid a pointless call or to show a countdown. The redemption answer is authoritative.
-
-### 4. Admit rule
-
-The world admits only when the redemption answer is an admit that echoes the scope the world expects and the challenge ID of the slip. Anything else is a denial.
-
-### 5. Unavailable check
-
-If the redemption endpoint cannot be reached, times out, answers with a non-success status, answers with something that is not the documented shape, or answers `check-unavailable`, the world denies entry and reports `check-unavailable`. It never reports `not-eligible` for an unavailable check. A retry after a lost answer may return `used`, because the grant may already have been consumed. The member then asks for a new slip. The world never treats a lost answer as an admit.
-
-## Membership checks never ask for value
-
-A membership or eligibility check must never request a payment, a token transfer, a trust-line or allowance, a change of account settings or permissions, or a seed or key. The signing request shown to the member must be a sign-in challenge that cannot move value or change account state. A gateway that needs a payment for membership handles it in a separate flow that is not part of the check. A conformance review inspects the signing request content. Where a test build uses a placeholder signing payload, the placeholder is listed as an open item and must be replaced before any claim.
-
-## Grant consumer
-
-The grant consumer is the component that holds the authoritative grant state and performs the atomic transition. Atomic redemption belongs there, because that is the component that decides whether a grant is spent. A user interface or a world that does not hold the grant state cannot make single use true by itself.
-
-In one atomic transition the grant consumer must:
-
-1. check the signature, the profile revision and the proof type;
-2. check the session binding and the world and action;
-3. check that the grant is `issued` and not expired;
-4. check recovery state, when the gateway has supersession enabled;
-5. change the grant from `issued` to `used`.
-
-The entry component grants entry only after the transition commits and the admit is returned.
-
-- Exactly one of any number of concurrent redemptions of one grant is admitted. The others receive `used`.
-- A retry never produces a second entry. Whether a retry returns the original outcome or `used` is binding-specific, and a world treats either as no new entry.
-- A used grant stays used across restart, failover and restore. A restore from older state must not reopen a used or revoked grant. If current state cannot be established, the consumer fails closed with `check-unavailable`.
-- An unavailable state source never admits.
-
-### Grant consumer for the first pilot
-
-In the Passport v1 binding the grant state lives in the issuer's slip registry, and the atomic transition is the redemption transaction behind the redemption endpoint. That is the grant consumer. The one-winner test must run against it.
-
-The EverArcade world-side prototype is the pilot's entry component, on this condition: entry is decided in the prototype, the prototype calls the redemption endpoint synchronously before every entry, sends its own scope and session, and grants entry only on an admit. If that condition holds, the one-winner case in the fixture runs through the prototype's entry path against the redemption endpoint, and the prototype is also where the world-side unavailable-check cases run. If the prototype instead keeps its own grant state, that is a different arrangement, a world-hosted grant consumer. The first binding does not define it, and it needs the operator's agreement before it is claimed.
+1. **Atomic consumption.** The issuer consumes the grant in one atomic transition from issued to used. Within that transition it checks the slip shape and signature, the session binding, the scope against the recorded scope and against the world's expected scope when sent, the grant state, the recovery state when supersession is enabled, and expiry at the exact boundary. It answers success only after the transition commits.
+2. **One winner.** Of any number of concurrent redemptions of one grant, exactly one consumes it. The others are denied.
+3. **No second consumption.** A retry never consumes the grant again.
+4. **Mismatch does not spend.** A scope or session mismatch does not consume the grant.
+5. **Durable state.** A used or revoked grant stays so across restart, failover and restore. If current state cannot be established, the issuer denies with its unavailable reason.
+6. **Fail closed.** If a state source needed for the decision is unavailable, the issuer denies with its unavailable reason and does not consume the grant.
+7. **Never ask for value.** A membership or eligibility check never requests a payment, a token transfer, a trust-line or allowance, a change of account settings or permissions, a seed or a key. The signing request shown to the member is a sign-in request that cannot move value or change account state.
+8. **Eligibility detail stays inside.** A world receives a single eligibility denial. Reasons such as no holding, a wrong credential issuer or a superseded wallet stay internal.
 
 ## Outcome codes
 
-A conforming gateway and world use these values. A binding maps its wire values to them without renaming its wire values.
+A binding maps its wire values to these codes without renaming its wire values. A world may show them in its own words.
 
 | Code | Meaning |
 | --- | --- |
-| `admit` | The grant was consumed and entry is authorized. |
+| `admit` | The grant was consumed and the answer authorizes entry under World step 4. |
 | `invalid` | The slip or challenge is malformed, has a bad signature, has no matching record, or is unknown. |
-| `unsupported` | The profile major revision, a required extension or the proof type is not supported. |
+| `unsupported` | The revision, a required extension or the proof type is not supported. |
 | `scope-mismatch` | The slip is for another world, action or session. |
-| `expired` | The slip or challenge is past its expiry. At the exact expiry time it is expired. |
-| `check-unavailable` | A state source needed for the decision could not be reached, or gave an ambiguous or incomplete answer. The check did not run to a decision. |
-| `used` | The grant was already consumed, including the losing side of a concurrent redemption. |
-| `revoked` | The slip was revoked and is no longer usable. When supersession is enabled, an unused slip of a superseded holder is revoked. |
+| `expired` | The slip or challenge is past its expiry. |
+| `check-unavailable` | The check could not run to a decision, including a timeout or an unavailable state source. |
+| `used` | The grant was already consumed. |
+| `revoked` | The slip was revoked and is no longer usable. |
 | `not-eligible` | The check ran to a decision and the member is not eligible. |
-| `superseded` | Optional refinement of `revoked`. A gateway returns it only if it states that the response specifically means membership supersession. |
 
-Rules:
-
-- `not-eligible` is the only eligibility denial a world receives. Reasons such as the wrong credential issuer, no holding, or a superseded old wallet stay inside the gateway as internal diagnostics.
-- An incomplete or failed lookup is `check-unavailable`, never `not-eligible`.
-- `scope-mismatch` goes only to an authenticated world and never discloses whether another world's grant exists.
-- Upstream error text never appears in an outcome.
-- A binding states its own order of precedence when more than one failure applies. The profile does not fix one. Vectors in the fixture each use a single failure.
-- A world may present these codes in its own words.
+A world does not rely on any order among denials. It denies on all of them.
 
 ## Recovery and supersession
 
-Recovery is optional and conditional on the operator enabling it. A gateway declares one of:
+Recovery is conditional on the gateway operator enabling supersession. A gateway states one of two settings.
 
-- `recovery: none`. The gateway does not move a membership to a new wallet, no supersession record can exist, `revoked` is not returned for supersession, and the recovery cases are NOT_APPLICABLE. A gateway in this setting may still revoke slips for other declared reasons.
-- `recovery: supersession`. The operator has enabled it and a named recovery authority can commit a record that one membership is superseded by another.
+- **Supersession not enabled.** No membership is moved to a new wallet and no supersession can occur. The recovery behavior below does not apply.
+- **Supersession enabled.** A named recovery authority can commit a record that one membership is superseded by another.
 
-When the operator has enabled supersession:
+When supersession is enabled:
 
-1. **Unused old slip.** An unused slip issued to the old holder becomes unusable at the moment the supersession commits. The grant consumer returns `revoked` for it, even though the slip has not reached its expiry and its signature is valid.
-2. **Redeemed first stands.** A redemption that committed before the supersession stands. The supersession does not reverse an entry that already committed. What the world does with a session already admitted is the world's own policy.
-3. **Race.** A redemption and a supersession are serialized by the grant consumer. Whichever commits first decides. There is never an entry after the supersession commits.
-4. **Required status check unavailable.** The redemption needs an online read of the recovery state. If that read is unavailable, the grant consumer returns `check-unavailable` and entry is denied.
-5. **Separate case: new slip for the old holder.** Denying the old holder a new slip answers a different question and is not the same case as items 1 to 4. The old holder is denied even while still holding the original credential. The world receives `not-eligible`, because the superseded state is an internal diagnostic.
-6. **New holder passes** once the supersession commits.
-7. **Issuance in progress** for the old holder when the supersession commits yields no usable slip.
-8. **Records.** The supersession record is exempt from the short retention of wallet-linked records and holds no record of world visits.
+1. An unused slip issued to the old wallet becomes unusable when the supersession commits, even before its expiry. The answer maps to `revoked`, and there is no entry.
+2. A redemption that committed before the supersession stands. A later presentation of that slip maps to `used`.
+3. A redemption and a supersession are serialized by the issuer. Whichever commits first decides. There is never an authorization after the supersession commits.
+4. If the online status check that the redemption needs is unavailable, the answer is `check-unavailable` and entry is denied.
+5. Denying the old wallet a new slip is a separate case from items 1 to 4. The world receives `not-eligible`.
+6. The new holder can obtain a slip and enter.
+7. An issuance for the old wallet that is still in progress when the supersession commits yields no usable slip.
 
-> **PROPOSED. Needs operator approval before it is treated as a rule. Not tested and not implemented.** Items 1 to 4 are the proposed answer for an unexpired slip issued to the old wallet before an approved reissue. They apply only when the operator enables supersession.
-
-The alternative that lets an unused old slip ride to its expiry is possible only when the grant consumer does not read recovery state at redemption. Its window equals the declared slip lifetime. This draft does not propose it. A gateway that wants it must declare it, and it cannot claim level G3.
+> **PROPOSED. Needs operator approval. Not tested and not implemented.** Recovery behavior stays SIMULATED in the fixture while the live reissue policy is unresolved.
 
 ## Versioning
 
 - The profile revision has the form `major.minor.patch` with a suffix while it is a draft or candidate.
-- A new required field, a changed meaning or a changed outcome code is a major change. A new optional field or a new optional outcome code is a minor change.
-- A world refuses an unknown major revision and an unknown required extension with `unsupported`.
+- A new required field, a changed meaning or a changed outcome code is a major change. A new optional field or outcome code is a minor change.
 - A binding is versioned separately from the profile. The first binding is `passport-v1`.
-- A versioned interface description, with example slips and outcomes, is a deliverable of each revision. An operator approves the examples before a world maps them. Approval status is recorded next to each example.
-
-## Gateway configuration
-
-A gateway records the following for worlds, by hand for the first binding and by a signed descriptor later.
-
-- Profile revisions and binding names supported, and proof types supported.
-- The issuer origin and the redemption endpoint.
-- The role table above, filled in for this gateway.
-- The declared slip lifetime and whether slips are session-bound.
-- `recovery: none` or `recovery: supersession`, with the recovery authority named when present.
-- The revocation owner and the parties that can observe privacy-relevant records.
-- Retention for records that link a challenge to a wallet.
-- The conformance claim with its level, suite revision and evidence references, in the form the [conformance](modules/conformance.md) module defines.
+- Each revision of a binding comes with example slips and answers that the gateway operator approves before worlds map them. Approval status is recorded next to each example.
 
 ## Privacy and retention
 
 - The link from a challenge to a wallet stays inside the issuer.
-- Records that join a challenge to a wallet are kept for a declared short period and then removed. Limits the operator does not control, such as a hosting provider's point-in-time recovery, are stated as limits on that claim.
-- World-side records, outcomes and logs are inspected for wallet and credential identifiers as part of conformance.
-- The shielded variant states which parties are shielded from which data.
+- Records that join a challenge to a wallet are kept for a period the operator states and then removed. Limits the operator does not control are stated as limits on that claim.
+- World-side records, answers and logs are inspected for wallet and credential identifiers as part of conformance.
 
 ## Relationship to existing modules
 
 | Module | How this profile uses it |
 | --- | --- |
-| [passport](modules/passport.md) | Supplies the contract. This profile fixes names, outcomes, atomicity and recovery. |
-| [session](modules/session.md) | Supplies the join session to which a slip is bound. |
+| [passport](modules/passport.md) | Supplies the contract. This profile fixes names, outcomes, consumption, entry and recovery. |
+| [session](modules/session.md) | Supplies the session to which a slip is bound. |
 | [authority](modules/authority.md) | Supplies key validity, rotation and revocation for the issuer key. |
-| [discovery](modules/discovery.md) | Intended carrier of the gateway descriptor. |
-| [profiles](modules/profiles.md) | Carries version negotiation and the fail-closed rule for unknown required features. |
+| [profiles](modules/profiles.md) | Supplies the fail-closed rule for unknown required features. |
 | [conformance](modules/conformance.md) | Carries claims in PASS, FAIL and NOT_RUN form. |
 | [privacy](modules/privacy.md) | Carries data classes, retention and observer disclosure. |
-| [portal](modules/portal.md) | A world link can name a gateway. Travel alone never consumes a grant. |
 | [admission-commerce](modules/admission-commerce.md) | Paid admission is a different flow. A membership check never starts a payment. |
 
-## Open items
+## Open items (not normative)
 
-| Item | Status |
-| --- | --- |
-| Operator approval of the proposed recovery answer, and of the Passport v1 mapping as a public document | Pending. Needs the operator of the first pilot gateway. |
-| Whether the redemption response exposes `superseded` or keeps `revoked` only | Pending operator confirmation. The first binding keeps `revoked`. |
-| Discovery document and run-time version signal for the first binding | Open. The operator build has neither. |
-| Door authentication at the redemption endpoint | Pending operator confirmation. |
-| Whether the scope field is required at redemption in the first binding | Pending operator confirmation. This profile requires a world to send it. |
-| Retry after a lost answer: original outcome or `used` | Pending operator confirmation. Two private texts differ. |
-| Order of precedence when more than one failure applies | Pending operator confirmation. Two private texts differ. |
-| Signed bytes and protocol constant for local signature checks | Not published. Two private texts differ. |
-| Placeholder signing payload in the test build | Open. Must be replaced by a sign-in only request before any claim. |
-| Conformance fixture: no case has been executed | NOT_RUN. |
-| Independent producer and consumer implementations | NOT_RUN. |
-| Lifecycle decision for this profile | Pending review under the [standards lifecycle](../GOVERNANCE.md). |
+Nothing in this section is an implementer instruction. Each item is OPEN until the first gateway operator confirms it, and the instructions above are written to hold whichever way it is settled.
+
+| ID | Item | State |
+| --- | --- | --- |
+| OPEN-1 | Publication of the Passport v1 wire details in this profile and its mapping | OPEN. Needs the operator's approval. |
+| OPEN-2 | Protocol string inside the signed bytes | OPEN. The operator's texts differ. Not needed by a world that redeems online. |
+| OPEN-3 | Order of the signed fields | OPEN. The operator's texts differ. Not needed by a world that redeems online. |
+| OPEN-4 | Precedence among denials when several apply | OPEN. The operator's texts differ. A world does not rely on it. |
+| OPEN-5 | Retry outcome after a lost answer: the original success, or `used` | OPEN. The operator's texts differ. World steps 5 and 7 hold either way. |
+| OPEN-6 | How the issuer authenticates or authorizes the calling world | OPEN. |
+| OPEN-7 | Whether the issuer requires the expected scope before consuming a grant | OPEN. A world always sends it. |
+| OPEN-8 | Whether `superseded` is ever exposed to a world, and only if it specifically means membership supersession | OPEN. The first binding keeps `slip-revoked`. |
+| OPEN-9 | Whether a world identifier may contain a colon, which decides how a scope splits into world and action | OPEN. A world compares the whole scope text and does not split it. |
+| OPEN-10 | The proposed recovery behavior, and whether the operator enables supersession at all | OPEN. Recovery stays simulated. |
+| OPEN-11 | A discovery document and a run-time version signal for the first binding | OPEN. A world uses configuration. |
+| OPEN-12 | Replacing the test build's signing payload with a sign-in request that cannot move value or change account state | OPEN. Needed before any claim. |
+| OPEN-13 | Execution of the conformance fixture against a world.evr world and the EverArcade gateway | NOT_RUN. |
+| OPEN-14 | Lifecycle decision for this profile | Pending review under the [standards lifecycle](../GOVERNANCE.md). |

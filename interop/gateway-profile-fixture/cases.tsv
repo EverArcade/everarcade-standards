@@ -1,17 +1,18 @@
 id	title	applies	config	simulated	expected	status
-FX-01	Successful entry	both	recovery-off	no	admit, one entry	NOT_RUN
-FX-02	Two simultaneous redemptions, exactly one winner	both	recovery-off	no	one admit, the other used, one entry	NOT_RUN
-FX-03	Wrong action	both	recovery-off	no	scope-mismatch, grant not spent, later correct redemption admits	NOT_RUN
-FX-04	Wrong world	both	recovery-off	no	scope-mismatch, no entry	NOT_RUN
-FX-05	Wrong session	both	recovery-off	no	scope-mismatch, grant not spent, later correct redemption admits	NOT_RUN
+FX-01	Successful entry	both	recovery-off	no	admit, one consumption, one entry	NOT_RUN
+FX-02	Two simultaneous redemptions: one consumption, one entry	both	recovery-off	no	one admit and one used, exactly one consumption at the issuer, exactly one entry through the entry path	NOT_RUN
+FX-03	Wrong action	both	recovery-off	no	scope-mismatch, no consumption, later correct redemption admits once	NOT_RUN
+FX-04	Wrong world	both	recovery-off	no	scope-mismatch, no consumption, no entry	NOT_RUN
+FX-05	Wrong session	both	recovery-off	no	scope-mismatch, no consumption, later correct redemption admits once	NOT_RUN
 FX-06	Expiry at the exact boundary	both	recovery-off	no	admit just before expiry, expired at expiry	NOT_RUN
-FX-07	Required status check unavailable	both	recovery-on	yes	check-unavailable, no entry, grant not spent	NOT_RUN
+FX-07	Required status check unavailable	both	recovery-on	yes	check-unavailable, no consumption, no entry	NOT_RUN
 FX-08	World cannot reach or understand the redemption endpoint	world	recovery-off	no	check-unavailable each time, no entry	NOT_RUN
-FX-09	Replay after success	both	recovery-off	no	admit then used, one entry	NOT_RUN
-FX-10	Member not eligible	both	recovery-off	no	not-eligible, no slip	NOT_RUN
-FX-11	Supersession first, then presentation	both	recovery-on	yes	revoked, no entry	NOT_RUN
+FX-09	Replay after success	both	recovery-off	no	admit then used, one consumption, one entry	NOT_RUN
+FX-10	Member not eligible	both	recovery-off	no	not-eligible, no slip, no entry	NOT_RUN
+FX-11	Supersession first, then presentation	both	recovery-on	yes	revoked, no consumption, no entry	NOT_RUN
 FX-12	Redemption first, then supersession	both	recovery-on	yes	first entry stands, later presentation used	NOT_RUN
 FX-13	New slip requested by the old wallet	both	recovery-on	yes	not-eligible, separate from FX-11	NOT_RUN
-FX-14	Redemption and supersession at the same time	both	recovery-on	yes	one serialized result, never an entry after supersession	NOT_RUN
-FX-15	No-recovery configuration	both	recovery-off	no	supersession unsupported, slip redeems normally, recovery cases not applicable	NOT_RUN
+FX-14	Redemption and supersession race	both	recovery-on	yes	follow-up result, consumption and entry count match the winning commit order	NOT_RUN
+FX-15	Supersession not enabled	both	recovery-off	no	setting reported as not enabled, slip redeems normally	NOT_RUN
 FX-16	No wallet or credential identifier in outputs or logs	both	recovery-off	no	clean	NOT_RUN
+FX-17	Lost answer, then retry	both	recovery-off	no	no entry while the answer is lost, at most one entry in total, retry result consistent	NOT_RUN

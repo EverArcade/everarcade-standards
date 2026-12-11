@@ -1,11 +1,12 @@
-# SIMULATED. The status source that supersession needs is unreadable.
-reset recovery-on
-member m1 eligible
-challenge c1 example-world:enter s1
+# SIMULATED. The status source that supersession needs is unavailable.
+reset recovery-on => ok
+member m1 eligible => ok
+challenge c1 example-world:enter s1 => ok
 issue sl1 c1 m1 => issued
 status unavailable => ok
 redeem sl1 example-world:enter s1 => check-unavailable
-assert-entries 0 => ok
+consumes sl1 => 0
+entries => 0
 status available => ok
 redeem sl1 example-world:enter s1 => admit
-assert-entries 1 => ok
+entries => 1

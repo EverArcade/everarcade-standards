@@ -1,77 +1,86 @@
 # Gateway profile simulated conformance fixture
 
 **Lifecycle** Roadmap proposal (draft)  
-**Applies to** [Gateway-to-world integration profile](../gateway-profile.md) `0.1.0-draft.2` and the [Passport v1 mapping](../gateway-profile-passport-v1-mapping.md)
+**Applies to** [Gateway-to-world integration profile](../gateway-profile.md) `0.1.0-draft.3` and the [Passport v1 mapping](../gateway-profile-passport-v1-mapping.md)
 
-Status: every case is NOT_RUN. Nothing in this folder has been executed against any world, gateway or adapter. The runner script was written and parse-checked only. A result becomes PASS only when someone runs it against a named adapter and keeps the results file as evidence bound to the exact revision, subject and environment, as the [standards lifecycle](../../GOVERNANCE.md) requires.
+Status: every case is NOT_RUN. Nothing in this folder has been executed against any world, issuer or adapter. The runner script was parse-checked with `bash -n` only. A result becomes PASS only when someone runs it against a named adapter and keeps the results file as evidence bound to the exact revision, subject and environment, as the [standards lifecycle](../../GOVERNANCE.md) requires.
 
-The supersession cases are SIMULATED. They use a simulated status source and a simulated supersession operation. They do not show that any operator has enabled supersession. Both live pilot acceptance boxes on the pilot issue stay open regardless of any result here.
+The recovery cases are SIMULATED, using a simulated status source and a simulated supersession, while the live reissue policy is unresolved. They do not show that any operator has enabled supersession. Both live pilot acceptance boxes on the pilot issue stay open regardless of any result here.
 
 ## Purpose
 
-One set of cases that can later be run against two kinds of subject without change:
+One set of cases that can later be run without change against:
 
-- `world`: a world.evr world, or the entry component of any world, that accepts slips from a gateway.
-- `gateway`: an issuer and its redemption endpoint, for example the EverArcade gateway once its adapter is ready.
+- `world`: a world.evr world and its entry component, against a simulated or real issuer.
+- `gateway`: the EverArcade gateway, driven through the pilot entry path, once its adapter is ready.
 
-Passport is optional. A world.evr world that does not use a gateway has nothing to run here.
+Passport is optional. A world.evr world that does not accept outside slips has nothing to run here.
 
 ## Files
 
 | File | Purpose |
 | --- | --- |
-| `cases.tsv` | The case list with id, title, which target it applies to, configuration, whether it is simulated, the expected result and the status. Status is NOT_RUN for every case. |
-| `steps/FX-nn.steps` | The steps of one case, one per line. A step reads `operation arguments => expected`. Lines starting with a hash are comments. |
-| `outcome-map.passport-v1.tsv` | The translation from the first binding's wire values to the profile outcome codes. Wire values are not renamed. |
+| `cases.tsv` | Case list: id, title, target, configuration, simulated or not, expected result, status. Status is NOT_RUN for every case. |
+| `steps/FX-nn.steps` | The steps of one case. A step reads `operation arguments => expected`. Every step, setup included, carries an expectation. Lines starting with a hash are comments. |
+| `capabilities.tsv` | For each operation and each target: `required`, `optional`, or `with-supersede` (required when the adapter declares `supersede`, otherwise optional). |
+| `outcome-map.passport-v1.tsv` | Translation from the first binding's wire values to the profile outcome codes. Wire values are not renamed. |
 | `identities.txt` | Synthetic markers that must never appear in any output. The adapter seeds its members with them. |
-| `wire-examples/` | Synthetic JSON for the first binding: a challenge request and answer, a slip, a redemption request, and the answers. |
-| `run-fixture.sh` | A plain bash runner. Not executed by its author. |
+| `wire-examples/` | Synthetic JSON for the first binding. |
+| `run-fixture.sh` | A plain bash runner. Parse-checked only. Not executed. |
 
 ## Cases
 
-| ID | Case | Applies to | Config | Simulated | Expected | Status |
+| ID | Case | Target | Config | Simulated | Expected | Status |
 | --- | --- | --- | --- | --- | --- | --- |
-| FX-01 | Successful entry | both | recovery-off | no | admit, one entry | NOT_RUN |
-| FX-02 | Two simultaneous redemptions, exactly one winner | both | recovery-off | no | one admit, the other `used`, one entry | NOT_RUN |
-| FX-03 | Wrong action | both | recovery-off | no | `scope-mismatch`, grant not spent | NOT_RUN |
-| FX-04 | Wrong world | both | recovery-off | no | `scope-mismatch`, no entry | NOT_RUN |
-| FX-05 | Wrong session | both | recovery-off | no | `scope-mismatch`, grant not spent | NOT_RUN |
-| FX-06 | Expiry at the exact boundary | both | recovery-off | no | admit just before, `expired` at expiry | NOT_RUN |
-| FX-07 | Required status check unavailable | both | recovery-on | yes | `check-unavailable`, no entry, grant not spent | NOT_RUN |
+| FX-01 | Successful entry | both | recovery-off | no | admit, one consumption, one entry | NOT_RUN |
+| FX-02 | Two simultaneous redemptions | both | recovery-off | no | one admit and one `used`, exactly one consumption at the issuer, exactly one entry through the entry path | NOT_RUN |
+| FX-03 | Wrong action | both | recovery-off | no | `scope-mismatch`, no consumption, later correct redemption admits once | NOT_RUN |
+| FX-04 | Wrong world | both | recovery-off | no | `scope-mismatch`, no consumption, no entry | NOT_RUN |
+| FX-05 | Wrong session | both | recovery-off | no | `scope-mismatch`, no consumption, later correct redemption admits once | NOT_RUN |
+| FX-06 | Expiry at the exact boundary | both | recovery-off | no | admit just before expiry, `expired` at expiry | NOT_RUN |
+| FX-07 | Required status check unavailable | both | recovery-on | yes | `check-unavailable`, no consumption, no entry | NOT_RUN |
 | FX-08 | World cannot reach or understand the redemption endpoint | world | recovery-off | no | `check-unavailable` each time, no entry | NOT_RUN |
-| FX-09 | Replay after success | both | recovery-off | no | admit, then `used`, one entry | NOT_RUN |
-| FX-10 | Member not eligible | both | recovery-off | no | `not-eligible`, no slip | NOT_RUN |
-| FX-11 | Supersession first, then presentation | both | recovery-on | yes | `revoked`, no entry | NOT_RUN |
+| FX-09 | Replay after success | both | recovery-off | no | admit, then `used`, one consumption, one entry | NOT_RUN |
+| FX-10 | Member not eligible | both | recovery-off | no | `not-eligible`, no entry | NOT_RUN |
+| FX-11 | Supersession first, then presentation | both | recovery-on | yes | `revoked`, no consumption, no entry | NOT_RUN |
 | FX-12 | Redemption first, then supersession | both | recovery-on | yes | first entry stands, later presentation `used` | NOT_RUN |
 | FX-13 | New slip requested by the old wallet | both | recovery-on | yes | `not-eligible`, a separate case from FX-11 | NOT_RUN |
-| FX-14 | Redemption and supersession at the same time | both | recovery-on | yes | one serialized result, never an entry after supersession | NOT_RUN |
-| FX-15 | No-recovery configuration | both | recovery-off | no | supersession unsupported, slip redeems normally | NOT_RUN |
+| FX-14 | Redemption and supersession race | both | recovery-on | yes | the reported commit order, the follow-up answer, the consumption count and the entry count all match the order that won | NOT_RUN |
+| FX-15 | Supersession not enabled | both | recovery-off | no | setting reported as not enabled, slip redeems normally | NOT_RUN |
 | FX-16 | No wallet or credential identifier in outputs or logs | both | recovery-off | no | clean | NOT_RUN |
+| FX-17 | Lost answer, then retry | both | recovery-off | no | no entry while the answer is lost, then at most one entry in total, with each retry answer consistent with the first retry | NOT_RUN |
 
-In the first binding, FX-11 expects the wire value `slip-revoked`, FX-12 expects `slip-consumed` on the later presentation, FX-07 expects `status-unavailable`, and FX-13 expects `not-eligible`.
+In the first binding, FX-11 expects `slip-revoked`, FX-12 and FX-09 expect `slip-consumed` on the later presentation, FX-07 expects `status-unavailable`, and FX-13 expects `not-eligible`. The adapter reports the profile codes after translation.
 
 ## Adapter contract
 
-The adapter is an executable the runner calls as `ADAPTER operation arguments...`. It prints one line and exits with status 0. Unknown or unsupported operations print `unsupported`, and the runner then marks the case NOT_APPLICABLE. The adapter reports profile outcome codes, translating from wire values.
+The adapter is an executable called as `ADAPTER operation arguments...`. It prints one line and exits with status 0. Any other exit status makes the case FAIL. The answer `unsupported` makes the case FAIL.
+
+Before any case, the runner calls `ADAPTER capabilities`. The adapter prints the operations it supports, one per line. If a case needs an operation the adapter did not declare, the case is NOT_APPLICABLE only when `capabilities.tsv` marks that operation optional for the target. Otherwise the case is FAIL. A case in the `recovery-on` configuration also needs `supersede`.
 
 | Operation | Arguments | Answer |
 | --- | --- | --- |
-| `reset` | `recovery-off` or `recovery-on` | `ok`. Clears all state and sets the configuration. A subject that cannot be configured prints `unsupported`. |
-| `member` | name, `eligible` or `ineligible` | `ok`. The adapter gives the member synthetic identifiers taken from `identities.txt`. |
+| `capabilities` | none | The supported operations, one per line. |
+| `reset` | `recovery-off` or `recovery-on` | `ok`. Clears all state and sets the configuration. |
+| `member` | name, `eligible` or `ineligible` | `ok`. Seeds the member with synthetic identifiers from `identities.txt`. |
 | `challenge` | variable, scope, session | `ok`. Starts a challenge and stores it under the variable. |
 | `issue` | slip variable, challenge variable, member | `issued`, or a denial code such as `not-eligible`. |
-| `redeem` | slip variable, scope, session | An outcome code. Calls the redemption endpoint through the entry path. |
-| `redeem-parallel` | slip variable, scope, session, count | `one-admit-rest:` followed by the code of the others, or a short description of what happened. |
+| `redeem` | slip variable, scope, session | `admit`, `already-entered`, or a denial code. Runs through the entry path. `already-entered` means the issuer returned success for a triple the world had already marked entered, and the world refused a second entry. |
+| `redeem-parallel` | slip variable, scope, session, count | `one-admit-rest:` followed by the code the others received, or a short description of what happened instead. |
+| `consumes` | slip variable | The number of successful consumptions of that grant at the issuer. |
+| `entries` | none | The number of entries the entry component granted since `reset`. |
 | `status` | `available` or `unavailable` | `ok`. Controls the simulated status source. |
-| `clock` | slip variable, `before-expiry` or `at-expiry` | `ok`. Needs a controlled clock. |
-| `supersede` | member | `done`, or `unsupported` when the configuration is `recovery-off`. SIMULATED. |
-| `race-redeem-supersede` | slip variable, scope, session, member | The redemption outcome code. Runs both at the same time. |
-| `transport` | `ok`, `unreachable`, `timeout` or `garbage` | `ok`. World side only. |
-| `assert-entries` | count | `ok` or a short mismatch description. Counts entries the entry component granted. |
-| `assert-entries-consistent` | slip variable | `ok` when the entry count agrees with the race outcome. |
-| `scan-logs` | none | `clean` or `found`. Scans the subject's own logs for the markers. |
+| `recovery-setting` | none | `enabled` or `not-enabled`. |
+| `clock` | slip variable, `before-expiry` or `at-expiry` | `ok`. Needs a controlled clock. Optional. |
+| `transport` | `ok`, `unreachable`, `timeout`, `garbage` or `lose-response` | `ok`. Controls the path between the world and the issuer. `lose-response` lets the issuer process the next request and drops its answer. Required for `world`, optional for `gateway`. |
+| `supersede` | member | `done`. SIMULATED. Optional. |
+| `race-redeem-supersede` | slip variable, scope, session, member | The redemption answer. Starts both at the same time. Required when `supersede` is declared. |
+| `commit-order` | slip variable | `redeem-first` or `supersede-first`, as recorded by the issuer. Required when `supersede` is declared. |
+| `scan-logs` | none | `clean` or `found`, after scanning the subject's own logs for the markers. |
 
-The runner itself handles `scan-outputs`, which scans everything the adapter printed during the case for the markers in `identities.txt`.
+The runner itself handles `scan-outputs`, which scans everything the adapter printed during the case for the markers.
+
+Expectation forms: a plain value must match exactly; `either:a|b` accepts either value and records which one happened; `after:a=x,b=y` requires `x` if the last recorded branch was `a`, and `y` if it was `b`. This is how FX-14 checks that the follow-up results match the winning commit order and FX-17 checks that later retries agree with the first retry.
 
 ## Running it later
 
@@ -80,11 +89,11 @@ ADAPTER=/path/to/world-adapter TARGET=world OUT=/path/to/new-world-results.tsv b
 ADAPTER=/path/to/gateway-adapter TARGET=gateway OUT=/path/to/new-gateway-results.tsv bash run-fixture.sh
 ```
 
-The runner refuses to overwrite an existing results file and never edits the fixture. Keep each results file with the adapter version, the profile revision, the fixture revision and the environment. A report quotes PASS, FAIL, NOT_RUN and NOT_APPLICABLE per case, and keeps the SIMULATED label on every supersession case.
+The runner refuses to overwrite an existing results file and never edits the fixture. Keep each results file with the adapter version and its declared capabilities, the profile revision, the fixture revision and the environment. A report quotes PASS, FAIL, NOT_RUN and NOT_APPLICABLE per case, with the reason for each NOT_APPLICABLE, and keeps the SIMULATED label on every recovery case.
 
 ## Not covered
 
-- Live behavior of any gateway, wallet application or ledger.
-- Whether an operator has enabled supersession.
-- Local signature verification by a world, because no signed-bytes format is published.
+- Live behavior of any issuer, wallet application or ledger.
+- Whether an operator enables supersession.
+- Local signature verification by a world.
 - The live pilot acceptance tests, which stay open.

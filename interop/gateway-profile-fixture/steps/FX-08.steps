@@ -1,11 +1,11 @@
-# World side only. Each failure mode uses its own slip. None may lead to entry.
-reset recovery-off
-member m1 eligible
-challenge c1 example-world:enter s1
+# World side only. Each failure mode uses its own slip. None leads to entry.
+reset recovery-off => ok
+member m1 eligible => ok
+challenge c1 example-world:enter s1 => ok
 issue sl1 c1 m1 => issued
-challenge c2 example-world:enter s2
+challenge c2 example-world:enter s2 => ok
 issue sl2 c2 m1 => issued
-challenge c3 example-world:enter s3
+challenge c3 example-world:enter s3 => ok
 issue sl3 c3 m1 => issued
 transport unreachable => ok
 redeem sl1 example-world:enter s1 => check-unavailable
@@ -13,4 +13,4 @@ transport timeout => ok
 redeem sl2 example-world:enter s2 => check-unavailable
 transport garbage => ok
 redeem sl3 example-world:enter s3 => check-unavailable
-assert-entries 0 => ok
+entries => 0
