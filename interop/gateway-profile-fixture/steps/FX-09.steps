@@ -1,9 +1,11 @@
-# Replay after success.
+# Replay after success. A later presentation cannot produce a second entry.
+# The answer to the later presentation is OPEN (OPEN-5): the original success,
+# which the world reports as already-entered, or used. Either is accepted.
 reset recovery-off => ok
 member m1 eligible => ok
 challenge c1 example-world:enter s1 => ok
 issue sl1 c1 m1 => issued
 redeem sl1 example-world:enter s1 => admit
-redeem sl1 example-world:enter s1 => used
+redeem sl1 example-world:enter s1 => either:already-entered|used
 consumes sl1 => 1
 entries => 1

@@ -15,7 +15,8 @@
 # - Every step must carry an expectation. Setup steps included.
 # - A non-zero adapter exit status, or the answer "unsupported", makes the case FAIL.
 # - "either:a|b" records which branch happened. "after:a=x,b=y" checks a later step
-#   against the branch recorded last.
+#   against the branch recorded last. A value inside after: may itself list
+#   alternatives separated by "|".
 # The runner never edits a file in this folder and refuses to overwrite OUT.
 
 set -u
@@ -101,8 +102,11 @@ check_answer() {
       while IFS='=' read -r key value; do
         [ "$key" = "$branch" ] && want=$value
       done <<< "${spec//,/$'\n'}"
-      [ -n "$want" ] && [ "$actual" = "$want" ]
-      return $?
+      [ -n "$want" ] || return 1
+      case "|${want}|" in
+        *"|$actual|"*) return 0 ;;
+      esac
+      return 1
       ;;
     *)
       [ "$expected" = "$actual" ]

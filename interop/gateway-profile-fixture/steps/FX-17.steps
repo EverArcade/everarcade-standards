@@ -1,5 +1,6 @@
 # Lost answer. The issuer consumes the grant, but the answer never reaches the world.
-# The retry may return the original admit or used. Either way there is at most one entry.
+# The retry answer is OPEN (OPEN-5): the original admit, or used. Either way there is
+# at most one entry in total, and never a second entry.
 reset recovery-off => ok
 member m1 eligible => ok
 challenge c1 example-world:enter s1 => ok
@@ -10,6 +11,6 @@ consumes sl1 => 1
 entries => 0
 transport ok => ok
 redeem sl1 example-world:enter s1 => either:admit|used
-redeem sl1 example-world:enter s1 => after:admit=already-entered,used=used
+redeem sl1 example-world:enter s1 => either:already-entered|used
 consumes sl1 => 1
-entries => after:admit=1,used=0
+entries => either:0|1

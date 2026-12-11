@@ -2,7 +2,7 @@
 
 **Lifecycle** Roadmap proposal (draft for Candidate Standard review)  
 **Profile key** `gateway-to-world`  
-**Revision** `0.1.0-draft.3`  
+**Revision** `0.1.0-draft.4`  
 **Builds on** [passport](modules/passport.md) at `0.1.0-candidate.1`, [session](modules/session.md), [authority](modules/authority.md), [profiles](modules/profiles.md), [conformance](modules/conformance.md) and [privacy](modules/privacy.md)  
 **Baseline commit** `4309bff0a00c27efe4ad3e3386106213e8c41df2` (the default branch when this draft was started)  
 **Companions** [Passport v1 mapping](gateway-profile-passport-v1-mapping.md), [conformance levels and checklist](gateway-profile-conformance.md), [simulated conformance fixture](gateway-profile-fixture/README.md)
@@ -49,7 +49,7 @@ Every slip, outcome, error text and world-side log is free of wallet addresses, 
 
 ## Implementer instructions
 
-These instructions are normative for a world and for an issuer that claim this profile. They hold under every open item listed later.
+**Status: PROPOSED PILOT FLOW.** Until the Passport operator confirms the open items, the World steps below, and their application to the Passport binding in the [mapping](gateway-profile-passport-v1-mapping.md), are a proposed flow for the first pilot. They are not a settled standard. They hold under every open item listed later.
 
 ### World
 
@@ -101,7 +101,7 @@ Recovery is conditional on the gateway operator enabling supersession. A gateway
 When supersession is enabled:
 
 1. An unused slip issued to the old wallet becomes unusable when the supersession commits, even before its expiry. The answer maps to `revoked`, and there is no entry.
-2. A redemption that committed before the supersession stands. A later presentation of that slip maps to `used`.
+2. A redemption that committed before the supersession stands. A later presentation of that slip cannot produce a second entry. The exact response to that later presentation is OPEN, pending the operator (OPEN-5).
 3. A redemption and a supersession are serialized by the issuer. Whichever commits first decides. There is never an authorization after the supersession commits.
 4. If the online status check that the redemption needs is unavailable, the answer is `check-unavailable` and entry is denied.
 5. Denying the old wallet a new slip is a separate case from items 1 to 4. The world receives `not-eligible`.
@@ -152,6 +152,6 @@ Nothing in this section is an implementer instruction. Each item is OPEN until t
 | OPEN-9 | Whether a world identifier may contain a colon, which decides how a scope splits into world and action | OPEN. A world compares the whole scope text and does not split it. |
 | OPEN-10 | The proposed recovery behavior, and whether the operator enables supersession at all | OPEN. Recovery stays simulated. |
 | OPEN-11 | A discovery document and a run-time version signal for the first binding | OPEN. A world uses configuration. |
-| OPEN-12 | Replacing the test build's signing payload with a sign-in request that cannot move value or change account state | OPEN. Needed before any claim. |
+| OPEN-12 | **LIVE-PILOT PREREQUISITE.** Replacing the test build's signing payload with a sign-in request that cannot move value or change account state | OPEN. Required before the live pilot. |
 | OPEN-13 | Execution of the conformance fixture against a world.evr world and the EverArcade gateway | NOT_RUN. |
 | OPEN-14 | Lifecycle decision for this profile | Pending review under the [standards lifecycle](../GOVERNANCE.md). |

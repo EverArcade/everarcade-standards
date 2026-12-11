@@ -1,7 +1,7 @@
 # Passport v1 mapping for the gateway-to-world profile
 
 **Lifecycle** Roadmap proposal (draft for Candidate Standard review)  
-**Binding** `passport-v1`, the first concrete mapping of the [gateway-to-world profile](gateway-profile.md) `0.1.0-draft.3`  
+**Binding** `passport-v1`, the first concrete mapping of the [gateway-to-world profile](gateway-profile.md) `0.1.0-draft.4`  
 **Source** The Passport operator's slip format, with its wire field names kept exactly  
 **First integration** The Commons  
 **Baseline commit** `4309bff0a00c27efe4ad3e3386106213e8c41df2`
@@ -99,9 +99,10 @@ Denial answer:
 { "result": "deny", "deny_reason": "slip-consumed", "scope": "example-world:enter", "challenge_id": "EXAMPLE-CHALLENGE-ID" }
 ```
 
-## How a world accepts a slip in this binding
+## Proposed pilot flow: how a world accepts a slip in this binding
 
-This applies the profile's World instructions to this binding.
+**PROPOSED PILOT FLOW.** Until the Passport operator confirms the open items, these steps are a proposed flow for the first pilot. They are not a settled standard. This applies the profile's World steps to this binding.
+
 
 1. Pin the issuer origin and the binding `passport-v1` in configuration.
 2. Start each challenge with `POST /challenge`, sending your own expected `scope` and your own `session_id`. Keep both.
@@ -154,7 +155,7 @@ Supersession is conditional on the operator enabling it. While the live reissue 
 | Case, when supersession is enabled | Wire value |
 | --- | --- |
 | Unused slip of the old wallet, presented after supersession commits | `slip-revoked` |
-| Slip redeemed before supersession commits | `pass` stands. A later presentation gives `slip-consumed`. |
+| Slip redeemed before supersession commits | `pass` stands. A later presentation cannot produce a second entry. The exact response is OPEN, pending the operator (OPEN-5). |
 | Required status check unavailable at redemption | `status-unavailable` |
 | New slip requested by the old wallet, a separate case | `not-eligible` |
 
@@ -175,7 +176,7 @@ These are OPEN until the operator confirms them. None is part of the steps above
 | OPEN-9 | Whether a world identifier may contain a colon |
 | OPEN-10 | The recovery behavior, and whether supersession is enabled |
 | OPEN-11 | A discovery document and a run-time version signal |
-| OPEN-12 | A sign-in request that cannot move value or change account state, in place of the test build's signing payload |
+| OPEN-12 | **LIVE-PILOT PREREQUISITE.** A sign-in request that cannot move value or change account state, in place of the test build's signing payload |
 
 ## Disclosure scope
 

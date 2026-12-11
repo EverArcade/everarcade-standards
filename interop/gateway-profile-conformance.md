@@ -1,7 +1,7 @@
 # Gateway profile conformance
 
 **Lifecycle** Roadmap proposal (draft for Candidate Standard review)  
-**Applies to** [Gateway-to-world integration profile](gateway-profile.md) `0.1.0-draft.3`  
+**Applies to** [Gateway-to-world integration profile](gateway-profile.md) `0.1.0-draft.4`  
 **Builds on** [conformance](modules/conformance.md) at `0.1.0-candidate.1`  
 **Baseline commit** `4309bff0a00c27efe4ad3e3386106213e8c41df2`  
 **Fixture** [Simulated conformance fixture](gateway-profile-fixture/README.md)

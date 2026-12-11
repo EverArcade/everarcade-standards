@@ -1,7 +1,7 @@
 # Gateway profile simulated conformance fixture
 
 **Lifecycle** Roadmap proposal (draft)  
-**Applies to** [Gateway-to-world integration profile](../gateway-profile.md) `0.1.0-draft.3` and the [Passport v1 mapping](../gateway-profile-passport-v1-mapping.md)
+**Applies to** [Gateway-to-world integration profile](../gateway-profile.md) `0.1.0-draft.4` and the [Passport v1 mapping](../gateway-profile-passport-v1-mapping.md)
 
 Status: every case is NOT_RUN. Nothing in this folder has been executed against any world, issuer or adapter. The runner script was parse-checked with `bash -n` only. A result becomes PASS only when someone runs it against a named adapter and keeps the results file as evidence bound to the exact revision, subject and environment, as the [standards lifecycle](../../GOVERNANCE.md) requires.
 
@@ -40,17 +40,17 @@ Passport is optional. A world.evr world that does not accept outside slips has n
 | FX-06 | Expiry at the exact boundary | both | recovery-off | no | admit just before expiry, `expired` at expiry | NOT_RUN |
 | FX-07 | Required status check unavailable | both | recovery-on | yes | `check-unavailable`, no consumption, no entry | NOT_RUN |
 | FX-08 | World cannot reach or understand the redemption endpoint | world | recovery-off | no | `check-unavailable` each time, no entry | NOT_RUN |
-| FX-09 | Replay after success | both | recovery-off | no | admit, then `used`, one consumption, one entry | NOT_RUN |
+| FX-09 | Replay after success | both | recovery-off | no | admit, then a later presentation gives no second entry. Its answer is OPEN: `already-entered` or `used`. One consumption, one entry | NOT_RUN |
 | FX-10 | Member not eligible | both | recovery-off | no | `not-eligible`, no entry | NOT_RUN |
 | FX-11 | Supersession first, then presentation | both | recovery-on | yes | `revoked`, no consumption, no entry | NOT_RUN |
-| FX-12 | Redemption first, then supersession | both | recovery-on | yes | first entry stands, later presentation `used` | NOT_RUN |
+| FX-12 | Redemption first, then supersession | both | recovery-on | yes | first entry stands. A later presentation gives no second entry. Its answer is OPEN: `already-entered` or `used` | NOT_RUN |
 | FX-13 | New slip requested by the old wallet | both | recovery-on | yes | `not-eligible`, a separate case from FX-11 | NOT_RUN |
 | FX-14 | Redemption and supersession race | both | recovery-on | yes | the reported commit order, the follow-up answer, the consumption count and the entry count all match the order that won | NOT_RUN |
 | FX-15 | Supersession not enabled | both | recovery-off | no | setting reported as not enabled, slip redeems normally | NOT_RUN |
 | FX-16 | No wallet or credential identifier in outputs or logs | both | recovery-off | no | clean | NOT_RUN |
-| FX-17 | Lost answer, then retry | both | recovery-off | no | no entry while the answer is lost, then at most one entry in total, with each retry answer consistent with the first retry | NOT_RUN |
+| FX-17 | Lost answer, then retry | both | recovery-off | no | no entry while the answer is lost, then at most one entry in total. The retry answer is OPEN: `admit` or `used` | NOT_RUN |
 
-In the first binding, FX-11 expects `slip-revoked`, FX-12 and FX-09 expect `slip-consumed` on the later presentation, FX-07 expects `status-unavailable`, and FX-13 expects `not-eligible`. The adapter reports the profile codes after translation.
+In the first binding, FX-11 expects `slip-revoked`, FX-07 expects `status-unavailable`, and FX-13 expects `not-eligible`. For FX-09, FX-12 and FX-17, and for the follow-up of FX-14 when redemption won, the answer to a later presentation or retry is OPEN pending the operator (OPEN-5). The documented open alternatives are the original `pass`, which the world reports as `already-entered` when the triple was already entered, and `slip-consumed`. The fixture accepts either and asserts only that no second entry happens.
 
 ## Adapter contract
 
@@ -80,7 +80,7 @@ Before any case, the runner calls `ADAPTER capabilities`. The adapter prints the
 
 The runner itself handles `scan-outputs`, which scans everything the adapter printed during the case for the markers.
 
-Expectation forms: a plain value must match exactly; `either:a|b` accepts either value and records which one happened; `after:a=x,b=y` requires `x` if the last recorded branch was `a`, and `y` if it was `b`. This is how FX-14 checks that the follow-up results match the winning commit order and FX-17 checks that later retries agree with the first retry.
+Expectation forms: a plain value must match exactly; `either:a|b` accepts either value and records which one happened; `after:a=x,b=y` requires `x` if the last recorded branch was `a`, and `y` if it was `b`. This is how FX-14 checks that the follow-up results match the winning commit order and FX-17 checks that each retry is one of the open alternatives and gives no second entry.
 
 ## Running it later
 

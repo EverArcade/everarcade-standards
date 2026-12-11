@@ -1,11 +1,13 @@
 # SIMULATED. Redemption and supersession race. Either order may win.
-# Every follow-up result must match the commit order that actually won.
+# The follow-up can never produce a second entry. When redemption won, the
+# follow-up answer is OPEN (OPEN-5): already-entered or used. When supersession
+# won, the follow-up answer is revoked. Counts must match the order that won.
 reset recovery-on => ok
 member m1 eligible => ok
 challenge c1 example-world:enter s1 => ok
 issue sl1 c1 m1 => issued
 race-redeem-supersede sl1 example-world:enter s1 m1 => either:admit|revoked
 commit-order sl1 => after:admit=redeem-first,revoked=supersede-first
-redeem sl1 example-world:enter s1 => after:admit=used,revoked=revoked
+redeem sl1 example-world:enter s1 => after:admit=already-entered|used,revoked=revoked
 consumes sl1 => after:admit=1,revoked=0
 entries => after:admit=1,revoked=0
