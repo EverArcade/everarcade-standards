@@ -18,3 +18,5 @@ runtime/provider bindings, cryptographic transcript and signature verification,
 ledger finality, privacy verification and independent implementations open
 where the corresponding candidate calls for them. Local labels, exact units,
 ordering and policy choices in the fixtures apply only to those fixtures.
+
+See [candidate acceptance evidence](ACCEPTANCE.md) for the remaining work.
