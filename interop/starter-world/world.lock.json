@@ -1,0 +1,392 @@
+{
+  "modules": {
+    "actuation": {
+      "dependencies": [
+        "model-state",
+        "schedule"
+      ],
+      "path": "interop/modules/actuation.md",
+      "revision": "0.1.0-candidate.1",
+      "sha256": "9be4108bedfb7a5f28103d4503c77ab332b3dbf657c9aed8b924c109a36f520b"
+    },
+    "admission-commerce": {
+      "dependencies": [
+        "passport",
+        "effects"
+      ],
+      "path": "interop/modules/admission-commerce.md",
+      "revision": "0.1.0-candidate.1",
+      "sha256": "b24b1948423ab91d261a87ca33737c5e2c144d286121cea998473ce6b68f0308"
+    },
+    "agents": {
+      "dependencies": [
+        "governance",
+        "effects",
+        "privacy"
+      ],
+      "path": "interop/modules/agents.md",
+      "revision": "0.1.0-candidate.1",
+      "sha256": "d2b0eb104839841b7fc7b3b83cdc13295aed0ce34ed33b1f69f82af0c8387ca0"
+    },
+    "alife-inheritance": {
+      "dependencies": [
+        "alife-organisms",
+        "schedule"
+      ],
+      "path": "interop/modules/alife-inheritance.md",
+      "revision": "0.1.0-candidate.1",
+      "sha256": "ea4fde8170116bf706821b53af4fd3faaa31bee4ec12989118b3a24fcfc1204a"
+    },
+    "alife-organisms": {
+      "dependencies": [
+        "actuation"
+      ],
+      "path": "interop/modules/alife-organisms.md",
+      "revision": "0.1.0-candidate.1",
+      "sha256": "9989b3138942d6ce8b6b2bab957bee7271859fe0ab74f768cca4d3bedc5b5a56"
+    },
+    "alife-populations": {
+      "dependencies": [
+        "alife-organisms",
+        "model-observation"
+      ],
+      "path": "interop/modules/alife-populations.md",
+      "revision": "0.1.0-candidate.1",
+      "sha256": "b6e29db071b0ef3c7c288beb87ca54b35f064fd18c720246a560d61cdf28edc8"
+    },
+    "authority": {
+      "dependencies": [
+        "world-identity"
+      ],
+      "path": "interop/modules/authority.md",
+      "revision": "0.1.0-candidate.1",
+      "sha256": "58f7c08b48eb8a74a8ec4d333b8b8c32346ea04a1a51d6fa0a90dd005aa21436"
+    },
+    "commands": {
+      "dependencies": [
+        "world-package",
+        "world-identity"
+      ],
+      "path": "interop/modules/commands.md",
+      "revision": "0.1.0-candidate.1",
+      "sha256": "a257dfd8d68ca3ae074ed1cf5d84f4135292484e29102272eb2466a040a43601"
+    },
+    "conformance": {
+      "dependencies": [
+        "profiles",
+        "evidence",
+        "authority"
+      ],
+      "path": "interop/modules/conformance.md",
+      "revision": "0.1.0-candidate.1",
+      "sha256": "cbe5c7c9bcc042da80c8b2f53b6984d45bcc4f9c4292262dc2daa7df1427ba19"
+    },
+    "continuity": {
+      "dependencies": [
+        "hosting",
+        "evidence"
+      ],
+      "path": "interop/modules/continuity.md",
+      "revision": "0.1.0-candidate.1",
+      "sha256": "67cc97f7bc40bfa8273c6efdf8e11709e453842f0f324be2a65490153882cd39"
+    },
+    "discovery": {
+      "dependencies": [
+        "profiles",
+        "authority"
+      ],
+      "path": "interop/modules/discovery.md",
+      "revision": "0.1.0-candidate.1",
+      "sha256": "ea9c2029f476ce9fa1bed9d9aab1a249ae3caaf6585a6f712f642dc51242d55c"
+    },
+    "education": {
+      "dependencies": [
+        "passport",
+        "governance",
+        "privacy"
+      ],
+      "path": "interop/modules/education.md",
+      "revision": "0.1.0-candidate.1",
+      "sha256": "6bfa8a11119ef5cc3e2326f3fe2139b76869b964322bb64ac4b501cba09700c2"
+    },
+    "effects": {
+      "dependencies": [
+        "commands",
+        "authority"
+      ],
+      "path": "interop/modules/effects.md",
+      "revision": "0.1.0-candidate.1",
+      "sha256": "3ec80128183e3f9858e05deed8764c83b3f3503bcf58b898ad4bd649a16210aa"
+    },
+    "evidence": {
+      "dependencies": [
+        "commands"
+      ],
+      "path": "interop/modules/evidence.md",
+      "revision": "0.1.0-candidate.1",
+      "sha256": "c57af1b149b075aa2db40c091ea04e4f93aab47721342c5295c82018b2446828"
+    },
+    "experiments": {
+      "dependencies": [
+        "evidence",
+        "portable-state"
+      ],
+      "path": "interop/modules/experiments.md",
+      "revision": "0.1.0-candidate.1",
+      "sha256": "3a6824c1a8faae368e45e68fa1afe009eead194a3f66119678a6cd53e962561b"
+    },
+    "game-results": {
+      "dependencies": [
+        "game-session",
+        "evidence"
+      ],
+      "path": "interop/modules/game-results.md",
+      "revision": "0.1.0-candidate.1",
+      "sha256": "ec51d0b41010313c7d93c26b9c4bc23d4a6ac4d0d22e9efb10573b3616b658fa"
+    },
+    "game-session": {
+      "dependencies": [
+        "session",
+        "actuation"
+      ],
+      "path": "interop/modules/game-session.md",
+      "revision": "0.1.0-candidate.1",
+      "sha256": "8d282ddcae32ed066c29f3de9df9930b416c009274bf4b26b818dab1215049b2"
+    },
+    "governance": {
+      "dependencies": [
+        "commands",
+        "authority",
+        "effects"
+      ],
+      "path": "interop/modules/governance.md",
+      "revision": "0.1.0-candidate.1",
+      "sha256": "267b37017ff125229324121f2990acac115d6eb683a19317870db125bbcb2813"
+    },
+    "hosting": {
+      "dependencies": [
+        "profiles",
+        "discovery",
+        "authority"
+      ],
+      "path": "interop/modules/hosting.md",
+      "revision": "0.1.0-candidate.1",
+      "sha256": "d26f2b77b880afcdd0e9774f5ea312836ad3c8f96bd97b9a04e82840adc9e251"
+    },
+    "model-observation": {
+      "dependencies": [
+        "model-run",
+        "evidence"
+      ],
+      "path": "interop/modules/model-observation.md",
+      "revision": "0.1.0-candidate.1",
+      "sha256": "d208f020ad2eb63dd802e9a6e6c22f820656b08f9840c3603a38ceebc0bbf720"
+    },
+    "model-run": {
+      "dependencies": [
+        "schedule",
+        "model-state",
+        "experiments"
+      ],
+      "path": "interop/modules/model-run.md",
+      "revision": "0.1.0-candidate.1",
+      "sha256": "31c60183700219a50affc580bb581e3ec4f3dbe31761952c5b787d3144c1dc71"
+    },
+    "model-state": {
+      "dependencies": [
+        "scenario"
+      ],
+      "path": "interop/modules/model-state.md",
+      "revision": "0.1.0-candidate.1",
+      "sha256": "7077eb3bf1e3dd8438cc09e7c95cb74b3fe7bcda48766deb83dfd3db16109ca7"
+    },
+    "model-validation": {
+      "dependencies": [
+        "model-observation"
+      ],
+      "path": "interop/modules/model-validation.md",
+      "revision": "0.1.0-candidate.1",
+      "sha256": "0e3d2a74eedb5e210fc05f6d0fa0fb135021b8e2074e1cb0da2e09b7cf60de17"
+    },
+    "observability": {
+      "dependencies": [
+        "hosting",
+        "evidence",
+        "privacy"
+      ],
+      "path": "interop/modules/observability.md",
+      "revision": "0.1.0-candidate.1",
+      "sha256": "44dc39d428dcfb20881a9f5fd2e6055b50ddf5a0021e1c7fcc525e997210431b"
+    },
+    "passport": {
+      "dependencies": [
+        "session",
+        "authority"
+      ],
+      "path": "interop/modules/passport.md",
+      "revision": "0.1.0-candidate.1",
+      "sha256": "00f20434bb67748cdc3720b75f17efb4948c26fa30f46a4cd9064e11c716b8be"
+    },
+    "portable-state": {
+      "dependencies": [
+        "world-identity",
+        "authority"
+      ],
+      "path": "interop/modules/portable-state.md",
+      "revision": "0.1.0-candidate.1",
+      "sha256": "436f010ae2b377e51034ad07af58679b83c28dd2dcc8050d4cb547f8909fed08"
+    },
+    "portal": {
+      "dependencies": [
+        "discovery",
+        "session",
+        "passport"
+      ],
+      "path": "interop/modules/portal.md",
+      "revision": "0.1.0-candidate.1",
+      "sha256": "8a89379017cf1b0466a69ffdc512ac4da4e5c2c12852849ef69d9226c3b27600"
+    },
+    "presentation": {
+      "dependencies": [
+        "session",
+        "portable-state"
+      ],
+      "path": "interop/modules/presentation.md",
+      "revision": "0.1.0-candidate.1",
+      "sha256": "ed09bf62baa96b818a302151fb40af7581e9f89169683a0432ca5f78e1af4b2a"
+    },
+    "privacy": {
+      "dependencies": [
+        "authority",
+        "profiles"
+      ],
+      "path": "interop/modules/privacy.md",
+      "revision": "0.1.0-candidate.1",
+      "sha256": "bc2d3b29431c0224b337f3cddf8b65c4f63bececbe1a6bd9ca03ec3d42e04648"
+    },
+    "profiles": {
+      "dependencies": [
+        "world-identity"
+      ],
+      "path": "interop/modules/profiles.md",
+      "revision": "0.1.0-candidate.1",
+      "sha256": "fcd608b75f942dc9c90ee94aedccbd67f8d174d58ce50c0bc2f99abed0077194"
+    },
+    "scenario": {
+      "dependencies": [
+        "world-package",
+        "profiles"
+      ],
+      "path": "interop/modules/scenario.md",
+      "revision": "0.1.0-candidate.1",
+      "sha256": "e0dae1b90415656777f1cf0e39076febcae1acda25eea2ac03a29d19ce7dfa72"
+    },
+    "schedule": {
+      "dependencies": [
+        "scenario",
+        "commands"
+      ],
+      "path": "interop/modules/schedule.md",
+      "revision": "0.1.0-candidate.1",
+      "sha256": "e04ddbbe9ee4280628b63de8eb2771da2a517aea4b6331232afe53f899e2118f"
+    },
+    "session": {
+      "dependencies": [
+        "discovery",
+        "commands"
+      ],
+      "path": "interop/modules/session.md",
+      "revision": "0.1.0-candidate.1",
+      "sha256": "b029fa9e84f3cb4f642fafa178ac73a5631b2ece16885d3571e7fe74d180dbc9"
+    },
+    "settlement": {
+      "dependencies": [
+        "effects",
+        "authority"
+      ],
+      "path": "interop/modules/settlement.md",
+      "revision": "0.1.0-candidate.1",
+      "sha256": "f8e881766f98af8847ffdf04fcfcdc3910960b1639533a25638a8087e2e41b3e"
+    },
+    "transfer": {
+      "dependencies": [
+        "portable-state",
+        "portal",
+        "evidence"
+      ],
+      "path": "interop/modules/transfer.md",
+      "revision": "0.1.0-candidate.1",
+      "sha256": "5ed87bd205b7035993e9b948212e01e583e0bf438f3fda6e562458d790659934"
+    },
+    "treasury-policy-accounting": {
+      "dependencies": [
+        "authority",
+        "governance",
+        "settlement",
+        "effects"
+      ],
+      "path": "interop/modules/treasury-policy-accounting.md",
+      "revision": "0.1.0-candidate.1",
+      "sha256": "1c23580d88f95a52cc7031cd29f08f873de2c140b47e0d06b4a25bf6ba6797cf"
+    },
+    "twin-synchronization": {
+      "dependencies": [
+        "world-identity",
+        "model-state",
+        "effects",
+        "evidence"
+      ],
+      "path": "interop/modules/twin-synchronization.md",
+      "revision": "0.1.0-candidate.1",
+      "sha256": "6dedeb9d419d8d9586428ae24bc11d6fe52e986b2a52d1f300354289f5e00639"
+    },
+    "world-identity": {
+      "dependencies": [
+        "world-package"
+      ],
+      "path": "interop/modules/world-identity.md",
+      "revision": "0.1.0-candidate.1",
+      "sha256": "4176582be336e5575cbdc826bb273349189e470095c90f7cb11bb98fbd36b74a"
+    },
+    "world-package": {
+      "dependencies": [],
+      "path": "interop/modules/world-package.md",
+      "revision": "0.1.0-candidate.1",
+      "sha256": "5ff6988cbc5d9faedee1c15e553fa1bbe633eb0d0ac39466dbbff01ac8ea85f4"
+    },
+    "xahau": {
+      "dependencies": [
+        "effects",
+        "evidence",
+        "settlement"
+      ],
+      "path": "interop/modules/xahau.md",
+      "revision": "0.1.0-candidate.1",
+      "sha256": "199dfc5fdb09dac483b30d072c5ef96e92e15d778d333f8f182fcbe0a431090c"
+    }
+  },
+  "runtime": {
+    "candidate_id": "world.evr-candidate:sha256:38b4ac8b157f4e015cd0dd5acf9780de13b80fed1ffe61e6aeece062d9d83cdb",
+    "cargo_lock_sha256": "a35cbdab5074788072a1bef48131394117a9aedda684402c3d94f1e6d8dcf1c2",
+    "commit": "c1e1cce305e00586fdc303aa64fd11a4cb1f8801",
+    "rust": "1.97.1",
+    "source": "https://github.com/lj26ft/everarcade-graph-runtime.git",
+    "tree": "60ae35ce1487bc11524198354a69e086d5a340b6"
+  },
+  "schema_version": 1,
+  "standards_commit": "4309bff0a00c27efe4ad3e3386106213e8c41df2",
+  "starter": {
+    "coverage": "package-and-static-graph-validation",
+    "files": {
+      "graph.json": "3eb93f428eeec3ab11ad83a4985fa2e6e3f0b02260235d974408f743a454c519",
+      "input.json": "2cb5e96e08607ddbc0bd13fb3a5e75e3245b536c076ad46bf3d66fc9f69f0b28",
+      "manifest.json": "b1db7918eea2a6d6a550da7dd0a764adbd279314aedb9be8e5b0ac3624c97142"
+    },
+    "package_directory": "fixtures/valid/linear",
+    "required_modules": [
+      "world-package",
+      "world-identity",
+      "profiles"
+    ]
+  }
+}

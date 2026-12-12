@@ -1,0 +1,18 @@
+{
+  "graph_digest": {
+    "algorithm": "sha-256",
+    "digest": "cc9f910552e7f739ca675957184956bcd399c0daf3c8bf853c38870f469188bb"
+  },
+  "independent_builder": "NOT_RUN",
+  "lock_sha256": "72fbf1ab9f15c0d130bdd9f49a73a3080d7a3d311401ce97564b4c58b607a3d8",
+  "package_files": {
+    "graph.json": "3eb93f428eeec3ab11ad83a4985fa2e6e3f0b02260235d974408f743a454c519",
+    "input.json": "2cb5e96e08607ddbc0bd13fb3a5e75e3245b536c076ad46bf3d66fc9f69f0b28",
+    "manifest.json": "b1db7918eea2a6d6a550da7dd0a764adbd279314aedb9be8e5b0ac3624c97142"
+  },
+  "package_validation": "PASS",
+  "runtime_commit": "c1e1cce305e00586fdc303aa64fd11a4cb1f8801",
+  "runtime_replay": "NOT_RUN",
+  "runtime_tree": "60ae35ce1487bc11524198354a69e086d5a340b6",
+  "static_validator_agreement": "PASS"
+}
