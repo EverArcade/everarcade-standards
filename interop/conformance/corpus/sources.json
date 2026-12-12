@@ -1,0 +1,205 @@
+{
+  "modules": {
+    "actuation": {
+      "candidate_evidence_requested": "Replay a contested action and a scheduled intervention. Check refused inputs and absence of partial state changes.",
+      "qwen_plan_sha256": "3e751d7f388b929b26495fab8a3e522c7ede1d8a6d24858fa85fd0b6dc0910d7",
+      "source_sha256": "9be4108bedfb7a5f28103d4503c77ab332b3dbf657c9aed8b924c109a36f520b"
+    },
+    "admission-commerce": {
+      "candidate_evidence_requested": "Duplicate confirmation yields one entitlement. Wrong amount, expired offer and unresolved payment do not grant admission.",
+      "qwen_plan_sha256": "14becec870294687638dba9d8ebaf25205d558b3192ab28c8ea65600e7867cd9",
+      "source_sha256": "b24b1948423ab91d261a87ca33737c5e2c144d286121cea998473ce6b68f0308"
+    },
+    "agents": {
+      "candidate_evidence_requested": "An agent drafts an action and a human approves it separately. Scope change, expiry and duplicated effect are rejected or reconciled.",
+      "qwen_plan_sha256": "36633a1cd808c44178432b87673f79782df8d64e25c2ca723a494edd289dcfc1",
+      "source_sha256": "d2b0eb104839841b7fc7b3b83cdc13295aed0ce34ed33b1f69f82af0c8387ca0"
+    },
+    "alife-inheritance": {
+      "candidate_evidence_requested": "Reproduce lineage in a seeded toy world and detect a mismatched rule version or parent reference.",
+      "qwen_plan_sha256": "e8b6c031de8fbbc8a5eead0518c85bd1d3475afeca5357b3121902fd0c9f85b6",
+      "source_sha256": "ea4fde8170116bf706821b53af4fd3faaa31bee4ec12989118b3a24fcfc1204a"
+    },
+    "alife-organisms": {
+      "candidate_evidence_requested": "Replay birth, interaction and removal in a toy digital ecosystem. Reconcile resource changes and entity counts.",
+      "qwen_plan_sha256": "09b491117accb59550cb3c50e9bc3d386c18140dbfb47198d96698dff43e52bd",
+      "source_sha256": "9989b3138942d6ce8b6b2bab957bee7271859fe0ab74f768cca4d3bedc5b5a56"
+    },
+    "alife-populations": {
+      "candidate_evidence_requested": "Independent tools produce the same population and lineage summaries from the same run. Show a run with no survivors and one with incomplete lineage.",
+      "qwen_plan_sha256": "add33cf3176e8a1fcf5e6ab104b5f41edebed5454a25efa3600d3155d61556e5",
+      "source_sha256": "b6e29db071b0ef3c7c288beb87ca54b35f064fd18c720246a560d61cdf28edc8"
+    },
+    "authority": {
+      "candidate_evidence_requested": "Reject wrong purpose, revoked key and downgrade. Reproduce old verification after rotation. Future hybrid or PQ profiles need separate interoperability evidence.",
+      "qwen_plan_sha256": "5931c0ecefc49652cc1726092ac1bae1d3dff5a875480e2b04bde207f312ace5",
+      "source_sha256": "58f7c08b48eb8a74a8ec4d333b8b8c32346ea04a1a51d6fa0a90dd005aa21436"
+    },
+    "commands": {
+      "candidate_evidence_requested": "Replay accepted and rejected traces. Duplicate retry returns prior result. Reused key with changed payload is refused.",
+      "qwen_plan_sha256": "add27c9a90d3d7b8ec556507bc464ad01bcb48d1b19226344b674598c3795a82",
+      "source_sha256": "a257dfd8d68ca3ae074ed1cf5d84f4135292484e29102272eb2466a040a43601"
+    },
+    "conformance": {
+      "candidate_evidence_requested": "Reject claims with missing named evidence or mismatched artifact pins. Run cross-implementation vectors in both producer/consumer directions.",
+      "qwen_plan_sha256": "5f6924189125eb0c9efb41f7d8fbf7298cf6f216f5238fcb1b11aa8d5eb2ce08",
+      "source_sha256": "cbe5c7c9bcc042da80c8b2f53b6984d45bcc4f9c4292262dc2daa7df1427ba19"
+    },
+    "continuity": {
+      "candidate_evidence_requested": "Restore on a second provider, replay across cutover, reject a missing prefix, stale writer and mismatched authority history.",
+      "qwen_plan_sha256": "35db77bc036123515c6e516d919251c1b4806817c3071ace633908148adbd7f4",
+      "source_sha256": "67cc97f7bc40bfa8273c6efdf8e11709e453842f0f324be2a65490153882cd39"
+    },
+    "discovery": {
+      "candidate_evidence_requested": "Two registries resolve the same signed descriptor. Reject stale or tampered endpoints. Surface unavailable worlds explicitly.",
+      "qwen_plan_sha256": "42561ebef10bf7a736be0395c4d8b6e6ac30db0e3854f23070d885e98e62a3b2",
+      "source_sha256": "ea9c2029f476ce9fa1bed9d9aab1a249ae3caaf6585a6f712f642dc51242d55c"
+    },
+    "education": {
+      "candidate_evidence_requested": "Admit a classroom group with limited permissions. Reject wrong-audience achievement and exercise consent withdrawal.",
+      "qwen_plan_sha256": "dbd5a9e9f5a2a6716d9d4a8bedf8f258fc714ad996d7cdac563f26c510c076e2",
+      "source_sha256": "6bfa8a11119ef5cc3e2326f3fe2139b76869b964322bb64ac4b501cba09700c2"
+    },
+    "effects": {
+      "candidate_evidence_requested": "Offline replay uses recorded inputs and dispatches zero effects. Duplicate observations and ambiguous adapter delivery yield one recorded outcome or a pending reconciliation.",
+      "qwen_plan_sha256": "d28f537a159d3275dd35d30c547ccb15229b9841162f50fd74aa54c198c60935",
+      "source_sha256": "3ec80128183e3f9858e05deed8764c83b3f3503bcf58b898ad4bd649a16210aa"
+    },
+    "evidence": {
+      "candidate_evidence_requested": "Independent replay matches commitments. Altered input, missing history prefix and stale or wrong-subject witness fail their respective claims.",
+      "qwen_plan_sha256": "b20b224bf74e46acc3ad150f7b57c9650d0ae429c4f9a13c175b44d8df7bb1da",
+      "source_sha256": "c57af1b149b075aa2db40c091ea04e4f93aab47721342c5295c82018b2446828"
+    },
+    "experiments": {
+      "candidate_evidence_requested": "Two independent runs produce matching committed outputs with fixed inputs. Changing intervention or units changes the bound identity or produces a refusal.",
+      "qwen_plan_sha256": "7706b0a6c3f47f10208d27228eb4595944daeb033c75dc2c5194f0ae3d0a6315",
+      "source_sha256": "3a6824c1a8faae368e45e68fa1afe009eead194a3f66119678a6cd53e962561b"
+    },
+    "game-results": {
+      "candidate_evidence_requested": "Verify a completed match and distinguish a draw, cancellation and partial run. Reject a result bound to the wrong revision.",
+      "qwen_plan_sha256": "2292455e9baec1563fe3c285c5094311c5e2b3f778a14720a28d4b90a72ebfb2",
+      "source_sha256": "ec51d0b41010313c7d93c26b9c4bc23d4a6ac4d0d22e9efb10573b3616b658fa"
+    },
+    "game-session": {
+      "candidate_evidence_requested": "Play the same small multiplayer scenario from two clients and resume from the same committed position.",
+      "qwen_plan_sha256": "c77e7e4575120ce921d924b002994738a5eb164fcad237fa8711f116ff8a33cf",
+      "source_sha256": "8d282ddcae32ed066c29f3de9df9930b416c009274bf4b26b818dab1215049b2"
+    },
+    "governance": {
+      "candidate_evidence_requested": "Replay proposal and approval trace, reject wrong role and stale approval, and forbid inferring a vote from navigation.",
+      "qwen_plan_sha256": "1d7da07038913ab5e042b815e8f168cdbc840250c9abc267562466965778079a",
+      "source_sha256": "267b37017ff125229324121f2990acac115d6eb683a19317870db125bbcb2813"
+    },
+    "hosting": {
+      "candidate_evidence_requested": "Deploy one artifact to two providers, verify identical runtime evidence and reject an incompatible provider or wrong artifact.",
+      "qwen_plan_sha256": "695c0a9300fba94378b57af27530ef5ad504afd0db92f8de1b1259469c6a978b",
+      "source_sha256": "d26f2b77b880afcdd0e9774f5ea312836ad3c8f96bd97b9a04e82840adc9e251"
+    },
+    "model-observation": {
+      "candidate_evidence_requested": "Independent analysis tools reproduce summary values from the same exported data. Detect missing and duplicated samples.",
+      "qwen_plan_sha256": "e198e70643be6572c1d2df6bd8eabcf3c7e00d794e2745714d49edff02f54341",
+      "source_sha256": "d208f020ad2eb63dd802e9a6e6c22f820656b08f9840c3603a38ceebc0bbf720"
+    },
+    "model-run": {
+      "candidate_evidence_requested": "Run a parameter sweep on two hosts. Resume mid-run and reconcile completed, failed and missing replicates.",
+      "qwen_plan_sha256": "f585871e103c12c69be30363653a7ab231c833886bf0ae38b4213b2d00e04699",
+      "source_sha256": "31c60183700219a50affc580bb581e3ec4f3dbe31761952c5b787d3144c1dc71"
+    },
+    "model-state": {
+      "candidate_evidence_requested": "Round-trip a spatial model and a graph model. Detect unit and coordinate mismatches before execution.",
+      "qwen_plan_sha256": "c3f015ea8200bc4b52f28ba4dc0afa049519e12b736c444b5188fac6ba2dd1c2",
+      "source_sha256": "7077eb3bf1e3dd8438cc09e7c95cb74b3fe7bcda48766deb83dfd3db16109ca7"
+    },
+    "model-validation": {
+      "candidate_evidence_requested": "Reproduce a reference benchmark with declared tolerance and surface limitations when evidence supports replay alone.",
+      "qwen_plan_sha256": "b4bbee5ccf12b26e90dc7d9c6f67ab5c269d6d5533534c748245acb5e45fa62e",
+      "source_sha256": "0e3d2a74eedb5e210fc05f6d0fa0fb135021b8e2074e1cb0da2e09b7cf60de17"
+    },
+    "observability": {
+      "candidate_evidence_requested": "Feed two providers into an independent collector. Detect stale telemetry and preserve verifiability when operational metrics are absent.",
+      "qwen_plan_sha256": "2ab087827a42a10bef0e9ddc5b0aa3cccb798c2445ac3b6c6f4599e2fabedde9",
+      "source_sha256": "44dc39d428dcfb20881a9f5fd2e6055b50ddf5a0021e1c7fcc525e997210431b"
+    },
+    "passport": {
+      "candidate_evidence_requested": "One winner under parallel redemption. Deny expired, replayed, wrong-scope and superseded credentials while new wallet passes. Verify schema and logs have no wallet/NFT IDs in world-side records.",
+      "qwen_plan_sha256": "14e26bf61525bef030184a50291159cb3989f11a147cc385e25a73556de983e3",
+      "source_sha256": "00f20434bb67748cdc3720b75f17efb4948c26fa30f46a4cd9064e11c716b8be"
+    },
+    "portable-state": {
+      "candidate_evidence_requested": "Round-trip a supported item and avatar across two implementations. Preserve identity and origin. Refuse unknown required semantics and invalid issuer.",
+      "qwen_plan_sha256": "69e79ab67ab4c596c9e9ed07d1f48649bf3dba3e88596bf29eee6b9e92b2ef5d",
+      "source_sha256": "436f010ae2b377e51034ad07af58679b83c28dd2dcc8050d4cb547f8909fed08"
+    },
+    "portal": {
+      "candidate_evidence_requested": "Open from a second client implementation, deny stale destinations and altered scopes, and prove travel alone never consumes assets.",
+      "qwen_plan_sha256": "9cb1eda6dc8623a95ea2cdeb057cf0f6d087cb70324eb00bb3ca0329a6d767bc",
+      "source_sha256": "8a89379017cf1b0466a69ffdc512ac4da4e5c2c12852849ef69d9226c3b27600"
+    },
+    "presentation": {
+      "candidate_evidence_requested": "Render common scene/entity data in two clients. Presentation changes leave the same committed outcomes for identical command traces.",
+      "qwen_plan_sha256": "d30b6deea0a9af105b9620002dd7e65112aedf12b932009c2f3eedf0c451deea",
+      "source_sha256": "ed09bf62baa96b818a302151fb40af7581e9f89169683a0432ca5f78e1af4b2a"
+    },
+    "privacy": {
+      "candidate_evidence_requested": "Inspect passport, archive and telemetry exports for prohibited fields. Run revocation, disclosure and data export fixtures.",
+      "qwen_plan_sha256": "048ccbc5a490da288145e847ed8309f43a8fb792404a66e40f4042cdc8511823",
+      "source_sha256": "bc2d3b29431c0224b337f3cddf8b65c4f63bececbe1a6bd9ca03ec3d42e04648"
+    },
+    "profiles": {
+      "candidate_evidence_requested": "Resolve a shared version across independent consumers. Reject missing dependency, unsupported major and required unknown feature.",
+      "qwen_plan_sha256": "e8da3e1cff0694e4d95a7017fa0d22fc093a0d0d9e82e3305c8a11b04f0dd084",
+      "source_sha256": "fcd608b75f942dc9c90ee94aedccbd67f8d174d58ce50c0bc2f99abed0077194"
+    },
+    "scenario": {
+      "candidate_evidence_requested": "Load the same scenario from two tools and identify a changed ruleset or incompatible parameter schema.",
+      "qwen_plan_sha256": "74b65f425d9e9bf7810a8fca3911aa9856c76a26360ee9d88524dbaf722d97f0",
+      "source_sha256": "e0dae1b90415656777f1cf0e39076febcae1acda25eea2ac03a29d19ce7dfa72"
+    },
+    "schedule": {
+      "candidate_evidence_requested": "Replay equal-time events, seeded runs and pause/resume. Demonstrate stable outcomes across supported hosts.",
+      "qwen_plan_sha256": "ff092a7b62c5fcad469577a210d43c33f0993300f8ec70654b89c2850ed00d48",
+      "source_sha256": "e04ddbbe9ee4280628b63de8eb2771da2a517aea4b6331232afe53f899e2118f"
+    },
+    "session": {
+      "candidate_evidence_requested": "Two clients resume across a disconnect to the same verified state. Reject stale cursor, wrong audience and unsupported render capability where required.",
+      "qwen_plan_sha256": "8f7bb64335b1b0e6dde6874ea4b38bcdda6e5772f6c7a76e386d65962df20e6b",
+      "source_sha256": "b029fa9e84f3cb4f642fafa178ac73a5631b2ece16885d3571e7fe74d180dbc9"
+    },
+    "settlement": {
+      "candidate_evidence_requested": "Reject wrong network, issuer, destination and partial-payment mismatch. Reconcile duplicate and pending confirmations against an offline ledger fixture.",
+      "qwen_plan_sha256": "271a82019d5a28fc5ee9ae9c5ed750510bf11a3c29d5dd5f9044d7755939c070",
+      "source_sha256": "f8e881766f98af8847ffdf04fcfcdc3910960b1639533a25638a8087e2e41b3e"
+    },
+    "transfer": {
+      "candidate_evidence_requested": "Inject retry, duplicate, timeout and restart at each transition. Prove exclusive assets cannot exist at both ends and ambiguous acknowledgements never create duplicates.",
+      "qwen_plan_sha256": "8402e020fe328a1b6b5e6d3daf31f990905aef3e212d91f7710ea9719e945209",
+      "source_sha256": "5ed87bd205b7035993e9b948212e01e583e0bf438f3fda6e562458d790659934"
+    },
+    "treasury-policy-accounting": {
+      "candidate_evidence_requested": "Prove concurrent reservations cannot overspend. Reject out-of-policy or stale approvals. Reconcile a confirmed payment, fee and partial refund, deduplicate a repeated settlement observation, and produce an auditable difference for an unmatched transfer.",
+      "qwen_plan_sha256": "6777e59f9ea546848f789f780bab7e36af8b624e5760c3c06fc89396ae66c620",
+      "source_sha256": "1c23580d88f95a52cc7031cd29f08f873de2c140b47e0d06b4a25bf6ba6797cf"
+    },
+    "twin-synchronization": {
+      "candidate_evidence_requested": "Reproduce the same state, observation watermark and freshness transitions offline. Reject a wrong-system or wrong-unit record, process duplicate and late events according to policy, and show a corrected measurement without losing the original lineage. Demonstrate that a prediction or command cannot advance the observed-state watermark.",
+      "qwen_plan_sha256": "0904e8a8c4cb0fa143bf2ac88176b615b2e8181eb04526a943c45df132a3d731",
+      "source_sha256": "6dedeb9d419d8d9586428ae24bc11d6fe52e986b2a52d1f300354289f5e00639"
+    },
+    "world-identity": {
+      "candidate_evidence_requested": "Verify an authorized upgrade and a fork. Reject an unauthorized revision, conflicting aliases and cross-world substitution.",
+      "qwen_plan_sha256": "7ecfb949a8a72b88644f8e847ba1e71afe35e65533ed1fe961e092b1677017e7",
+      "source_sha256": "4176582be336e5575cbdc826bb273349189e470095c90f7cb11bb98fbd36b74a"
+    },
+    "world-package": {
+      "candidate_evidence_requested": "Clean offline rebuild produces identical bytes on two builders. Changed bytes, unsupported runtime and declared-only no-overdraw each produce distinct outcomes.",
+      "qwen_plan_sha256": "89efa211e709922830775c5a9d17f304b591cdd6e8871cbe49a13fff5630ad01",
+      "source_sha256": "5ff6988cbc5d9faedee1c15e553fa1bbe633eb0d0ac39466dbbff01ac8ea85f4"
+    },
+    "xahau": {
+      "candidate_evidence_requested": "Synthetic round-trip and independent verification for each direction, including duplicate, missing observation and wrong network. Separate Testnet evidence from production readiness.",
+      "qwen_plan_sha256": "c70db0c943ba358e1a3446d2451db09b75372b880009789315deebcbfa8ce026",
+      "source_sha256": "199dfc5fdb09dac483b30d072c5ef96e92e15d778d333f8f182fcbe0a431090c"
+    }
+  },
+  "source_commit": "4309bff0a00c27efe4ad3e3386106213e8c41df2"
+}

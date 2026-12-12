@@ -1,5 +1,8 @@
 # EverArcade interoperability candidate standards
 
+Run the [executable corpus baseline](conformance/corpus/README.md) and see the
+[candidate acceptance evidence](conformance/corpus/ACCEPTANCE.md).
+
 Independent builders can use world.evr as a generalized execution substrate and define their own worlds, rules, engines and providers. Worlds that want to join the EverArcade network can share these contracts at the points where clients, worlds and services exchange data or evidence. Compatibility is a claim about a named profile and version, within a declared scope.
 
 ## Contract boundaries

@@ -1,0 +1,304 @@
+{
+  "source_commit": "4309bff0a00c27efe4ad3e3386106213e8c41df2",
+  "scope": "synthetic semantic baselines",
+  "source_sha256": "ca4b178a0b3d922e6035d8c0803e08838b2b1f8b6e3f96bba5490e7557c97869",
+  "implementation_sha256": {
+    "verify.py": "3c920c41dd77edb9d5dbcbfc670660e9eb73cd38438144a14d57f5453d019b60",
+    "cases.py": "c74575a18f62f8fc01194b2e3c0908873ccfc782be2b724be8a84d9dd156fd23",
+    "reference.py": "45552dad5630038b4d72e685aab5a1bec25c330f3f491d3dc04dff9e03fda240"
+  },
+  "modules_with_checks": 40,
+  "new_cases_passed": 73,
+  "earlier_module_cases_passed": 30,
+  "pilots": {
+    "paid_cases_passed": 6,
+    "sensor": {
+      "baseline_passed": 6,
+      "duplicate_negative_control": "caught",
+      "generated_passed": 1
+    }
+  },
+  "coverage": {
+    "actuation": {
+      "batch": "corpus",
+      "cases": [
+        "ordered-refusal-and-intervention"
+      ]
+    },
+    "admission-commerce": {
+      "batch": "pilots",
+      "checked_slices": [
+        "valid payment and join",
+        "duplicate redemption",
+        "offer and payment refusals"
+      ]
+    },
+    "agents": {
+      "batch": "corpus",
+      "cases": [
+        "exact-approval",
+        "changed-action",
+        "expired-approval"
+      ]
+    },
+    "alife-inheritance": {
+      "batch": "corpus",
+      "cases": [
+        "seeded-rule",
+        "missing-parent",
+        "wrong-rule"
+      ]
+    },
+    "alife-organisms": {
+      "batch": "corpus",
+      "cases": [
+        "birth-remove-and-resource-reconcile"
+      ]
+    },
+    "alife-populations": {
+      "batch": "corpus",
+      "cases": [
+        "extinct",
+        "lineage-gap"
+      ]
+    },
+    "authority": {
+      "batch": "corpus",
+      "cases": [
+        "purpose-binding",
+        "inactive-key",
+        "algorithm-pin",
+        "historical-policy-selection"
+      ]
+    },
+    "commands": {
+      "batch": "core or replay",
+      "passed": 5
+    },
+    "conformance": {
+      "batch": "corpus",
+      "cases": [
+        "missing-named-evidence",
+        "wrong-artifact"
+      ]
+    },
+    "continuity": {
+      "batch": "corpus",
+      "cases": [
+        "resume",
+        "missing-prefix",
+        "stale-writer"
+      ]
+    },
+    "discovery": {
+      "batch": "corpus",
+      "cases": [
+        "expiry",
+        "endpoint-mismatch"
+      ]
+    },
+    "education": {
+      "batch": "corpus",
+      "cases": [
+        "scope-and-audience",
+        "withdrawn-export-omits-progress"
+      ]
+    },
+    "effects": {
+      "batch": "corpus",
+      "cases": [
+        "offline-record-only",
+        "duplicate-observation",
+        "live-intent-pending"
+      ]
+    },
+    "evidence": {
+      "batch": "core or replay",
+      "passed": 6
+    },
+    "experiments": {
+      "batch": "corpus",
+      "cases": [
+        "identity-order-independent",
+        "changed-intervention",
+        "changed-units"
+      ]
+    },
+    "game-results": {
+      "batch": "corpus",
+      "cases": [
+        "complete-draw",
+        "complete-left",
+        "cancelled-cancelled",
+        "partial-partial"
+      ]
+    },
+    "game-session": {
+      "batch": "corpus",
+      "cases": [
+        "resume-same-seat",
+        "resume-wrong-seat"
+      ]
+    },
+    "governance": {
+      "batch": "corpus",
+      "cases": [
+        "navigation-no-vote",
+        "wrong-role"
+      ]
+    },
+    "hosting": {
+      "batch": "corpus",
+      "cases": [
+        "wrong-artifact",
+        "incompatible-runtime"
+      ]
+    },
+    "model-observation": {
+      "batch": "corpus",
+      "cases": [
+        "aggregate",
+        "missing",
+        "duplicate"
+      ]
+    },
+    "model-run": {
+      "batch": "corpus",
+      "cases": [
+        "replicate-reconciliation",
+        "unexpected-replicate"
+      ]
+    },
+    "model-state": {
+      "batch": "corpus",
+      "cases": [
+        "wrong-unit",
+        "wrong-coordinate"
+      ]
+    },
+    "model-validation": {
+      "batch": "corpus",
+      "cases": [
+        "numerical-agreement",
+        "outside-tolerance",
+        "replay-only"
+      ]
+    },
+    "observability": {
+      "batch": "corpus",
+      "cases": [
+        "late-metric",
+        "future-metric"
+      ]
+    },
+    "passport": {
+      "batch": "corpus",
+      "cases": [
+        "one-redemption",
+        "wrong-scope",
+        "expired",
+        "superseded"
+      ]
+    },
+    "portable-state": {
+      "batch": "corpus",
+      "cases": [
+        "identity-origin-preserved",
+        "unknown-required-type",
+        "invalid-issuer"
+      ]
+    },
+    "portal": {
+      "batch": "corpus",
+      "cases": [
+        "altered-scope",
+        "stale-destination"
+      ]
+    },
+    "presentation": {
+      "batch": "corpus",
+      "cases": [
+        "coordinate-binding",
+        "license-binding"
+      ]
+    },
+    "privacy": {
+      "batch": "corpus",
+      "cases": [
+        "public-export-allowlist"
+      ]
+    },
+    "profiles": {
+      "batch": "core or replay",
+      "passed": 6
+    },
+    "scenario": {
+      "batch": "core or replay",
+      "passed": 3
+    },
+    "schedule": {
+      "batch": "corpus",
+      "cases": [
+        "equal-time-order",
+        "restart-order"
+      ]
+    },
+    "session": {
+      "batch": "corpus",
+      "cases": [
+        "stale-cursor",
+        "wrong-audience",
+        "unsupported-profile"
+      ]
+    },
+    "settlement": {
+      "batch": "pilots",
+      "checked_slices": [
+        "wrong network and issuer",
+        "destination and amount mismatches",
+        "duplicate and pending confirmation"
+      ]
+    },
+    "transfer": {
+      "batch": "corpus",
+      "cases": [
+        "timeout-requires-reconciliation",
+        "retry-does-not-unlock",
+        "duplicate-confirmation"
+      ]
+    },
+    "treasury-policy-accounting": {
+      "batch": "pilots",
+      "checked_slices": [
+        "concurrent spending",
+        "stale approvals",
+        "partial and final refund reconciliation"
+      ]
+    },
+    "twin-synchronization": {
+      "batch": "pilots",
+      "checked_slices": [
+        "offline commitment replay",
+        "late and duplicate input",
+        "correction lineage",
+        "wrong system and unit",
+        "effect type separation and freshness"
+      ]
+    },
+    "world-identity": {
+      "batch": "core or replay",
+      "passed": 6
+    },
+    "world-package": {
+      "batch": "core or replay",
+      "passed": 4
+    },
+    "xahau": {
+      "batch": "corpus",
+      "cases": [
+        "wrong-network",
+        "direction-scoped-deduplication"
+      ]
+    }
+  }
+}

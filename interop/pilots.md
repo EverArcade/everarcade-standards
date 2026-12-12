@@ -4,6 +4,8 @@ Both pilots use synthetic fixtures and record the exact package, implementation,
 
 ## Paid world session
 
+Run the [synthetic reference checks](conformance/pilots/README.md) and see the [recorded result](conformance/pilots/evidence.json).
+
 **Build** A world publishes a fixed-price quote with asset, amount, expiry and policy-authorized collection destination. The client references that quote when paying. A fixture-backed XRPL adapter supplies validated-payment observations with network, ledger position, transaction ID, destination, delivered asset and delivered amount. The treasury journal posts the matched payment once. The admission service grants a scoped entitlement and the world consumes it atomically. A separately authorized refund becomes a settlement intent and updates entitlement status under the declared refund policy once the refund is confirmed.
 
 **Acceptance tests**
@@ -22,6 +24,8 @@ Both pilots use synthetic fixtures and record the exact package, implementation,
 **Standards exercised** [Offers and admission](modules/admission-commerce.md), [treasury policy and accounting](modules/treasury-policy-accounting.md), [settlement](modules/settlement.md), and [admission](modules/passport.md).
 
 ## Sensor replay
+
+Run the [synthetic reference checks](conformance/pilots/README.md) and see the [recorded result](conformance/pilots/evidence.json).
 
 **Build** Use a toy equipment twin with a timestamped temperature stream, explicit units and a versioned channel mapping. An adapter imports a finite recorded feed. The twin projects observations into world inputs and evaluates freshness from recorded clock advances. Its outputs expose observed measurements, a simulated estimate and a synthetic command intent separately. Include a gap, duplicate, late observation and a correction targeting a previously applied event.
 

@@ -1,0 +1,90 @@
+{
+  "source_commit": "4309bff0a00c27efe4ad3e3386106213e8c41df2",
+  "module_sha256": {
+    "commands": "a257dfd8d68ca3ae074ed1cf5d84f4135292484e29102272eb2466a040a43601",
+    "scenario": "e0dae1b90415656777f1cf0e39076febcae1acda25eea2ac03a29d19ce7dfa72",
+    "evidence": "c57af1b149b075aa2db40c091ea04e4f93aab47721342c5295c82018b2446828"
+  },
+  "proposal_sha256": {
+    "commands": "add27c9a90d3d7b8ec556507bc464ad01bcb48d1b19226344b674598c3795a82",
+    "scenario": "74b65f425d9e9bf7810a8fca3911aa9856c76a26360ee9d88524dbaf722d97f0",
+    "evidence": "b20b224bf74e46acc3ad150f7b57c9650d0ae429c4f9a13c175b44d8df7bb1da"
+  },
+  "scope": "synthetic semantic reference",
+  "implementation_sha256": {
+    "reference.py": "6e24a09c102788f892064da68325c30c296ce49a0d6cd084725df688f74c69de",
+    "verify.py": "f7480e13c42cca5057b829379b9a14e3191ffa651650bbf9a0a62a2143e9fe04"
+  },
+  "results": [
+    {
+      "module": "commands",
+      "case": "committed-position",
+      "result": "PASS"
+    },
+    {
+      "module": "commands",
+      "case": "refused-position",
+      "result": "PASS"
+    },
+    {
+      "module": "commands",
+      "case": "duplicate-receipt",
+      "result": "PASS"
+    },
+    {
+      "module": "commands",
+      "case": "changed-payload",
+      "result": "PASS"
+    },
+    {
+      "module": "commands",
+      "case": "no-second-effect",
+      "result": "PASS"
+    },
+    {
+      "module": "evidence",
+      "case": "replay-matches",
+      "result": "PASS"
+    },
+    {
+      "module": "evidence",
+      "case": "altered-input",
+      "result": "PASS"
+    },
+    {
+      "module": "evidence",
+      "case": "missing-prefix",
+      "result": "PASS"
+    },
+    {
+      "module": "evidence",
+      "case": "current-witness",
+      "result": "PASS"
+    },
+    {
+      "module": "evidence",
+      "case": "stale-witness",
+      "result": "PASS"
+    },
+    {
+      "module": "evidence",
+      "case": "wrong-subject",
+      "result": "PASS"
+    },
+    {
+      "module": "scenario",
+      "case": "matching-bindings",
+      "result": "PASS"
+    },
+    {
+      "module": "scenario",
+      "case": "changed-ruleset",
+      "result": "PASS"
+    },
+    {
+      "module": "scenario",
+      "case": "incompatible-schema",
+      "result": "PASS"
+    }
+  ]
+}
