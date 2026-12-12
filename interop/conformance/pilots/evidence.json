@@ -1,0 +1,29 @@
+{
+  "source_commit": "4309bff0a00c27efe4ad3e3386106213e8c41df2",
+  "model_digest": "9dda28810fed0ef68385a1e0394cc4a0dfaa0c93956c181a053daffda24eddef",
+  "scope": "synthetic Python references",
+  "results": {
+    "paid_cases_passed": 6,
+    "sensor": {
+      "baseline_passed": 6,
+      "duplicate_negative_control": "caught",
+      "generated_passed": 1
+    }
+  },
+  "source_sensor_drafts": {
+    "32": "e7e5d91a81cc096a8c13fccf1e60273f2dcaeb36736fce7bd0ce844485efcf9d",
+    "33": "18c51f84d453ae63b34d7ac47d9d23da814f9cea18105e12e462c0e9efe22953",
+    "34": "ef35fc2a79e5f112e1358fb0294755ad969c170501628ffe5715dab60a76cde2",
+    "35": "fd0536413a465ee836faed0bab58a2e11812e7ba369ad7e797d2936a094b871b",
+    "36": "fb55a0ccbb38c1386630a124bb1cb68fa4524ff5d10ebd5d8667963399a10f6e",
+    "37": "6b6dc0ef3835d954f6f51118f3dcddf030ac2a106c8627279667bfe6d001c617"
+  },
+  "files": {
+    "README.md": "4ae61c9a86f9a3e1cb455e91ddc0d69acc84c58c90be06d8d72cffb53bf9d5d3",
+    "fixture.json": "c926743d1147bff6b7b66f2695f73319e03b72b1a7d66da5051815eea2efd16c",
+    "paid.py": "a6fc78003db6275e7800f9c91d425812718ae723f3203cc79e5f9195a922b2f4",
+    "sensor.py": "139eb02c85eaac11c1d0da1c314f6531b67bfe47f995394dae37fea49f3616a0",
+    "twin.py": "cff5ff21bd789b336aeca83977c24bcb5e75fe9ed451ea0abc348c952b0a49d4",
+    "verify.py": "bc9416b50cb40fe717a1638b45909228bc38280e0fda0777a6bb77c09e1d1115"
+  }
+}
