@@ -1,0 +1,11 @@
+# Wrong session. The failed attempt does not consume the grant.
+reset recovery-off => ok
+member m1 eligible => ok
+challenge c1 example-world:enter s1 => ok
+issue sl1 c1 m1 => issued
+redeem sl1 example-world:enter s2 => scope-mismatch
+consumes sl1 => 0
+entries => 0
+redeem sl1 example-world:enter s1 => admit
+consumes sl1 => 1
+entries => 1

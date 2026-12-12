@@ -1,0 +1,7 @@
+# SIMULATED. Separate case from FX-11. The old wallet asks for a new slip after supersession.
+reset recovery-on => ok
+member m1 eligible => ok
+supersede m1 => done
+challenge c2 example-world:enter s2 => ok
+issue sl2 c2 m1 => not-eligible
+entries => 0

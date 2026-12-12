@@ -29,3 +29,7 @@ One winner under parallel redemption. Deny expired, replayed, wrong-scope and su
 ## Contribution entry point
 
 Commons and Passport authors: align RPs and denial vocabulary with the existing pilot, and name revocation owner and privacy observers.
+
+## Profiles that build on this module
+
+The optional draft [gateway-to-world integration profile](../gateway-profile.md) proposes a binding for these semantic fields, outcome codes, atomic redemption at the grant consumer and recovery semantics. Its first binding is the Passport operator's slip format ([mapping](../gateway-profile-passport-v1-mapping.md)). It does not change this module's contract. This module governs where the two differ. Passport is optional, and world.evr works without it.

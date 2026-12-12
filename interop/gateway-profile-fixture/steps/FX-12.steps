@@ -1,0 +1,12 @@
+# SIMULATED. Redemption commits first. That entry stands.
+# A later presentation cannot produce a second entry. Its answer is OPEN (OPEN-5):
+# the original success, reported by the world as already-entered, or used.
+reset recovery-on => ok
+member m1 eligible => ok
+challenge c1 example-world:enter s1 => ok
+issue sl1 c1 m1 => issued
+redeem sl1 example-world:enter s1 => admit
+supersede m1 => done
+redeem sl1 example-world:enter s1 => either:already-entered|used
+consumes sl1 => 1
+entries => 1
